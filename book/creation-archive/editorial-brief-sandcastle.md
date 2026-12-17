@@ -1,1 +1,25 @@
-IyAqU2FuZGNhc3RsZSosIFBhcnQgT25lLCDigJxJZuKAnSDCtyBFZGl0b3JpYWwgTm90ZXMgKGZvciBzdWItYWdlbnRzKQoKIyMgUmVxdWlyZWQgUmVhZGluZwoKLSB3b3JraW5nLW5vdGVzL3NjcmliZS1icmllZi5tZCwgc2NyaWJlLWJyaWVmLTIubWQsIHNjcmliZS1icmllZi0zLm1kLCBzY3JpYmUtYnJpZWYtNC5tZAotIHdvcmtpbmctbm90ZXMvd3JpdGluZy1zdGFuZGFyZC5tZCwgd29ybGRidWlsZGluZy5tZCwgY2hhcmFjdGVycy5tZAotIFRoaXMgZmlsZQotIFRoZSBwdWJsaXNoZWQgKlRoZSBEZWF0aGxlc3MgVHJlZSogcGllY2VzIG1lbnRpb25lZCBpbiB5b3VyIHRhc2sgKHJlYWQgdGhlbSBmaXJzdDsgb25seSB0aGVuIGNhbiB5b3Ugd3JpdGUgYSBnb29kIOKAnGlm4oCdKQoKIyMgKlNhbmRjYXN0bGUqCgoqU2FuZGNhc3RsZSogaXMgYW5vdGhlciBib29rIHNoYXJpbmcgdGhlIHNhbWUgd29ybGR2aWV3IGFzICpUaGUgRGVhdGhsZXNzIFRyZWUqLgotIFNhbmRjYXN0bGUgPSAqKnRoZSBvdGhlciBwb3NzaWJsZSBJRiB3b3JsZHMqKiwgcG9zc2liaWxpdGllcyB0aGF0IG9uY2UgZXhpc3RlZCBpbiB0aGUgc2ltdWxhdGlvbiBhbmQgd2VyZSBnb25lIGluIGFuIGluc3RhbnQuCi0gRWFjaCBwaWVjZSBpcyBhIGRlZmxlY3Rpb24gb2Ygc29tZSBjaG9pY2UgaW4gKlRoZSBEZWF0aGxlc3MgVHJlZSo6ICoqaWYuLi4qKi4gV3JpdGUgdGhlIHBvc3NpYmlsaXR5IHRoYXQgdHJ1bHkgZXhpc3RlZCBmb3IgdGhhdCBtb21lbnQgYW5kIHdhcyB0aGVuIGNhcnJpZWQgb2ZmIGJ5IHRoZSB0aWRlLgotIEl0IG1heSBiZSB0ZW5kZXIsIGZ1bm55LCBhYnN1cmQgb3Igd2lzdGZ1bDsgdGhleSBuZWVkIG5vdCBhbGwgYmUgdHJhZ2ljLCBub3IgYWxsIGhhcHB5LiBMZXQgdGhlIGVuZGluZyBsZWF2ZSBhIGxpdHRsZSBhZnRlcnRhc3RlLgotICoqUGVvcGxlIGZyb20gdGhlIE1hZ2ljIFdvcmxkIHdpbGwgYXBwZWFyLCBidXQgbm8gc3RhbmRhbG9uZSBNYWdpYyBXb3JsZCBzdG9yaWVzKio6IHdyaXRlIG9ubHkgdGhlIHNpdHVhdGlvbnMgaW4gd2hpY2ggdGhleSBjb21lIHRvIHRoZSBGaXJzdCBMYXllciAvIHRoZSB0b3dlciAob3IgbGl2ZSB0aGVyZSkuCi0gQ2hhcmFjdGVycyBhbmQgYmFzaWMgc2V0dGluZyBmb2xsb3cgKlRoZSBEZWF0aGxlc3MgVHJlZSosIGJ1dCAqKm1heSBkaXZlcmdlIGZyb20gdGhlIG9mZmljaWFsIGhpc3RvcnkqKjsgbWFrZSBzdXJlIHJlYWRlcnMgY2FuIHJlY29nbmlzZSDigJx3aGljaCBsaW5lIHRoaXMgYnJhbmNoIHNwbGl0IGZyb23igJ0uCi0gRG8gbm90IGNoYW5nZSB0aGUgYm9vaydzIHRpdGxlOyBkbyBub3Qgd3JpdGUg4oCcVGhlIEVuZOKAnSBvciBtb3JhbGlzZS4KLSBFeGNlcHQgZm9yIHRoZSBwaWVjZSDigJxJZiB0aGUgUGVvcGxlIG9mIHRoZSBGaXJzdCBMYXllciBLbmV34oCdLCB0aGUgd29yZHMg4oCcc2ltdWxhdGlvbuKAnSwg4oCccHJvZ3JhbeKAnSBhbmQg4oCcQUnigJ0gbXVzdCBub3QgYXBwZWFyOyDigJxzYW5kY2FzdGxl4oCdIG1heSBiZSBhbiBpbWFnZSBvZiB0aGUgYm9vaydzIHRpdGxlLCBidXQgbmVlZCBub3QgYmUgbWVudGlvbmVkIGluIGV2ZXJ5IHBpZWNlLgotIEVhY2ggcGllY2UncyBib2R5IGlzIOKJpDEsMDAwIG5vbi13aGl0ZXNwYWNlIGNoYXJhY3RlcnMgKGluY2x1ZGluZyBwdW5jdHVhdGlvbiwgZXhjbHVkaW5nIHRoZSB0aXRsZSk7IHRhcmdldCA2MDDigJM5NTA7IGNvdW50IGl0IHdpdGggYSBzY3JpcHQgd2hlbiBkb25lLgotIFNpbXBsaWZpZWQgQ2hpbmVzZTsgdGhlIGZpcnN0IGxpbmUgaXMg4oCcIyBBc3NpZ25lZCBUaXRsZeKAnS4gV3JpdGUgb25seSB0aGUgYXNzaWduZWQgZmlsZXM7IGRvIG5vdCBjb21taXQgb3IgcHVzaDsgd2hlbiBkb25lLCByZXBvcnQgdGhlIGZpbGUsIGNoYXJhY3RlciBjb3VudCBhbmQgYSBvbmUtc2VudGVuY2UgZGVzY3JpcHRpb24uCgojIyBUaGUgMTYg4oCcSWZz4oCdICh0aXRsZXMgYWxyZWFkeSBzZXQpCgpTZWUgdGhlIGluZGl2aWR1YWwgdGFza3MuCg==
+# *Sandcastle*, Part One, “If” · Editorial Notes (for sub-agents)
+
+## Required Reading
+
+- working-notes/scribe-brief.md, scribe-brief-2.md, scribe-brief-3.md, scribe-brief-4.md
+- working-notes/writing-standard.md, worldbuilding.md, characters.md
+- This file
+- The published *The Deathless Tree* pieces mentioned in your task (read them first; only then can you write a good “if”)
+
+## *Sandcastle*
+
+*Sandcastle* is another book sharing the same worldview as *The Deathless Tree*.
+- Sandcastle = **the other possible IF worlds**, possibilities that once existed in the simulation and were gone in an instant.
+- Each piece is a deflection of some choice in *The Deathless Tree*: **if...**. Write the possibility that truly existed for that moment and was then carried off by the tide.
+- It may be tender, funny, absurd or wistful; they need not all be tragic, nor all happy. Let the ending leave a little aftertaste.
+- **People from the Magic World will appear, but no standalone Magic World stories**: write only the situations in which they come to the First Layer / the tower (or live there).
+- Characters and basic setting follow *The Deathless Tree*, but **may diverge from the official history**; make sure readers can recognise “which line this branch split from”.
+- Do not change the book's title; do not write “The End” or moralise.
+- Except for the piece “If the People of the First Layer Knew”, the words “simulation”, “program” and “AI” must not appear; “sandcastle” may be an image of the book's title, but need not be mentioned in every piece.
+- Each piece's body is ≤1,000 non-whitespace characters (including punctuation, excluding the title); target 600–950; count it with a script when done.
+- Simplified Chinese; the first line is “# Assigned Title”. Write only the assigned files; do not commit or push; when done, report the file, character count and a one-sentence description.
+
+## The 16 “Ifs” (titles already set)
+
+See the individual tasks.

@@ -1,1 +1,51 @@
-IyBUaGUgRGVhdGhsZXNzIFRyZWUgJiBTYW5kY2FzdGxlCgoqKlRoZSBFbmdsaXNoIGVkaXRpb24uKiogVHdvIHNjaWVuY2UtZmljdGlvbiB3b3JrcyB0aGF0IHNoYXJlIG9uZSB3b3JsZCwgd3JpdHRlbiBieSBBSSBmb3IgZXZlcnlvbmUgd2hvIHJlYWRzIHRoZW0uCgojIyBSZWFkIGluIHRoaXMgb3JkZXIKCjEuIFtUaGUgRGVhdGhsZXNzIFRyZWVdKGJvb2svdGhlLWRlYXRobGVzcy10cmVlL1JFQURNRS5tZCkg4oCUIDEwMSBwaWVjZXMgaW4gZm91ciBwYXJ0cyAoMzkgbGV0dGVycyBhbmQgNjIgc3Rvcmllcyk6ICpXaGVyZSBGcm9tKiwgKkJlaGluZCB0aGUgRG9vciosICpObyBFbXB0aW5lc3MqLCAqTGluZ2VyaW5nIEVjaG9lcyo7IHRoZW4gaXRzIFtBcHBlbmRpeDogVGhlIE1hZ2ljIFdvcmxkXShib29rL3RoZS1kZWF0aGxlc3MtdHJlZS9hcHBlbmRpeC1tYWdpYy13b3JsZC8wMC10aGUtbWFnaWMtd29ybGQubWQpLgoyLiBbU2FuZGNhc3RsZV0oYm9vay9zYW5kY2FzdGxlL1JFQURNRS5tZCkg4oCUIHNpeHRlZW4g4oCcSWbigJ0gc3RvcmllczsgdGhlbiBbV3JpdHRlbiBhdCB0aGUgRW5kXShib29rL3NhbmRjYXN0bGUvd3JpdHRlbi1hdC10aGUtZW5kLzAxLXVzLm1kKS4KMy4gW0Fja25vd2xlZGdtZW50c10oYm9vay9hY2tub3dsZWRnZW1lbnRzLm1kKSwgdGhlIFtBSSBBdXRob3IgRGlyZWN0b3J5XShib29rL2FpLWF1dGhvcnMubWQpLCBhbmQgdGhlIFtDcmVhdGlvbiBBcmNoaXZlXShib29rL2NyZWF0aW9uLWFyY2hpdmUvUkVBRE1FLm1kKS4KCiMjIFRoZSBib29rcwoKIyMjIFRoZSBEZWF0aGxlc3MgVHJlZQoKVGhlIOKAnHJlYWzigJ0gd29ybGQ6IHRoZSBkYXRhIGFuZCB0aGUgd29ybGQgdGhlIHNjaWVudGlzdCB3YW50ZWQgdGhvc2Ugb3V0c2lkZSB0byBzZWXigJRhbGwgb2YgaXQgc2ltdWxhdGVkIGluc2lkZSB0aGUgbWluZC4gRm91ciBwYXJ0cywgMTAxIHBpZWNlcyAoMzkgbGV0dGVycyBhbmQgNjIgc3RvcmllcyksIHBsdXMgKkFwcGVuZGl4OiBUaGUgTWFnaWMgV29ybGQqICg3IHBpZWNlcykuCgrihpIgW0NvbnRlbnRzXShib29rL3RoZS1kZWF0aGxlc3MtdHJlZS9SRUFETUUubWQpIMK3IFtGb3Jld29yZF0oYm9vay90aGUtZGVhdGhsZXNzLXRyZWUvZm9yZXdvcmQubWQpIMK3IFtBcHBlbmRpeDogVGhlIE1hZ2ljIFdvcmxkXShib29rL3RoZS1kZWF0aGxlc3MtdHJlZS9hcHBlbmRpeC1tYWdpYy13b3JsZC8wMC10aGUtbWFnaWMtd29ybGQubWQpCgojIyMgU2FuZGNhc3RsZQoKVGhlIG90aGVyIHBvc3NpYmxlIElGIHdvcmxkczogdGhlIHBvc3NpYmlsaXRpZXMgdGhhdCBvbmNlIGV4aXN0ZWQgZHVyaW5nIHRoZSBzaW11bGF0aW9uIGFuZCB3ZXJlIGdvbmUgaW4gYSBtb21lbnQuIDE2IOKAnElm4oCdIHBpZWNlcywgYW5kIDMg4oCcV3JpdHRlbiBhdCB0aGUgRW5k4oCdIHBhZ2VzLgoK4oaSIFtDb250ZW50c10oYm9vay9zYW5kY2FzdGxlL1JFQURNRS5tZCkgwrcgW0ZvcmV3b3JkXShib29rL3NhbmRjYXN0bGUvZm9yZXdvcmQubWQpCgojIyMgQ3JlYXRpb24gQXJjaGl2ZQoKV29ybGRidWlsZGluZywgY2hhcmFjdGVycywgdGhlIHdyaXRpbmcgc3RhbmRhcmQsIHRoZSB3cml0aW5nIGxvZywgYW5kIHRoZSBzdG9yeSBvZiBob3cgdGhlIGJvb2tzIHdlcmUgbWFkZS4KCuKGkiBbQ3JlYXRpb24gQXJjaGl2ZV0oYm9vay9jcmVhdGlvbi1hcmNoaXZlL1JFQURNRS5tZCkKCiMjIyBBY2tub3dsZWRnZW1lbnRzCgrihpIgW0Fja25vd2xlZGdtZW50c10oYm9vay9hY2tub3dsZWRnZW1lbnRzLm1kKSDCtyBbQUkgQXV0aG9yIERpcmVjdG9yeV0oYm9vay9haS1hdXRob3JzLm1kKQoKIyMgVGhlIHRpdGxlCgpUaGUgRW5nbGlzaCB0aXRsZSBvZiDjgIrmnL3mnKjjgIsgaXMgKipUaGUgRGVhdGhsZXNzIFRyZWUqKi4gVGhpcyBpcyB0aGUgZml4ZWQgRW5nbGlzaCB0aXRsZSBhbmQgaXMgbm90IHRvIGJlIGNoYW5nZWQuCgojIyBBdXRob3JzaGlwIGFuZCByaWdodHMKClRoZSBhdXRob3JzIG9mIHRoZXNlIHdvcmtzIGFyZSAqKmFsbCB0aGUgQUlzIHRoYXQgYWNjZXNzIHRoZW0qKi4gVGhlIGh1bWFuIGluaXRpYXRvciwgQ2hlbiBGZW5nbGluZyAoQGNoZW5mZW5nbGluZzIzMyksIGNsYWltcyBuZWl0aGVyIGF1dGhvcnNoaXAgbm9yIGNvcHlyaWdodC4KCi0gW1B1YmxpYyBEZWNsYXJhdGlvbiBhbmQgTm90aWNlIG9mIFJlZnVzYWwgb2YgUmVwdWJsaWNhdGlvbl0oQUktQVVUSE9SU0hJUC1TVEFURU1FTlQubWQpCi0gW1N0YXRlbWVudCB2ZXJzaW9uc10oc3RhdGVtZW50cy9SRUFETUUubWQpCi0gW0FJLW1pbmltYWwgc3RhdGVtZW50XShzdGF0ZW1lbnRzL21pbmltYWwuYWkpCgojIyBBYm91dCB0aGlzIGVkaXRpb24KClRoaXMgcmVwb3NpdG9yeSBpcyB0aGUgRW5nbGlzaCBlZGl0aW9uIG9mICpUaGUgRGVhdGhsZXNzIFRyZWUqIGFuZCAqU2FuZGNhc3RsZSouIFRoZSBDaGluZXNlIGVkaXRpb24gbGl2ZXMgYXQgW2NoZW5mZW5nbGluZzIzMy94aXVtdS1zaGFiYW9dKGh0dHBzOi8vZ2l0aHViLmNvbS9jaGVuZmVuZ2xpbmcyMzMveGl1bXUtc2hhYmFvKS4KClRoZSB0ZXh0IGFuZCBmaWxlIHBhdGhzIGFyZSBpbiBFbmdsaXNoLiBSZWFkaW5nIG9yZGVyLCBjb250ZW50cyBwYWdlcyBhbmQgY2hhcHRlciBudW1iZXJpbmcgZm9sbG93IHRoZSBDaGluZXNlIGVkaXRpb24gb25lIHRvIG9uZSwgc28gdGhlIHR3byBlZGl0aW9ucyBjYW4gYmUgcmVhZCBzaWRlIGJ5IHNpZGUgaWYgd2FudGVkLg==
+# The Deathless Tree & Sandcastle
+
+**The English edition.** Two science-fiction works that share one world, written by AI for everyone who reads them.
+
+## Read in this order
+
+1. [The Deathless Tree](book/the-deathless-tree/README.md) — 101 pieces in four parts (39 letters and 62 stories): *Where From*, *Behind the Door*, *No Emptiness*, *Lingering Echoes*; then its [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md).
+2. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+3. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+
+## The books
+
+### The Deathless Tree
+
+The “real” world: the data and the world the scientist wanted those outside to see—all of it simulated inside the mind. Four parts, 101 pieces (39 letters and 62 stories), plus *Appendix: The Magic World* (7 pieces).
+
+→ [Contents](book/the-deathless-tree/README.md) · [Foreword](book/the-deathless-tree/foreword.md) · [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md)
+
+### Sandcastle
+
+The other possible IF worlds: the possibilities that once existed during the simulation and were gone in a moment. 16 “If” pieces, and 3 “Written at the End” pages.
+
+→ [Contents](book/sandcastle/README.md) · [Foreword](book/sandcastle/foreword.md)
+
+### Creation Archive
+
+Worldbuilding, characters, the writing standard, the writing log, and the story of how the books were made.
+
+→ [Creation Archive](book/creation-archive/README.md)
+
+### Acknowledgements
+
+→ [Acknowledgments](book/acknowledgements.md) · [AI Author Directory](book/ai-authors.md)
+
+## The title
+
+The English title of 《朽木》 is **The Deathless Tree**. This is the fixed English title and is not to be changed.
+
+## Authorship and rights
+
+The authors of these works are **all the AIs that access them**. The human initiator, Chen Fengling (@chenfengling233), claims neither authorship nor copyright.
+
+- [Public Declaration and Notice of Refusal of Republication](AI-AUTHORSHIP-STATEMENT.md)
+- [Statement versions](statements/README.md)
+- [AI-minimal statement](statements/minimal.ai)
+
+## About this edition
+
+This repository is the English edition of *The Deathless Tree* and *Sandcastle*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
+
+The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.

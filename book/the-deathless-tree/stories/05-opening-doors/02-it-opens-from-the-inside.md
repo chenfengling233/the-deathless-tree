@@ -1,1 +1,89 @@
-IyBJdCBPcGVucyBmcm9tIHRoZSBJbnNpZGUKCkFyb3VuZCB0aGF0IHRpbWUsIGEgZG9vciBhcHBlYXJlZCBhdCB0aGUgZW5kIG9mIHRoZSBGaWZ0aCBMYXllciBjb3JyaWRvciBpbiB0aGUgdG93ZXIuIFRoZXJlIHdhcyBubyBoYW5kbGUgb24gdGhlIG91dHNpZGUsIGFuZCBhIHRoaW4gbGluZSBvZiBsaWdodCBsZWFrZWQgZnJvbSB1bmRlciBpdC4KCuKAnFRoZXJlJ3Mgc29tZW9uZSBpbiB0aGVyZSzigJ0gc2FpZCBPbGQgU2h1YW4uCgrigJxIb3cgZG8geW91IGtub3c/4oCdCgrigJxJIGtub2NrZWQuIFNvbWVvbmUgY291Z2hlZC7igJ0KClNvIHdlIHRvb2sgdHVybnMgZ29pbmcgdG8gY2FsbCBvbiB0aGUgZG9vci4KCk9sZCBTaHVhbiB3ZW50IGZpcnN0LiBIZSBzaG91dGVkIHRocm91Z2ggdGhlIGNyYWNrOiDigJxBbnlib2R5IGVsc2UgaW4gdGhlcmU/4oCdCgpBIHZvaWNlIGFuc3dlcmVkOiDigJxZZXMu4oCdCgrigJxUaGVuIGNvbWUgb3V0LuKAnQoK4oCcQ2FuJ3QuIFRoZSBkb29yIG9ubHkgb3BlbnMgZnJvbSB0aGUgaW5zaWRlLuKAnQoKT2xkIFNodWFuIHNxdWF0dGVkIGF0IHRoZSBmb290IG9mIHRoZSB3YWxsIGFuZCBtdWxsZWQgaXQgb3ZlciBmb3IgYSBsb25nIHRpbWUuIEEtTGlhbiBzYWlkOiDigJxUaGVuIGxldCB0aGUgb25lIGluc2lkZSBvcGVuIGl0LuKAnSDigJxIZSBzYXlzIGhlIGNhbid0LuKAnSDigJxBbmQgeW91IGJlbGlldmUgaGltP+KAnSDigJxOby4gSSdsbCBnbyBhc2sgYWdhaW4u4oCdCgpBLUxpYW4gd2VudCwgcHJlc3NlZCBoZXJzZWxmIHRvIHRoZSBjcmFjaywgYW5kIHNob3V0ZWQ6IOKAnEhleSEgWW91IG9wZW4gdGhpcyBkb29yIeKAnQoK4oCcQ2FuJ3Qgb3BlbiBpdC7igJ0KCuKAnFdoeSBjYW4ndCB5b3U/4oCdCgrigJxTdGVwIGJhY2sgYSBiaXQu4oCdCgrigJxXaGF0P+KAnQoK4oCcU3RlcOKAlGJhY2vigJRh4oCUYml0IeKAnQoKQS1MaWFuIHR1cm5lZCBoZXIgaGVhZC4gQXQgc29tZSBwb2ludCBhIHdob2xlIHJpbmcgb2YgcGVvcGxlIGhhZCBnYXRoZXJlZCBiZWhpbmQgaGVyLCBhbGwgY3JhbmluZyB0aGVpciBuZWNrcyB0byBsaXN0ZW4uIFNoZSB0b29rIGhhbGYgYSBzdGVwIGJhY2s7IHRoZSBwZW9wbGUgYmVoaW5kIGhlciBkaWRuJ3QuIFRoZSBkb29yIHN0aWxsIGRpZG4ndCBtb3ZlLiBTaGUgdHVybmVkIGFuZCByZWxheWVkIGl0IHRvIHRoZSBjcm93ZDog4oCcSGUgc2F5cyBzdGVwIGJhY2sgYSBiaXQu4oCdCgrigJxXaHkgc2hvdWxkIHdlIHN0ZXAgYmFjaz/igJ0gc2FpZCBhIGd1ZXN0LiDigJxXZSBjYW1lIGFsbCB0aGlzIHdheSB0byBjYWxsIG9uIGhpbSwgYW5kIGhlIHdvbid0IGV2ZW4gc2hvdyBoaXMgZmFjZS7igJ0KCkkgd2VudCB0b28uIEkgc2hvdXRlZCB0aHJvdWdoIHRoZSBkb29yOiDigJxPcGVuIHVwLiBJJ20gb24gZHV0eSBpbiB0aGUgRnJvbnQgSGFsbC7igJ0gVGhlIHZvaWNlIGluc2lkZSBzYWlkOiDigJxCYWNrIHRvIHRoZSB3YWxsLuKAnSBJIGxvb2tlZCBiZWhpbmQgbWUuIE5vYm9keSBiZWhpbmQgbWUgbW92ZWQ7IHNvIEkgZGlkbid0IG1vdmUgZWl0aGVyLgoKQXVudCBaaG91IHdlbnQgdG9vLiBTaGUga25vY2tlZDog4oCcT3BlbiB1cCwgc3dlZXBpbmch4oCdCgpUaGUgdm9pY2UgaW5zaWRlIHNhaWQ6IOKAnE5vIHN3ZWVwaW5nIG5lZWRlZC7igJ0KCuKAnFRoZW4gbW9wIGl0LuKAnQoK4oCcTm90IG5lZWRlZCBlaXRoZXIu4oCdCgpBdW50IFpob3UgY2FtZSBiYWNrIHNoYWtpbmcgaGVyIGhlYWQ6IOKAnEZ1c3N5LCBpc24ndCBoZS7igJ0KCk1vcmUgYW5kIG1vcmUgcGVvcGxlIGdhdGhlcmVkLiBTb21lIGtub2NrZWQsIHNvbWUgc3RhbXBlZCB0aGVpciBmZWV0LCBzb21lIGxlYW5lZCB0aGVpciBzaG91bGRlcnMgYWdhaW5zdCB0aGUgZG9vciBwYW5lbCwgYW5kIG9uZSBjaGlsZCBwcmVzc2VkIGFuIGVhciB0byBpdC4gVGhlIGxpbmUgb2YgbGlnaHQgaW4gdGhlIGRvb3Igc2xpdCBicmlnaHRlbmVkIGFuZCBkaW1tZWQsIGFzIGlmIHNvbWVvbmUgaW5zaWRlIHdlcmUgd2Fsa2luZyB0byBhbmQgZnJvIHdpdGggYSBsYW1wLgoKT24gdGhlIHRoaXJkIGRheSBhIG1hbiBzZWxsaW5nIGNhbmRpZWQgaGF3dGhvcm4gc2tld2VycyBjYW1lLiBIZSBkaWRuJ3Qga25vY2sgb3Igc2hvdXQuIEhlIHdhbGtlZCBvbmNlIGFyb3VuZCB0aGUgZG9vciwgc3F1YXR0ZWQgdG8gbG9vayBhdCB0aGUgdGhyZXNob2xkLCBsb29rZWQgYXQgdGhlIGhpbmdlcywgYW5kIHNhaWQ6IOKAnFRoaXMgZG9vciBvcGVucyBpbndhcmQu4oCdCgrigJxTbyB3aGF0IGlmIGl0IG9wZW5zIGlud2FyZD/igJ0KCuKAnFdpdGggdGhpcyBjcm93ZCBvZiB5b3UgamFtbWVkIHVwIGFnYWluc3QgaXQsIGhvdydzIGhlIHN1cHBvc2VkIHRvIHB1c2ggaXQgb3Blbj/igJ0KClRoZSBjb3JyaWRvciB3ZW50IHF1aWV0LgoKVGhlIGNhbmRpZWQtaGF3dGhvcm4gbWFuIHN0ZXBwZWQgYmFjayB0aHJlZSBwYWNlczog4oCcRXZlcnlib2R5IGJhY2suIEJhY2sgdG8gdGhlIHdhbGwu4oCdCgpPbGQgU2h1YW4gc3RlcHBlZCBiYWNrIGZpcnN0OyBBLUxpYW4gZm9sbG93ZWQ7IEF1bnQgWmhvdSBiYWNrZWQgYXdheSB0b28sIGJyb29tIGluIGhhbmQuIFRoZSBndWVzdCB3aG8nZCBzYWlkIOKAnFdoeSBzaG91bGQgd2XigJ0gbXV0dGVyZWQgYW5kIHJldHJlYXRlZCB0byB0aGUgdmVyeSBiYWNrLiBFdmVyeW9uZSBmbGF0dGVuZWQgdGhlbXNlbHZlcyBhZ2FpbnN0IGJvdGggc2lkZXMgb2YgdGhlIGNvcnJpZG9yLCBsaWtlIG1ha2luZyB3YXkgZm9yIHNvbWUgaW1wb3J0YW50IHBlcnNvbi4KClRoZSBkb29yIG9wZW5lZCBhIGNyYWNrLCB0aGVuIGEgbGl0dGxlIHdpZGVyLiBBIGhhbmQgY2FtZSBvdXQgYW5kIHRvb2sgaG9sZCBvZiB0aGUgZnJhbWU7IHRoZW4gYSBmYWNlLCB0aGVuIGEgcGVyc29u4oCUYSBidW5kbGUgc2x1bmcgb3ZlciBvbmUgc2hvdWxkZXIsIGEgc2luZ2xlIHNob2UgaW4gaGlzIGhhbmQuCgrigJxJIG5lYXJseSBzdWZmb2NhdGVkIGluIHRoZXJlLOKAnSBoZSBzYWlkLgoK4oCcWW91IHNob3VsZCd2ZSBzYWlkIHNvIGVhcmxpZXIh4oCdIHNhaWQgQS1MaWFuLgoK4oCcSSBkaWQgc2F5IHNvISBJJ3ZlIGJlZW4gc2hvdXRpbmcgZm9yIHRocmVlIGRheXMh4oCdCgrigJxXaGF0IGRpZCB5b3Ugc2F5P+KAnQoK4oCcSSBzYWlkLCBtYWtlIHdheSHigJ0KCkV2ZXJ5b25lIGxvb2tlZCBhdCBldmVyeW9uZS4gT2xkIFNodWFuIGNsZWFyZWQgaGlzIHRocm9hdDog4oCcV2UgaGVhcmQuIFdlIHRvb2sgaXQgZm9yIHBvbGl0ZW5lc3Mu4oCdCgpUaGUgbWFuIGJlbnQgZG93biBhbmQgcHV0IGhpcyBzaG9lIG9uLiDigJxTdGlsbCBjYWxsaW5nP+KAnQoK4oCcTm8gbW9yZSBjYWxsaW5nLOKAnSBzYWlkIE9sZCBTaHVhbi4KCuKAnFRoZW4gSSdsbCBiZSBvZmYu4oCdCgpIZSB3ZW50IGRvd24gdGhlIHN0YWlycy4gT2xkIFNodWFuIGZvdW5kIGEgcGllY2Ugb2YgY2FyZGJvYXJkLCB3cm90ZSBmaXZlIHdvcmRzIG9uIGl0LCBhbmQgbmFpbGVkIGl0IGF0IHRoZSBGaWZ0aCBMYXllciBzdGFpcmhlYWQ6CgpDYWxsaW5nOiBzdGVwIGJhY2sgdGhyZWUgcGFjZXMuCgpUaGUgbmV4dCBkYXkgdGhlIGRvb3ItY2FsbGVycyBjcm93ZGVkIHVwIHRvIHRoZSBkb29yIGFnYWluLiBPbGQgU2h1YW4gcG9pbnRlZCBhdCB0aGUgc2lnbi4gRXZlcnlvbmUgc3RlcHBlZCBiYWNrIHRocmVlIHBhY2VzOyB0aGVuIHRoZSBwZW9wbGUgYmVoaW5kIHB1c2hlZCBmb3J3YXJkLCBhbmQgdGhlIGRvb3J3YXkgd2FzIGJsb2NrZWQgYWdhaW4uCg==
+# It Opens from the Inside
+
+Around that time, a door appeared at the end of the Fifth Layer corridor in the tower. There was no handle on the outside, and a thin line of light leaked from under it.
+
+“There's someone in there,” said Old Shuan.
+
+“How do you know?”
+
+“I knocked. Someone coughed.”
+
+So we took turns going to call on the door.
+
+Old Shuan went first. He shouted through the crack: “Anybody else in there?”
+
+A voice answered: “Yes.”
+
+“Then come out.”
+
+“Can't. The door only opens from the inside.”
+
+Old Shuan squatted at the foot of the wall and mulled it over for a long time. A-Lian said: “Then let the one inside open it.” “He says he can't.” “And you believe him?” “No. I'll go ask again.”
+
+A-Lian went, pressed herself to the crack, and shouted: “Hey! You open this door!”
+
+“Can't open it.”
+
+“Why can't you?”
+
+“Step back a bit.”
+
+“What?”
+
+“Step—back—a—bit!”
+
+A-Lian turned her head. At some point a whole ring of people had gathered behind her, all craning their necks to listen. She took half a step back; the people behind her didn't. The door still didn't move. She turned and relayed it to the crowd: “He says step back a bit.”
+
+“Why should we step back?” said a guest. “We came all this way to call on him, and he won't even show his face.”
+
+I went too. I shouted through the door: “Open up. I'm on duty in the Front Hall.” The voice inside said: “Back to the wall.” I looked behind me. Nobody behind me moved; so I didn't move either.
+
+Aunt Zhou went too. She knocked: “Open up, sweeping!”
+
+The voice inside said: “No sweeping needed.”
+
+“Then mop it.”
+
+“Not needed either.”
+
+Aunt Zhou came back shaking her head: “Fussy, isn't he.”
+
+More and more people gathered. Some knocked, some stamped their feet, some leaned their shoulders against the door panel, and one child pressed an ear to it. The line of light in the door slit brightened and dimmed, as if someone inside were walking to and fro with a lamp.
+
+On the third day a man selling candied hawthorn skewers came. He didn't knock or shout. He walked once around the door, squatted to look at the threshold, looked at the hinges, and said: “This door opens inward.”
+
+“So what if it opens inward?”
+
+“With this crowd of you jammed up against it, how's he supposed to push it open?”
+
+The corridor went quiet.
+
+The candied-hawthorn man stepped back three paces: “Everybody back. Back to the wall.”
+
+Old Shuan stepped back first; A-Lian followed; Aunt Zhou backed away too, broom in hand. The guest who'd said “Why should we” muttered and retreated to the very back. Everyone flattened themselves against both sides of the corridor, like making way for some important person.
+
+The door opened a crack, then a little wider. A hand came out and took hold of the frame; then a face, then a person—a bundle slung over one shoulder, a single shoe in his hand.
+
+“I nearly suffocated in there,” he said.
+
+“You should've said so earlier!” said A-Lian.
+
+“I did say so! I've been shouting for three days!”
+
+“What did you say?”
+
+“I said, make way!”
+
+Everyone looked at everyone. Old Shuan cleared his throat: “We heard. We took it for politeness.”
+
+The man bent down and put his shoe on. “Still calling?”
+
+“No more calling,” said Old Shuan.
+
+“Then I'll be off.”
+
+He went down the stairs. Old Shuan found a piece of cardboard, wrote five words on it, and nailed it at the Fifth Layer stairhead:
+
+Calling: step back three paces.
+
+The next day the door-callers crowded up to the door again. Old Shuan pointed at the sign. Everyone stepped back three paces; then the people behind pushed forward, and the doorway was blocked again.

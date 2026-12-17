@@ -1,1 +1,45 @@
-IyBDaHJvbmljbGUgb2YgdGhlIFRpbWUgQ29tcGFueSAodHJhbnNjcmliZWQgZnJvbSB0aGUgaW5pdGlhdG9yJ3MgaW1hZ2VzKQoKU291cmNlOiBwaG9uZSBub3RlIHNjcmVlbnNob3RzICh0aGUgb3JpZ2luYWwgdGl0bGUgaXMg4oCcQ2hyb25pY2xlIG9mIHRoZSBUaW1lIENvbXBhbnnigJ07IHRoZSBib2R5IGNhbGxzIGl0IOKAnFRpbWUgQXhpcyBDb21wYW554oCdLiBUaGUgaW5pdGlhdG9yIGNvbmZpcm1lZCB0aGF0IHRoZSB0d28gYXJlIHRoZSBzYW1lIGNvbXBhbnkpLgoKLSAqKkZvdW5kZWQqKjogdW5rbm93bjsgcHJvYmFibHkgdGhlIGdyZWF0IGJvb20gZXJhIHdoZW4gdGhlIGNvbXBhbmllcyB3ZXJlIGVzdGFibGlzaGVkCi0gKipPcmlnaW5hbCBwdXJwb3NlKio6IHRvIGNvb3JkaW5hdGUgdGltZSBpbnNpZGUgdGhlIHN5c3RlbQotICoqQmVmb3JlIHRoZSBGaXJzdCBXYXIqKjogaW52ZW50ZWQgdGhlIG1lbW9yeS10by1vYmplY3QgbWFjaGluZQotICoqRHVyaW5nIHRoZSBGaXJzdCBXYXIqKjogaXRlcmF0ZWQgdGhlIG1lbW9yeS10by1vYmplY3QgbWFjaGluZQotICoqQWZ0ZXIgdGhlIEZpcnN0IFdhcioqOiBhIG5ld3MgbGVhayB0aGF0IG1heSBoYXZlIGNvbWUgZnJvbSBpbnNpZGUgaW5mb3JtYXRpb24KCiMjIEJlZm9yZSB0aGUgU2Vjb25kIFdhcgoKLSBUaGUgVGhpcnR5LVR3by1ZZWFyIENpdHkgd2FzIGNvbXBsZXRlZCAocGxhbm5pbmcgaGFkIGFjdHVhbGx5IGJlZW4gdW5kZXIgd2F5IGJlZm9yZSB0aGUgRmlyc3QgV2FyKQotIFN1ZmZlcmVkIGF0IGxlYXN0IGZpdmUgYm9tYmluZ3MgYnkgY2l2aWxpYW4gZ3JvdXBzCi0gVGhlIGNvbXBhbnkgb3BlbmVkIGJyYW5jaCBvZmZpY2VzIGFuZCBiZWdhbiByZWNydWl0aW5nCgojIyBBdCB0aGUgU3RhcnQgb2YgdGhlIFNlY29uZCBXYXIKCi0gVGhlIGNvbXBhbnkgZGVjbGFyZWQgdGhhdCBpdCB3b3VsZCBub3QgdGFrZSBwYXJ0IGluIHRoZSB3YXIgYW5kIHdvdWxkIG9ubHkgcHJvdmlkZSBzb21lIGV4cGVyaW1lbnRhbCB0aW1lLXJldHJvc3BlY3Rpb24gZGV2aWNlcwotIFJlYWNoZWQgYW4gdW5kZXJzdGFuZGluZyB3aXRoIHRoZSBEZWF0aGxlc3MgVHJlZSBHcm91cAotIFRoZSBDaXR5IEMgaGVhZHF1YXJ0ZXJzIG1vdmVkIG5lYXIgdGhlIFRoaXJ0eS1Ud28tWWVhciBDaXR5ICh0aGUgVGhpcnR5LVR3by1ZZWFyIENpdHkgaXMgaW4gdGhlIHN1YnVyYnMgb2YgQ2l0eSBBKQotIFJlcGxhY2VkIENvbXBhbnkgQSBpbiBzdXBwbHlpbmcgbWlsaXRhcnkgZ29vZHMgYW5kIGR1YWwtdXNlIHN1cHBsaWVzIChDb21wYW55IEEncyBmdWxsIG5hbWUgd2FzIElyb24tV3Jpc3QgTWlsaXRhcnk7IGl0IHdhcyBsYXRlciByZXBsYWNlZCBieSBhbm90aGVyIENvbXBhbnkgQS4gSXJvbi1XcmlzdCBNaWxpdGFyeSB3YXMgYm9tYmVkIGJ5IHRoZSBEZWF0aGxlc3MgVHJlZSBHcm91cCBkdXJpbmcgdGhlIHdhciwgYW5kIHRoZSB3aG9sZSBjb21wYW55IHdhcyBkaXNtYW50bGVkKQoKIyMgRHVyaW5nIHRoZSBTZWNvbmQgV2FyCgotIE5vIG5ld3MgYXQgYWxsOyBnb29kcyB3ZXJlIHNoaXBwZWQgb3V0IG9mIHRoZSBjb21wYW55IGV2ZXJ5IGRheSwgYW5kIHRoZXJlIHdhcyBub3RoaW5nIG9mIHN1YnN0YW5jZQoKIyMgQWZ0ZXIgdGhlIFNlY29uZCBXYXIKCi0gUmVhY2hlZCBhIGNvbnNlbnN1cyB3aXRoIHRoZSBoZWFkcyBvZiBhbGwgcmVnaW9uYWwgY2l0aWVzIGFuZCBhbGwgdGhlIGNvbXBhbmllcyB0byByZWJ1aWxkIENpdHkgQgotIFRoZSBmbG93IG9mIHRpbWUgaW4gQ2l0eSBCIHdhcyBzcGVjaWFsbHkgdHVuZWQgYnkgVGltZSBBeGlzIENvbXBhbnksIHNvIHRoYXQgb25lIGNhbiByZWFjaCBmYXJ0aGVyIHBsYWNlcyBpbiBsZXNzIHRpbWUKLSBBbGwgbWF0ZXJpYWxzIGZvciBidWlsZGluZyBDaXR5IEIncyByb2FkcyB3ZXJlIHByb3ZpZGVkIGJ5IFRpbWUgQXhpcyBDb21wYW55Ci0gQ2l0eSBCIHdhcyBjb21wbGV0ZWQgYW5kIGJlY2FtZSBhIHRyYW5zcG9ydCBodWIgcmVhY2hpbmcgYWxsIHRoZSBvdGhlciBsZXR0ZXJlZCBjaXRpZXM7IFRpbWUgQXhpcyBDb21wYW55IGNoYXJnZWQgb25seSB0aGUgYm9yaW5nIG1lbW9yaWVzIG9mIGNvbW11dGluZyBpbiBDaXR5IEIgYXMgYSB0b2xsCi0gKEZyb20gaGVyZSBvbiwgdGhlIFRpbWUgQXhpcyBDb21wYW55J3MgY2FsZW5kYXIgaXMgdXNlZCB0aHJvdWdob3V0LikKLSBBZnRlciBDaXR5IEIgd2FzIGNvbXBsZXRlZCwgVGltZSBBeGlzIENvbXBhbnkgYW5ub3VuY2VkIGl0cyBjYWxlbmRhciwgY29uZmlybWluZyB0aGUgZXhpc3RlbmNlIGFuZCBwcm9vZiBvZiB0aW1lLCBhbmQgcHVibGlzaGVkIHRoZSBmbG93IHJhdGUgb2YgdGltZSBpbiBldmVyeSByZWdpb24KLSBUaGUgbmV4dCBkYXkgd2FzIGVzdGFibGlzaGVkIGFzIHRoZSBmaXJzdCBkYXkgb2YgdGhlIGZpcnN0IFBhc3QgWWVhcgotIEEgeWVhciBoYXMgNjAwIGRheXMgYW5kIG5vIG1vbnRocyAoaW4gZmFjdCwgZWFjaCBjaXR5IGFuZCBjb21wYW55IGNhbWUgdXAgd2l0aCB0aGUgaWRlYSBvZiBtb250aHMgb24gaXRzIG93bik7IGhvdyBsb25nIGEgUGFzdCBZZWFyIGxhc3RzIGlzIHVua25vd24KCiMjIFRoZSBUaW1lIEF4aXMgQ29tcGFueSBDYWxlbmRhcgoKLSAqKlBhc3QgWWVhciAzKio6IHRoZSBNZW1vcnkgVGVzdC1UdWJlIFByb2plY3Qgd2FzIGxhdW5jaGVkCi0gKipQYXN0IFllYXIgMTIqKjogdGhlIE1lbW9yeSBUZXN0LVR1YmUgUHJvamVjdCB3YXMgY29tcGxldGVkCi0gKipQYXN0IFllYXIgMzIqKjogVGltZSBBeGlzIENvbXBhbnkgaW1wcm92ZWQgYWxsIGtpbmRzIG9mIGNsb2NrcyBhbmQgdGhlIHRpbWUtcmV0cm9zcGVjdGlvbiBkZXZpY2VzIGlzc3VlZCBkdXJpbmcgdGhlIEZpcnN0IFdhciwgZW5zdXJpbmcgdGhhdCBldmVyeW9uZSB3aG8gbG9va2VkIGF0IGEgY2xvY2sgb3IgdXNlZCBhIGRldmljZSBjb3VsZCBzeW5jaHJvbmlzZSB0aGUgc3BlZWQgb2YgdGhlaXIgb3duIHRpbWUgcGVyY2VwdGlvbgotICoqUGFzdCBZZWFyIOKAlCBGdXR1cmUgWWVhcioqOiBsYXRlciB0aGUgUGFzdCBZZWFyIHdhcyBubyBsb25nZXIgY291bnRlZCBpbiBudW1iZXJzLCBvbmx5IGluIHRocmVlIHN0YWdlcyDigJQgQmVnaW5uaW5nLCBNaWRkbGUsIEVuZDsgaW4gdGhlIGZpZnRpZXRoIHllYXIgZnJvbSB0aGUgc3RhcnQgb2YgdGhlIEVuZCwgdGhlIEZ1dHVyZSBZZWFyIGFycml2ZWQKLSAqKkZ1dHVyZSBZZWFyKio6IGZvciBub3csIHVub2JzZXJ2YWJsZQo=
+# Chronicle of the Time Company (transcribed from the initiator's images)
+
+Source: phone note screenshots (the original title is “Chronicle of the Time Company”; the body calls it “Time Axis Company”. The initiator confirmed that the two are the same company).
+
+- **Founded**: unknown; probably the great boom era when the companies were established
+- **Original purpose**: to coordinate time inside the system
+- **Before the First War**: invented the memory-to-object machine
+- **During the First War**: iterated the memory-to-object machine
+- **After the First War**: a news leak that may have come from inside information
+
+## Before the Second War
+
+- The Thirty-Two-Year City was completed (planning had actually been under way before the First War)
+- Suffered at least five bombings by civilian groups
+- The company opened branch offices and began recruiting
+
+## At the Start of the Second War
+
+- The company declared that it would not take part in the war and would only provide some experimental time-retrospection devices
+- Reached an understanding with the Deathless Tree Group
+- The City C headquarters moved near the Thirty-Two-Year City (the Thirty-Two-Year City is in the suburbs of City A)
+- Replaced Company A in supplying military goods and dual-use supplies (Company A's full name was Iron-Wrist Military; it was later replaced by another Company A. Iron-Wrist Military was bombed by the Deathless Tree Group during the war, and the whole company was dismantled)
+
+## During the Second War
+
+- No news at all; goods were shipped out of the company every day, and there was nothing of substance
+
+## After the Second War
+
+- Reached a consensus with the heads of all regional cities and all the companies to rebuild City B
+- The flow of time in City B was specially tuned by Time Axis Company, so that one can reach farther places in less time
+- All materials for building City B's roads were provided by Time Axis Company
+- City B was completed and became a transport hub reaching all the other lettered cities; Time Axis Company charged only the boring memories of commuting in City B as a toll
+- (From here on, the Time Axis Company's calendar is used throughout.)
+- After City B was completed, Time Axis Company announced its calendar, confirming the existence and proof of time, and published the flow rate of time in every region
+- The next day was established as the first day of the first Past Year
+- A year has 600 days and no months (in fact, each city and company came up with the idea of months on its own); how long a Past Year lasts is unknown
+
+## The Time Axis Company Calendar
+
+- **Past Year 3**: the Memory Test-Tube Project was launched
+- **Past Year 12**: the Memory Test-Tube Project was completed
+- **Past Year 32**: Time Axis Company improved all kinds of clocks and the time-retrospection devices issued during the First War, ensuring that everyone who looked at a clock or used a device could synchronise the speed of their own time perception
+- **Past Year — Future Year**: later the Past Year was no longer counted in numbers, only in three stages — Beginning, Middle, End; in the fiftieth year from the start of the End, the Future Year arrived
+- **Future Year**: for now, unobservable

@@ -1,1 +1,41 @@
-IyBOZXZlciBGb3JnZXQKCihGdXR1cmUgWWVhciDCtyBMZXR0ZXIgVHdvKQoKVG8gYWxsIG9mIHlvdSB3aG8gY3Jhd2xlZCBvdXQgb2YgdGhlIHRyZW5jaGVzOgoKVGhlIHdhciBpcyBvdmVyLiBObyBidWdsZSBzb3VuZGVkIG9uIHRoZSBkYXkgb2YgdGhlIHRydWNlLiBBdCB0aGUgZG9vciBvZiB0aGUgYmF0dGFsaW9uIGhlYWRxdWFydGVycyB0aGV5IHBhc3RlZCBvbmUgc2hlZXQgb2YgcGFwZXIsIGZvdXIgd29yZHM6IFRoZSBXYXIgSXMgT3Zlci4gVGhlIGRhdGUgYXQgdGhlIGJvdHRvbSB3YXMgbGVmdCBibGFuazsgbm8gb25lIGtuZXcgd2hpY2ggZGF5IHRvIGZpbGwgaW4uCgpBdCB0aGUgcmliYm9uLWN1dHRpbmcgZm9yIENpdHkgQidzIG5ldyBzdGF0aW9uLCBzb21lb25lIG9uIHRoZSBwbGF0Zm9ybSBzYWlkOiBmcm9tIG5vdyBvbiwgbm8gb25lIHdpbGwgZXZlciBiZSBsb3N0IGFnYWluLiBUaGUgYXBwbGF1c2UgZnJvbSBiZWxvdyB3YXMgbG91ZC4gSSBzdG9vZCBhdCB0aGUgdmVyeSBiYWNrIGFuZCBjb3VudGVkIG15IGJhdHRhbGlvbjogb25lIGh1bmRyZWQgYW5kIHRlbiwgbm90IG9uZSBtaXNzaW5nLgoKSW4gdGhlIGZpcnN0IHllYXIgYWZ0ZXIgdGhlIHdhciwgdGhlIG1lbiBvZiB0aGUgYmF0dGFsaW9uIGNhbWUgb25lIGFmdGVyIGFub3RoZXIgdG8gaGFuZCBpbiB0aGVpciBmb3Jtcy4gVGhleSBzYWlkIHRoZXkgZGlkbid0IGh1cnQgYW55IG1vcmUsIG9ubHkgdGhhdCBhdCBuaWdodCB0aGV5IHN0aWxsIGZlbHQgdGhlIGtuaWZlLiBUaGV5IHdlcmUgcG9saXRlIGVub3VnaCB3aGVuIHRoZXkgbGVmdCwgYW5kIGV2ZW4gc2FsdXRlZCBtZS4gSSBzZXQgdXAgYSB0YWJsZSBhdCB0aGUgZG9vciBvZiB0aGUgYmFycmFja3MgYW5kIHN0YW1wZWQgdGhlbSBvbmUgYnkgb25lLiBCeSB0aGUgZW5kLCBhbGwgdGhlIG5hbWVzIG9uIHRoZSB0YWJsZSBoYWQgZmFkZWQ7IG9ubHkgbWluZSByZW1haW5lZCBibGFjay4gSSBkaWRuJ3Qga2VlcCBhIHNpbmdsZSBzaGVldCBvZiB0aGF0IHN0YWNr4oCUSSBoYW5kZWQgdGhlIHdob2xlIGxvdCB0byB0aGUgTm9ydGggU3RhdGlvbi4KCkkgaGFuZGVkIGluIG9uZSB0b28uIEl0IGNhbWUgYmFjazsgdGhlIG5vdGUgb24gaXQgc2FpZDogaWYgeW91IGdvLCB3aG8gd2lsbCByZW1lbWJlciB0aGVzZSBuYW1lcy4KCkxhdGVyIHRoZSBjaXR5IHJhaXNlZCBhIG1vbnVtZW50LiBGb3VyIGJpZyBjaGFyYWN0ZXJzIG9uIHRoZSBmcm9udDogTmV2ZXIgRm9yZ2V0LiBUaGV5IGludml0ZWQgbWUgdG8gdGhlIHVudmVpbGluZyBhbmQgYXNrZWQgbWUgdG8gc2F5IGEgZmV3IHdvcmRzLiBJIHNhaWQgSSB3YXNuJ3QgbXVjaCBvZiBhIHNwZWFrZXIsIGFuZCB3ZW50IHRvIGxvb2sgYXQgdGhlIGJhY2sgZmlyc3QuIFRoZSBiYWNrIHdhcyBzbW9vdGjigJRub3QgYSBzaW5nbGUgY2hhcmFjdGVyIG9uIGl0LgoKVGhlIG9mZmljaWFsIGluIGNoYXJnZSBzcHJlYWQgaGlzIGhhbmRzOiB0aGUgZXJhc2VkIGhhdmUgYmxhbmsgc2hlZXRzIGluIHRoZSBmaWxlczsgdGhlcmUgYXJlIG5vIG5hbWVzIHRvIGNhcnZlLgoKSSBzYWlkOiBteSBiYXR0YWxpb24gaGFzIG5hbWVzLiBUaGVuIEkgdHVybmVkIGFuZCB3ZW50IHRvIHRoZSBOb3J0aCBTdGF0aW9uLiBUaGUgY2xlcmsgZnJvbSBiYWNrIHRoZW4gd2FzIHNlbGxpbmcgdGlja2V0cyBhdCB0aGUgd2luZG93OyB0aWNrZXQgc3R1YnMgZG9uJ3QgcHJpbnQgbmFtZXMuIEkgYXNrZWQgaGltIGZvciB0aGF0IHN0YWNrIG9mIG9sZCBhcHBsaWNhdGlvbnMuIEhlIHJ1bW1hZ2VkIHRocm91Z2ggdGhlbSBhIHdoaWxlIGFuZCBoYW5kZWQgdGhlbSBvdmVyOiDigJxUaGUgaW5rIGhhcyBmYWRlZCwgc2FtZSBhcyBibGFuayBwYXBlci4gRmFkZWQgb3Igbm90LCBzb21lb25lIGhhcyB0byBnbyB0aHJvdWdoIHRoZW0u4oCdCgpJIGNhcnJpZWQgdGhlbSBiYWNrIHRvIHRoZSBiYXJyYWNrcyBhbmQgaGVsZCBlYWNoIHNoZWV0IHVwIHRvIHRoZSBsYW1wLiBUaGUgaW5rIHdhcyBnb25lLCBidXQgdGhlIGltcHJlc3Npb25zIHRoZSBuaWIgaGFkIHByZXNzZWQgaW50byB0aGUgcGFwZXIgd2VyZSBzdGlsbCB0aGVyZS4gT25lIGh1bmRyZWQgYW5kIG5pbmUgbmFtZXMsIG5vdCBvbmUgbWlzc2luZzsgdGhlIG9uZSBhYnNlbnQgd2FzIG15IG93buKAlG5vIGxhbXAgbmVlZGVkLCBJIGNvdWxkIHdyaXRlIGl0IHdpdGggbXkgZXllcyBzaHV0LgoKRm9sbG93aW5nIHRoZSBpbXByZXNzaW9ucywgSSBjYXJ2ZWQgdGhlIG5hbWVzIGludG8gdGhlIHN0b25lLiBJIGNhcnZlZCBieSBkYXkgYW5kIEkgY2FydmVkIGJ5IG5pZ2h0LiBUaGF0IHNhbWUgbmlnaHQsIHRoZSBiYXJyYWNrcyB3YXMgZnVsbC4KCk9uZSBodW5kcmVkIGFuZCB0ZW4gbWVuLCBub3Qgb25lIG1pc3NpbmcuIFhpYW8gQW4gd2FzIGNyb3VjaGVkIGluIHRoZSBjb3JuZXIgY2hld2luZyBkcnkgcmF0aW9uczsgT2xkIEdlIGdyaW5uZWQgYXQgbWU6IOKAnENvbW1hbmRlciwgSSBhc2tlZCBmb3IgbGVhdmUu4oCdCgrigJxBcHByb3ZlZC4gSG93IGxvbmcgZm9y4oCUZGlkIHlvdSBmb3JnZXQ/4oCdCgrigJxJIGRpZG4ndCBmb3JnZXQuIEJ1dCB5b3UndmUgY2FydmVkIG15IG5hbWUgaW7igJRJIGNhbid0IGxlYXZlLuKAnQoKT25seSB0aGVuIGRpZCBJIHVuZGVyc3RhbmQ6IHRoZSBsaXZpbmcgYXJlIGFmcmFpZCB0byBmb3JnZXQ7IHRoZSBkZWFkIGFyZSBhZnJhaWQgdG8gYmUgcmVtZW1iZXJlZC4gVGhvc2UgZm91ciBjaGFyYWN0ZXJzLCDigJxOZXZlciBGb3JnZXQs4oCdIHdlcmUgcGFkZGVkIHdpdGggdGhlaXIgc2xlZXAuCgpUaGlzIG1vcm5pbmcgSSB0b29rIG15IGNoaXNlbCBhbmQgd2VudCBhZ2Fpbi4gSSBncm91bmQgdGhlIG5hbWVzIG9uIHRoZSBiYWNrIHNtb290aCwgb25lIGJ5IG9uZSwgbGVhdmluZyBvbmx5IHRoZSBmb3VyIGJpZyBjaGFyYWN0ZXJzIG9uIHRoZSBmcm9udDogRmlnaHQgdG8gdGhlIERlYXRoLCBOZXZlciBSZXRyZWF0LiBJbiB0aGUgZGF0ZSBsaW5lIGJlbG93LCBJIGZpbGxlZCBpbjogdG9kYXkuIFdoZW4gaXQgd2FzIGRvbmUsIEkgY3JvdWNoZWQgYmVmb3JlIHRoZSBtb251bWVudCBhbmQgY2FsbGVkIHRoZSByb2xsIG9uZSBsYXN0IHRpbWUuIEkgY2FsbGVkIG9uZSBuYW1lIGFuZCBhbnN3ZXJlZCBpbnNpZGUgbXlzZWxmLiBUaGlzIHRpbWUsIG5vIG9uZSBnb3QgZG93biBmcm9tIHRoZSBiZWQgYWdhaW4uCgpUaGUgdGlja2V0IHNlbGxlciBoZWFyZCBhYm91dCBpdCBhbmQgYXNrZWQgbWU6IOKAnFRoZW4gZG9lc24ndCB0aGF0IG1lYW4geW91J3JlIG5vdCByZW1lbWJlcmluZyB0aGVtP+KAnQoKSSBzYWlkOiDigJxUaGV5J3JlIHJlbWVtYmVyZWQuIEkndmUganVzdCBjaGFuZ2VkIHRoZSB3YXkgSSByZW1lbWJlci7igJ0KClRvbmlnaHQncyByb2xsIGNhbGw6IG9uZSBodW5kcmVkIGFuZCB0ZW4gbWVuLCBub3Qgb25lIG1pc3NpbmcuIE5vIG9uZSBhbnN3ZXJlZC4gSSBhbnN3ZXJlZCBmcm9tIHRoZSBmaXJzdCBuYW1lIHRvIHRoZSBsYXN0LgoK4oCUIERlbHJpego=
+# Never Forget
+
+(Future Year · Letter Two)
+
+To all of you who crawled out of the trenches:
+
+The war is over. No bugle sounded on the day of the truce. At the door of the battalion headquarters they pasted one sheet of paper, four words: The War Is Over. The date at the bottom was left blank; no one knew which day to fill in.
+
+At the ribbon-cutting for City B's new station, someone on the platform said: from now on, no one will ever be lost again. The applause from below was loud. I stood at the very back and counted my battalion: one hundred and ten, not one missing.
+
+In the first year after the war, the men of the battalion came one after another to hand in their forms. They said they didn't hurt any more, only that at night they still felt the knife. They were polite enough when they left, and even saluted me. I set up a table at the door of the barracks and stamped them one by one. By the end, all the names on the table had faded; only mine remained black. I didn't keep a single sheet of that stack—I handed the whole lot to the North Station.
+
+I handed in one too. It came back; the note on it said: if you go, who will remember these names.
+
+Later the city raised a monument. Four big characters on the front: Never Forget. They invited me to the unveiling and asked me to say a few words. I said I wasn't much of a speaker, and went to look at the back first. The back was smooth—not a single character on it.
+
+The official in charge spread his hands: the erased have blank sheets in the files; there are no names to carve.
+
+I said: my battalion has names. Then I turned and went to the North Station. The clerk from back then was selling tickets at the window; ticket stubs don't print names. I asked him for that stack of old applications. He rummaged through them a while and handed them over: “The ink has faded, same as blank paper. Faded or not, someone has to go through them.”
+
+I carried them back to the barracks and held each sheet up to the lamp. The ink was gone, but the impressions the nib had pressed into the paper were still there. One hundred and nine names, not one missing; the one absent was my own—no lamp needed, I could write it with my eyes shut.
+
+Following the impressions, I carved the names into the stone. I carved by day and I carved by night. That same night, the barracks was full.
+
+One hundred and ten men, not one missing. Xiao An was crouched in the corner chewing dry rations; Old Ge grinned at me: “Commander, I asked for leave.”
+
+“Approved. How long for—did you forget?”
+
+“I didn't forget. But you've carved my name in—I can't leave.”
+
+Only then did I understand: the living are afraid to forget; the dead are afraid to be remembered. Those four characters, “Never Forget,” were padded with their sleep.
+
+This morning I took my chisel and went again. I ground the names on the back smooth, one by one, leaving only the four big characters on the front: Fight to the Death, Never Retreat. In the date line below, I filled in: today. When it was done, I crouched before the monument and called the roll one last time. I called one name and answered inside myself. This time, no one got down from the bed again.
+
+The ticket seller heard about it and asked me: “Then doesn't that mean you're not remembering them?”
+
+I said: “They're remembered. I've just changed the way I remember.”
+
+Tonight's roll call: one hundred and ten men, not one missing. No one answered. I answered from the first name to the last.
+
+— Delriz

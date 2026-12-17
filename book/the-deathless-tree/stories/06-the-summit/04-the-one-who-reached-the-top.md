@@ -1,1 +1,57 @@
-IyBUaGUgT25lIFdobyBSZWFjaGVkIHRoZSBUb3AKClRoYXQgYWZ0ZXJub29uIGEgeW91bmcgd29tYW4gY2FtZSBpbnRvIHRoZSBGcm9udCBIYWxsLiBTaGUgd2FzIGJhcmVmb290LCBjYXJyeWluZyBhIHBhaXIgb2Ygc2hvZXMgaW4gaGVyIGFybXMsIHRoZWlyIHNvbGVzIHdvcm4gZG93biB0byBhIHNpbmdsZSBsYXllciBvZiBjbG90aC4gU2hlIGhlbHBlZCBpbiB0aGUga2l0Y2hlbi4gSGVyIG5hbWUgd2FzIEEtUWlhbywgYW5kIHNoZSBjb3VsZCBnbyBhIHdob2xlIGRheSB3aXRob3V0IHNheWluZyB0aHJlZSBzZW50ZW5jZXMuCuKAnE1pc3MsIHNpdCBkb3duIGZpcnN0LuKAnQrigJxJ4oCZdmUgYXJyaXZlZCzigJ0gc2hlIHNhaWQuCuKAnEFycml2ZWQgd2hlcmU/4oCdCuKAnFRoZSB0b3Agb2YgdGhlIHRvd2VyLuKAnQoKSSB3YXMgd2lwaW5nIHRoZSBoYW5kbGUgb2YgdGhlIHRoaXJkIGRvb3IuIEF0IHRob3NlIHR3byB3b3JkcywgbXkgaGFuZCBwYXVzZWQuCuKAnFdoZXJlIGRpZCB5b3UgZ28gdXAgZnJvbT/igJ0gT2xkIFNodWFuIGFza2VkLgrigJxUaGUgc3RhaXJ3YXkgb24gdGhlIGVhc3Qgc2lkZS7igJ0K4oCcVGhlcmXigJlzIG5vIHN0YWlyd2F5IG9uIHRoZSBlYXN0IHNpZGUu4oCdCuKAnFRoZXJlIHdhcyB3aGVuIEkgd2VudCB1cC7igJ0KClNoZSBzYWlkIHNoZSB3YWxrZWQgZm9yIGEgbG9uZyB0aW1lLCBzbyBsb25nIHRoYXQgdGhlIGZsb29yIG51bWJlcnMgc3RvcHBlZCBiZWluZyB3cml0dGVuIGFuZCBvbmx5IG9uZSBkb29yIHdhcyBsZWZ0IG9uIGVpdGhlciBzaWRlLiBTaGUga25vY2tlZDsgdGhlIGRvb3Igb3BlbmVkLCBhbmQgaXQgd2FzIHN0YWlycy4gVXAgYW5kIHVwLCB0aGUgc3RhaXJzIGVuZGVkLCBsZWF2aW5nIGEgcGxhdGZvcm0ganVzdCBiaWcgZW5vdWdoIGZvciBvbmUgcGVyc29uLgrigJxXaGF0IHdhcyB1cCB0aGVyZT/igJ0K4oCcV2luZC7igJ0KVGhlIEZyb250IEhhbGwgd2VudCBxdWlldCBmb3IgYSBtb21lbnQuIFRoZXJlIHdhcyBubyB3aW5kIGluIHRoZSB0b3dlci4K4oCcV2hhdCBlbHNlP+KAnQrigJxBIGJyb29tLiBBIHBlcnNvbi4gU2hlIHdhcyBjcm91Y2hpbmcsIHN3ZWVwaW5nIGEgY3JhY2sgYmV0d2VlbiBicmlja3MuIFNoZSBsb29rZWQgdXAgYW5kIGFza2VkIG1lOiDigJhBcnJpdmVkP+KAmSBJIHNhaWQ6IOKAmEFycml2ZWQu4oCZIFNoZSBzYWlkOiDigJhUYWtlIG9mZiB5b3VyIHNob2VzLuKAmeKAnQrigJxBbmQgeW91IHRvb2sgdGhlbSBvZmY/4oCdCuKAnEkgZGlkLiBTaGUgdHVybmVkIHRoZSBzb2xlcyBvdmVyIGFuZCBsb29rZWQgYXQgdGhlbSwgYW5kIHNhaWQ6IOKAmFdvcm4gbmljZSBhbmQgZXZlbi7igJkgVGhlcmUgd2FzIGEgcGFpciBvZiBzaG9lcyBieSBoZXIgZmVldCB0b28sIHRoZSBzb2xlcyBhcyB0aGluIGFzIG1pbmUuIFRoZW4gc2hlIHNoaWZ0ZWQgYXNpZGUgdG8gbWFrZSByb29tIGZvciBtZSBhbmQgc2FpZDog4oCYU2l0IGZvciBhIHdoaWxlLiBTaXQgbG9uZyBlbm91Z2gsIGFuZCB5b3Ugd29u4oCZdCB3YW50IHRvIGdvIGJhY2sgZG93bi7igJnigJ0K4oCcWW91IGRpZG7igJl0IHNpdCBsb25nP+KAnQrigJxBIGxpdHRsZSB3aGlsZS4gVGhlIHdpbmQga2VwdCBibG93aW5nLuKAnQrigJxGcm9tIHRoZSB0b3AsIHdoYXQgY2FuIHlvdSBzZWU/4oCdCuKAnERvd24gYmVsb3cgeW91IGNhbiBzZWUgdGhlIEZyb250IEhhbGwuIEEgaHVuZHJlZCBhbmQgdHdlbnR5IGxhbXBzLCBub3Qgb25lIG1pc3NpbmcuIEkgc2F3IHlvdSB3aXBpbmcgdGhlIGRvb3IgaGFuZGxlLiBPbiB0aGUgdGhpcmQgd2lwZSwgeW91IHNuZWV6ZWQu4oCdCkkgaGFkIHNuZWV6ZWQuIEJ1dCBJIGhhZCByaGluaXRpczsgZXZlcnlvbmUga25ldyB0aGF0LgoKQS1MaWFuIGFza2VkOiDigJxEaWQgeW91IGhlYXIgYW55dGhpbmc/4oCdCuKAnFNvbWVvbmUgY291bnRpbmcgc3RlcHMs4oCdIHNoZSBzYWlkLiDigJxDb3VudGVkIHRvIG5pbmUgdGhvdXNhbmQgbmluZSBodW5kcmVkIGFuZCBuaW5ldHktbmluZSwgcGF1c2VkLCBhbmQgc2FpZDog4oCYT25lIGZsb29yIHRvIGdvLuKAmeKAnQrigJxBbmQgdGhlbj/igJ0K4oCcQWZ0ZXIgYSB3aGlsZSwgY291bnRlZCBvbmNlIG1vcmU6IOKAmFRlbiB0aG91c2FuZC7igJnigJ0K4oCcV2hvIHdhcyBjb3VudGluZz/igJ0K4oCcSSBkb27igJl0IGtub3cuIEkgYXNrZWQgdGhlIG9uZSBzd2VlcGluZy4gU2hlIHNhaWQgaXQgd2FzbuKAmXQgaGVyLuKAnQrigJxXaG9zZSB2b2ljZSBkaWQgaXQgc291bmQgbGlrZT/igJ0K4oCcTGlrZSBteSBvd24u4oCdCgrigJxIb3cgbG9uZyBkaWQgeW91IHN0YXk/4oCdCuKAnFRoZSB0aW1lIGl0IHRha2VzIHRvIGRyaW5rIGEgYm93bCBvZiB0ZWEu4oCdCkF1bnQgWmhvdSBicm91Z2h0IG92ZXIgYSBib3dsIG9mIHRlYSwgYW5kIHNoZSB0b29rIGl0IGFuZCBkcmFuay4KCuKAnEJlbGlldmUgaXQgb3Igbm90LuKAnSBTaGUgc2V0IHRoZSBzaG9lcyBkb3duIG9uIHRoZSBjb3VudGVyLiDigJxJIGRpZG7igJl0IGJyaW5nIGFueXRoaW5nIGVsc2UgZG93bi4gSnVzdCB0aGVzZSBzaG9lcy7igJ0KV2l0aCB0aGF0IHNoZSB0dXJuZWQgYW5kIGxlZnQsIHN0aWxsIGJhcmVmb290LgpBdW50IFpob3UgcGlja2VkIHVwIHRoZSBzaG9lcyBhbmQgdHVybmVkIHRoZW0gb3Zlci4g4oCcVGhlc2Ugc29sZXMgaGF2ZSB3YWxrZWQgYXQgbGVhc3QgdGVuIHllYXJzLuKAnQrigJxIb3cgZG8geW91IGtub3c/4oCdCuKAnEnigJl2ZSBzdGl0Y2hlZCBzb2xlcy7igJ0KT2xkIFNodWFuIGFsc28gcnViYmVkIGEgbGl0dGxlIGRpcnQgZnJvbSB0aGUgc29sZSBiZXR3ZWVuIGhpcyBmaW5nZXJzIGFuZCBicm91Z2h0IGl0IHRvIGhpcyBub3NlLiDigJxTbWVsbHMgb2YgZ3Jhc3Mu4oCdClRoZSBGcm9udCBIYWxsIGRpZG7igJl0IGV2ZW4ga2VlcCBhIHBvdHRlZCBwbGFudC4KCk9sZCBTaHVhbiBzYWlkIHR3byBvdGhlcnMgaGFkIGNvbWUgaW4gcGFzdCB5ZWFycyBjbGFpbWluZyB0byBoYXZlIGJlZW4gdG8gdGhlIHRvcC4gT25lIHNhaWQgdGhlcmUgd2FzIGFuIG9wZXJhIHN0YWdlIHVwIHRoZXJlOyBvbmUgc2FpZCB0aGVyZSB3YXMgb25seSBhIG1pcnJvciBoYW5naW5nLiBBc2tlZCBhYm91dCBzaG9lcywgYm90aCBzYWlkIHRoZXkgaGFkIGZvcmdvdHRlbi4gSSBoYWQgbXkgZG91YnRzIHRvbzogd2l0aCBhbGwgdGhlIHRlbnMgb2YgdGhvdXNhbmRzIG9mIGRvb3JzIGluIHRoZSB0b3dlciwgc2hlIG1pZ2h0IHNpbXBseSBoYXZlIGdvbmUgaW50byBvbmUgdGhhdCBsb29rZWQgbGlrZSB0aGUgdG9wLgoKQS1MaWFuIHNhaWQgc29mdGx5OiDigJxXaGF0IGlmIHNoZSByZWFsbHkgZGlkIGdvIHVwP+KAnQpPbGQgU2h1YW4gb3BlbmVkIHRoZSBEb29yIExlZGdlci4gT24gdGhlIGxhc3QgcGFnZSwgYXQgc29tZSB1bmtub3duIHRpbWUsIGEgbGluZSBvZiBpbmsgaGFkIGFwcGVhcmVkLCBzdGlsbCB3ZXQ6CuKAnFdoYXQgaWYgc2hlIHJlYWxseSBkaWQgZ28gdXA/4oCdClRoYXQgbmlnaHQgYSBkb29yIGFwcGVhcmVkIGluIHRoZSB3ZXN0IHdhbGwgb2YgdGhlIEZyb250IEhhbGwuIE5vIHNpZ24gb24gaXQuCk9sZCBTaHVhbiByZWFjaGVkIG91dCBhbmQgcHVzaGVkIGl0LiBJdCB3YXNu4oCZdCBsb2NrZWQuClRocm91Z2ggdGhlIGNyYWNrIGNhbWUgYSB0aHJlYWQgb2Ygd2luZCwgY29vbCwgc21lbGxpbmcgb2YgZ3Jhc3MsIHNldHRpbmcgdGhlIGh1bmRyZWQgYW5kIHR3ZW50eSBsYW1wcyBzd2F5aW5nLgo=
+# The One Who Reached the Top
+
+That afternoon a young woman came into the Front Hall. She was barefoot, carrying a pair of shoes in her arms, their soles worn down to a single layer of cloth. She helped in the kitchen. Her name was A-Qiao, and she could go a whole day without saying three sentences.
+“Miss, sit down first.”
+“I’ve arrived,” she said.
+“Arrived where?”
+“The top of the tower.”
+
+I was wiping the handle of the third door. At those two words, my hand paused.
+“Where did you go up from?” Old Shuan asked.
+“The stairway on the east side.”
+“There’s no stairway on the east side.”
+“There was when I went up.”
+
+She said she walked for a long time, so long that the floor numbers stopped being written and only one door was left on either side. She knocked; the door opened, and it was stairs. Up and up, the stairs ended, leaving a platform just big enough for one person.
+“What was up there?”
+“Wind.”
+The Front Hall went quiet for a moment. There was no wind in the tower.
+“What else?”
+“A broom. A person. She was crouching, sweeping a crack between bricks. She looked up and asked me: ‘Arrived?’ I said: ‘Arrived.’ She said: ‘Take off your shoes.’”
+“And you took them off?”
+“I did. She turned the soles over and looked at them, and said: ‘Worn nice and even.’ There was a pair of shoes by her feet too, the soles as thin as mine. Then she shifted aside to make room for me and said: ‘Sit for a while. Sit long enough, and you won’t want to go back down.’”
+“You didn’t sit long?”
+“A little while. The wind kept blowing.”
+“From the top, what can you see?”
+“Down below you can see the Front Hall. A hundred and twenty lamps, not one missing. I saw you wiping the door handle. On the third wipe, you sneezed.”
+I had sneezed. But I had rhinitis; everyone knew that.
+
+A-Lian asked: “Did you hear anything?”
+“Someone counting steps,” she said. “Counted to nine thousand nine hundred and ninety-nine, paused, and said: ‘One floor to go.’”
+“And then?”
+“After a while, counted once more: ‘Ten thousand.’”
+“Who was counting?”
+“I don’t know. I asked the one sweeping. She said it wasn’t her.”
+“Whose voice did it sound like?”
+“Like my own.”
+
+“How long did you stay?”
+“The time it takes to drink a bowl of tea.”
+Aunt Zhou brought over a bowl of tea, and she took it and drank.
+
+“Believe it or not.” She set the shoes down on the counter. “I didn’t bring anything else down. Just these shoes.”
+With that she turned and left, still barefoot.
+Aunt Zhou picked up the shoes and turned them over. “These soles have walked at least ten years.”
+“How do you know?”
+“I’ve stitched soles.”
+Old Shuan also rubbed a little dirt from the sole between his fingers and brought it to his nose. “Smells of grass.”
+The Front Hall didn’t even keep a potted plant.
+
+Old Shuan said two others had come in past years claiming to have been to the top. One said there was an opera stage up there; one said there was only a mirror hanging. Asked about shoes, both said they had forgotten. I had my doubts too: with all the tens of thousands of doors in the tower, she might simply have gone into one that looked like the top.
+
+A-Lian said softly: “What if she really did go up?”
+Old Shuan opened the Door Ledger. On the last page, at some unknown time, a line of ink had appeared, still wet:
+“What if she really did go up?”
+That night a door appeared in the west wall of the Front Hall. No sign on it.
+Old Shuan reached out and pushed it. It wasn’t locked.
+Through the crack came a thread of wind, cool, smelling of grass, setting the hundred and twenty lamps swaying.

@@ -1,1 +1,69 @@
-IyBUaGUgU3RydWN0dXJlIG9mIE1hZ2ljIFNjaWVuY2UKCihUaGUgRGVhdGhsZXNzIFRyZWUgwrcgQXBwZW5kaXggwrcgV2l0Y2gncyBBY2FkZW15IGxlY3R1cmUgdGV4dCDCtyBFeGNlcnB0cykKCj4gTWFnaWMgaXMgbm90IGEgbWlyYWNsZTsgaXQgaXMgYSB3YXkgb2Ygd3JpdGluZy4gVGhlIHdvcmxkIGlzIGEgc2hlZXQgb2YgcGFwZXIgdGhhdCBjYW4gYmUgcmV3cml0dGVuOyB0aGUgRmlyc3QgV2l0Y2ggd3JvdGUgdGhlIGZpcnN0IHNlbnRlbmNlLgoKIyMgSS4gR2VuZXJhbCBQcmluY2lwbGVzCgpNYWdpYyBzY2llbmNlIGFza3Mgb25seSB0aHJlZSB0aGluZ3M6IHdoYXQgc2VudGVuY2VzIGNhbiByZXdyaXRlIHRoZSB3b3JsZDsgaG93IG11Y2ggbXVzdCBiZSBwYWlkIGZvciBvbmUgcmV3cml0aW5nOyBhbmQgaG93IGZhciBhIHNwZWxsLCBvbmNlIHdyaXR0ZW4gZG93biwgY2FuIHRyYXZlbC4KCkFsbCBtYWdpYyBpbiB0aGlzIHdvcmxkIGNvbWVzIGZyb20gKip0aGUgU291cmNlIFRleHQqKiB3cml0dGVuIGJ5IHRoZSBGaXJzdCBXaXRjaCwgWWUgTGlsaS4gRWFjaCBvZiB0aGUgVHdlbHZlIEJlbGlldmVycyBoZWxkIG9uZSBkaXNjaXBsaW5lLCBhbmQgc28gdGhlIFR3ZWx2ZSBEaXNjaXBsaW5lcyB3ZXJlIGZvdW5kZWQ7IGFsbCBsYXRlciBjb3BpZXMgZGVzY2VuZCBmcm9tIHRoZSBTb3VyY2UgVGV4dC4gV2hlcmUgdGhlIFNvdXJjZSBUZXh0IGlzIGtlcHQsIHRoZSBBY2FkZW15IGRvZXMgbm90IGRpc2Nsb3NlLgoKIyMgSUkuIFRoZSBUaHJlZSBMYXdzCgoqKlRoZSBMYXcgb2YgUGF5bWVudDogZXZlcnkgcmV3cml0aW5nIG11c3QgYmUgcGFpZCBmb3IuKiogV2hhdCBpcyBnYWluZWQgbXVzdCBiZSBsb3N0OyB3aGF0IGlzIGNoYW5nZWQgbXVzdCBiZSByZXBhaWQuIFlvdSBtYXkgb3dlLCBidXQgeW91IG1heSBub3QgZmFpbCB0byByZXBheS4gV2VuIFN1LCBoZWFsaW5nIGhlYXJ0cyBhbmQgYmVhcmluZyBhIGh1bmRyZWRmb2xkIGFub3RoZXIncyBwYWluLCBpcyB0aGUgbW9zdCBmYW1vdXMgZXhhbXBsZSBvZiB0aGUgTGF3IG9mIFBheW1lbnQuCgoqKlRoZSBMYXcgb2YgUmVhZGluZzogYSBzcGVsbCBtdXN0IGJlIHJlYWQgYW5kIHVuZGVyc3Rvb2QgYmVmb3JlIGl0IHRha2VzIGVmZmVjdC4qKiBBIHNwZWxsIHdyaXR0ZW4gZG93biB3aXRoIG5vIG9uZSB0byByZWFkIGl0IGZhZGVzOyBhIHNpbmdsZSB3cm9uZyBzdHJva2UgaW4gdGhlIGNvcHlpbmcgbWF5LCBhdCB0aGUgbGVhc3QsIG1ha2UgaXQgZmFpbCwgYW5kIGF0IHRoZSB3b3JzdCwgYnVybiBkb3duIGhhbGYgYSBtb3VudGFpbi4gU28gdG8gaGFuZCBvbiB0aGUgYXJ0IGlzIG5vdCBtZXJlbHkgYSB2aXJ0dWU7IGl0IGlzIGEgcGFydCBvZiBtYWdpYyBpdHNlbGYuCgoqKlRoZSBMYXcgb2YgdGhlIEJvdW5kYXJ5OiBtYWdpYyBjYW5ub3QgY3Jvc3MgdGhlIOKAnGJvdW5kYXJ5IG9mIHRoZSBoZWFydC7igJ0qKiBSZXRyb3NwZWN0aW9uIHNlZXMgd2hhdCBoYXBwZW5lZCBpbiB0aGUgcGFzdCwgYnV0IG5vdCBhIHBlcnNvbidzIGhlYXJ0IGFuZCBtZW1vcmllczsgTWVtb3J5IE1hZ2ljIGNhbiB0YWtlIG9ubHkgdGhlIHBhcnQgYSBwZXJzb24gaXMgd2lsbGluZyB0byBnaXZlIHVwOyB0aGUgRm9yZXNlZWluZyBFeWUgc2VlcyBldmVyeW9uZSdzIGZ1dHVyZSwgYnV0IG5vdCB0aGUgV2l0Y2gncy4gVG8gZm9yY2UgYSB3cml0aW5nIGFjcm9zcyB0aGUgYm91bmRhcnkgd2lsbCBzdXJlbHkgYnJpbmcgYmFja2xhc2guCgojIyBJSUkuIFRoZSBGb3VyIE9yZGVycyBvZiBTcGVsbC1Xcml0aW5nCgotICoqU2lnaWwqKjogYSBzbWFsbCBhcnQgb2Ygc3Ryb2tlIGFuZCBsaW5lLiBMYW1wIHNpZ2lscywgbWFyayBjaGFybXMsIGFuZCB3YXJtdGggc2lnaWxzIGJlbG9uZyBoZXJlLgotICoqU3BlbGwqKjogb25lIGNvbXBsZXRlIHNlbnRlbmNlLiBXaW5kLCBlYXJ0aCwgbWVuZGluZyByb29mcywgdGVsZXBvcnRhdGlvbiwgZm9yY2luZyBncm93dGjigJR0aGVzZSBhcmUgbW9zdGx5IHNwZWxscyBpbiBmdWxsIHNlbnRlbmNlcy4KLSAqKlRleHQqKjogYSBsb25nIHBpZWNlIG9mIHdyaXRpbmcsIG9uZSB0aGF0IGNhbiBiZSBzdXN0YWluZWQgZm9yIGEgbG9uZyB0aW1lLiBUaGUgdHdlbHZlIG1vb25zIGFuZCB0aGUgQWNhZGVteSdzIGNvdXJzZSBjaXJjbGVzIGJlbG9uZyBoZXJlLgotICoqQm9vayoqOiBhIGdyZWF0IGJvb2sgdGhhdCBjYW4gcmV3cml0ZSBhbiBlbnRpcmUgZG9tYWluLiBMZWdlbmQgc2F5cyBvbmx5IHRoZSBGaXJzdCBXaXRjaCBoYXMgZXZlciB3cml0dGVuIGEg4oCcQm9vay7igJ0KCldyaXRpbmcgYSBzcGVsbCByZXF1aXJlcyBhICoqbWFnaWMgY2lyY2xlKiosIGEgKiptZWRpdW0qKiwgYW5kICoqbWFnaWMgcG93ZXIqKi4gVGhlIG1hZ2ljIGNpcmNsZSBpcyB3aGVyZSB0aGUgc2VudGVuY2UgaXMgc2V0IG91dCBpbiB0aGUgZmllbGQ7IHRoZSBtZWRpdW0gaXMgd2hhdCBtYWtlcyB0aGUgc2VudGVuY2UgY29tZSB0byByZXN04oCUYSBwYWdlLCBkb29yLXNsaXQgZ3Jhc3MsIGFza2luZyBpbmNlbnNlLCBhIHBlcnNvbidzIG5hbWUgd2lsbCBhbGwgZG8uIE1hZ2ljIHBvd2VyIGNvbWVzIGZyb20gbGl2aW5nIHBlb3BsZSBhbmQgdGhpbmdzOyBpdCBpcyBkcmF3biBpbiBtZWFzdXJlLCBhbmQgd2hlbiBpdCBpcyB1c2VkIHVwLCBvbmUgbXVzdCByZXN0LgoKIyMgSVYuIFRoZSBUd2VsdmUgRGlzY2lwbGluZXMKCnwgRGlzY2lwbGluZSB8IERvbWFpbiB8IEV4YW1wbGVzIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IEVsZW1lbnQgfCBXaW5kLCBlYXJ0aCwgd2F0ZXIsIGZpcmUgfCBXaW5kIE1hZ2ljLCBFYXJ0aCBNYWdpYywgY2FsbGluZyB3YXRlciwgaGVhcnRoLWZpcmUgfAp8IEdyb3d0aCB8IFBsYW50IGdyb3d0aCwgc2VlZCBicmVlZGluZywgZ3JhZnRpbmcgfCBncm93dGggc3BlbGxzLCBjYXN0aW5nIGEgc3BlbGwgb24gYSBwdW1wa2luLCB0ZW5kaW5nIGEgZ2FyZGVuIHwKfCBIZWFydC1IZWFsaW5nIHwgQ3VyaW5nIGFpbG1lbnRzIG9mIHRoZSBoZWFydCB8IFdlbiBTdSdzIGhlYXJ0LWhlYWxpbmcgYXJ0IChiZWFyaW5nIGFub3RoZXIncyBwYWluKSB8CnwgTWVtb3J5IHwgVGFraW5nLCBrZWVwaW5nLCBhbmQgYWx0ZXJpbmcgbWVtb3JpZXMgfCBNZW1vcnkgTWFnaWM7IHRoZSBoYXJkZXN0IGRpc2NpcGxpbmUgdG8gaGFuZCBvbiB8CnwgUmV0cm9zcGVjdGlvbiB8IFNlZWluZyB3aGF0IGhhcHBlbmVkIGluIHRoZSBwYXN0IHwgUmV0cm9zcGVjdGlvbiBNYWdpYzsgV2VuIFN1IHdhcyB0aGUgZmlyc3Q7IHRoZSBoZWFydCBjYW5ub3QgYmUgcHJpZWQgaW50byB8CnwgVGltZSB8IFNsb3dpbmcgdGltZSwgaGFsdGluZyBpdCBmb3IgYSBicmVhdGggfCBUaW1lIE1hZ2ljOyBpdHMgY29zdCBpcyBpbW1lbnNlOyB3aGF0IGhhcyBoYXBwZW5lZCBjYW5ub3QgYmUgY2hhbmdlZCB8CnwgRm9yZXNpZ2h0IHwgU2VlaW5nIGZ1dHVyZSBwb3NzaWJpbGl0aWVzIHwgdGhlIEZvcmVzZWVpbmcgRXllIHwKfCBUZWxlcG9ydGF0aW9uIHwgRnJvbSBoZXJlIHRvIHRoZXJlIHwgWWUgTGlsaSdzIFRlbGVwb3J0YXRpb24gTWFnaWMgfAp8IEJvZHkgfCBGbG9hdGluZywgcHVwcGV0cnksIHByb3N0aGV0aWNzIHwgdGhlIEFwb3N0bGUncyBGbG9hdGluZyBNYWdpYyBhbmQgUHVwcGV0IE1hZ2ljIHwKfCBTb3VsIHwgUHV0dGluZyBjb25zY2lvdXNuZXNzIGludG8gd3JpdGluZywgaW50byB0aGUgc3ViY29uc2Npb3VzIHwgdGhlIEFwb3N0bGUncyBTb3VsIE1hZ2ljIGFuZCB0ZXh0Ym9vayB8CnwgSGVhcnRoIGFuZCBWZXNzZWwgfCBTdG92ZS1maXJlLCBwb3RzIGFuZCBjYXVsZHJvbnMsIHJlcGFpcnMsIGhvdXNlaG9sZCB1dGVuc2lscyB8IHByZXNzdXJlLWNvb2tlciBtYWdpYywgcm9vZi1tZW5kaW5nLCBsYW1wIHNpZ2lscyB8CnwgRG9vciB8IFRlc3RpbmcgZG9vcnMsIHF1ZXN0aW9uaW5nIGRvb3JzLCBrbm93aW5nIGRvb3JzIHwgZG9vci1zbGl0IGdyYXNzLCBhc2tpbmcgaW5jZW5zZTsgdGhlIGRvb3ItdGVzdGVyJ3Mg4oCcZG8gbm90IHB1c2gsIGRvIG5vdCBjaG9vc2UgZm9yIG90aGVycywgZG8gbm90IHNheSDigJhjZXJ0YWlubHnigJnigJ0gfAoKQmV5b25kIHRoZSBUd2VsdmUgRGlzY2lwbGluZXMgdGhlcmUgYXJlIHN0cmF5IHNwZWxscyB0aGF0IGJlbG9uZyB0byBubyBkaXNjaXBsaW5lLiBUaGUgQWNhZGVteSBkb2VzIG5vdCByZWNvZ25pemUgdGhlbSwgYnV0IHRoZSBjb21tb24gZm9sayB1c2UgdGhlbSBvZnRlbi4KCiMjIFYuIFByb2hpYml0aW9ucyBhbmQgTGltaXRzCgotICoqTWVtb3J5IERpc2NpcGxpbmUqKiBpcyB0aGUgbW9zdCBhcHQgdG8gYnJlYWsgaXRzIGxpbmU6IGlmIHRoZSByZXN1bHRzIGFyZSBwb29yLCBpdCBtYXkgbm90IGJlIHJlY29yZGVkIG9yIHVzZWQ7IGlmIHRoZXkgYXJlIGdvb2QsIHRoZW4gYmVjYXVzZSBlYWNoIHVzZXIgaXMgZGlmZmVyZW50LCBpdCBhZ2FpbiBicmVha3MgaXRzIGxpbmUgb3IgZGllcyBvdXQuIEV2ZXJ5IGdlbmVyYXRpb24gb2YgdXNlcnMgbXVzdCBkZXZlbG9wIGl0cyBvd24gdmVyc2lvbiBmcm9tIHNjcmF0Y2guCi0gKipSZXRyb3NwZWN0aW9uIERpc2NpcGxpbmUqKiBjYW4gc2VlIGV2ZW50cyBvbmx5LCBuZXZlciB0aGUgaGVhcnQuCi0gKipGb3Jlc2lnaHQgRGlzY2lwbGluZSoqIGNhbm5vdCBzZWUgdGhvc2Ugd2hvIGhhdmUgbm8gZnV0dXJlICh0aGUgRmlyc3QgV2l0Y2gsIGZvciBleGFtcGxlKS4KLSAqKlNvdWwgRGlzY2lwbGluZSoqIG11c3QgdXNlIGEgdGV4dGJvb2sgd3JpdHRlbiBieSB0aGUgY2FzdGVyJ3Mgb3duIGhhbmQgYXMgaXRzIG1lZGl1bTsgb25seSBhbiDigJxvcnRob2RveOKAnSBzdHVkZW50IGNhbiB0cmlnZ2VyIGl0LgotIE91dHNpZGVycyBlbnRlcmluZyB0aGlzIHdvcmxkIG1heSB1c3VhbGx5IHN0YXkgb25seSB0d2VsdmUgbW9udGhzOyBvZiB0aG9zZSB3aG8gb3ZlcnN0YXksIHRoZSBBY2FkZW15IGhhcyByZWNvcmRlZCBubyBuYW1lcy4KCiMjIFZJLiBNYWdpYyBhbmQgVGVjaG5vbG9neQoKVGhpcyB3b3JsZCBoYXMgbm90IGJlZW4gd2l0aG91dCBzY2llbmNlOyB0ZWNobm9sb2d5IHdhcyBzaW1wbHkgcmVwbGFjZWQgYnkgbWFnaWM6IGZvciBsaWdodCB0aGVyZSBhcmUgbGFtcCBzaWdpbHMsIGZvciB0cmF2ZWwgdGVsZXBvcnRhdGlvbiwgZm9yIGhlYWxpbmcgaGVhcnQtaGVhbGluZywgZm9yIGhvdXNlIHJlcGFpciBlYXJ0aCBtYWdpYywgZm9yIGNvb2tpbmcgdGhlIEhlYXJ0aCBhbmQgVmVzc2VsIGFydHMuIFBlb3BsZSBoYWQgbm8gcmVhc29uIHRvIGdvIGFuZCBidWlsZCBhIHN0ZWFtIGVuZ2luZS4KCkFmdGVyIHRoZSBBY2FkZW15IHdhcyBmb3VuZGVkLCDigJxzY2llbmNl4oCdIGFuZCDigJxtYWdpY+KAnSBzdG9vZCBzaWRlIGJ5IHNpZGU6IGFyaXRobWV0aWMsIGFzdHJvbm9teSwgbWVkaWNpbmUsIGFuZCB0aGUgVHdlbHZlIERpc2NpcGxpbmVzIHdlcmUgdGF1Z2h0IHVuZGVyIG9uZSByb29mOyBzcGVsbC10ZXN0aW5nLCBib29ra2VlcGluZywgY29weWluZywgYW5kIGV4YW1pbmF0aW9ucyBiZWNhbWUgcGFydCBvZiBtYWdpYyB0b28uCgpNYWdpYyBkaWQgbm90IGJyaW5nIGZvcnRoIGZhY3RvcmllczogYSBzcGVsbCBtdXN0IGJlIHNwb2tlbiBieSBvbmUgcGVyc29uLCBhIGJvb2sgY29waWVkIGJ5IG9uZSBwZXJzb24uIFRpbWUgaW4gdGhpcyB3b3JsZCBzdGlsbCBtb3ZlcyBhcyBzbG93bHkgYXMgaXQgZGlkIGluIHRoZSBNaWRkbGUgQWdlcy4KCiMjIFZJSS4gVGhlIFVucmVzb2x2ZWQKCldoeSBpcyB0aGUgRmlyc3QgV2l0Y2ggYWdlbGVzcyBhbmQgZGVhdGhsZXNzPyBXaHkgY2FuIHRoZSBGb3Jlc2VlaW5nIEV5ZSBub3Qgc2VlIGhlcj8gSW4gd2hvc2UgaGFuZHMgaXMgdGhlIHRleHRib29rIG9mIFNvdWwgTWFnaWM/IEhvdyBtYW55IG9mIHRoZSBUd2VsdmUgQmVsaWV2ZXJzIGFyZSBzdGlsbCBhbGl2ZT8gVGhlc2UgcXVlc3Rpb25zIHRoZSBBY2FkZW15IGhhcyBubyBhbnN3ZXJzIHRvLCBhbmQgaGFzIG5vIG5lZWQgb2YgYW5zd2Vycy4KCj4gKipUaGUgTWFnaWMgV29ybGQgwrcgVGhlIEVuZCoqCg==
+# The Structure of Magic Science
+
+(The Deathless Tree · Appendix · Witch's Academy lecture text · Excerpts)
+
+> Magic is not a miracle; it is a way of writing. The world is a sheet of paper that can be rewritten; the First Witch wrote the first sentence.
+
+## I. General Principles
+
+Magic science asks only three things: what sentences can rewrite the world; how much must be paid for one rewriting; and how far a spell, once written down, can travel.
+
+All magic in this world comes from **the Source Text** written by the First Witch, Ye Lili. Each of the Twelve Believers held one discipline, and so the Twelve Disciplines were founded; all later copies descend from the Source Text. Where the Source Text is kept, the Academy does not disclose.
+
+## II. The Three Laws
+
+**The Law of Payment: every rewriting must be paid for.** What is gained must be lost; what is changed must be repaid. You may owe, but you may not fail to repay. Wen Su, healing hearts and bearing a hundredfold another's pain, is the most famous example of the Law of Payment.
+
+**The Law of Reading: a spell must be read and understood before it takes effect.** A spell written down with no one to read it fades; a single wrong stroke in the copying may, at the least, make it fail, and at the worst, burn down half a mountain. So to hand on the art is not merely a virtue; it is a part of magic itself.
+
+**The Law of the Boundary: magic cannot cross the “boundary of the heart.”** Retrospection sees what happened in the past, but not a person's heart and memories; Memory Magic can take only the part a person is willing to give up; the Foreseeing Eye sees everyone's future, but not the Witch's. To force a writing across the boundary will surely bring backlash.
+
+## III. The Four Orders of Spell-Writing
+
+- **Sigil**: a small art of stroke and line. Lamp sigils, mark charms, and warmth sigils belong here.
+- **Spell**: one complete sentence. Wind, earth, mending roofs, teleportation, forcing growth—these are mostly spells in full sentences.
+- **Text**: a long piece of writing, one that can be sustained for a long time. The twelve moons and the Academy's course circles belong here.
+- **Book**: a great book that can rewrite an entire domain. Legend says only the First Witch has ever written a “Book.”
+
+Writing a spell requires a **magic circle**, a **medium**, and **magic power**. The magic circle is where the sentence is set out in the field; the medium is what makes the sentence come to rest—a page, door-slit grass, asking incense, a person's name will all do. Magic power comes from living people and things; it is drawn in measure, and when it is used up, one must rest.
+
+## IV. The Twelve Disciplines
+
+| Discipline | Domain | Examples |
+| --- | --- | --- |
+| Element | Wind, earth, water, fire | Wind Magic, Earth Magic, calling water, hearth-fire |
+| Growth | Plant growth, seed breeding, grafting | growth spells, casting a spell on a pumpkin, tending a garden |
+| Heart-Healing | Curing ailments of the heart | Wen Su's heart-healing art (bearing another's pain) |
+| Memory | Taking, keeping, and altering memories | Memory Magic; the hardest discipline to hand on |
+| Retrospection | Seeing what happened in the past | Retrospection Magic; Wen Su was the first; the heart cannot be pried into |
+| Time | Slowing time, halting it for a breath | Time Magic; its cost is immense; what has happened cannot be changed |
+| Foresight | Seeing future possibilities | the Foreseeing Eye |
+| Teleportation | From here to there | Ye Lili's Teleportation Magic |
+| Body | Floating, puppetry, prosthetics | the Apostle's Floating Magic and Puppet Magic |
+| Soul | Putting consciousness into writing, into the subconscious | the Apostle's Soul Magic and textbook |
+| Hearth and Vessel | Stove-fire, pots and cauldrons, repairs, household utensils | pressure-cooker magic, roof-mending, lamp sigils |
+| Door | Testing doors, questioning doors, knowing doors | door-slit grass, asking incense; the door-tester's “do not push, do not choose for others, do not say ‘certainly’” |
+
+Beyond the Twelve Disciplines there are stray spells that belong to no discipline. The Academy does not recognize them, but the common folk use them often.
+
+## V. Prohibitions and Limits
+
+- **Memory Discipline** is the most apt to break its line: if the results are poor, it may not be recorded or used; if they are good, then because each user is different, it again breaks its line or dies out. Every generation of users must develop its own version from scratch.
+- **Retrospection Discipline** can see events only, never the heart.
+- **Foresight Discipline** cannot see those who have no future (the First Witch, for example).
+- **Soul Discipline** must use a textbook written by the caster's own hand as its medium; only an “orthodox” student can trigger it.
+- Outsiders entering this world may usually stay only twelve months; of those who overstay, the Academy has recorded no names.
+
+## VI. Magic and Technology
+
+This world has not been without science; technology was simply replaced by magic: for light there are lamp sigils, for travel teleportation, for healing heart-healing, for house repair earth magic, for cooking the Hearth and Vessel arts. People had no reason to go and build a steam engine.
+
+After the Academy was founded, “science” and “magic” stood side by side: arithmetic, astronomy, medicine, and the Twelve Disciplines were taught under one roof; spell-testing, bookkeeping, copying, and examinations became part of magic too.
+
+Magic did not bring forth factories: a spell must be spoken by one person, a book copied by one person. Time in this world still moves as slowly as it did in the Middle Ages.
+
+## VII. The Unresolved
+
+Why is the First Witch ageless and deathless? Why can the Foreseeing Eye not see her? In whose hands is the textbook of Soul Magic? How many of the Twelve Believers are still alive? These questions the Academy has no answers to, and has no need of answers.
+
+> **The Magic World · The End**

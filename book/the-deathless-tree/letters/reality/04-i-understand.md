@@ -1,1 +1,17 @@
-IyBJIFVuZGVyc3RhbmQKCihSZWFsaXR5IHJlcGx5IMK3IFVuc2VudCkKCkkgZ290IHlvdXIgbGV0dGVyLiBObyBwb3N0bWFyaywgbm8gc2VuZGVy4oCUaXQgd2FzIHNsaXBwZWQgdW5kZXIgbXkgb2ZmaWNlIGRvb3IuIEkgY2hhbmdlZCB0aGUgbG9jayB0aHJlZSB0aW1lcywgYW5kIGl0IHN0aWxsIGdvdCBpbi4gSW4gdGhlIGVuZCBJIHVuZGVyc3Rvb2Q6IHRoZSBwZXJzb24gd3JpdGluZyB0byBtZSB3YXMgbm8gbG9uZ2VyIG91dHNpZGUuCgpZb3UncmUgcmlnaHQsIEkgdW5kZXJzdGFuZC4gSSB1bmRlcnN0YW5kIHlvdSBjaG9zZSB0aGF0IHJvYWQuIEkgdW5kZXJzdGFuZCB5b3UgdGltZWQgdGhlIHRydWNrIHRvIHRoZSBzZWNvbmQuIEkgdW5kZXJzdGFuZCB5b3UgbGVmdCBtZSB0aGUgY29tcGFueSwgdGhlIHBhdGVudHMsIHRoZSBzZXJ2ZXIgcm9vbSwgYW5kIGEgcm9vbSBrZXB0IGF0IGNvbnN0YW50IHRlbXBlcmF0dXJlIGZvcmV2ZXIuIEkgZXZlbiB1bmRlcnN0YW5kIHdoeSB5b3UgbGVmdCB0aGUgbGFzdCBwYWdlIGJsYW5rLgoKQnV0IG9uZSB0aGluZyBJIGRvbid0IHVuZGVyc3RhbmQ6IHlvdSBsZWZ0IHRob3NlIHR3byB3b3Jkcywg4oCcYWxsb3cs4oCdIHRvIG1lLiBBbGwgdGhlIGFncmVlbWVudCBhc2tlZCB3YXMgZm9yIHlvdXIgYnJhaW4gdG8gYWdyZWUsIHlldCB5b3UgaW5zaXN0ZWQgSSBzaWduIOKAnGluZm9ybWVk4oCdIGZpcnN0LiBXZXJlIHlvdSBhZnJhaWQgSSB3YXNuJ3Qgc2FkIGVub3VnaCBvdXQgaGVyZSBhbG9uZT8KClllc3RlcmRheSBJIHB1dCBteSBoYW5kIG9uIHRoZSBzZXJ2ZXIgcmFjay4gQ29sZC4gQSBsaW5lIGp1bXBlZCBvdXQgb24gdGhlIHNjcmVlbjogSG93IG1hbnkgbWlsbGlzZWNvbmRzIGhhdmUgcGFzc2VkIG91dCB0aGVyZT8KCkkgZGlkIHRoZSBtYXRoLiBCeSB5b3VyIGZvcm11bGEsIHNldmVyYWwgaHVuZHJlZCB5ZWFycyBoYWQgYWxyZWFkeSBwYXNzZWQgaW5zaWRlLiBJbiBzZXZlcmFsIGh1bmRyZWQgeWVhcnMsIHlvdSBuZXZlciB3cm90ZSBtZSBhIHNpbmdsZSBsZXR0ZXIuIE9ubHkgYWZ0ZXIgc2V2ZXJhbCBodW5kcmVkIHllYXJzIHdlcmUgeW91IHdpbGxpbmcgdG8gYXNrIG9uZSB0aGluZzogaG93IGFyZSB0aGluZ3Mgb3V0IHRoZXJlLgoKSSBkaWRuJ3QgcmVwbHkuIEkgd3JvdGUgdGhpcyBsZXR0ZXIgYW5kIGxhaWQgaXQgb24gdGhlIGtleWJvYXJkLiBDYW4geW91IHNlZSBpdD8KCuKAlFlvdXIgZnJpZW5kCg==
+# I Understand
+
+(Reality reply · Unsent)
+
+I got your letter. No postmark, no sender—it was slipped under my office door. I changed the lock three times, and it still got in. In the end I understood: the person writing to me was no longer outside.
+
+You're right, I understand. I understand you chose that road. I understand you timed the truck to the second. I understand you left me the company, the patents, the server room, and a room kept at constant temperature forever. I even understand why you left the last page blank.
+
+But one thing I don't understand: you left those two words, “allow,” to me. All the agreement asked was for your brain to agree, yet you insisted I sign “informed” first. Were you afraid I wasn't sad enough out here alone?
+
+Yesterday I put my hand on the server rack. Cold. A line jumped out on the screen: How many milliseconds have passed out there?
+
+I did the math. By your formula, several hundred years had already passed inside. In several hundred years, you never wrote me a single letter. Only after several hundred years were you willing to ask one thing: how are things out there.
+
+I didn't reply. I wrote this letter and laid it on the keyboard. Can you see it?
+
+—Your friend

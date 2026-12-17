@@ -1,1 +1,55 @@
-IyBJZiBZZSBMaWxpIEhhZCBTdGF5ZWQgaW4gdGhlIEZpcnN0IExheWVyCgpTaGUgZ290IGFzIGZhciBhcyB0aGF0IGRvb3IsIHRoZW4gdHVybmVkIGJhY2suCgpUaGUgYm95IGFza2VkOiDigJxXZXJlbid0IHlvdSBnb2luZyBiYWNrIHRvIGNvcHkgb3V0IHRoZSBtYWdpYyBib29rcz/igJ0KClNoZSBzYWlkOiDigJxJIHRob3VnaHQgYWJvdXQgaXQuIEkndmUgbmV2ZXIgd2F0Y2hlZCBhIHB1bXBraW4gdGhyb3VnaCBmcm9tIGZsb3dlciB0byBmcnVpdC4gSSdsbCB3YWl0IHVudGlsIHRoaXMgY3JvcCBpcyBkb25lLuKAnQoKU2hlIHNhdyBvbmUgY3JvcCB0aHJvdWdoLCB0aGVuIHdhaXRlZCBmb3IgdGhlIG5leHQuIEJ5IHRoZSB0aGlyZCBhdXR1bW4sIHRoZSBib3kgaGFkIGdyb3duIG9uZSBiaXQgdGFsbGVyLCBhbmQgc2hlIHdhcyBzdGlsbCB0aGVyZS4KCklmIHNoZSB3YXNuJ3QgZ29pbmcgYmFjaywgc2hlIGhhZCB0byByZWdpc3RlciBhcyBhIHJlc2lkZW50IGZpcnN0LiBTaGUgd2VudCB3aXRoIHRoZSBib3kgdG8gdGhlIHJlZ2lzdHJhdGlvbiB3aW5kb3cuIE5hbWU6IFllIExpbGkuIEFnZTogc2hlIHRob3VnaHQgZm9yIGEgbW9tZW50IGFuZCB3cm90ZSDigJx0d2VudHktc2l4LuKAnSBUaGUgY2xlcmsgbG9va2VkIHVwOiDigJxIb3cgZG8geW91IGxvb2sgdHdlbnR5LXNpeD/igJ0gU2hlIHNhaWQ6IOKAnEknbSBjb3VudGluZyBieSB5b3VyIGRheXMgaGVyZS4gVHdlbnR5LXNpeCB0aGlzIHllYXIu4oCdIEluIHRoZSBvY2N1cGF0aW9uIGNvbHVtbiBzaGUgd3JvdGUg4oCcd2l0Y2gs4oCdIGFuZCB0aGUgY2xlcmsgc2FpZCB0aGVyZSB3YXMgbm8gc3VjaCBvY2N1cGF0aW9uLiBTaGUgY2hhbmdlZCBoZXIgYW5zd2VyOiDigJxQdW1wa2luIGdyb3dlci7igJ0gT25seSB0aGVuIGRpZCB0aGUgY2xlcmsgcHV0IHBlbiB0byBwYXBlci4gUGxhY2Ugb2Ygb3JpZ2luOiDigJxCZWhpbmQgdGhlIGRvb3Iu4oCdIFRoZSBjbGVyayBzZXQgZG93biB0aGUgcGVuOiDigJxUaGVyZSdzIG5vIHN1Y2ggY2l0eS7igJ0gU2hlIHBvaW50ZWQgd2VzdDog4oCcVGhlIGZpcnN0IGRvb3IsIGxvdyBhbmQgbmFycm93LCB3aXRoIGEgbGl0dGxlIGNvcm5lciBvZiBhIGZlbHQgaGF0IGNhdWdodCBvbiB0aGUgZnJhbWUu4oCdIFRoZSBjbGVyayB0aG91Z2h0IGZvciBhIGxvbmcgdGltZSBhbmQgd3JvdGU6IENpdHkgQSwgQmVoaW5kLXRoZS1Eb29yIExhbmUuCgrigJxDaXR5IEEgaGFzIG5vIEJlaGluZC10aGUtRG9vciBMYW5lLuKAnQoK4oCcVGhlcmUgaXMgbm93LuKAnQoKU28gc2hlIHNldHRsZWQgaW4gQmVoaW5kLXRoZS1Eb29yIExhbmUuIFR3byBiZWRzIG9mIHB1bXBraW5zLCBvbmUgb2xkIGhvdXNlLiBUaGUgcm9vZiBsZWFrZWQ7IHNoZSBzcG9rZSBhIHNwZWxsIGFuZCBwYXRjaGVkIGl0LiBUaGUgbmV4dCBkYXkgaXQgcmFpbmVkIGFnYWluLCBhbmQgdGhlIG5laWdoYm9ycyBjYW1lIHRvIGFzayB3aG8gaGFkIGZpeGVkIGl0LiBTaGUgc2FpZCBzaGUgaGFkLiBUaGUgbmVpZ2hib3JzIHByYWlzZWQgaGVyIG5pbWJsZSBoYW5kcy4gRm9yIHRoZSBmaXJzdCB0aW1lLCBzaGUgbGVhcm5lZCB0aGF0IHlvdSBjb3VsZCBiZSBwcmFpc2VkIHdpdGhvdXQgbWFnaWMuCgpGcmlkYXkgbmlnaHQ6IHRoZSBIdW1hbiBTZWxlY3Rpb24uIFRoZSBsYW1wcyBpbiB0aGUgc3F1YXJlIHNob25lIGFzIGlmIHRoZSBzdW4gaGFkIHB1dCBpbiBvdmVydGltZS4gVGhlIGJveSB0b2xkIGhlciBub3QgdG8gZ28gb3V0OyBzaGUgd2VudCBhbnl3YXkuIFNoZSBzYXcgc29tZSBmYWxsLCBzb21lIGJsb29tIGludG8gZmxlc2gtY29sb3JlZCBqYXNtaW5lLCBhbmQgYXQgZGF3biB0aGV5IHdlcmUgcGxhbnRlZCBiYWNrLiBTaGUgc3Bva2UgYSBtYXJraW5nIHNwZWxsIG92ZXIgb25lIGZsb3dlciwgaG9waW5nIHRvIG1ha2UgaXQgcmVtZW1iZXIgdGhhdCBuaWdodC4gVGhlIG5leHQgZGF5LCB0aGUgZ2lybCB3YXMgc2VsbGluZyBmbG93ZXJzIGF0IHRoZSBtb3V0aCBvZiB0aGUgbGFuZSBhcyB1c3VhbC4gU2hlIGxvb2tlZCB1cCBhbmQgYXNrZWQ6IOKAnEJ1eWluZyBmbG93ZXJzP+KAnQoK4oCcWW91IGRvbid0IGNoYW5nZSBpdD/igJ0gc2hlIGFza2VkLgoK4oCcQ2hhbmdlIHdoYXQ/4oCdCgrigJxUaGlzLuKAnQoKVGhlIGJveSB0aG91Z2h0IGFib3V0IGl0OiDigJxOb2JvZHkgc2V0IGl0LiBJdCdzIGFsd2F5cyBiZWVuIHRoaXMgd2F5LuKAnQoKU2hlIGJvdWdodCB0aHJlZSBmbG93ZXJzLiBBbnl0aGluZyBlbHNlLCBzaGUgY2hhbmdlZCBub3RoaW5nLgoKVGhlIGRheXMgd2VudCBieS4gT25seSBsYXRlciBkaWQgc2hlIHVuZGVyc3RhbmQ6IHRoZSBwZW9wbGUgaGVyZSBoYWQgbm8gbWFnaWMsIGJ1dCB3aGF0ZXZlciB0aGV5IGJlbGlldmVkIGNhbWUgdHJ1ZS4gRXZlcnlvbmUgYmVsaWV2ZWQgc2hlIHdhcyBhIHB1bXBraW4gZ3Jvd2VyLCBzbyB0aGUgcHVtcGtpbnMgYm9yZSB5ZWFyIGFmdGVyIHllYXI7IHRoZXkgYmVsaWV2ZWQgc2hlIHdhcyB0d2VudHktc2l4IHRoaXMgeWVhciwgYW5kIHNoZSByZWFsbHkgZGlkIGhhdmUgYSB0d2VudHktc2l4dGggYmlydGhkYXkuIFdoZW4gc2hlIGJsZXcgb3V0IHRoZSBjYW5kbGVzLCBzaGUgbWFkZSBhIHdpc2g6IOKAnExldCBtZSBoYXZlIHNvbWV0aGluZyB0aGF0IGJlYXRzLCB0b28u4oCdIFRoZSBuZXh0IG1vcm5pbmcsIHRoZSBib3kgcHV0IGhpcyBlYXIgdG8gaGVyIGNoZXN0IGFnYWluIGFuZCBmcm96ZTog4oCcWW91IGhhdmUgYSBoZWFydGJlYXQu4oCdCgpTaGUgbGFpZCBhIGhhbmQgb24gaGVyIGNoZXN0IGFuZCBsaXN0ZW5lZCB0byBoZXIgb3duOiB0aHVtcCwgdGh1bXAsIHRodW1wLiBTaGUgY291bnRlZCBhbGwgZGF5OiBhIGh1bmRyZWQgdGhvdXNhbmQgYW5kIGVpZ2h0IGh1bmRyZWQgYmVhdHMuCgrigJxIb3cgZG8geW91IHNsZWVwIHdpdGggc3VjaCBhIHJhY2tldD/igJ0KClRoZSBib3kgbGF1Z2hlZDog4oCcVXNlZCB0byBpdC7igJ0KClNoZSBsZWFybmVkIHRvIGNvdW50IGhlYXJ0YmVhdHMuIElmIGhlIHdhcyBzdGlsbCB0aGVyZSBhdCBhIGh1bmRyZWQsIHNoZSBmZWx0IGVhc3kuCgpMYXRlciB0aGUgYm95IGJlY2FtZSBhbiBvbGQgbWFuLCBhbmQgc2hlIGdyZXcgd2hpdGUgaGFpcnMgdG9vLCBidXQgc2hlIHN0aWxsIGNhbGxlZCBoaW0g4oCYYm95LuKAmSBIZSBjb3VnaGVkIGZvciBoYWxmIGEgbW9udGg7IHNoZSBwcmVzc2VkIGhlciBlYXIgdG8gaGlzIGNoZXN0IGFuZCB3YWl0ZWQgYSBsb25nIHRpbWUgZm9yIHRoYXQgb25lIGJlYXQuCgrigJxTbG93LOKAnSBzaGUgc2FpZC4KCuKAnE9sZCBub3cu4oCdCgrigJxTbG93IHN0aWxsIGhhcyB0byBiZWF0LuKAnQoKSGUgbGF1Z2hlZDog4oCcVGhpcyB0aW1lIEknbGwgbGlzdGVuIHRvIHlvdS7igJ0KClNoZSBkdWcgb3V0IHRoZSBjYW5keSBmcm9tIHRoZSBib3R0b20gb2YgdGhlIGphciwga2VwdCBmb3Igc28gbWFueSB5ZWFycyB0aGF0IHRoZSB3cmFwcGVyIGhhZCBnb25lIHN0aWNreSwgYW5kIGJyb2tlIGl0IGluIHR3b+KAlGhhbGYgZm9yIGVhY2ggb2YgdGhlbS4KCuKAnE5vdCBzYXZpbmcgaXQgdGhpcyB0aW1lP+KAnQoK4oCcTm90IHRoaXMgdGltZSzigJ0gc2hlIHNhaWQuIOKAnFRoZXJlJ3Mgc3RpbGwgdG9tb3Jyb3cu4oCdCg==
+# If Ye Lili Had Stayed in the First Layer
+
+She got as far as that door, then turned back.
+
+The boy asked: “Weren't you going back to copy out the magic books?”
+
+She said: “I thought about it. I've never watched a pumpkin through from flower to fruit. I'll wait until this crop is done.”
+
+She saw one crop through, then waited for the next. By the third autumn, the boy had grown one bit taller, and she was still there.
+
+If she wasn't going back, she had to register as a resident first. She went with the boy to the registration window. Name: Ye Lili. Age: she thought for a moment and wrote “twenty-six.” The clerk looked up: “How do you look twenty-six?” She said: “I'm counting by your days here. Twenty-six this year.” In the occupation column she wrote “witch,” and the clerk said there was no such occupation. She changed her answer: “Pumpkin grower.” Only then did the clerk put pen to paper. Place of origin: “Behind the door.” The clerk set down the pen: “There's no such city.” She pointed west: “The first door, low and narrow, with a little corner of a felt hat caught on the frame.” The clerk thought for a long time and wrote: City A, Behind-the-Door Lane.
+
+“City A has no Behind-the-Door Lane.”
+
+“There is now.”
+
+So she settled in Behind-the-Door Lane. Two beds of pumpkins, one old house. The roof leaked; she spoke a spell and patched it. The next day it rained again, and the neighbors came to ask who had fixed it. She said she had. The neighbors praised her nimble hands. For the first time, she learned that you could be praised without magic.
+
+Friday night: the Human Selection. The lamps in the square shone as if the sun had put in overtime. The boy told her not to go out; she went anyway. She saw some fall, some bloom into flesh-colored jasmine, and at dawn they were planted back. She spoke a marking spell over one flower, hoping to make it remember that night. The next day, the girl was selling flowers at the mouth of the lane as usual. She looked up and asked: “Buying flowers?”
+
+“You don't change it?” she asked.
+
+“Change what?”
+
+“This.”
+
+The boy thought about it: “Nobody set it. It's always been this way.”
+
+She bought three flowers. Anything else, she changed nothing.
+
+The days went by. Only later did she understand: the people here had no magic, but whatever they believed came true. Everyone believed she was a pumpkin grower, so the pumpkins bore year after year; they believed she was twenty-six this year, and she really did have a twenty-sixth birthday. When she blew out the candles, she made a wish: “Let me have something that beats, too.” The next morning, the boy put his ear to her chest again and froze: “You have a heartbeat.”
+
+She laid a hand on her chest and listened to her own: thump, thump, thump. She counted all day: a hundred thousand and eight hundred beats.
+
+“How do you sleep with such a racket?”
+
+The boy laughed: “Used to it.”
+
+She learned to count heartbeats. If he was still there at a hundred, she felt easy.
+
+Later the boy became an old man, and she grew white hairs too, but she still called him ‘boy.’ He coughed for half a month; she pressed her ear to his chest and waited a long time for that one beat.
+
+“Slow,” she said.
+
+“Old now.”
+
+“Slow still has to beat.”
+
+He laughed: “This time I'll listen to you.”
+
+She dug out the candy from the bottom of the jar, kept for so many years that the wrapper had gone sticky, and broke it in two—half for each of them.
+
+“Not saving it this time?”
+
+“Not this time,” she said. “There's still tomorrow.”

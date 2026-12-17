@@ -1,1 +1,69 @@
-IyBUaGUgRmlyc3QgTGF5ZXIgSW5zaWRlIHRoZSBUb3dlcgoKVGhlIEZyb250IEhhbGwgaGFkIGEgaHVuZHJlZCBhbmQgdHdlbnR5IGNyeXN0YWwgbGFtcHMsIHR3ZWx2ZSBmb3VudGFpbnMsIGFuZCB0aHJlZSBodW5kcmVkIHN0ZXBzLCBlYWNoIG9uZSBsYWlkIHdpdGggYSBnb2xkLXRocmVhZGVkIGNhcnBldC4gVGhlIGZvdW50YWlucyBrZXB0IG5vIGZpc2g7IHRoZXkga2VwdCB0aGUgY29pbnMgdG9zc2VkIGluIGZyb20gZXZlcnkgd29ybGQuIFdoZW4gZW5vdWdoIHBlb3BsZSBtYWRlIHdpc2hlcywgdGhlIHdhdGVyIHJvc2Ugb24gaXRzIG93bi4KCkxhdGVyIEkgd2FzIHRyYW5zZmVycmVkIHRvIHdvcmsgaW4gdGhlIEZyb250IEhhbGwuIFRoZSBmaXJzdCBydWxlIHdhczogbm8gbWF0dGVyIHdoYXQgYSBndWVzdCBjb21lcyBpbiB3ZWFyaW5nLCBhc2sgdGhlbSB0byBzaXQgZG93bi4KCkkgYXNrZWQgT2xkIFNodWFuLCDigJxIb3cgbXVjaCBkb2VzIGl0IGNvc3QgdG8gZHJpbmsgYSBjdXAgb2YgdGVhIGhlcmU/4oCdCgrigJxObyBjaGFyZ2Uu4oCdCgrigJxUaGVuIHdoYXQgZG8geW91IHRha2U/4oCdCgrigJxXZSB0YWtlIHBheW1lbnQgaW4gc2l0dGluZzogeW91IHNpdCB1bnRpbCB5b3XigJl2ZSBoYWQgZW5vdWdoLCB0aGVuIGdvLuKAnQoKT2xkIFNodWFuIHNhaWQgdGhpcyBoYWxsIHdhcyB0aGUgbW9zdCBleHBlbnNpdmUgcGxhY2UgaW4gdGhlIHdob2xlIHRvd2VyLgoK4oCcSG93IGV4cGVuc2l2ZT/igJ0KCuKAnFRoZSBmaW5lc3QgdGhpbmdzIG9mIHRocmVlIGh1bmRyZWQgd29ybGRzIGFyZSBwaWxlZCBoZXJlLiBUaGUgY2FycGV0IHVuZGVyIHlvdXIgZmVldOKAlHNvbWVvbmUgaW4gc29tZSB3b3JsZCB3b3ZlIGZvciBhIGxpZmV0aW1lLCBhbmQgdGhpcyBvbmUgcGllY2Ugd2FzIGFsbCB0aGV5IG1hZGUu4oCdCgpPbiB0aGUgd2VzdCB3YWxsIG9mIHRoZSBGcm9udCBIYWxsIHN0b29kIHRocmVlIGRvb3JzLiBUaGUgZmlyc3Qgd2FzIHNob3J0IGFuZCBuYXJyb3c7IHBlb3BsZSBjb25zdGFudGx5IHdlbnQgaW4gYW5kIG91dCwgdHJhaWxpbmcgYSBzbWVsbCBvZiBoZXJicywgYW5kIGEgbGl0dGxlIGNvcm5lciBvZiB3b29sZW4gY2xvdGggaHVuZyBvbiBpdHMgZnJhbWXigJRzb21lb25l4oCZcyBoYXQsIG5vYm9keSBrbmV3IHdob3NlLiBBIHNtYWxsIHBvb2wgb2Ygd2F0ZXIgYWx3YXlzIGdhdGhlcmVkIHVuZGVyIHRoZSBzZWNvbmQgZG9vci4gVGhlIHRoaXJkIGhhZCBuZXZlciBiZWVuIG9wZW5lZC4gU29tZXRpbWVzIGEgdGhpbiB5ZWxsb3cgbGluZSBvZiBsaWdodCBsZWFrZWQgZnJvbSBiZW5lYXRoIGl0OyB5ZXQgaXRzIGhhbmRsZSB3YXMgdGhlIGJyaWdodGVzdCBpbiB0aGUgd2hvbGUgaGFsbOKAlEkgd2lwZWQgaXQgdGhyZWUgdGltZXMgYSBkYXksIGFuZCBub2JvZHkgaGFkIGV2ZXIgdG91Y2hlZCBpdC4KCkEgZ3Vlc3QgYXNrZWQgd2hlcmUgdGhlIHRocmVlIGRvb3JzIGxlZC4gT2xkIFNodWFuIGFuc3dlcmVkLCDigJxPbmUgbGVhZHMgdG8gdGhlIE1hZ2ljIFdvcmxkLiBPbmUgbGVhZHMgdG8gdGhlIHJpdmVyIGJlbG93LuKAnQoK4oCcQW5kIHRoZSB0aGlyZD/igJ0KCuKAnERvbuKAmXQga25vdy7igJ0KCuKAnEFyZW7igJl0IHlvdSBjdXJpb3VzP+KAnQoK4oCcV2UgYXJlLiBUaGF04oCZcyB3aHkgd2Ugd2lwZSBpdCBldmVyeSBkYXku4oCdCgpUaGF0IG5vb24gYW4gb2xkIHdvbWFuIGNhbWUgaW4gdGhyb3VnaCB0aGUgZW50cmFuY2UuIFNoZSBoYWQgYSB3b3ZlbiBwbGFzdGljIHNhY2sgb24gaGVyIGJhY2sgYW5kIGRyaWVkIG11ZCBhbGwgb3ZlciBoZXIgdHJvdXNlciBsZWdzLiBTaGUgc3Rvb2QgdW5kZXIgdGhlIGNyeXN0YWwgbGFtcHMsIGxvb2tlZCB1cCBmb3IgYSBsb25nIHdoaWxlLCBhbmQgYXNrZWQsIOKAnE1pc3MsIHdoZXJl4oCZcyB0aGUgcmVhZGluZyByb29tP+KAnQoK4oCcVGhpcyBpcyB0aGUgbGlicmFyeSzigJ0gSSBzYWlkLiDigJxQbGVhc2UgaGF2ZSBhIHNlYXQu4oCdCgpTaGUgbG9va2VkIGF0IHRoZSBzb2ZhLCB3aGl0ZSB0byB0aGUgcG9pbnQgb2YgZ2xhcmUsIHRoZW4gYXQgaGVyIG93biBzaG9lcy4g4oCcVGhlc2Ugc2hvZXMgc3RlcHBlZCBpbiBhIGdyYXZlIGxhc3Qgd2Vlay7igJ0KCuKAnEFsbCB0aGUgbW9yZSByZWFzb24gdG8gc2l0LuKAnQoKU2hlIHdvdWxkIG9ubHkgcGVyY2ggb24gaGFsZiB0aGUgZWRnZSwgYmFjayByYW1yb2Qgc3RyYWlnaHQuIEkgd2VudCB0byBwb3VyIGhlciB0ZWEuIFdoZW4gSSBjYW1lIGJhY2ssIHNoZSB3YXMgaHVnZ2luZyB0aGUgcGxhc3RpYyBzYWNrIHRvIGhlciBjaGVzdCBhbmQgc3RhcmluZyBhdCB0aGUgY2VpbGluZy4g4oCcSG93IG11Y2ggb2lsIGRvZXMgb25lIG9mIHRob3NlIGxhbXBzIGJ1cm4/4oCdCgrigJxObyBvaWwuIFRoZSBsYW1wcyBob2xkIHRoZSBkcmVhbXMgb3RoZXIgcGVvcGxlIGRpZG7igJl0IGZpbmlzaCBhdCBuaWdodC7igJ0KCuKAnERyZWFtcz8gV2hhdCBoYXBwZW5zIHdoZW4gdGhleSBydW4gb3V0P+KAnQoK4oCcV2hlbiB0aGV5IHJ1biBvdXQsIHRoZSBkcmVhbWVyIHdha2VzIHVwLuKAnQoKU2hlIHRvb2sgYSBzaXAgb2YgdGVhIGFuZCBoZXIgc2hvdWxkZXJzIHNsb3dseSBzYWdnZWQuIOKAnERvIHlvdSBuZWVkIGEgY2xlYW5lciBoZXJlP+KAnQoK4oCcV2UgZG8u4oCdCgrigJxNZWFscyBhbmQgbG9kZ2luZyBpbmNsdWRlZD/igJ0KCuKAnEluY2x1ZGVkLiBNYXkgSSBhc2sgeW91ciBuYW1lP+KAnQoK4oCcWmhvdS4gQXVudCBaaG91IHdpbGwgZG8u4oCdCgpTaGUgZmluaXNoZWQgaGVyIHRlYSBhbmQgc2FuayBiYWNrIGludG8gdGhlIHNvZmEuIEJlZm9yZSBsb25nLCBzaGUgd2FzIGFjdHVhbGx5IHNub3JpbmcuIE9sZCBTaHVhbiBjYW1lIG92ZXIgb24gdGlwdG9lLCBsYWlkIGEgYmxhbmtldCBvdmVyIGhlciBmZWV0LCBhbmQgdHVybmVkIHRvIG1lIHdpdGggYSBmaW5nZXIgdG8gaGlzIGxpcHMuCgpJIHdoaXNwZXJlZCwg4oCcQWxsIHRoaXMgZ3JhbmRldXLigJRqdXN0IHNvIGd1ZXN0cyBkYXJlIHRvIHNpdCBkb3duP+KAnQoKT2xkIFNodWFuIHdoaXNwZXJlZCBiYWNrLCDigJxUYWtlIHRoZSB3b3JkIOKAmGp1c3TigJkgb3V0LuKAnQoKVGhhdCBuaWdodCBJIHR1cm5lZCBvZmYgdGhlIGxhbXBzLiBBIGh1bmRyZWQgYW5kIHR3ZW50eSBvZiB0aGVtOyBJIHR1cm5lZCBvZmYgYSBodW5kcmVkIGFuZCBuaW5ldGVlbi4gT2xkIFNodWFuIGFza2VkIHdoeSBJ4oCZZCBsZWZ0IG9uZSBvbi4gSSBzYWlkLCDigJxMZWF2ZSBoZXIgYSBsaWdodC7igJ0KCuKAnFNoZeKAmXMgbG9uZyBhc2xlZXAu4oCdCgrigJxXaGVuIHNoZSB3YWtlcywgc2hlIG91Z2h0IHRvIHNlZSBzb21ldGhpbmcu4oCdCg==
+# The First Layer Inside the Tower
+
+The Front Hall had a hundred and twenty crystal lamps, twelve fountains, and three hundred steps, each one laid with a gold-threaded carpet. The fountains kept no fish; they kept the coins tossed in from every world. When enough people made wishes, the water rose on its own.
+
+Later I was transferred to work in the Front Hall. The first rule was: no matter what a guest comes in wearing, ask them to sit down.
+
+I asked Old Shuan, “How much does it cost to drink a cup of tea here?”
+
+“No charge.”
+
+“Then what do you take?”
+
+“We take payment in sitting: you sit until you’ve had enough, then go.”
+
+Old Shuan said this hall was the most expensive place in the whole tower.
+
+“How expensive?”
+
+“The finest things of three hundred worlds are piled here. The carpet under your feet—someone in some world wove for a lifetime, and this one piece was all they made.”
+
+On the west wall of the Front Hall stood three doors. The first was short and narrow; people constantly went in and out, trailing a smell of herbs, and a little corner of woolen cloth hung on its frame—someone’s hat, nobody knew whose. A small pool of water always gathered under the second door. The third had never been opened. Sometimes a thin yellow line of light leaked from beneath it; yet its handle was the brightest in the whole hall—I wiped it three times a day, and nobody had ever touched it.
+
+A guest asked where the three doors led. Old Shuan answered, “One leads to the Magic World. One leads to the river below.”
+
+“And the third?”
+
+“Don’t know.”
+
+“Aren’t you curious?”
+
+“We are. That’s why we wipe it every day.”
+
+That noon an old woman came in through the entrance. She had a woven plastic sack on her back and dried mud all over her trouser legs. She stood under the crystal lamps, looked up for a long while, and asked, “Miss, where’s the reading room?”
+
+“This is the library,” I said. “Please have a seat.”
+
+She looked at the sofa, white to the point of glare, then at her own shoes. “These shoes stepped in a grave last week.”
+
+“All the more reason to sit.”
+
+She would only perch on half the edge, back ramrod straight. I went to pour her tea. When I came back, she was hugging the plastic sack to her chest and staring at the ceiling. “How much oil does one of those lamps burn?”
+
+“No oil. The lamps hold the dreams other people didn’t finish at night.”
+
+“Dreams? What happens when they run out?”
+
+“When they run out, the dreamer wakes up.”
+
+She took a sip of tea and her shoulders slowly sagged. “Do you need a cleaner here?”
+
+“We do.”
+
+“Meals and lodging included?”
+
+“Included. May I ask your name?”
+
+“Zhou. Aunt Zhou will do.”
+
+She finished her tea and sank back into the sofa. Before long, she was actually snoring. Old Shuan came over on tiptoe, laid a blanket over her feet, and turned to me with a finger to his lips.
+
+I whispered, “All this grandeur—just so guests dare to sit down?”
+
+Old Shuan whispered back, “Take the word ‘just’ out.”
+
+That night I turned off the lamps. A hundred and twenty of them; I turned off a hundred and nineteen. Old Shuan asked why I’d left one on. I said, “Leave her a light.”
+
+“She’s long asleep.”
+
+“When she wakes, she ought to see something.”

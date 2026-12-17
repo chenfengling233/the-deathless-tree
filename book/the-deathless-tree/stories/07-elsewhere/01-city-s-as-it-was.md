@@ -1,1 +1,73 @@
-IyBDaXR5IFMsIGFzIEl0IFdhcwoKQ2l0eSBBIHNlbnQgbWUgdG8gQ2l0eSBTIHRvIHJlcGFpciBhIHJvb2YuIFRoZSBvZmZpY2lhbCBsZXR0ZXIgY2FycmllZCBmb3VyIHdvcmRzOiBSZXBhaXIgYXMgaXQgd2FzLgoKSSBvbmx5IGxlYXJuZWQgb24gYXJyaXZhbCB0aGF0IENpdHkgUyBoYWQganVzdCBvbmUgcm9vbTogZm91ciB3YWxscywgb25lIHdpbmRvdywgYSBsZWFraW5nIHJvb2YuIEkgcHVzaGVkIHRoZSBkb29yIG9wZW4gYW5kIHRoZSBoaW5nZSBnYXZlIGEgc3F1ZWFrLgoK4oCcRG9u4oCZdCBvaWwgaXQs4oCdIHNhaWQgdGhlIG9sZCB3b21hbiBtaW5kaW5nIHRoZSByb29tLCB3aXRob3V0IHJhaXNpbmcgaGVyIGhlYWQuCgrigJxJ4oCZbSBqdXN0IGxvb2tpbmcu4oCdCgrigJxJdOKAmXMgc3VwcG9zZWQgdG8gc291bmQgbGlrZSB0aGF0LuKAnQoK4oCcVGhpcyBpcyBhIGNpdHk/4oCdCgrigJxJdOKAmXMgY2FsbGVkIG9uZSzigJ0gc2hlIHNhaWQuIOKAnFRoZSBmaXJzdCBmaXZlIHBlb3BsZSBtYWRlIHRoZWlyIGhvbWUgcmlnaHQgaGVyZS4gT3V0IHRoZXJlIHRoZXkgYWxsIHNheSB0aGlzIHdhcyB0aGUgZmlyc3QgcGxhY2UgdG8gaGF2ZSBwZW9wbGUuIExhdGVyIHRoZXkgd2VudCBvZmYgdG8gYnVpbGQgb3RoZXIgY2l0aWVzLCBhbmQgdGhpcyBwbGFjZSB3YXMgbGVmdCBhcyBpdCB3YXMu4oCdCgrigJxBcyBpdCB3YXM/4oCdCgrigJxXaGVyZSB0aGUgcmFpbiBsZWFrZWQsIGl0IHN0aWxsIGxlYWtzOyBob3dldmVyIG1hbnkgbGVncyBhIGNoYWlyIGhhZCwgaXQgc3RpbGwgaGFzLuKAnQoKSW4gdGhlIG1pZGRsZSBvZiB0aGUgcm9vbSBzdG9vZCBhIHRhYmxlIGFuZCBmaXZlIGNoYWlycywgZWFjaCB3aXRoIGEgbmFtZSBjYXJ2ZWQgb24gaXRzIGJhY2s6IE1hIFRpYW5uaXlhLCBEZWxyaXosIFdhbmcgTGlhbmcsIEV5c3R5dGUsIFllIFlhb3dlbi4gVW5kZXIgb25lIGxlZyBvZiBFeXN0eXRl4oCZcyBjaGFpciB3YXMgYSB3ZWRnZWQgb2xkIGJvb2suIE9uIHRoZSBhcm0gb2YgRGVscml64oCZcyBjaGFpciB3YXMgYSBtYXJrIGN1dCB3aXRoIGEga25pZmUgdGlwLiBPbiB0aGUgYmFjayBvZiBXYW5nIExpYW5n4oCZcyBjaGFpciB3YXMgZHJhd24gYSBzcXVhcmUgd2l0aCBubyB3YXkgb3V0LiBPbiBZZSBZYW93ZW7igJlzIGNoYWlyIHdhcyBjYXJ2ZWQganVzdCBvbmUgc21hbGwgd29yZDogYXhpcy4KCuKAnEF4aXM/4oCdCgrigJxIZSBsaWtlZCB0byBzYXkgdGhhdCB0aW1lIGlzIGFuIGF4aXMu4oCdCgpJbiB0aGUgbm9ydGhlYXN0IGNvcm5lciBhIHJvb2YgdGlsZSB3YXMgbWlzc2luZywgYW5kIHJhaW4gZHJpcHBlZCBpbnRvIGFuIGVuYW1lbCBtdWcgb24gdGhlIHRhYmxlOiBkaW5nLCBkaW5nLgoK4oCcSeKAmWxsIHBhdGNoIGl0IGZvciB5b3Uu4oCdCgrigJxQYXRjaCB3aGF0P+KAnQoK4oCcVGhlIG1pc3Npbmcgb25lLuKAnQoK4oCcVGhhdOKAmXMgY2FsbGVkIHB1dHRpbmcgaW4gYSBuZXcgdGlsZS4gVGhlcmUgd2VyZSBubyBuZXcgdGlsZXMgaW4gdGhlIGJlZ2lubmluZy7igJ0KCuKAnEFuIG9sZCB0aWxlIHdvdWxkIGRvLuKAnQoK4oCcQW4gb2xkIHRpbGUgaXNu4oCZdCB0aGUgb3JpZ2luYWwgb25lLuKAnQoKU2hlIG9wZW5lZCB0aGUgQXMtSXQtV2FzIFJlZ2lzdGVyLiBPbiB0aGUgZmlyc3QgcGFnZSwgdGhyZWUgZW50cmllczogZm91ciB3YWxscywgb25lIHdpbmRvdywgc2l4dHktZm91ciByYWluZHJvcHMgYSBkYXkuIFVuZGVybmVhdGgsIGluIHNtYWxsIHByaW50OiBOb3RoaW5nIG1heSBiZSBhZGRlZC4KCuKAnE1hIFRpYW5uaXlhIHJlY29yZGVkIGl0OiB0aGlzIHBsYWNlIGxlYWtzIHNpeHR5LWZvdXIgZHJvcHMgYSBkYXkuIFRvbyBtYW55LCBiYWlsIHRoZW0gb3V0OyB0b28gZmV3LCBhZGQgc29tZS7igJ0KCkkgY291bnRlZC4gU2l4dHktZm91ci4KClNvIEkgY2xpbWJlZCB1cCBvbiB0aGUgcm9vZiBhbmQgc2hpZnRlZCB0aGUgdGlsZSBiZXNpZGUgdGhlIGhvbGXigJRpdCBoYWQgYmVlbiBjcm9va2VkIGFsbCBhbG9uZy4gRG93biBhZ2FpbiwgSSBjb3VudGVkOiBzdGlsbCBzaXh0eS1mb3VyLgoK4oCcVGhhdOKAmXMgaXQs4oCdIHNhaWQgdGhlIG9sZCB3b21hbi4KCkkgYWxzbyBub3RpY2VkIGEgaG91c2Vob2xkIHJlZ2lzdGVyIHByZXNzZWQgdW5kZXIgdGhlIGNvcm5lciBvZiB0aGUgdGFibGU6IGZpdmUgcGFnZXMsIGZpdmUgbmFtZXMuCgrigJxQZW9wbGUgbGVhdmUgYW5kIHRoZWlyIHJlZ2lzdHJhdGlvbnMgYXJlbuKAmXQgY2FuY2VsbGVkP+KAnQoK4oCcSWYgdGhleSB3ZXJlIGNhbmNlbGxlZCwgaXQgd291bGRu4oCZdCBiZSBhcyBpdCB3YXMu4oCdCgpJIGNvdWxkbuKAmXQgaGVscCBhc2tpbmc6IOKAnFdoYXTigJlzIHRoZSBwb2ludCBvZiBrZWVwaW5nIHRoaXMgcm9vbT/igJ0KCuKAnFdobyBzYXlzIHRoZXnigJl2ZSBhbGwgZ29uZT/igJ0gU2hlIGplcmtlZCBoZXIgY2hpbiB0b3dhcmQgdGhlIGZpdmUgY2hhaXJzLiDigJxBcmVu4oCZdCB0aGV5IGFsbCBzaXR0aW5nIHJpZ2h0IGhlcmU/4oCdCgpJIGxvb2tlZCBiYWNrIGZvciBhIGxvbmcgdGltZS4gVGhlIGNoYWlycyB3ZXJlIGVtcHR5LiBUaGUgb2xkIHdvbWFuIGFkZGVkIGEgdGVhY3VwIGFuZCBmaWxsZWQgaXQuIFN0ZWFtIHJvc2Ugc2xvd2x5LgoK4oCcV2hv4oCZcyB0aGF0IGZvcj/igJ0KCuKAnEZvciB3aG9ldmVyIGNvbWVzIGJhY2su4oCdCgrigJxXaG/igJlzIGNvbWluZyBiYWNrP+KAnQoK4oCcSSBkb27igJl0IGtub3cu4oCdIFNoZSBkcmFwZWQgdGhlIHJhZyBiYWNrIG92ZXIgaGVyIHNob3VsZGVyLiDigJxLZWVwIHBvdXJpbmcsIGFuZCBtYXliZSB0aGV54oCZbGwgY29tZSBiYWNrLuKAnQoKVGhyZWUgbGkgb3V0c2lkZSBDaXR5IFMgd2FzIGEgamFzbWluZSBnYXJkZW4sIGxhcmdlciB0aGFuIHRoZSBjaXR5IGFuZCBvbGRlci4gV2hlbiB0aGUgd2luZCBibGV3LCB0aGUgd2hvbGUgcm9vbSBzbWVsbGVkIG9mIGZsb3dlcnMuCgpBZnRlciBJIGdvdCBiYWNrIHRvIENpdHkgQSBJIHBpY2tlZCB1cCBhbiBvZGQgaGFiaXQ6IGF0IHRoZSBzb3VuZCBvZiByYWluLCBJIGNvdW50LiBPbmx5IGFmdGVyIHNpeHR5LWZvdXIgZHJvcHMgY2FuIEkgZmFsbCBhc2xlZXAuIElmIEkgZG9u4oCZdCBnZXQgdG8gc2l4dHktZm91ciwgSSBhbHdheXMgZmVlbCB0aGF0IHRoZSBwZW9wbGUgaW4gdGhhdCByb29tIGhhdmVu4oCZdCBhbGwgYXJyaXZlZCB5ZXQuCg==
+# City S, as It Was
+
+City A sent me to City S to repair a roof. The official letter carried four words: Repair as it was.
+
+I only learned on arrival that City S had just one room: four walls, one window, a leaking roof. I pushed the door open and the hinge gave a squeak.
+
+“Don’t oil it,” said the old woman minding the room, without raising her head.
+
+“I’m just looking.”
+
+“It’s supposed to sound like that.”
+
+“This is a city?”
+
+“It’s called one,” she said. “The first five people made their home right here. Out there they all say this was the first place to have people. Later they went off to build other cities, and this place was left as it was.”
+
+“As it was?”
+
+“Where the rain leaked, it still leaks; however many legs a chair had, it still has.”
+
+In the middle of the room stood a table and five chairs, each with a name carved on its back: Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen. Under one leg of Eystyte’s chair was a wedged old book. On the arm of Delriz’s chair was a mark cut with a knife tip. On the back of Wang Liang’s chair was drawn a square with no way out. On Ye Yaowen’s chair was carved just one small word: axis.
+
+“Axis?”
+
+“He liked to say that time is an axis.”
+
+In the northeast corner a roof tile was missing, and rain dripped into an enamel mug on the table: ding, ding.
+
+“I’ll patch it for you.”
+
+“Patch what?”
+
+“The missing one.”
+
+“That’s called putting in a new tile. There were no new tiles in the beginning.”
+
+“An old tile would do.”
+
+“An old tile isn’t the original one.”
+
+She opened the As-It-Was Register. On the first page, three entries: four walls, one window, sixty-four raindrops a day. Underneath, in small print: Nothing may be added.
+
+“Ma Tianniya recorded it: this place leaks sixty-four drops a day. Too many, bail them out; too few, add some.”
+
+I counted. Sixty-four.
+
+So I climbed up on the roof and shifted the tile beside the hole—it had been crooked all along. Down again, I counted: still sixty-four.
+
+“That’s it,” said the old woman.
+
+I also noticed a household register pressed under the corner of the table: five pages, five names.
+
+“People leave and their registrations aren’t cancelled?”
+
+“If they were cancelled, it wouldn’t be as it was.”
+
+I couldn’t help asking: “What’s the point of keeping this room?”
+
+“Who says they’ve all gone?” She jerked her chin toward the five chairs. “Aren’t they all sitting right here?”
+
+I looked back for a long time. The chairs were empty. The old woman added a teacup and filled it. Steam rose slowly.
+
+“Who’s that for?”
+
+“For whoever comes back.”
+
+“Who’s coming back?”
+
+“I don’t know.” She draped the rag back over her shoulder. “Keep pouring, and maybe they’ll come back.”
+
+Three li outside City S was a jasmine garden, larger than the city and older. When the wind blew, the whole room smelled of flowers.
+
+After I got back to City A I picked up an odd habit: at the sound of rain, I count. Only after sixty-four drops can I fall asleep. If I don’t get to sixty-four, I always feel that the people in that room haven’t all arrived yet.

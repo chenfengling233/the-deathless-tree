@@ -1,1 +1,44 @@
-IyBEb24ndCBDcnksIFRvbW9ycm93IFdpbGwgQ29tZSBCYWNrCgooUGFzdCBZZWFyIMK3IExldHRlciAxKQoKWW91OgoKUmFpbiBsYXN0IG5pZ2h0LCBzb3V0aGVhc3Qgd2luZCwgZm91ciBtaWxsaW1ldGVycy4gSXQgc3RvcHBlZCBhdCBkYXlicmVhazsgdGhlIHdhdGVyIGluIHRoZSBzb3V0aHdlc3QgY29ybmVyIG9mIHRoZSBzcXVhcmUgaXMgdHdvIGZpbmdlcnMgZGVlcC4gSSBoYXZlIG5vdGVkIGFsbCBvZiBpdC4KCllvdSBjYW1lIHJ1bm5pbmcgdG8gYXNrIG1lOiBpcyB0aGUgSHVtYW4gU2VsZWN0aW9uIGhlbGQgb25jZSBldmVyeSB3ZWVrPyBJIHNhaWQgeWVzLiBUaGVuIHlvdSBhc2tlZDogc28gY2FuIEEtSnVlIGNvbWUgYmFjayBuZXh0IHdlZWs/CgpPbiBteSBmaXJzdCBkYXkgYXMgYW4gb2JzZXJ2ZXIsIHRoZSB0ZWFjaGVyIHdobyB3YXMgdHJhaW5pbmcgbWUgc2FpZCB0aGUgb2JzZXJ2YXRpb24gbGVkZ2VyIG1heSByZWNvcmQgb25seSB0aHJlZSB0aGluZ3M6IHNreSwgZWFydGgsIHRpbWUuIE5vIG5hbWVzLiBJIGFza2VkIHdoeS4gSGUgc2FpZDogc2t5IGFuZCBlYXJ0aCBuZXZlciBjb21lIGJhY2sgdG8gY2hhbmdlIHRoZSByZWNvcmQuCgpUaGUgQWNhZGVteSdzIGNhbGVuZGFyIGhhcyBzaXggaHVuZHJlZCBkYXlzIGluIGEgeWVhciBhbmQgbm8gbW9udGhzLiBTb21lb25lIGFkdmlzZWQgbWUgdG8gcmVjb3JkIGJ5IHRoZSBtb250aCwgdG8gc2F2ZSBwYXBlci4gSSBzYWlkOiBtb250aHMgYXJlIGZvciBlYWNoIGNpdHkgdG8gc2V0OyBkYXlzIGFyZSBub3QuIE9uZSBkYXkgdG8gYSBwYWdlLiBOb2JvZHkgb3dlcyBhbnlib2R5LgoKWWVzdGVyZGF5IEkgd3JvdGUg4oCcQS1KdWXigJ0gaW4gdGhlIG1hcmdpbuKAlHR3byB0aW55IHdvcmRzLCB0dWNrZWQgYmVzaWRlIHRoZSByYWluZmFsbCBjb2x1bW4uIFNlZT8gSSdtIG5vdCBzbyBzdHJpY3QgYWJvdXQgdGhlIHJ1bGVzIGVpdGhlci4KCldoZXRoZXIgQS1KdWUgY29tZXMgYmFjayBpc24ndCBtaW5lIHRvIG1hbmFnZS4gSSBtYW5hZ2UgcmFpbiwgY2xvdWRzLCBkYXRlcy4gWW91IGFza2VkIHdoYXQgdXNlIHRoZXJlIGlzIGluIHJlY29yZGluZyBzdWNoIHRoaW5ncy4gSSBzYWlkIEkgZG9uJ3Qga25vdy4gTWF5YmUgeWVhcnMgZnJvbSBub3cgc29tZW9uZSB3aWxsIHR1cm4gdGhpcyBwYWdlIGFuZCBzYXk6IG9oLCB0aGF0IG5pZ2h0LCBmb3VyIG1pbGxpbWV0ZXJzIG9mIHJhaW4gZmVsbCBpbiBDaXR5IEEuIEZvciB0aGF0IGFsb25lLCB0aGF0IG5pZ2h0IGRlc2VydmVzIGEgbGluZSBpbiB0aGUgbGVkZ2VyLgoKQWxsIEkgY2FuIGRvIGlzIHRlbGwgeW91IHdoYXQgSSBzYXc6IHRoaXMgbW9ybmluZyB0aGUgZ2FyZGVuZXJzIHdlbnQgdG8gdGhlIHNxdWFyZSB0byBnYXRoZXIgdGhlIGZsb3dlcnMuIFRoZSB3aGl0ZSBvbmVzIHdlcmUgbG9hZGVkIG9udG8gYSBjYXJ0IGFuZCBoYXVsZWQgb2ZmIHRvIGJlIGJ1cm5lZDsgdGhlIG9uZXMgd2l0aCBhIGxpdHRsZSBwdXJwbGUgd2VyZSBsZWZ0LiBZb3UgYXNrZWQgd2hpY2ggZmxvd2VyIHdhcyBBLUp1ZS4gSSBjYW4ndCB0ZWxsLiBGbG93ZXJzIGhhdmUgbm8gbnVtYmVyLgoKQnV0IHRoZSBvbmVzIGxlZnQgYmVoaW5kIHdpbGwgYmUgcmVib3JuLiBUaGUgb25lIHdobyBjb21lcyBiYWNrIHdpbGwgc3RpbGwgaGF2ZSBBLUp1ZSdzIGZhY2UuIEhlIGp1c3Qgd29uJ3QgcmVtZW1iZXIgeW91LgoKV2hlbiB5b3UgaGVhcmQgdGhhdCwgeW91IHNhaWQ6IHRoZW4gSSdsbCB0ZWxsIGhpbSBteSBuYW1lIGFsbCBvdmVyIGFnYWluLgoKQSBjbHVtc3kgbWV0aG9kLgoKWW91IHNhaWQ6IGNsdW1zeSBpcyBmaW5lLgoKQWxsIHJpZ2h0LiBUaGVuIEknbGwgd3JpdGUgYm90aCB5b3VyIG5hbWVzIGluIHRoZSBtYXJnaW4gb2YgdGhlIGxlZGdlci4gU28gdGhhdCBpZiBvbmUgZGF5IHlvdSBib3RoIGZvcmdldCwgdGhlcmUgaXMgc29tZXdoZXJlIHRvIGxvb2suCgpZb3VyIHRlYXJzIGZlbGwgYW55d2F5LiBJIHNhaWQ6IGRvbid0IGNyeS4gVG9tb3Jyb3cgd2lsbCBjb21lIGJhY2suCgpZb3UgcmFpc2VkIHlvdXIgaGVhZCBhbmQgZ2xhcmVkIGF0IG1lOiBBLUp1ZT8KCk5vLiBUb21vcnJvdy4KCllvdSBjdXJzZWQgbWUuIFlvdSB3ZXJlIHJpZ2h0IHRvLiBCdXQgdGhpbmsgYWJvdXQgaXQ6IHdoZW4gdG9tb3Jyb3cgY29tZXMgYmFjaywgeW91IGNhbiBhc2sgYWdhaW4uIE5leHQgd2VlaywgdGhlIHdlZWsgYWZ0ZXIsIGZvciBhcyBsb25nIGFzIGl0IHRha2VzIHVudGlsIHlvdSBkb24ndCB3YW50IHRvIGFzayBhbnltb3JlLiBJJ2xsIGFzayB3aXRoIHlvdS4gSSdtIG5vdCBtdWNoIGdvb2QgZm9yIGFueXRoaW5nIGVsc2UsIGJ1dCByZXBvcnRpbmcgZGF0ZXMgaXMgd2hhdCBJIGRvIGJlc3QuCgpUaGVyZSB3aWxsIGJlIG1vcmUgcmFpbiB0b25pZ2h0LiBUaGUgdW1icmVsbGEgaXMgYnkgdGhlIGRvb3LigJR0aGUgYmx1ZSBvbmUuIEkgbmV2ZXIgc2F5IOKAnGdvb2RieWUu4oCdIEFuIG9ic2VydmVyIG9ubHkgc2F5cyDigJxzZWUgeW91IHRvbW9ycm93LuKAnQoKU2VlIHlvdSB0b21vcnJvdy4KCuKAlE1hIFRpYW5uaXlhCihPYnNlcnZhdGlvbiBsZWRnZXIsIEJvb2sgU2V2ZW4sIG1hcmdpbikK
+# Don't Cry, Tomorrow Will Come Back
+
+(Past Year · Letter 1)
+
+You:
+
+Rain last night, southeast wind, four millimeters. It stopped at daybreak; the water in the southwest corner of the square is two fingers deep. I have noted all of it.
+
+You came running to ask me: is the Human Selection held once every week? I said yes. Then you asked: so can A-Jue come back next week?
+
+On my first day as an observer, the teacher who was training me said the observation ledger may record only three things: sky, earth, time. No names. I asked why. He said: sky and earth never come back to change the record.
+
+The Academy's calendar has six hundred days in a year and no months. Someone advised me to record by the month, to save paper. I said: months are for each city to set; days are not. One day to a page. Nobody owes anybody.
+
+Yesterday I wrote “A-Jue” in the margin—two tiny words, tucked beside the rainfall column. See? I'm not so strict about the rules either.
+
+Whether A-Jue comes back isn't mine to manage. I manage rain, clouds, dates. You asked what use there is in recording such things. I said I don't know. Maybe years from now someone will turn this page and say: oh, that night, four millimeters of rain fell in City A. For that alone, that night deserves a line in the ledger.
+
+All I can do is tell you what I saw: this morning the gardeners went to the square to gather the flowers. The white ones were loaded onto a cart and hauled off to be burned; the ones with a little purple were left. You asked which flower was A-Jue. I can't tell. Flowers have no number.
+
+But the ones left behind will be reborn. The one who comes back will still have A-Jue's face. He just won't remember you.
+
+When you heard that, you said: then I'll tell him my name all over again.
+
+A clumsy method.
+
+You said: clumsy is fine.
+
+All right. Then I'll write both your names in the margin of the ledger. So that if one day you both forget, there is somewhere to look.
+
+Your tears fell anyway. I said: don't cry. Tomorrow will come back.
+
+You raised your head and glared at me: A-Jue?
+
+No. Tomorrow.
+
+You cursed me. You were right to. But think about it: when tomorrow comes back, you can ask again. Next week, the week after, for as long as it takes until you don't want to ask anymore. I'll ask with you. I'm not much good for anything else, but reporting dates is what I do best.
+
+There will be more rain tonight. The umbrella is by the door—the blue one. I never say “goodbye.” An observer only says “see you tomorrow.”
+
+See you tomorrow.
+
+—Ma Tianniya
+(Observation ledger, Book Seven, margin)

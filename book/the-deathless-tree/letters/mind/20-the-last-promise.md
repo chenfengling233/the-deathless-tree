@@ -1,1 +1,43 @@
-IyBUaGUgTGFzdCBQcm9taXNlCgooRnV0dXJlIFllYXIgwrcgTGV0dGVyIFR3bykKCk1pc3M6CgpTZWVpbmcgdGhlc2Ugd29yZHMgaXMgbGlrZSBzZWVpbmcgbWUgaW4gcGVyc29uLiBJJ3ZlIHByYWN0aWNlZCB0aG9zZSBmb3VyIHdvcmRzIGluIHRoZSBkdXR5IHJvb20gZm9yIGhhbGYgbXkgbGlmZTsgdG9kYXkgaXMgdGhlIGZpcnN0IHRpbWUgSSd2ZSB3cml0dGVuIHRoZW0gb24gcGFwZXIuCgpUaGlzIGlzIHRoZSBsYXN0IGxldHRlciBJJ2xsIHNsaXAgdW5kZXIgeW91ciBkb29yLiBUaGUgZG9vciBpcyBvcGVuLCBidXQgdGhlIGdhcCBpcyBzdGlsbCB0aGVyZSwgc28gYXMgYmVmb3JlIEkgZm9sZCBpdCB0d2ljZSBhbmQgcHJlc3MgaXQgdW5kZXIgdGhlIHRocmVzaG9sZC4gRnJvbSBub3cgb24gSSB3b24ndCBzbGlwIHRoZW0gdW5kZXIgYW55bW9yZeKAlG5vdCBiZWNhdXNlIEknbGwgc3RvcCB3cml0aW5nLCBidXQgYmVjYXVzZSBJJ2xsIGNvbWUgaW4gYW5kIHJlYWQgaXQgdG8geW91IGZhY2UgdG8gZmFjZS4KCkFmdGVyIHRoZSBkb29yIG9wZW5lZCwgdGhlIGN1cmF0b3IgY2hhbmdlZCBteSBzaGlmdDogYXQgbmlnaHQgSSBwYXRyb2wgdGhlIG11c2V1bSBhcyBiZWZvcmUsIGFuZCB3aGVuIHRoZSByb3VuZHMgYXJlIGRvbmUgSSdtIGFsbG93ZWQgdG8gZ28gaW5zaWRlIGFuZCBzaXQgYSB3aGlsZS4gVGhlIGZpcnN0IGRheSBJIHNhdCB0b28gbG9uZyBhbmQgY2FtZSBvdXQgb25seSBhdCBkYXlicmVhazsgdGhlIGN1cmF0b3IgY2F1Z2h0IG1lIG9uIHRoZSBzcG90LiBIZSBhc2tlZDog4oCcT2xkIExpdSwgd2hlcmUgZGlkIHlvdSBnZXQgdG8gYWxsIG5pZ2h0P+KAnSBJIHNhaWQ6IOKAnFRoZSBmYXIgZW5kIG9mIHRoZSBzZWNvbmQgZmxvb3Iu4oCdIEhlIGdhdmUgYW4g4oCcb2gs4oCdIGFuZCB0aGUgbmV4dCBkYXkgYWRkZWQgYSBjaGFpciBmb3IgbWUuCgpUaGF0IOKAnHRoZXJlJ3MgZmlzaCB0b25pZ2h04oCdIG9mIHlvdXJz4oCUSSd2ZSByZW1lbWJlcmVkIGl0IHRpbGwgbm93LiBUaGUgZmlzaCB3YXMgc3RlYW1lZCBhbmQgZnVsbCBvZiBib25lcywgYW5kIHlvdSBzYWlkIEkgd2FzIHNsb3cgYWJvdXQgcGlja2luZyB0aGVtIG91dC4gQnkgdGhlIHRpbWUgSSBoYWQgcGlja2VkIG9uZSBzYXVjZXIgY2xlYW4sIHlvdSB3ZXJlIGFscmVhZHkgYXNsZWVwLiBJIGxhaWQgdGhlIGJvbmVzIG91dCBhbG9uZyB0aGUgcmltIG9mIHRoZSBzYXVjZXIsIG9uZSBieSBvbmUsIGxpa2UgYSBsaXR0bGUgZmVuY2UuCgooVGhlIGRvb3IgaXMgb3BlbiBub3csIGJ1dCBJIHN0aWxsIGNhbid0IGJyZWFrIG15IG9sZCBoYWJpdHM6IHdpcGUgbXkgaGFuZHMgYmVmb3JlIGdvaW5nIGluLCBhbmQgb25jZSBzZWF0ZWQsIGFzayBmaXJzdCB3aGV0aGVyIHlvdSd2ZSBlYXRlbi4pCgpZZXN0ZXJkYXkgeW91IHN1ZGRlbmx5IGFza2VkOiDigJxPbGQgTGl1LCBob3cgbWFueSB5ZWFycyBoYXZlIHlvdSBiZWVuIHdvcmtpbmcgbmlnaHQgc2hpZnRzP+KAnQoKSSBzYWlkOiDigJxJIGNhbid0IHJlbWVtYmVyIGV4YWN0bHkuIFRoZXJlJ3Mgbm8gbnVtYmVyIG9uIG15IGJhZGdlLCBhbmQgSSBuZXZlciBrZXB0IGNvdW50IG9mIHRoZSB5ZWFycy7igJ0KCllvdSBzYWlkOiDigJxUaGVuIHN0b3AuIE1vdmUgaW4gaGVyZS4gVGhlcmUgYXJlIHBsZW50eSBvZiBlbXB0eSByb29tcyBvbiB0aGlzIGNvcnJpZG9yLuKAnQoKSSBzYWlkOiDigJxUaGlzIHBsYWNlIG9mIHlvdXJzIGlzIGNhbGxlZCB0aGUgUmVhbG0gb2YgTm8gRW1wdGluZXNz4oCUYnkgaXRzIG5hbWUsIGl0IGRvZXNuJ3Qgc291bmQgbGlrZSB0aGVyZSdzIGFueXRoaW5nIGVtcHR5LuKAnQoKWW91IGxhdWdoZWQ6IOKAnEV2ZW4gYmV0dGVyLiBJZiB0aGVyZSBhcmUgbm8gZW1wdHkgcm9vbXMsIHlvdSBjYW4gc3RheSBpbiBtaW5lLuKAnQoKVGhhdCBuaWdodCBJIHBhY2tlZCB1cCB0aGUgZHV0eSByb29tLiBJIHN0cnVuZyB0aGUgdGhpcnR5LXNldmVuIGtleXMgb24gb25lIHJpbmcgYW5kIGxhaWQgaXQgb24gdGhlIHRhYmxlOyBJIGxhaWQgZG93biBteSBiYWRnZSB0b28sIHN0aWxsIG1hcmtlZCB3aXRoIHRoZSB0d28gd29yZHMg4oCcTmlnaHQgU2hpZnQu4oCdCgpXZSBhZ3JlZWQ6IHRvbmlnaHQgYXQgdHdvLCBJIHdvcmsgbXkgbGFzdCBzaGlmdC4gQWZ0ZXIgdGhlIGxhc3Qgcm91bmQsIGFmdGVyIG9uZSBmaW5hbCB3aXBlIG9mIHRoZSBoYW5kbGUsIEkgaGFuZCBvdmVyIHRoZSBrZXlzLCBhbmQgSSBkb24ndCBsZWF2ZS4gVGhhdCdzIHRoZSBwcm9taXNlIG9mIOKAnHRoZSBsYXN0IHRpbWUu4oCdIEFmdGVyIHRvbmlnaHQsIHRob3NlIHRocmVlIHdvcmRzIGFyZSBuZXZlciB0byBiZSBzcG9rZW4gYWdhaW4uCgpUaGUgY3VyYXRvciBhc2tlZCBpZiBJIHdhbnRlZCB0byBhZGQgYSBmdWxsIG5hbWUuIEkgc2FpZCBubyBuZWVkLiBBbGwgdGhlc2UgeWVhcnMsIHRoaXMgaXMgdGhlIGZpcnN0IHRpbWUgSSd2ZSBoZWFyZCB5b3UgY2FsbCBtZSDigJxPbGQgTGl14oCdIHRvIG15IGZhY2UuCgpUb25pZ2h0IGF0IHR3bywgSSBtYWRlIG15IHJvdW5kcyB0byB0aGUgZmFyIGVuZCBvZiB0aGUgc2Vjb25kIGZsb29yIGFzIHVzdWFsLiBUaGUgZG9vciB3YXMgb3Blbi4gSSBkaWRuJ3Qga25vY2suIEkgc2V0IG15IGVuYW1lbCBtdWcgaW5zaWRlIHRoZSBkb29yIGFuZCBwb3VyZWQgbXlzZWxmIGEgaG90IGN1cC4KCkkgcmVhZCB0aGUgbGV0dGVyIGFsb3VkIHR3aWNlIGFzIHVzdWFsLiBUaGUgc2Vjb25kIHRpbWUsIHlvdSBkaWRuJ3Qgc2lnaOKAlHlvdSBnYXZlIGEgc21hbGwgbGF1Z2guIEknbGwgdGFrZSBpdCB0aGF0IHlvdSBoZWFyZCBpdCB0aHJvdWdoLgoKWW91IGFza2VkOiDigJxBbmQgZ29vZCBuaWdodD/igJ0KCkkgc2FpZDog4oCcRnJvbSBub3cgb24gSSdsbCBzYXkgaXQgdG8geW91ciBmYWNlIGV2ZXJ5IGRheS7igJ0KCuKAlCBOYW1lbGVzcyBMaXUKClAuUy4gVGhlIHR3byB3b3JkcyDigJxnb29kIG5pZ2h04oCd4oCUSSBnb3QgdGhlbSByaWdodCB0aGlzIHRpbWUuIEFmdGVyIGFsbCB0aGVzZSB5ZWFycyBvZiBwcmFjdGljZSwgc3VyZWx5IG9uZSB0cnkgd2FzIGJvdW5kIHRvIGNvbWUgb3V0IHJpZ2h0Lgo=
+# The Last Promise
+
+(Future Year · Letter Two)
+
+Miss:
+
+Seeing these words is like seeing me in person. I've practiced those four words in the duty room for half my life; today is the first time I've written them on paper.
+
+This is the last letter I'll slip under your door. The door is open, but the gap is still there, so as before I fold it twice and press it under the threshold. From now on I won't slip them under anymore—not because I'll stop writing, but because I'll come in and read it to you face to face.
+
+After the door opened, the curator changed my shift: at night I patrol the museum as before, and when the rounds are done I'm allowed to go inside and sit a while. The first day I sat too long and came out only at daybreak; the curator caught me on the spot. He asked: “Old Liu, where did you get to all night?” I said: “The far end of the second floor.” He gave an “oh,” and the next day added a chair for me.
+
+That “there's fish tonight” of yours—I've remembered it till now. The fish was steamed and full of bones, and you said I was slow about picking them out. By the time I had picked one saucer clean, you were already asleep. I laid the bones out along the rim of the saucer, one by one, like a little fence.
+
+(The door is open now, but I still can't break my old habits: wipe my hands before going in, and once seated, ask first whether you've eaten.)
+
+Yesterday you suddenly asked: “Old Liu, how many years have you been working night shifts?”
+
+I said: “I can't remember exactly. There's no number on my badge, and I never kept count of the years.”
+
+You said: “Then stop. Move in here. There are plenty of empty rooms on this corridor.”
+
+I said: “This place of yours is called the Realm of No Emptiness—by its name, it doesn't sound like there's anything empty.”
+
+You laughed: “Even better. If there are no empty rooms, you can stay in mine.”
+
+That night I packed up the duty room. I strung the thirty-seven keys on one ring and laid it on the table; I laid down my badge too, still marked with the two words “Night Shift.”
+
+We agreed: tonight at two, I work my last shift. After the last round, after one final wipe of the handle, I hand over the keys, and I don't leave. That's the promise of “the last time.” After tonight, those three words are never to be spoken again.
+
+The curator asked if I wanted to add a full name. I said no need. All these years, this is the first time I've heard you call me “Old Liu” to my face.
+
+Tonight at two, I made my rounds to the far end of the second floor as usual. The door was open. I didn't knock. I set my enamel mug inside the door and poured myself a hot cup.
+
+I read the letter aloud twice as usual. The second time, you didn't sigh—you gave a small laugh. I'll take it that you heard it through.
+
+You asked: “And good night?”
+
+I said: “From now on I'll say it to your face every day.”
+
+— Nameless Liu
+
+P.S. The two words “good night”—I got them right this time. After all these years of practice, surely one try was bound to come out right.

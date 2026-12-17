@@ -1,1 +1,53 @@
-IyBUaGUgQWxwaGFiZXQKCkdyYW5ueSBDaGVuIGxpdmVkIGluIGEgbGFuZSBvbiB0aGUgc291dGggc2lkZSBvZiBDaXR5IEEuIFNoZSBjb3VsZCByZWFkIG9ubHkgYSBmZXcgY2hhcmFjdGVycyBhbmQgY291bGQgd3JpdGUgb25seSBoZXIgb3duIG5hbWUgYW5kIGhlciBzb27igJlzLiBIZXIgc29uIGhhZCBkb25lIGhlciBwcm91ZCBhbmQgZ290IGludG8gYSBjb2xsZWdlIGluIENpdHkgRDsgdGhlIGZhbWlseSBjb3VsZG7igJl0IHJhaXNlIHRoZSB0dWl0aW9uLCBzbyBoZSB3ZW50IG9mZiB0byBiZSBhIHNvbGRpZXIuIEhpcyBsZXR0ZXJzIHNhaWQgaGUgd2FzIGluIENpdHkgUCBhbmQgYXNrZWQgaGVyIHRvIHBpY2tsZSBhIGphciBvZiByYWRpc2ggZm9yIGhpbS4gUmFkaXNoIHdhcyB3aGF0IGhlciBib3kgaGFkIGxvdmVkIHNpbmNlIGhlIHdhcyBzbWFsbC4gVGhlIGRheSBoZSBsZWZ0IGZvciB0aGUgYXJteSwgc2hlIHBpY2tsZWQgaGVyIGZpcnN0IGphci4KCkdyYW5ueSBDaGVuIHdlbnQgdG8gQ2l0eSBPIHRvIG1haWwgYSBwYXJjZWwuIFRoZSBnaXJsIGF0IHRoZSBjb3VudGVyIHRhcHBlZCBhdCBoZXIga2V5Ym9hcmQgZm9yIGEgbG9uZyB3aGlsZSwgdGhlbiBsb29rZWQgdXAuIOKAnENpdHkgUCBkb2VzbuKAmXQgZXhpc3Qu4oCdCgrigJxJdOKAmXMgd3JpdHRlbiBvbiB0aGUgbGV0dGVyLuKAnQoKVGhlIGdpcmwgdHVybmVkIHRoZSBlbnZlbG9wZSBvdmVyLiBUaGUgcG9zdG1hcmsgZGlkIGluZGVlZCBzYXkgQ2l0eSBQLiBTaGUgY2FsbGVkIGludG8gdGhlIGJhY2sgcm9vbSwgYW5kIG91dCBjYW1lIGEgbWlkZGxlLWFnZWQgbWFuIGluIHNsZWV2ZSBwcm90ZWN0b3JzLiBIZSBnbGFuY2VkIGF0IGl0IGFuZCBzYWlkLCDigJxBbnl3aGVyZSB0aGVyZeKAmXMgYSB3YXIsIGEgY29uZmxpY3TigJRpdOKAmXMgYWxsIGNhbGxlZCBDaXR5IFAu4oCdCgrigJxCdXQgd2hlcmUgaXMgaXQgcmVhbGx5P+KAnQoK4oCcTm9ib2R5IGtub3dzLiBQdXQgQ2l0eSBQIGRvd24sIGFuZCBpdCBnZXRzIGRlbGl2ZXJlZC4gVGhhdOKAmXMgYWxsLuKAnQoKU28gR3Jhbm55IENoZW4gaGFkIGhlciB3cml0ZSDigJxDaXR5IFDigJ0gaW4gdGhlIGFkZHJlc3MgZmllbGQuIE9uIHRoZSB3YWxsIGh1bmcgYW4gYWxwaGFiZXQgY2hhcnQsIHRoZSBsZXR0ZXJzIHNpZGUgYnkgc2lkZSB3aXRoIHNldmVyYWwgZ2FwcyBiZXR3ZWVuIHRoZW0sIGxpa2UgYSByb3cgb2YgbWlzc2luZyB0ZWV0aC4gU2hlIGFza2VkLCDigJxXaHkgYXJlIHRoZXJlIGdhcHM/4oCdCgrigJxUaGV54oCZdmUgYWx3YXlzIGJlZW4gZW1wdHks4oCdIHNhaWQgdGhlIGdpcmwuIOKAnERvbuKAmXQgd29ycnkgYWJvdXQgaXQu4oCdCgrigJxJIGNvdW50ZWQuIEZpdmUgZ2Fwcy7igJ0KClRoZSBnaXJsIGxpZnRlZCBoZXIgaGVhZCBhbmQgbG9va2VkIGF0IGhlci4g4oCcR3Jhbm55LCB5b3UgY2Fu4oCZdCByZWFkLCBidXQgeW91IGNhbiBjb3VudC7igJ0KCuKAnEnigJltIHVzZWQgdG8gY291bnRpbmcgcmFkaXNoZXMu4oCdCgrigJxTb21lIGFyZSBnb25lLiBTb21lIGdvdCBtZXJnZWQuIFNvbWUgbmV2ZXIgZXhpc3RlZCBpbiB0aGUgZmlyc3QgcGxhY2Us4oCdIHNhaWQgdGhlIGdpcmwuIOKAnERvbuKAmXQgYXNrLuKAnQoKU2hlIHBvaW50ZWQgdG8gb25lIGJveCB0aGF0IGhhZCBnb25lIGdyZXkuIOKAnFdoYXQgYWJvdXQgdGhpcyBvbmU/4oCdCgrigJxDaXR5IFEuIEhpZGRlbi7igJ0KCuKAnEhpZGRlbiB3aGVyZT/igJ0KCuKAnE5vIGlkZWEuIFRoYXTigJlzIGFsbCB0aGUgcmVjb3JkIHNheXMu4oCdCgpBdCB0aGUgdmVyeSBib3R0b20gb2YgdGhlIGNoYXJ0LCB0aGUgYm94ZXMgZm9yIFUgdGhyb3VnaCBaIHdlcmUgZ3JleSB0b28uIFNoZSBkaWRu4oCZdCBhc2sgYWdhaW4uCgpCZXNpZGUgaGVyLCBhIHlvdW5nIHdvbWFuIHdhcyBmaWxsaW5nIG91dCBhIGZvcm0gdG9vLCB3cml0aW5nIOKAnENpdHkgUCwgUG9zaXRpb24gTm8uIDMu4oCdIEdyYW5ueSBDaGVuIGFza2VkLCDigJxZb3VuZyBsYWR5LCB5b3XigJlyZSBzZW5kaW5nIHRvIENpdHkgUCBhcyB3ZWxsP+KAnSBUaGUgd29tYW4gbm9kZGVkLiDigJxNeSBodXNiYW5k4oCZcyB0aGVyZSB0b28uIFlvdSB0YWtlIHRoZSByb2FkIHRocm91Z2ggQ2l0eSBDLCBjaGFuZ2UgYXQgQ2l0eSBC4oCUdHdvIG1vbnRocyBhbmQgeW914oCZcmUgdGhlcmUu4oCdCgpJbiBzaXggbW9udGhzLCBHcmFubnkgQ2hlbiBzZW50IGZvdXIgcGFyY2VsczogcmFkaXNoLCBjaGlsaSBzYXVjZSwgc3RpdGNoZWQgaW5zb2xlcy4gSGVyIHNvbiB3cm90ZSBiYWNrIHR3aWNlIHRvIHNheSB0aGV54oCZZCBhbGwgYXJyaXZlZC4gVGhlIHNlY29uZCBsZXR0ZXIgd2FzIG9ubHkgdGhyZWUgbGluZXM6IOKAnE1hLCBkb27igJl0IHNlbmQgYW55IG1vcmUuIFRoZSByb2Fk4oCZcyBjdXQgb2ZmIGhlcmUu4oCdCgpTaGUgd2VudCB0byBDaXR5IE8gYWdhaW4uIFRoZSBnaXJsIHJlY29nbml6ZWQgaGVyLiDigJxNYWls4oCZcyBub3QgZ2V0dGluZyB0aHJvdWdoIHRvIENpdHkgUCBhbnltb3JlLuKAnQoK4oCcVGhlIGZpZ2h0aW5n4oCZcyBzdG9wcGVkP+KAnQoK4oCcRG9u4oCZdCBrbm93LuKAnQoK4oCcVGhlbiB3aGVyZSBkbyBJIHNlbmQgZnJvbSBub3cgb24/4oCdCgpUaGUgZ2lybCB0aG91Z2h0IGZvciBhIGxvbmcgdGltZSwgdGhlbiBwb2ludGVkIGF0IHRoYXQgZmllbGQgb24gdGhlIHNjcmVlbi4g4oCcV2hlbiBpdOKAmXMgb3BlbiBhZ2Fpbiwgd3JpdGUgQ2l0eSBQLuKAnQoKR3Jhbm55IENoZW4gY2FycmllZCB0aGUgbmV3bHkgcGlja2xlZCBqYXIgb2YgcmFkaXNoIGhvbWUgYW5kIHNldCBpdCBiZXNpZGUgdGhlIHN0b3ZlLiBUaGF0IG5pZ2h0LCBzaGUgbGlmdGVkIHRoZSBsaWQgYW5kIHRvb2sgYSB0YXN0ZS4KClRvbyBzYWx0eS4K
+# The Alphabet
+
+Granny Chen lived in a lane on the south side of City A. She could read only a few characters and could write only her own name and her son’s. Her son had done her proud and got into a college in City D; the family couldn’t raise the tuition, so he went off to be a soldier. His letters said he was in City P and asked her to pickle a jar of radish for him. Radish was what her boy had loved since he was small. The day he left for the army, she pickled her first jar.
+
+Granny Chen went to City O to mail a parcel. The girl at the counter tapped at her keyboard for a long while, then looked up. “City P doesn’t exist.”
+
+“It’s written on the letter.”
+
+The girl turned the envelope over. The postmark did indeed say City P. She called into the back room, and out came a middle-aged man in sleeve protectors. He glanced at it and said, “Anywhere there’s a war, a conflict—it’s all called City P.”
+
+“But where is it really?”
+
+“Nobody knows. Put City P down, and it gets delivered. That’s all.”
+
+So Granny Chen had her write “City P” in the address field. On the wall hung an alphabet chart, the letters side by side with several gaps between them, like a row of missing teeth. She asked, “Why are there gaps?”
+
+“They’ve always been empty,” said the girl. “Don’t worry about it.”
+
+“I counted. Five gaps.”
+
+The girl lifted her head and looked at her. “Granny, you can’t read, but you can count.”
+
+“I’m used to counting radishes.”
+
+“Some are gone. Some got merged. Some never existed in the first place,” said the girl. “Don’t ask.”
+
+She pointed to one box that had gone grey. “What about this one?”
+
+“City Q. Hidden.”
+
+“Hidden where?”
+
+“No idea. That’s all the record says.”
+
+At the very bottom of the chart, the boxes for U through Z were grey too. She didn’t ask again.
+
+Beside her, a young woman was filling out a form too, writing “City P, Position No. 3.” Granny Chen asked, “Young lady, you’re sending to City P as well?” The woman nodded. “My husband’s there too. You take the road through City C, change at City B—two months and you’re there.”
+
+In six months, Granny Chen sent four parcels: radish, chili sauce, stitched insoles. Her son wrote back twice to say they’d all arrived. The second letter was only three lines: “Ma, don’t send any more. The road’s cut off here.”
+
+She went to City O again. The girl recognized her. “Mail’s not getting through to City P anymore.”
+
+“The fighting’s stopped?”
+
+“Don’t know.”
+
+“Then where do I send from now on?”
+
+The girl thought for a long time, then pointed at that field on the screen. “When it’s open again, write City P.”
+
+Granny Chen carried the newly pickled jar of radish home and set it beside the stove. That night, she lifted the lid and took a taste.
+
+Too salty.

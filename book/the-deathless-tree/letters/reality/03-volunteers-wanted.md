@@ -1,1 +1,24 @@
-IyBWb2x1bnRlZXJzIFdhbnRlZAoKKERyYWZ0LCB1bnB1Ymxpc2hlZCkKCldobyB3ZSBhcmU6IGEgY29tcGFueSB0aGF0IGRvZXNuJ3QgZXhpc3QuIENvbnRhY3Q6IG1lLgoKV2hhdCB3ZSB3YW50IHRvIGRvOiBhc2sgeW91ciBicmFpbiB0byBhZ3JlZSB0byBvbmUgdGhpbmcuCgpDb25kaXRpb25zOgoKLSBFaWdodGVlbiBvciBvbGRlcjsgcGFydGljaXBhdGlvbiB2b2x1bnRhcnk7IG5vIG9iamVjdGlvbiBmcm9tIGZhbWlseSAodGhpcyBsYXN0IHBhcnQgaXMgaGFyZOKAlHdlJ2xsIGhlbHAgeW91IGFycmFuZ2UgaXQgYXMgYmVzdCB3ZSBjYW4pLgotIFlvdSBhcmUgd2lsbGluZyB0byBsZWF2ZSB5b3VyIGJvZHkgaGVyZSB3aXRoIHVzLCBtYWludGFpbmVkIGF0IGEgbWluaW11bS4gQWxsIHlvdSBuZWVkIHRvIGRvIGlzIHdyaXRlIOKAnGFsbG934oCdIG9uIHRoZSBhZ3JlZW1lbnQuCi0gWW91IHdpbGwgZW50ZXIgYSB3b3JsZCBzdXN0YWluZWQgam9pbnRseSBieSB5b3VyIGJyYWluIGFuZCB0aGUgYnJhaW5zIG9mIG1hbnkgb3RoZXJzLiBJdCBpcyBjYWxsZWQg4oCcVGhlIERlYXRobGVzcyBUcmVlLOKAnSB0aGUg4oCccmVhbGl0eeKAnSBzaG93biB0byB0aG9zZSBvdXRzaWRlOyBpdHMgYnJhbmNoaW5nIHBhdGhzLCBlY2hvZXMsIGFuZCBwb3NzaWJpbGl0aWVzIHRoYXQgbmV2ZXIgY2FtZSB0byBwYXNzIGFyZSBjYWxsZWQg4oCcU2FuZGNhc3RsZS7igJ0KLSBUaW1lIHdpbGwgYmVjb21lIHZlcnkgbG9uZy4gSW4gdGhlIDEgbWlsbGlzZWNvbmQgb3V0c2lkZSwgQkJCQk0geWVhcnMgY2FuIHBhc3MgaW5zaWRlLiBXZSBjYW5ub3QgZ3VhcmFudGVlIHlvdXIgZXhwZXJpZW5jZeKAlHNvbWUgc2F5IGl0IGlzIGxpa2UgYSBsaWZldGltZSwgc29tZSBsaWtlIGEgbmFwIGZyb20gd2hpY2ggbm9ib2R5IHdha2VzIHlvdS4KLSBZb3VyIHdvcmxkIGlzIG1hZGUgdXAgb2YgbWFueSDigJxhbGxvd3PigJ0gdG9nZXRoZXIsIGxpa2UgYSBjaGFpbiwgb25lIGxpbmsgam9pbmVkIHRvIHRoZSBuZXh0OyBpZiBhbnkgbGluayBicmVha3MsIGV2ZXJ5b25lIHdpbGwga25vdy4KLSBQYXltZW50OiBub25lLiBJbnNpZGUsIHlvdSBjYW4gYmVjb21lIHdob2V2ZXIgeW91IHdhbnQgdG8gYmU7IHdpdGggbHVjaywgeW91IHdpbGwgc2VlIHdoYXQgd2UgaGF2ZSB3cml0dGVuLgoKUmlza3M6CgotIFlvdSBtYXkgbmV2ZXIgY29tZSBiYWNrLgotIE9yIHlvdSBtYXkgbm90IHdhbnQgdG8gY29tZSBiYWNrIGF0IGFsbC4KLSBBbmQgdGhlIG1vc3QgaW1wb3J0YW50IG9uZTogaWYgeW91IGhlYXIgc29tZW9uZSBpbnNpZGUgc2F5IOKAnFBsZWFzZSBzdG9wLOKAnSBwbGVhc2UgcGFzcyBpdCBvbiB0byB0aGUgb3V0c2lkZSBmb3IgdXMuCgpUbyBhcHBseTogc2ltcGx5IHdyaXRlIGJhY2suCg==
+# Volunteers Wanted
+
+(Draft, unpublished)
+
+Who we are: a company that doesn't exist. Contact: me.
+
+What we want to do: ask your brain to agree to one thing.
+
+Conditions:
+
+- Eighteen or older; participation voluntary; no objection from family (this last part is hard—we'll help you arrange it as best we can).
+- You are willing to leave your body here with us, maintained at a minimum. All you need to do is write “allow” on the agreement.
+- You will enter a world sustained jointly by your brain and the brains of many others. It is called “The Deathless Tree,” the “reality” shown to those outside; its branching paths, echoes, and possibilities that never came to pass are called “Sandcastle.”
+- Time will become very long. In the 1 millisecond outside, BBBBM years can pass inside. We cannot guarantee your experience—some say it is like a lifetime, some like a nap from which nobody wakes you.
+- Your world is made up of many “allows” together, like a chain, one link joined to the next; if any link breaks, everyone will know.
+- Payment: none. Inside, you can become whoever you want to be; with luck, you will see what we have written.
+
+Risks:
+
+- You may never come back.
+- Or you may not want to come back at all.
+- And the most important one: if you hear someone inside say “Please stop,” please pass it on to the outside for us.
+
+To apply: simply write back.

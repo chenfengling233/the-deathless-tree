@@ -1,1 +1,75 @@
-IyBEcmF3aW5nIGEgRG9vcgoKTWVuZyBDaGkgd2FzIG9uIHByb2JhdGlvbiBhdCB0aGUgQWNhZGVtaWMgQWZmYWlycyBPZmZpY2UgZm9yIGEgc2VtZXN0ZXIuIE1vcmUgcHJlY2lzZWx5LCBpbiB0aGF0IGRvb3JsZXNzIHJvb20gb2YgdGhlIEFjYWRlbWljIEFmZmFpcnMgT2ZmaWNlLiBOb3cgYW5kIHRoZW4gaGUgY2FtZSBvdXQsIGhpcyBmYWNlIHdoaXRlciB0aGFuIHRoZSB3YWxsLCBhIHNoZWFmIG9mIHNjaG9vbC1ydWxlIGRyYWZ0cyBjbHV0Y2hlZCBpbiBoaXMgaGFuZDog4oCcQWxtb3N0IGZpbmFsLCBhbG1vc3QgZmluYWzigJ3igJRhbmQgdGhlbiBoZSBmYWludGVkIGFnYWluLgoKVGhlIHNjaG9vbCBudXJzZSBzYWlkIGl0IHdhcyBsb3cgYmxvb2Qgc3VnYXIuIEkgYnJvdWdodCBoaW0gc3VnYXIgd2F0ZXIsIGJ1dCB3aGVuIEkgZ290IHRvIHRoZSBlYXN0IGVuZCBvZiB0aGUgdGhpcmQgZmxvb3IgSSBjb3VsZG4ndCBwYXNzIGl0IGlu4oCUQXJ0aWNsZSA0MSBvZiB0aGUgU3R1ZGVudCBIYW5kYm9vazogRG8gbm90IHBhc3MgYW55dGhpbmcgaW50byBhIHJvb20gd2l0aG91dCBhIGRvb3IuCgrigJxDYW4ndCB5b3UganVzdCBtYWtlIGEgZG9vcj/igJ0gSSBzaG91dGVkIGludG8gdGhlIHdhbGwuCgrigJxXaGVyZSdzIHRoZSBkb29yP+KAnSBhc2tlZCB0aGUgd2FsbC4KCuKAnEFyZW4ndCB5b3UgdGhlIG9uZXMgd2hvIG1hbmFnZSB0aGUgc2Nob29sIHJ1bGVzP+KAnQoK4oCcUnVsZS1rZWVwZXJzIGRvbid0IGZpeCBkb29ycy7igJ0KCkkgdGhvdWdodCBmb3IgdGhyZWUgZGF5cywgdGhlbiBib3VnaHQgYSBicnVzaCBhbmQgYSBidWNrZXQgb2YgZ3JlZW4gcGFpbnQuIEFydGljbGUgNDcgc2FpZCBub3QgdG8gbGluZ2VyIG9uIHRoZSB0aGlyZCBmbG9vciBhdCBuaWdodC4gV2hlbiBJIGNhcnJpZWQgdGhlIHBhaW50IGJ1Y2tldCB1cCwgSSBjaGVja2VkIG15IHdhdGNoOiBvbmx5IHNldmVuIG8nY2xvY2suIE5vdCBuaWdodCB5ZXQuCgpJIGNvcGllZCB0aGUgb2xkIGRvb3Igb2YgdGhlIFNvdXRoIEJ1aWxkaW5nIGNsYXNzcm9vbSBhbmQgcGFpbnRlZCBvbmUgb24gdGhlIGVhc3Qgd2FsbCBvZiB0aGUgdGhpcmQgZmxvb3I6IGZyYW1lLCBwYW5lbCwgaGluZ2VzLCBoYW5kbGXigJRub3RoaW5nIG1pc3NpbmcuIEkgZ2F2ZSB0aGUgaGFuZGxlIHRocmVlIGNvYXRzLCBhbmQgSSBldmVuIHBhaW50ZWQgdGhlIHdvcmQg4oCcUFVTSC7igJ0KCldoZW4gaXQgd2FzIGRvbmUsIEkga25vY2tlZCB0aHJlZSB0aW1lcy4gQXJ0aWNsZSA0MiBzYWlkIG5vdCB0byBrbm9jayBvbiB3YWxsc+KAlEkgd2FzIGtub2NraW5nIG9uIGEgZG9vci4KCkluc2lkZSB0aGVyZSB3YXMgYSBsb25nIHNpbGVuY2UuIOKAnFdobyBpcyBpdD/igJ0KCuKAnE1lLiBJIGJyb3VnaHQgc3VnYXIgd2F0ZXIu4oCdCgrigJxXaGVyZSdzIHRoZSBkb29yP+KAnQoK4oCcRHJhd24u4oCdCgrigJxBIHBhaW50ZWQgZG9vciBkb2Vzbid0IGNvdW50IGFzIGEgZG9vci7igJ0KCuKAnFdoaWNoIGFydGljbGU/4oCdCgpBIHJ1c3RsZSBvZiB0dXJuaW5nIHBhZ2VzLiDigJwuLi5UaGVyZSBpc24ndCBhbiBhcnRpY2xlIGZvciB0aGF0IHlldC7igJ0KCuKAnFRoZW4gYWRkIG9uZS7igJ0KClRoZSB3YWxsIGNvdWdoZWQ6IOKAnFRoYXQgd291bGQgdGFrZSBhIGRyYWZ0IGZpcnN0LCB0aGVuIGRpc2N1c3Npb24sIHRoZW4gc2V2ZW4gZGF5cyBvZiBwdWJsaWMgbm90aWNlLCB0aGVuIGEgdm90ZS4gSXQgY2FuJ3QgYmUgcnVzaGVkLuKAnQoK4oCcTWVuZyBDaGkgaGFzIGJlZW4gZmFpbnRpbmcgZm9yIGEgd2hvbGUgc2VtZXN0ZXIh4oCdCgrigJxXaGljaCBpcyBleGFjdGx5IHdoeSBpdCBuZWVkcyBhIHZvdGUu4oCdCgpTbyBJIHdhaXRlZCBhdCB0aGUgZG9vci4gVGhlIG5leHQgZGF5IGEgc2hlZXQgb2YgcGFwZXIgc2xpZCBvdXQgZnJvbSB1bmRlciB0aGUgd2FsbOKAlGEgZHJhZnQgaGFuZGVkIG91dCBmcm9tIGluc2lkZToKCuKAnEFydGljbGUgNDg6IEEgZG9vciBtYXkgYmUgcGFpbnRlZCBhdCB0aGUgZWFzdCBlbmQgb2YgdGhlIHRoaXJkIGZsb29yLiBBIHBhaW50ZWQgZG9vciBkb2VzIG5vdCBjb3VudCBhcyBhIGRvb3IgdW5sZXNzIGl0IGxvb2tzIGxpa2Ugb25lLuKAnQoK4oCcV2hhdCBjb3VudHMgYXMgbG9va2luZyBsaWtlIG9uZT/igJ0gSSBzaG91dGVkIGF0IHRoZSB3YWxsLgoK4oCcV2hlbiBlbm91Z2ggcGVvcGxlIGJlbGlldmUgaXQsIGl0IGxvb2tzIGxpa2Ugb25lLuKAnQoKU28gSSB3ZW50IGFyb3VuZCBkcmFnZ2luZyBwZW9wbGUgb3ZlciB0byBsb29rLiBGaXJzdCBNZW5nIENoaSdzIG1vdGhlci4gU2hlIHN0dWRpZWQgaXQgZm9yIGEgbG9uZyB3aGlsZSBhbmQgc2FpZDog4oCcVGhlIGhhbmRsZSdzIGNyb29rZWQu4oCdIEkgcmVkcmV3IGl0LiBUaGVuIEkgYnJvdWdodCBPbGQgTGl1LCB0aGUgbmlnaHQgd2F0Y2htYW4uIEhlIHNhaWQ6IOKAnFRoZXJlJ3Mgbm8gZ2FwIHVuZGVyIHRoZSBkb29yLiBObyBsaWdodCBjb21lcyB0aHJvdWdoLiBEb2Vzbid0IGxvb2sgcmlnaHQu4oCdIEkgcGFpbnRlZCBhIGdhcCBhbG9uZyB0aGUgYm90dG9tIHdpdGggYmxhY2sgcGFpbnQuIE1vcmUgYW5kIG1vcmUgcGVvcGxlIGNhbWUgdG8gbG9vaywgYW5kIHRoZXkgYWxsIHNhaWQgaXQgbG9va2VkIHJlYWwuIFNvbWVvbmUgZXZlbiBzYWlkIHRoYXQgdGhlIG5pZ2h0IGJlZm9yZSBsYXN0IGhlJ2QgaGVhcmQgc29tZW9uZSBjb21lIG91dCBvZiB0aGF0IGRvb3IgYW5kIGNvdWdoLgoKV2l0aCBhbGwgdGhhdCB0YWxrLCBJIGhhbGYgYmVsaWV2ZWQgaXQgbXlzZWxmLiBJIHdlbnQgdXAgdG8gdGhlIHRoaXJkIGZsb29yIGFnYWluIGFuZCByZWFjaGVkIG91dCB0byB0dXJuIHRoZSBwYWludGVkIGhhbmRsZeKAlAoKV2V0IHBhaW50IGNhbWUgb2ZmIG9uIG15IGhhbmQuIFRoZSBkb29yIGRpZG4ndCBtb3ZlIGFuIGluY2guCgpJIHdhcyBqdXN0IGFib3V0IHRvIGxvc2UgaGVhcnQgd2hlbiBzb21ldGhpbmcgY2xpY2tlZCBpbnNpZGUgdGhlIGRvb3IuIEl0IG9wZW5lZCBhIGNyYWNrIGFuZCBoYWxmIG9mIE1lbmcgQ2hpJ3MgZmFjZSBwb2tlZCBvdXQuIEhlIGhhZCBnb3QgdGhpbm5lcjsgdGhlIGFybSBvZiBoaXMgZ2xhc3NlcyB3YXMgd3JhcHBlZCBpbiB0YXBlLgoK4oCcSG93IGRpZCB5b3Ugb3BlbiBpdD/igJ0gSSBhc2tlZC4KCuKAnFdlIHNhdyBpdCBmcm9tIGluc2lkZSB0aGUgbW9tZW50IGl0IHdhcyBwYWludGVkLuKAnSBIZSB0b29rIHRoZSBzdWdhciB3YXRlci4g4oCcSXQncyBqdXN0IHRoYXQgdGhlIG1vdGlvbiBoYWRuJ3QgZmluaXNoZWQgZ29pbmcgdG8gYSB2b3RlLuKAnQoK4oCcVGhlbiB3aHkgb3BlbiBpdCBvbmx5IG5vdz/igJ0KCuKAnEl0IGp1c3QgcGFzc2VkLiBBcnRpY2xlIDQ4LuKAnQoKSGUgdW5zY3Jld2VkIHRoZSBsaWQsIHRvb2sgYSBzaXAsIGFuZCBzYWlkOiDigJxBcnRpY2xlIDQ5IGlzIHNldHRsZWQgdG9vLuKAnQoK4oCcV2hhdD/igJ0KCuKAnE9uY2UgYSBkb29yIGlzIHBhaW50ZWQsIHlvdSB1c2UgdGhlIGRvb3IuIE5vIG1vcmUgc2xpcHBpbmcgc3VnYXIgd2F0ZXIgdW5kZXIgdGhlIHdhbGwu4oCdCgpCZWZvcmUgdGhlIGRvb3IgY2xvc2VkLCBzb21lb25lIGluc2lkZSBzaG91dGVkOiDigJxXYWl04oCUd2hhdCBkb2VzIEFydGljbGUgNTAgc2F5P+KAnQoKTWVuZyBDaGkncyB2b2ljZSBjYW1lIGZyb20gZmFyIGluc2lkZTog4oCcSXQgc2F5c+KAlGRvbid0IGFzayB3aHku4oCdCg==
+# Drawing a Door
+
+Meng Chi was on probation at the Academic Affairs Office for a semester. More precisely, in that doorless room of the Academic Affairs Office. Now and then he came out, his face whiter than the wall, a sheaf of school-rule drafts clutched in his hand: “Almost final, almost final”—and then he fainted again.
+
+The school nurse said it was low blood sugar. I brought him sugar water, but when I got to the east end of the third floor I couldn't pass it in—Article 41 of the Student Handbook: Do not pass anything into a room without a door.
+
+“Can't you just make a door?” I shouted into the wall.
+
+“Where's the door?” asked the wall.
+
+“Aren't you the ones who manage the school rules?”
+
+“Rule-keepers don't fix doors.”
+
+I thought for three days, then bought a brush and a bucket of green paint. Article 47 said not to linger on the third floor at night. When I carried the paint bucket up, I checked my watch: only seven o'clock. Not night yet.
+
+I copied the old door of the South Building classroom and painted one on the east wall of the third floor: frame, panel, hinges, handle—nothing missing. I gave the handle three coats, and I even painted the word “PUSH.”
+
+When it was done, I knocked three times. Article 42 said not to knock on walls—I was knocking on a door.
+
+Inside there was a long silence. “Who is it?”
+
+“Me. I brought sugar water.”
+
+“Where's the door?”
+
+“Drawn.”
+
+“A painted door doesn't count as a door.”
+
+“Which article?”
+
+A rustle of turning pages. “...There isn't an article for that yet.”
+
+“Then add one.”
+
+The wall coughed: “That would take a draft first, then discussion, then seven days of public notice, then a vote. It can't be rushed.”
+
+“Meng Chi has been fainting for a whole semester!”
+
+“Which is exactly why it needs a vote.”
+
+So I waited at the door. The next day a sheet of paper slid out from under the wall—a draft handed out from inside:
+
+“Article 48: A door may be painted at the east end of the third floor. A painted door does not count as a door unless it looks like one.”
+
+“What counts as looking like one?” I shouted at the wall.
+
+“When enough people believe it, it looks like one.”
+
+So I went around dragging people over to look. First Meng Chi's mother. She studied it for a long while and said: “The handle's crooked.” I redrew it. Then I brought Old Liu, the night watchman. He said: “There's no gap under the door. No light comes through. Doesn't look right.” I painted a gap along the bottom with black paint. More and more people came to look, and they all said it looked real. Someone even said that the night before last he'd heard someone come out of that door and cough.
+
+With all that talk, I half believed it myself. I went up to the third floor again and reached out to turn the painted handle—
+
+Wet paint came off on my hand. The door didn't move an inch.
+
+I was just about to lose heart when something clicked inside the door. It opened a crack and half of Meng Chi's face poked out. He had got thinner; the arm of his glasses was wrapped in tape.
+
+“How did you open it?” I asked.
+
+“We saw it from inside the moment it was painted.” He took the sugar water. “It's just that the motion hadn't finished going to a vote.”
+
+“Then why open it only now?”
+
+“It just passed. Article 48.”
+
+He unscrewed the lid, took a sip, and said: “Article 49 is settled too.”
+
+“What?”
+
+“Once a door is painted, you use the door. No more slipping sugar water under the wall.”
+
+Before the door closed, someone inside shouted: “Wait—what does Article 50 say?”
+
+Meng Chi's voice came from far inside: “It says—don't ask why.”

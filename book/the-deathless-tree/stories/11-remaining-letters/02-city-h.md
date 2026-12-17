@@ -1,1 +1,64 @@
-IyBDaXR5IEgKCkNpdHkgSCB1c2VkIHRvIGJlIG5vdGhpbmcgYnV0IGEgc3RyZXRjaCBvZiByaXZlcmJhbmsgYWNyb3NzIGZyb20gQ2l0eSBHLiBXaGVuIENpdHkgRyByYW4gb3V0IG9mIGxhbmQsIHRoZSBjb21wYW5pZXMgZXhwYW5kZWQgb3ZlciBvbmUgYnkgb25lLCBhbmQgQ2l0eSBIIHRvb2sgaXQgb246IHRoZXkgcHJvdmlkZSB0aGUgZm9ybXVsYSwgd2UgcHJvdmlkZSB0aGUgcGVvcGxlLiBPbiB0aGUgb2xkIHN0cmVldCB0aGVyZSdzIHN0aWxsIGEgZmVycnkgbGFuZGluZyBzaWduOyBiZXNpZGUgaXQgYSBuZXcgc21hbGwgc2lnbiBoYXMgYmVlbiBuYWlsZWQgdXA6IENvb3BlcmF0aW9uIFJvYWQuCgpUaGVzZSBkYXlzIENpdHkgSCBoYXMgb25seSBvbmUgaW5kdXN0cnk6IHRyeWluZyB0aGluZ3Mgb3V0IGZvciBDaXR5IEcuIFdoZW4gQ2l0eSBHIGhhcyBhIG5ldyBkcnVnLCBhIG5ldyBpbmplY3Rpb24sIGEgbmV3IGZvb2QsIHRoZSBmaXJzdCBiaXRlIGlzIGFsd2F5cyBzZW50IHRvIENpdHkgSCBmaXJzdC4gQSBiYW5uZXIgaGFuZ3Mgb3ZlciB0aGUgZG9vciBvZiB0aGUgQ29vcGVyYXRpb24gT2ZmaWNlOiDigJxEZXZlbG9wZWQgaW4gQ2l0eSBHLCBmaXJzdCB1c2VkIGluIENpdHkgSC7igJ0KCkkgd29ya2VkIHR3ZWx2ZSB5ZWFycyBhdCB0aGUgcmVnaXN0cmF0aW9uIHdpbmRvdyBvZiB0aGUgQ29vcGVyYXRpb24gT2ZmaWNlLiBUaGUgcGVvcGxlIHdobyBjYW1lIHRvIHRyeSB0aGluZ3MgcXVldWVkIG91dCBpbnRvIHRoZSBzdHJlZXQ6IHNvbWUgc2hvcnQgb2YgbW9uZXksIHNvbWUgYWZyYWlkIG9mIGR5aW5nLCBzb21lIGhvcGluZyB0byBnZXQgbHVja3kuCgpPbmUgY29sdW1uIG9uIHRoZSByZWdpc3RyYXRpb24gZm9ybSByZWFkOiBXaGF0IHdvdWxkIHlvdSBsaWtlIHRvIHRyeT8KU29tZSB3cm90ZSDigJx0aGluLOKAnSBzb21lIHdyb3RlIOKAnHNtYXJ0LOKAnSBzb21lIHdyb3RlIOKAnGZvcmdldCBoaW0u4oCdIE1vc3Qgb2YgdGhvc2Ugd2hvIHdyb3RlIHRoZSBsYXN0IGhhZCBqdXN0IGdvdHRlbiBkaXZvcmNlZC4KCk9uZSBkYXkgYW4gb2xkIHdvbWFuIGNhbWUgaW4sIG92ZXIgc2V2ZW50eSwgYmFjayBzdHJhaWdodCBhcyBhIGJvYXJkLiBJbiB0aGUg4oCcV2hhdCB3b3VsZCB5b3UgbGlrZSB0byB0cnnigJ0gY29sdW1uIHNoZSB3cm90ZSB0d28gd29yZHM6IEJpdHRlcm5lc3MuCgrigJxCaXR0ZXJuZXNzP+KAnQoK4oCcWWVzLiBUaGUga2luZCB0aGF0IGxldHMgeW91IHRhc3RlIGJpdHRlciB0aGluZ3Mu4oCdCgpJdCB0dXJuZWQgb3V0IHNoZSdkIGhhZCBhbiBpbGxuZXNzIGEgZmV3IHllYXJzIGJhY2ssIGFuZCBoZXIgdG9uZ3VlIGhhZCBnb25lIGJhZOKAlGV2ZXJ5dGhpbmcgc2hlIGF0ZSB3YXMgbGlrZSBjaGV3aW5nIGNvdHRvbi4gU2hlIHdlbnQgb24gY29va2luZyBhbGwgdGhlIHNhbWUsIGFuZCBob3cgbXVjaCBzYWx0IHdlbnQgaW4gd2FzIHB1cmUgY2hhbmNlLiBIZXIgaHVzYmFuZCBuZXZlciBtYWRlIGEgc291bmQ6IGlmIGl0IHdhcyBzYWx0eSBoZSBhdGUgYSBjb3VwbGUgbW9yZSBtb3V0aGZ1bHMgb2YgcmljZTsgaWYgaXQgd2FzIGJsYW5kIGhlIHNhaWQgaXQgd2FzIGp1c3QgcmlnaHQuCgrigJxNYSdhbSwgdGhpcyBpc24ndCBhIHRyZWF0bWVudC7igJ0KCuKAnEkga25vdy4gSSd2ZSBsaXZlZCBzZXZlbnR5IHllYXJz4oCUd2hhdCBuZXcgdGhpbmcgaGF2ZW4ndCBJIHRyaWVkIGZvciBvdGhlciBwZW9wbGU/IFN1Z2FyLCBpbmplY3Rpb25zLCBtZWRpY2luZTogd2hpY2ggZmlyc3QgYml0ZSwgd2hpY2ggZmlyc3QgbmVlZGxlIGRpZG4ndCBjb21lIHRvIHVzIGluIENpdHkgSCBmaXJzdD8gVGhpcyB0aW1lLCBJJ20gY2hvb3NpbmcgZm9yIG15c2VsZi7igJ0KCuKAnFdoeSBjaG9vc2Ugc29tZXRoaW5nIGJpdHRlcj/igJ0KCuKAnFRoZXkgc2FpZCBvdmVyIGluIENpdHkgRyB0aGF0IHdlIGhhdmUgdG8gc3RhcnQgd2l0aCBiaXR0ZXIuIE9uY2UgeW91IGNhbiB0YXN0ZSBiaXR0ZXIsIHRoZSByZXN0IHdpbGwgY29tZSBzb29uIGVub3VnaC7igJ0KClNoZSBzaWduZWQgYW5kIHByZXNzZWQgaGVyIHRodW1icHJpbnQuIEhhbGYgYSBtb250aCBsYXRlciwgd29yZCBjYW1lIGJhY2sgZnJvbSBDaXR5IEc6IG5vYm9keSBoYWQgdHJpZWQgdGhpcyBmb3JtdWxhIGJlZm9yZTsgYW55b25lIHdpbGxpbmcgd291bGQgYmUgcGFpZCBkb3VibGUuCgpXaGVuIHNoZSBmaW5pc2hlZCB0aGUgZmlyc3QgdGFibGV0LCBzaGUgc21hY2tlZCBoZXIgbGlwcy4g4oCcQml0dGVyLuKAnQoK4oCcSG93IGJpdHRlcj/igJ0KCuKAnExpa2UgbWVkaWNpbmUgd2l0aCBubyBzdWdhciBpbiBpdC7igJ0KClNlY29uZCB0YWJsZXQ6IOKAnEJpdHRlcmVyLiBCdXQgdGhlcmUncyBhIGxpdHRsZSBzd2VldG5lc3MgYWZ0ZXIu4oCdCgpBZnRlciB0aGUgdGhpcmQgdGFibGV0LCBzaGUgc2FpZCBub3RoaW5nIGZvciBhIGxvbmcgd2hpbGUsIHRoZW4gc3VkZGVubHkgcmFpc2VkIGEgaGFuZCBhbmQgd2lwZWQgaGVyIGV5ZXMuIOKAnEkgcmVtZW1iZXIgdGhlIG1lZGljaW5lIGhlIHVzZWQgdG8gYnJldyBmb3IgbWUu4oCdCgpXaGVuIHRoZSBjb3Vyc2Ugd2FzIGRvbmUsIHNoZSB3ZW50IGhvbWUgYW5kIG1hZGUgYSBwb3Qgb2Ygc291cC4gU2hlIGxhZGxlZCBvdXQgYSBzcG9vbmZ1bCB0byB0YXN0ZSBmaXJzdCwgYW5kIGhlciBicm93IGZ1cnJvd2VkLiDigJxTYWx0eS7igJ0KCkhlciBodXNiYW5kIHRvb2sgYSBiaXRlIGFuZCBzYWlkLCBhcyBhbHdheXMsIOKAnEp1c3QgcmlnaHQu4oCdCgrigJxTdHViYm9ybi4gSG93IGNhbiB5b3Ugc3dhbGxvdyBhbnl0aGluZyB0aGlzIHNhbHR5P+KAnQoKU2hlIHRvb2sgdGhlIGJvd2wgYXdheSwgYWRkZWQgaGFsZiBhIGxhZGxlIG9mIHdhdGVyLCBhbmQgdGFzdGVkIGFnYWluLiDigJxUaGF0IGRvZXMgaXQu4oCdIFNoZSBtb3ZlZCB0aGUgc2FsdCBqYXIgdG8gd2l0aGluIHJlYWNoLgoK4oCcQWxsIHRoYXQgdGltZSBJIGNvdWxkbid0IHRhc3RlIGl0LCBhbmQgeW91IG5ldmVyIHNhaWQgYSB3b3JkP+KAnQoK4oCcV2hhdCB3b3VsZCBJIHNheSBpdCBmb3I/IFlvdSd2ZSBnb3QgZW5vdWdoIHdvcmsgY29va2luZy7igJ0KCuKAnEZyb20gbm93IG9uLCBJJ2xsIHRhc3RlIGl0IHByb3Blcmx5IGJlZm9yZSBJIGFkZCB0aGUgc2FsdC7igJ0KCkhlciBodXNiYW5kIHNob3ZlbGVkIGluIGhpcyByaWNlIGFuZCBnYXZlIGEgdmFndWUgbXVtYmxlIG9mIGFzc2VudC4gU2hlIHNhdCBkb3duLCBwaWNrZWQgdXAgYSBtb3V0aGZ1bCBvZiBncmVlbnMsIGFuZCBjaGV3ZWQuIOKAnEkgY2FuIHRhc3RlIHRoZSBiaXR0ZXIgbm93IHRvby7igJ0KCuKAnFNvIHdoYXQgYXJlIHdlIGVhdGluZyB0b21vcnJvdz/igJ0KCuKAnEJpdHRlciB0aGluZ3Mu4oCdCgrigJxBbmQgd2hhdCBlbHNlP+KAnQoK4oCcU2FsdHkgdGhpbmdzLuKAnQoKSGVyIGh1c2JhbmQgc3RvcHBlZCBoaXMgY2hvcHN0aWNrcy4gU2hlIHBhdHRlZCB0aGUgc2FsdCBqYXIuIOKAnERvbid0IHdvcnJ5LiBUaGlzIHRpbWUsIEkgY2FuIHRhc3RlIGl0LuKAnQo=
+# City H
+
+City H used to be nothing but a stretch of riverbank across from City G. When City G ran out of land, the companies expanded over one by one, and City H took it on: they provide the formula, we provide the people. On the old street there's still a ferry landing sign; beside it a new small sign has been nailed up: Cooperation Road.
+
+These days City H has only one industry: trying things out for City G. When City G has a new drug, a new injection, a new food, the first bite is always sent to City H first. A banner hangs over the door of the Cooperation Office: “Developed in City G, first used in City H.”
+
+I worked twelve years at the registration window of the Cooperation Office. The people who came to try things queued out into the street: some short of money, some afraid of dying, some hoping to get lucky.
+
+One column on the registration form read: What would you like to try?
+Some wrote “thin,” some wrote “smart,” some wrote “forget him.” Most of those who wrote the last had just gotten divorced.
+
+One day an old woman came in, over seventy, back straight as a board. In the “What would you like to try” column she wrote two words: Bitterness.
+
+“Bitterness?”
+
+“Yes. The kind that lets you taste bitter things.”
+
+It turned out she'd had an illness a few years back, and her tongue had gone bad—everything she ate was like chewing cotton. She went on cooking all the same, and how much salt went in was pure chance. Her husband never made a sound: if it was salty he ate a couple more mouthfuls of rice; if it was bland he said it was just right.
+
+“Ma'am, this isn't a treatment.”
+
+“I know. I've lived seventy years—what new thing haven't I tried for other people? Sugar, injections, medicine: which first bite, which first needle didn't come to us in City H first? This time, I'm choosing for myself.”
+
+“Why choose something bitter?”
+
+“They said over in City G that we have to start with bitter. Once you can taste bitter, the rest will come soon enough.”
+
+She signed and pressed her thumbprint. Half a month later, word came back from City G: nobody had tried this formula before; anyone willing would be paid double.
+
+When she finished the first tablet, she smacked her lips. “Bitter.”
+
+“How bitter?”
+
+“Like medicine with no sugar in it.”
+
+Second tablet: “Bitterer. But there's a little sweetness after.”
+
+After the third tablet, she said nothing for a long while, then suddenly raised a hand and wiped her eyes. “I remember the medicine he used to brew for me.”
+
+When the course was done, she went home and made a pot of soup. She ladled out a spoonful to taste first, and her brow furrowed. “Salty.”
+
+Her husband took a bite and said, as always, “Just right.”
+
+“Stubborn. How can you swallow anything this salty?”
+
+She took the bowl away, added half a ladle of water, and tasted again. “That does it.” She moved the salt jar to within reach.
+
+“All that time I couldn't taste it, and you never said a word?”
+
+“What would I say it for? You've got enough work cooking.”
+
+“From now on, I'll taste it properly before I add the salt.”
+
+Her husband shoveled in his rice and gave a vague mumble of assent. She sat down, picked up a mouthful of greens, and chewed. “I can taste the bitter now too.”
+
+“So what are we eating tomorrow?”
+
+“Bitter things.”
+
+“And what else?”
+
+“Salty things.”
+
+Her husband stopped his chopsticks. She patted the salt jar. “Don't worry. This time, I can taste it.”

@@ -1,1 +1,73 @@
-IyBXcml0aW5nIFN0YW5kYXJkIChmcm9tIHRoZSBpbml0aWF0b3IncyBpbWFnZXMgYW5kIG9yYWwgYWNjb3VudCkKCi0gVGhlIGNoYXQtc3R5bGUgc3RvcnkgYmVsb3cgaXMgdGhlICoqcHJvc2Ugc3RhbmRhcmQgZm9yIHRoZSBuYXJyYXRpdmUqKi4KLSBHZW5lcmFsbHkgZWFjaCBjaGFwdGVyIGlzIGEgdmVyeSBzaG9ydCAqKmZsYXNoIHN0b3J5KiosICoqbm8gbW9yZSB0aGFuIDEsMDAwIGNoYXJhY3RlcnMqKi4KLSBUaGUgYm9vayBpcyBidWlsdCBvbiAqKmEgY29sbGVjdGlvbiBvZiBsZXR0ZXJzICsgYSBjb2xsZWN0aW9uIG9mIHN0b3JpZXMqKi4KLSBUaGUgTWFnaWMgV29ybGQgaW50cm9kdWN0aW9uIGltYWdlIGlzIHRoZSAqKmJhc2ljIGZyYW1ld29yayoqIG9mIHRoZSBNYWdpYyBXb3JsZCAoc2VlIFttYWdpYy13b3JsZC5tZF0oYXBwZW5kaXgtaW50cm9kdWN0aW9uLXRvLXRoZS1tYWdpYy13b3JsZC10cmFuc2NyaWJlZC1mcm9tLXRoZS1pbml0aWF0by5tZCkpLgotIFRoZSBpbml0aWF0b3Igd2lsbCBsYXRlciBzZW5kIGEgc3Rvcnkgb2YgdGhlIFdpdGNoOyBpdCBjYW4gYmUgaW5jbHVkZWQgaW4gdGhlIGFwcGVuZGl4IG9mICpUaGUgRGVhdGhsZXNzIFRyZWUqLgoKIyMgU2FtcGxlIG9mIHRoZSBXcml0aW5nIFN0YW5kYXJkOiDigJxUaGUgV2ludGVyIE1lbG9uIFRyZWUgQmVhcnMgQXBwbGVz4oCdIChvcmlnaW5hbCB0cmFuc2NyaXB0aW9uKQoKPiBMZWdlbmQgaGFzIGl0IHRoYXQgdGhlcmUgd2FzIGEgbGl0dGxlIGdpcmwgd2hvIGNvdWxkIGRvIG1hZ2ljLCBib3JuIGludG8gYSB3b3JsZCB3aGVyZSBubyBvbmUgZWxzZSBjb3VsZC4KPgo+IEV2ZXJ5IGRheSBwZW9wbGUgdG9sZCBoZXIgc2hlIHdhcyBhIGdlbml1cy4KPgo+IFRoZW4gb25lIGRheSwgdGhlIHdpbnRlciBtZWxvbiB0cmVlIGdyZXcuLi4gYXBwbGVzLgo+Cj4gUGVvcGxlIGJlbGlldmVkIHRoZSBnaXJsIGhhZCBkZWZpbGVkIHdoYXQgbGlmZSBpdHNlbGYgaGFkIGNyZWF0ZWQuCj4KPiBTbyB0aGV5IGJyb3VnaHQgaGVyIGJlZm9yZSB0aGUgYmlzaG9wLgo+Cj4gVGhlIGJpc2hvcCBhc2tlZCBoZXIgd2h5IGEgd2ludGVyIG1lbG9uIHRyZWUgY291bGQgbm90IGdyb3cgd2ludGVyIG1lbG9ucy4KPgo+IFNoZSBhbnN3ZXJlZDoKPgo+IE91ciBzdXByZW1lIEZhdGhlciB0b2xkIG1lIHRoYXQgdGhpcyB0cmVlIGlzIG5vdCBhbiBhcHBsZSB0cmVlLgo+Cj4gQnV0IHRoZSBudW5zIGluIHRoZSBjb252ZW50IGFsbCBzYXkgdGhpcyB0cmVlIGlzIGFuIGFwcGxlIHRyZWUuCj4KPiBTbyB0aGUgYmlzaG9wIHN1bW1vbmVkIGEgd2hvbGUgbG90IG9mIG51bnMuCj4KPiBUaGUgbnVucyBzYWlkIGFnYWluOgo+Cj4gT3VyIHN1cHJlbWUgRmF0aGVyIHRvbGQgdXMgdGhhdCB0aGUgdHJlZSBpcyBhbiBhcHBsZSB0cmVlLCBidXQgdGhlIGNvb3JkaW5hdGVzIG1heSBoYXZlIGJlZW4gc2VudCB3cm9uZyDigJQgdGhlIHByaWVzdHMgYW5kIGNsZXJneSBtdXN0IGhhdmUgcmVjb3JkZWQgdGhlbSB3cm9uZy4KPgo+IFNvIHRoZSBiaXNob3Agc3VtbW9uZWQgYWxsIHRoZSBwcmllc3RzIGludm9sdmVkLgo+Cj4gVGhlIHByaWVzdHMgc2FpZDogT3VyIHN1cHJlbWUgRmF0aGVyIOKAlCB0aGUgY29vcmRpbmF0ZXMgYXJlIGZvdXItZGltZW5zaW9uYWwuLi4gd2UgY29waWVkIHRoZW0gYXMgdGhyZWUtZGltZW5zaW9uYWwgY29vcmRpbmF0ZXMgYW5kIGdvdCB0aGUgdHJpYW5ndWxhdGlvbiB3cm9uZywgYnV0IHRoZSB0cmlhbmd1bGF0aW9uIHdhc24ndCBkb25lIGJ5IHVzLgo+Cj4gSXQgd2FzIHRob3NlIHdyZXRjaGVkIG1hdGhlbWF0aWNpYW5zIGFuZCB0aGUgU3VydmV5IE9mZmljZSEKPgo+IFRoZSBiaXNob3Agd2FzIHNwZWVjaGxlc3MuIFRoZXNlIHBlb3BsZSBoZSdkIHN1bW1vbmVkIG92ZXIgdGhlIHBhc3QgZmV3IGRheXMgYWxsIGhhZCB0byBiZSBmZWQuIFRoYXQgbWVhbnQgbW9zdCBvZiB0aGUgY291bnRyeSB3b3VsZCBiZSBjb21pbmcgbm93LCB3b3VsZG4ndCBpdD8KPgo+IEJ1dCBoZSBzdGlsbCBoYWQgdG8gc3VtbW9uIHRoZSBtYXRoZW1hdGljaWFucyBhbmQgdGhlIFN1cnZleSBPZmZpY2UuCj4KPiBBbW9uZyB0aGVtIHdhcyBDb3Blcm5pY3VzLgo+Cj4gQW5kLCB3aGlsZSB0aGV5IHdlcmUgYXQgaXQsIGEgTWVuZGVsLgo+Cj4gTWVuZGVsIHdhcyBiZXdpbGRlcmVkIHRvby4gV2hhdCB3YXMgaGUsIGEgcHJpZXN0LCBkb2luZyBoZXJlPyBUaGVuIGhlIGxvb2tlZCDigJQgdGhlIHdpbnRlciBtZWxvbiB0cmVlIGhhZCBncm93biBhcHBsZXMuCj4KPiBDb3Blcm5pY3VzIHdhcyBzdGlsbCBiaWNrZXJpbmcgd2l0aCB0aGF0IGxvdC4gV2UgY2FuJ3QgZXZlbiB1bmRlcnN0YW5kIGZvdXItZGltZW5zaW9uYWwgY29vcmRpbmF0ZXM7IHlvdSBjYW4gYXJndWUgdGlsbCB5b3UncmUgYmx1ZSBpbiB0aGUgZmFjZSBhbmQgaXQgd29uJ3QgaGVscC4KPgo+IEluIHRoZSBlbmQgdGhlIG1hdGhlbWF0aWNpYW5zIGFuZCB0aGUgU3VydmV5IE9mZmljZSBwZW9wbGUgc2FpZDogWW91ciBHcmFjZSwgaXQncyBub25lIG9mIG91ciBidXNpbmVzcy4gVGhvc2UgY29vcmRpbmF0ZXMgYXJlIGFjdHVhbGx5IHNheWluZyB0aGF0IHRheGVzIGFyZSB0b28gaGlnaCBub3csIGFuZCBpdCB3b3VsZCBiZSBiZXR0ZXIgdG8gZ2l2ZSB0aGUgY29tbW9uIGZvbGsgYXBwbGVzIHRvIGVhdC4KPgo+IFRoZSByZWFkaW5nIHdhcyBkb25lIGJ5IGEgd2l0Y2hjcmFmdCBmYW1pbHkuIEdvIGZpbmQgdGhlbS4KPgo+ICjCt8K3KQo+Cj4gQW5kIHNvIGhhbGYgYSB5ZWFyIHBhc3NlZC4gQnkgdGhlbiBuZWFybHkgb25lIHRoaXJkIG9mIHRoZSBjb3VudHJ5IGhhZCBjb21lIHRvIHRoZSBiaXNob3AncyBzaWRlOyBwZW9wbGUgaGVsZCBzY2hvbGFybHkgZXhjaGFuZ2UgZXZlcnkgZGF5Lgo+Cj4gVGhlIGxpdHRsZSBnaXJsIHRydWx5IGhhZCBubyB3YXkgb3V0OyBzaGUgY291bGQgb25seSBmbGVlIG9uIGhlciBtYWdpYyBicm9vbS4KPgo+IEJ1dCBoYWxmd2F5IHRocm91Z2ggdGhlIGZsaWdodCBzaGUgd2FzIHNob3QgZG93biBieSBhbiBhbnRpLWFpcmNyYWZ0IGd1biBtYWRlIG9mIGdpYW50IHJlcGVhdGluZyBjcm9zc2Jvd3MuCj4KPiBBbmQgc2VudCBiYWNrIHRvIHRoZSBiaXNob3AuCj4KPiBJbiB0aGF0IHRpbWUgbmV3IHJlbGlnaW91cyB0ZXh0cyBhbmQgd29ya3MgY2FtZSBpbnRvIGJlaW5nLCBhbmQgdGhlIGNvdXJzZSBvZiBtYW55IHN0b3JpZXMgd2FzIGxhaWQgZG93bi4KPgo+IEJ1dCBzdHJhbmdlbHksIHRoZSBsaXR0bGUgZ2lybCBkaXNhcHBlYXJlZCBoYWxmIGEgeWVhciBsYXRlci4KPgo+IE5vIG9uZSBrbm93cyB3aHkgc2hlIG1hZGUgdGhlIHdpbnRlciBtZWxvbiB0cmVlIGJlYXIgYXBwbGVzLCBhbmQgbm8gb25lIGtub3dzIG5vdywgd2hhdGV2ZXIgcGVvcGxlIGRpc2N1c3MuCgooTm90ZTogYnJva2VuIGludG8gcGFyYWdyYXBocyBieSBzZW50ZW5jZSBmb3IgcmVhZGFiaWxpdHk7IHRoZSBvcmlnaW5hbCBpcyBhIHJlY29yZCBvZiBtb2JpbGUgY2hhdCBidWJibGVzLikK
+# Writing Standard (from the initiator's images and oral account)
+
+- The chat-style story below is the **prose standard for the narrative**.
+- Generally each chapter is a very short **flash story**, **no more than 1,000 characters**.
+- The book is built on **a collection of letters + a collection of stories**.
+- The Magic World introduction image is the **basic framework** of the Magic World (see [magic-world.md](appendix-introduction-to-the-magic-world-transcribed-from-the-initiato.md)).
+- The initiator will later send a story of the Witch; it can be included in the appendix of *The Deathless Tree*.
+
+## Sample of the Writing Standard: “The Winter Melon Tree Bears Apples” (original transcription)
+
+> Legend has it that there was a little girl who could do magic, born into a world where no one else could.
+>
+> Every day people told her she was a genius.
+>
+> Then one day, the winter melon tree grew... apples.
+>
+> People believed the girl had defiled what life itself had created.
+>
+> So they brought her before the bishop.
+>
+> The bishop asked her why a winter melon tree could not grow winter melons.
+>
+> She answered:
+>
+> Our supreme Father told me that this tree is not an apple tree.
+>
+> But the nuns in the convent all say this tree is an apple tree.
+>
+> So the bishop summoned a whole lot of nuns.
+>
+> The nuns said again:
+>
+> Our supreme Father told us that the tree is an apple tree, but the coordinates may have been sent wrong — the priests and clergy must have recorded them wrong.
+>
+> So the bishop summoned all the priests involved.
+>
+> The priests said: Our supreme Father — the coordinates are four-dimensional... we copied them as three-dimensional coordinates and got the triangulation wrong, but the triangulation wasn't done by us.
+>
+> It was those wretched mathematicians and the Survey Office!
+>
+> The bishop was speechless. These people he'd summoned over the past few days all had to be fed. That meant most of the country would be coming now, wouldn't it?
+>
+> But he still had to summon the mathematicians and the Survey Office.
+>
+> Among them was Copernicus.
+>
+> And, while they were at it, a Mendel.
+>
+> Mendel was bewildered too. What was he, a priest, doing here? Then he looked — the winter melon tree had grown apples.
+>
+> Copernicus was still bickering with that lot. We can't even understand four-dimensional coordinates; you can argue till you're blue in the face and it won't help.
+>
+> In the end the mathematicians and the Survey Office people said: Your Grace, it's none of our business. Those coordinates are actually saying that taxes are too high now, and it would be better to give the common folk apples to eat.
+>
+> The reading was done by a witchcraft family. Go find them.
+>
+> (··)
+>
+> And so half a year passed. By then nearly one third of the country had come to the bishop's side; people held scholarly exchange every day.
+>
+> The little girl truly had no way out; she could only flee on her magic broom.
+>
+> But halfway through the flight she was shot down by an anti-aircraft gun made of giant repeating crossbows.
+>
+> And sent back to the bishop.
+>
+> In that time new religious texts and works came into being, and the course of many stories was laid down.
+>
+> But strangely, the little girl disappeared half a year later.
+>
+> No one knows why she made the winter melon tree bear apples, and no one knows now, whatever people discuss.
+
+(Note: broken into paragraphs by sentence for readability; the original is a record of mobile chat bubbles.)

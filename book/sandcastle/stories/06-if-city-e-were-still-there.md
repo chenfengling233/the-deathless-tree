@@ -1,1 +1,81 @@
-IyBJZiBDaXR5IEUgV2VyZSBTdGlsbCBUaGVyZQoKSSBzb2xkIHRpY2tldHMgYXQgdGhlIHN0YXRpb24gZm9yIGZvdXJ0ZWVuIHllYXJzLiBUaGUgcm91dGUgbWFwIHdhcyByaXZldGVkIHRvIGEgc2hlZXQgb2YgdGluOiBBLCBCLCBDLCBELCBFLCBGLiBUaGUgc2xvdCBiZXR3ZWVuIEQgYW5kIEYgd2FzIHNtb290aCBhbmQgZmxhdCwgcHJpbnRlZCB3aXRoIENpdHkgRSwgdGhlIHBhaW50IG5ld2VyIHRoYW4gdGhlIHJlc3QuCgpBIGNoaWxkIHBvaW50ZWQgYW5kIGFza2VkOiDigJxBdW50aWUsIHdoYXQncyBpbiBDaXR5IEU/4oCdCgrigJxBIGNsb2NrIHRvd2VyLCBmaXZlIHN0cmVldHMsIGEgcG9zdCBvZmZpY2UuIE5leHQgdG8gdGhlIHBvc3Qgb2ZmaWNlLCBzb21lb25lIHNlbGxzIHRlYSBlZ2dz4oCUdHdvIGZlbiBhcGllY2Uu4oCdCgrigJxIYXZlIHlvdSBiZWVuIHRoZXJlP+KAnQoK4oCcTm8u4oCdCgrigJxIb3cgZG8geW91IGtub3cgaWYgeW91J3ZlIG5ldmVyIGJlZW4/4oCdCgrigJxJdCdzIHByaW50ZWQgb24gdGhlIHRpY2tldC7igJ0KCk9uIEZyaWRheSBhZnRlcm5vb24sIHRoZSBvbGQgbWFuIGluIHRoZSBncmV5IGphY2tldCBjYW1lIHRvIGJ1eSBhIHRpY2tldDog4oCcQ2l0eSBFLuKAnQoK4oCcVGhyZWUgamlhby7igJ0KCkhlIHB1c2hlZCB0aHJlZSBqaWFvIGFjcm9zcyBhbmQgYWRkZWQ6IOKAnEknbGwgZ2V0IG9mZiBhdCBDaXR5IEQu4oCdCgrigJxZb3UndmUgYm91Z2h0IGEgdGlja2V0IHRvIENpdHkgRS7igJ0KCuKAnE9oLuKAnSBIZSB0aG91Z2h0IGZvciBhIG1vbWVudC4g4oCcVGhlbiBDaXR5IEUgaXQgaXMu4oCdCgpIZSBjYW1lIGV2ZXJ5IEZyaWRheS4gRXZlcnkgdGltZSBoZSBzYWlkIENpdHkgRCBmaXJzdCwgYW5kIGluIHRoZSBlbmQgc3RpbGwgYm91Z2h0IENpdHkgRS4gT25jZSBJIGFza2VkIGhpbSwgYW5kIGhlIHNhaWQ6IOKAnFVzZWQgdG8gYmUgdGhlIGJ1cyBvbmx5IHdlbnQgYXMgZmFyIGFzIENpdHkgRC4gT25jZSB5b3UgZ290IG9mZiwgeW91IHN0aWxsIGhhZCB0byB3YWxrIHR3byBzdG9wcy7igJ0KCuKAnERvIHlvdSBsaXZlIGluIENpdHkgRT/igJ0KCuKAnENpdHkgRC4gQ2l0eSBFIGlzIHdoZXJlIEkgd29yay4gVGhlIGNsb2NrIHRvd2VyJ3MgbWluZSB0byBsb29rIGFmdGVyLuKAnQoK4oCcSWYgaXQncyBzbG93LCB3aHkgbm90IGZpeCBpdD/igJ0KCuKAnFdoeSBmaXggaXQ/IFRoZSB3aG9sZSBjaXR5IGtub3dzIGl0J3Mgc2xvdy4gUGVvcGxlIGp1c3Qgd2FpdCBzZXZlbiBleHRyYSBtaW51dGVzIGZvciB0aGUgYnVzLuKAnQoKVGhhdCBkYXksIGFmdGVyIHdvcmssIEkgYm91Z2h0IGEgdGlja2V0IGFuZCBnb3Qgb24gdGhlIGJ1cyB3aXRoIGhpbS4gSGUgZGlkbid0IGdldCBvZmYgYXQgQ2l0eSBELiBUaGUgYnVzIHdlbnQgb24gZm9yIGFub3RoZXIgcXVhcnRlciBvZiBhbiBob3VyLCBhbmQgdGhlIGhvdXNlcyBvdXRzaWRlIHRoZSB3aW5kb3cgbXVsdGlwbGllZDogZml2ZSBzdHJlZXRzLCBhIHBvc3Qgb2ZmaWNlLCBhIGNsb2NrIHRvd2VyLiBVbmRlciB0aGUgY2xvY2sgdG93ZXIsIGFuIG9sZCB3b21hbiBrZXB0IGEgY29hbCBzdG92ZSBhbmQgc29sZCB0ZWEgZWdncywgdHdvIGZlbiBhcGllY2UuCgrigJxDaXR5IEUs4oCdIEkgc2FpZC4KCuKAnFRoaXMgaXMgaXQs4oCdIGhlIHNhaWQuCgpDaXR5IEUgd2FzIHNtYWxsZXIgdGhhbiBJJ2QgaW1hZ2luZWQsIGFuZCBvbGRlci4gVGhlIHN0b3Agc2lnbiB3YXMgbmFpbGVkIHVwIGF0IHRoZSBoZWFkIG9mIHRoZSBzdHJlZXQsIHRoZSBFIG1pc3NpbmcgYSBzdHJva2Ugc28gdGhhdCBmcm9tIGEgZGlzdGFuY2UgaXQgbG9va2VkIGxpa2UgYW4gRi4gU29tZW9uZSB3YXMgZG96aW5nIGF0IHRoZSBwb3N0IG9mZmljZSBkb29yLiBUaGUgY2xvY2sgdG93ZXIncyBoYW5kcyBzdG9vZCBhdCBzZXZlbiBwYXN0IGZvdXIuIEkgdG9vayBvdXQgbXkgd2F0Y2g6IGZvdXJ0ZWVuIHBhc3QgZm91ci4KCuKAnFNldmVuIG1pbnV0ZXMgc2xvdyzigJ0gdGhlIG9sZCBtYW4gc2FpZCB3aXRoIHByaWRlLiDigJxPbmUgbWludXRlIGEgZGF5LiBMZXQgaXQgYWRkIHVwIG92ZXIgYSB3ZWVrLCBhbmQgSSBjb21lIGV2ZXJ5IEZyaWRheSB0byBzZXQgaXQgcmlnaHQu4oCdCgrigJxEaWRuJ3QgdGhlIGhpZ2hlci11cHMgaXNzdWUgYSBub3RpY2Ugc2F5aW5nIENpdHkgRSB3YXNuJ3QgYWxsb3dlZCB0byBleGlzdD/igJ0KCuKAnFRoZXkgZGlkLuKAnSBIZSBwZWVsZWQgYSB0ZWEgZWdnLiDigJxUaGVuIG5vdGhpbmcgY2FtZSBvZiBpdC4gVGhlIGRvY3VtZW50IHdhcyBzZXQgYXNpZGUsIGFuZCB3ZSB3ZW50IG9uIGxpdmluZy7igJ0KCuKAnEFuZCB3aGF0IGlmIG9uZSBkYXkgdGhleSByZW1lbWJlcj/igJ0KCuKAnFdlJ2xsIGRlYWwgd2l0aCBpdCB3aGVuIHRoZXkgcmVtZW1iZXIu4oCdIEhlIGJyb2tlIHRoZSBlZ2cgaW4gdHdvIGFuZCBoYW5kZWQgbWUgaGFsZi4g4oCcQSBtYXAncyBhIG1hcDsgYSBjbG9jayB0b3dlcidzIGEgY2xvY2sgdG93ZXIu4oCdCgpUaGUgb2xkIHdvbWFuIHNlbGxpbmcgdGhlIGVnZ3Mga25ldyBoaW0uIFNoZSBjYWxsZWQgaGltIE9sZCBaaG91LiBTaGUgd291bGRuJ3QgdGFrZSBoaXMgbW9uZXksIHNvIGhlIGRyb3BwZWQgdHdvIGZlbiBpbnRvIHRoZSBlbmFtZWwgbXVnIGhpbXNlbGYuCgpXaGVuIGl0IGdvdCBkYXJrLCBPbGQgWmhvdSBmZXRjaGVkIGEgc3Rvb2wgYW5kIHR1cm5lZCBvbiB0aGUgc3RyZWV0bGFtcCB1bmRlciB0aGUgY2xvY2sgdG93ZXIuCgrigJxUaGVyZSBhcmUgZWxlY3RyaWNpYW5zLOKAnSBJIHNhaWQuCgrigJxKdXN0IGRvaW5nIGl0IGluIHBhc3Npbmcs4oCdIGhlIHNhaWQuCgpPbGQgWmhvdSBzYWlkIHRoYXQgaW4gdGhlIG9sZCBkYXlzLCB3aGVuIHRoZSBoZWF2eSBzbm93IGNhbWUsIHRoZSB3aG9sZSBjaXR5IGNhbWUgb3V0IHRvIHN3ZWVwIHRoZSBzbm93IG9mZiB0aGUgcGxhdGZvcm0sIHN3ZXB0IHVudGlsIG1pZG5pZ2h0LCBhbmQgZXZlcnlvbmUgZ290IGEgYm93bCBvZiBnaW5nZXIgdGVhLiDigJxJZiBpdCBzbm93cyBhZ2FpbiB0aGlzIHllYXIsIHdpbGwgeW91IGNvbWU/4oCdCgrigJxJJ20gbm90IGZyb20gQ2l0eSBFLuKAnQoK4oCcU3dlZXAsIGFuZCB5b3UncmUgb25lIG9mIHVzLuKAnQoKT24gdGhlIGxhc3QgYnVzIGJhY2ssIEkgYXNrZWQgaGltOiDigJxJcyBDaXR5IEUgc3RpbGwgdGhlcmUgb3Igbm90LCByZWFsbHk/4oCdCgrigJxEaWRuJ3QgeW91IGp1c3QgZWF0IG9uZSBvZiB0aGVpciB0ZWEgZWdncz/igJ0KCuKAnEkgbWVhbiBmcm9tIG5vdyBvbi7igJ0KCuKAnFdoYXQncyB0byBjb21l4oCUdGhlIGNsb2NrIHRvd2VyIGtub3dzLuKAnSBIZSBsZWFuZWQgYWdhaW5zdCB0aGUgd2luZG93IGFuZCBjbG9zZWQgaGlzIGV5ZXMuIOKAnEkgb25seSB3b3JyeSBhYm91dCBjb21pbmcgdG8gYnV5IG15IHRpY2tldCBhZ2FpbiB0b21vcnJvdy7igJ0KClRoZSBuZXh0IGRheSwgQ2l0eSBFIHdhcyBzdGlsbCB0aGVyZSBvbiB0aGUgcm91dGUgbWFwLiBJIHByZXNzZWQgaXQgd2l0aCBteSBmaW5nZXJuYWlsLiBJdCB3YXMgY29sZC4KClRoZSB0aWNrZXQgbWFjaGluZSBwcmludGVkIGEgdGlja2V0IHRvIENpdHkgRSBhcyB1c3VhbCwgbmVhdCBhbmQgc3F1YXJlLiBJbiB0aGUgY29ybmVyIG9mIHRoZSB0aWNrZXQgSSB0cmFjZWQgYW5vdGhlciBFIHdpdGggYSBiYWxscG9pbnQgcGVuLiBJdCBjYW1lIG91dCBjcm9va2VkLgoKVGhlIG5leHQgRnJpZGF5LCBPbGQgWmhvdSBjYW1lIHRvIGJ1eSBhIHRpY2tldC4gSGUgaGVsZCBpdCB1cCBhbmQgc3R1ZGllZCBpdCBmb3IgYSBsb25nIHdoaWxlOiDigJxUaGlzIEUgbG9va3MgbGlrZSB0aGUgY2xvY2sgdG93ZXIgb2Ygb3VyIENpdHkgRS7igJ0=
+# If City E Were Still There
+
+I sold tickets at the station for fourteen years. The route map was riveted to a sheet of tin: A, B, C, D, E, F. The slot between D and F was smooth and flat, printed with City E, the paint newer than the rest.
+
+A child pointed and asked: “Auntie, what's in City E?”
+
+“A clock tower, five streets, a post office. Next to the post office, someone sells tea eggs—two fen apiece.”
+
+“Have you been there?”
+
+“No.”
+
+“How do you know if you've never been?”
+
+“It's printed on the ticket.”
+
+On Friday afternoon, the old man in the grey jacket came to buy a ticket: “City E.”
+
+“Three jiao.”
+
+He pushed three jiao across and added: “I'll get off at City D.”
+
+“You've bought a ticket to City E.”
+
+“Oh.” He thought for a moment. “Then City E it is.”
+
+He came every Friday. Every time he said City D first, and in the end still bought City E. Once I asked him, and he said: “Used to be the bus only went as far as City D. Once you got off, you still had to walk two stops.”
+
+“Do you live in City E?”
+
+“City D. City E is where I work. The clock tower's mine to look after.”
+
+“If it's slow, why not fix it?”
+
+“Why fix it? The whole city knows it's slow. People just wait seven extra minutes for the bus.”
+
+That day, after work, I bought a ticket and got on the bus with him. He didn't get off at City D. The bus went on for another quarter of an hour, and the houses outside the window multiplied: five streets, a post office, a clock tower. Under the clock tower, an old woman kept a coal stove and sold tea eggs, two fen apiece.
+
+“City E,” I said.
+
+“This is it,” he said.
+
+City E was smaller than I'd imagined, and older. The stop sign was nailed up at the head of the street, the E missing a stroke so that from a distance it looked like an F. Someone was dozing at the post office door. The clock tower's hands stood at seven past four. I took out my watch: fourteen past four.
+
+“Seven minutes slow,” the old man said with pride. “One minute a day. Let it add up over a week, and I come every Friday to set it right.”
+
+“Didn't the higher-ups issue a notice saying City E wasn't allowed to exist?”
+
+“They did.” He peeled a tea egg. “Then nothing came of it. The document was set aside, and we went on living.”
+
+“And what if one day they remember?”
+
+“We'll deal with it when they remember.” He broke the egg in two and handed me half. “A map's a map; a clock tower's a clock tower.”
+
+The old woman selling the eggs knew him. She called him Old Zhou. She wouldn't take his money, so he dropped two fen into the enamel mug himself.
+
+When it got dark, Old Zhou fetched a stool and turned on the streetlamp under the clock tower.
+
+“There are electricians,” I said.
+
+“Just doing it in passing,” he said.
+
+Old Zhou said that in the old days, when the heavy snow came, the whole city came out to sweep the snow off the platform, swept until midnight, and everyone got a bowl of ginger tea. “If it snows again this year, will you come?”
+
+“I'm not from City E.”
+
+“Sweep, and you're one of us.”
+
+On the last bus back, I asked him: “Is City E still there or not, really?”
+
+“Didn't you just eat one of their tea eggs?”
+
+“I mean from now on.”
+
+“What's to come—the clock tower knows.” He leaned against the window and closed his eyes. “I only worry about coming to buy my ticket again tomorrow.”
+
+The next day, City E was still there on the route map. I pressed it with my fingernail. It was cold.
+
+The ticket machine printed a ticket to City E as usual, neat and square. In the corner of the ticket I traced another E with a ballpoint pen. It came out crooked.
+
+The next Friday, Old Zhou came to buy a ticket. He held it up and studied it for a long while: “This E looks like the clock tower of our City E.”

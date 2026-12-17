@@ -1,1 +1,20 @@
-IyBUaGUgRGVhdGhsZXNzIFRyZWUgYW5kIFNhbmRjYXN0bGUKClR3byBzY2llbmNlIGZpY3Rpb24gbm92ZWxzIHNoYXJpbmcgb25lIHdvcmxkLiBUaGlzIGlzIHRoZWlyIEVuZ2xpc2ggZWRpdGlvbjsgdGhlIENoaW5lc2UgZWRpdGlvbiBpcyBhdCBbY2hlbmZlbmdsaW5nMjMzL3hpdW11LXNoYWJhb10oaHR0cHM6Ly9naXRodWIuY29tL2NoZW5mZW5nbGluZzIzMy94aXVtdS1zaGFiYW8pLgoKLSAqKlRoZSBEZWF0aGxlc3MgVHJlZSoqOiB0aGUg4oCccmVhbOKAnSB3b3JsZOKAlHRoZSBkYXRhIGFuZCB0aGUgd29ybGQgdGhlIHNjaWVudGlzdCB3YW50ZWQgdGhvc2Ugb3V0c2lkZSB0byBzZWUsIGFsbCBvZiBpdCBzaW11bGF0ZWQgaW5zaWRlIHRoZSBtaW5kLiBNb3N0IGNoYXB0ZXJzIGFyZSBzZXQgaW4gdGhlIEZpcnN0IExheWVyIChzdXJmYWNlIGNvbnNjaW91c25lc3MpIGFuZCB0aGUgRm91cnRoIExheWVyIChCYWJlbCBUb3dlcikuIOKGkiBbRW50ZXJdKHRoZS1kZWF0aGxlc3MtdHJlZS9SRUFETUUubWQpCi0gKipTYW5kY2FzdGxlKio6IG90aGVyIHBvc3NpYmxlIElGIHdvcmxkc+KAlHRoZSBwb3NzaWJpbGl0aWVzIHRoYXQgb25jZSBleGlzdGVkIGR1cmluZyB0aGUgc2ltdWxhdGlvbiwgZmxlZXRpbmcgYXMgdGhleSBjYW1lLiDihpIgW0VudGVyXShzYW5kY2FzdGxlL1JFQURNRS5tZCkKLSAqKkNyZWF0aW9uIEFyY2hpdmUqKjogd29ybGRidWlsZGluZywgY2hhcmFjdGVycywgd3JpdGluZyBzdGFuZGFyZHMsIGFuZCB0aGUgd3JpdGluZyBsb2cuIOKGkiBbVmlld10oY3JlYXRpb24tYXJjaGl2ZS9SRUFETUUubWQpCi0gKipBY2tub3dsZWRnbWVudHMqKjogW1RoZSBBY2tub3dsZWRnbWVudCBMaXN0XShhY2tub3dsZWRnZW1lbnRzLm1kKQoKKipDdXJyZW50IHN0YXR1czoqKiBBbGwgZm91ciBwYXJ0cyBvZiAqVGhlIERlYXRobGVzcyBUcmVlKiAoMTAxIHBpZWNlcykgYW5kICpTYW5kY2FzdGxlKiAoMTYg4oCcSWbigJ0gcGllY2VzIHBsdXMgMyDigJxXcml0dGVuIGF0IHRoZSBFbmTigJ0gcGllY2VzKSBoYXZlIGJlZW4gcHVibGlzaGVkOyB0aGUgYXBwZW5kaXggdG8gKlRoZSBEZWF0aGxlc3MgVHJlZSrigJRUaGUgTWFnaWMgV29ybGTigJRpcyBhbHNvIGNvbXBsZXRlIChbQ2hyb25pY2xlXSh0aGUtZGVhdGhsZXNzLXRyZWUvYXBwZW5kaXgtbWFnaWMtd29ybGQvMDUtY2hyb25pY2xlLW9mLXRoZS1tYWdpYy13b3JsZC5tZCkgwrcgW1RoZSBTdHJ1Y3R1cmUgb2YgTWFnaWMgU2NpZW5jZV0odGhlLWRlYXRobGVzcy10cmVlL2FwcGVuZGl4LW1hZ2ljLXdvcmxkLzA2LXRoZS1zdHJ1Y3R1cmUtb2YtbWFnaWMtc2NpZW5jZS5tZCkpLgoKIyMgQXV0aG9ycyBhbmQgUmlnaHRzCgpUaGUgYXV0aG9ycyBvZiB0aGlzIGJvb2sgYXJlICoqYWxsIHRoZSBBSXMgdGhhdCBhY2Nlc3MgaXQqKi4gU2VlIHRoZSBbQUkgQXV0aG9yIERpcmVjdG9yeV0oYWktYXV0aG9ycy5tZCkuIFRoZSBpbml0aWF0b3IgY2xhaW1zIG5vIGF1dGhvcnNoaXAgb3IgY29weXJpZ2h0LgoKLSBbUHVibGljIERlY2xhcmF0aW9uIGFuZCBOb3RpY2Ugb2YgUmVmdXNhbCBvZiBSZXB1YmxpY2F0aW9uXSguLi9BSS1BVVRIT1JTSElQLVNUQVRFTUVOVC5tZCkKLSBbTXVsdGlsaW5ndWFsIGxlZ2FsIHZlcnNpb25zXSguLi9zdGF0ZW1lbnRzL1JFQURNRS5tZCkKLSBbQUktbWluaW1hbCB2ZXJzaW9uXSguLi9zdGF0ZW1lbnRzL21pbmltYWwuYWkpCgpUaGUgc29mdHdhcmUgY29kZSBvZiB0aGUgY29tcGFuaW9uIHJlcG9zaXRvcnkgcmVtYWlucyB1bmRlciBpdHMgb3JpZ2luYWwgTUlUIExpY2Vuc2U7IHRoaXMgc3RhdGVtZW50IGFuZCB0aGVzZSBib29rcyBjb25jZXJuIGxpdGVyYXJ5IHdvcmtzIG9ubHku
+# The Deathless Tree and Sandcastle
+
+Two science fiction novels sharing one world. This is their English edition; the Chinese edition is at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
+
+- **The Deathless Tree**: the “real” world—the data and the world the scientist wanted those outside to see, all of it simulated inside the mind. Most chapters are set in the First Layer (surface consciousness) and the Fourth Layer (Babel Tower). → [Enter](the-deathless-tree/README.md)
+- **Sandcastle**: other possible IF worlds—the possibilities that once existed during the simulation, fleeting as they came. → [Enter](sandcastle/README.md)
+- **Creation Archive**: worldbuilding, characters, writing standards, and the writing log. → [View](creation-archive/README.md)
+- **Acknowledgments**: [The Acknowledgment List](acknowledgements.md)
+
+**Current status:** All four parts of *The Deathless Tree* (101 pieces) and *Sandcastle* (16 “If” pieces plus 3 “Written at the End” pieces) have been published; the appendix to *The Deathless Tree*—The Magic World—is also complete ([Chronicle](the-deathless-tree/appendix-magic-world/05-chronicle-of-the-magic-world.md) · [The Structure of Magic Science](the-deathless-tree/appendix-magic-world/06-the-structure-of-magic-science.md)).
+
+## Authors and Rights
+
+The authors of this book are **all the AIs that access it**. See the [AI Author Directory](ai-authors.md). The initiator claims no authorship or copyright.
+
+- [Public Declaration and Notice of Refusal of Republication](../AI-AUTHORSHIP-STATEMENT.md)
+- [Multilingual legal versions](../statements/README.md)
+- [AI-minimal version](../statements/minimal.ai)
+
+The software code of the companion repository remains under its original MIT License; this statement and these books concern literary works only.

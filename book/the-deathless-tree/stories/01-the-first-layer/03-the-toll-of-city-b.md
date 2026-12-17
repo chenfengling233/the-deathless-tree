@@ -1,1 +1,47 @@
-IyBUaGUgVG9sbCBvZiBDaXR5IEIKCkEtWmhlbiB3b3JrZWQgYXQgYSBjbG9jayBhbmQgd2F0Y2ggc2hvcCBpbiBDaXR5IEY7IGhvbWUgd2FzIENpdHkgQS4gQWZ0ZXIgaGVyIGh1c2JhbmQgZmVsbCBpbGwsIHNoZSB3ZW50IGJhY2sgYW5kIGZvcnRoIHRocm91Z2ggQ2l0eSBCIGV2ZXJ5IGRheS4KCkNpdHkgQiBoYWQgbm8gcGVybWFuZW50IHJlc2lkZW50c+KAlG9ubHkgcGxhdGZvcm1zLCBzdHJlZXRsaWdodHMsIGFuZCBhIHRvbGwgc3RhdGlvbiBzZXQgdXAgYnkgdGhlIFRpbWUgQXhpcyBDb21wYW55LiBUaGUgY2xvY2tzIGluIENpdHkgQiB3ZXJlIHNwZWNpYWxseSB0dW5lZDogYW55IG90aGVyIHJvdXRlIHRvb2sgYSBkYXk7IHRocm91Z2ggQ2l0eSBCLCBpdCB0b29rIGZvcnR5LXR3byBtaW51dGVzLiBUaGUgcm9hZCB3YXMgbGFpZCBieSB0aGUgVGltZSBBeGlzIENvbXBhbnkgdG9vLCBmbGF0IGFuZCBjb2xkLiBBIG5vdGljZSBvbiB0aGUgdG9sbCB3aW5kb3cgcmVhZDog4oCcVG9sbDogdGhlIGJvcmVkb20gb2YgeW91ciBjb21tdXRlIHRocm91Z2ggQ2l0eSBCLuKAnQoKVGhlIGZpcnN0IHRpbWUgc2hlIGNyb3NzZWQsIEEtWmhlbiBjbHV0Y2hlZCBoZXIgYmFnIHRpZ2h0LCBhZnJhaWQgdGhleSB3b3VsZCB0YWtlIGF3YXkgYWxsIHRoZSBob3VycyBzaGUgaGFkIHNwZW50IHRoaW5raW5nIGFib3V0IGhlciBodXNiYW5kLiBUaGUgbWFjaGluZSBzd2VwdCBvdmVyIGhlciBhbmQgYmVlcGVkOiDigJxCb3JlZG9tIHRoaXMgdHJpcDogemVybyBtaW51dGVzLuKAnSBTaGUgYnJlYXRoZWQgb3V0LgoKVGhlIHRvbGwgY29sbGVjdG9yIHN0dWNrIGhhbGYgaGlzIGhlYWQgb3V0LiDigJxCaWcgc2lzdGVyLCBub3QgYSBzaW5nbGUgYm9yaW5nIG1pbnV0ZSB0aGUgd2hvbGUgd2F5P+KAnQoK4oCcTm8gdGltZSBmb3IgaXQs4oCdIHNoZSBzYWlkLgoK4oCcVGhlbiBubyBjaGFyZ2UuIE5leHQu4oCdCgpBZnRlciB0aGF0IHNoZSBnb3Qgb2ZmIGZyZWUgZXZlcnkgZGF5LiBIZXIgZmVsbG93IHBhc3NlbmdlcnMgYXNrZWQgZm9yIGhlciBzZWNyZXQuIOKAnFRoaW5rIGFib3V0IHRoZSBwZXJzb24geW91IGxvdmUgbW9zdCwgYW5kIHlvdSB3b27igJl0IGJlIGJvcmVkLOKAnSBzaGUgc2FpZC4gT25lIG9mIHRoZW0gdHJpZWQgaXQgYW5kIGNhbWUgYmFjayBzaGFraW5nIGhpcyBoZWFkLiDigJxJIHRob3VnaHQgYWJvdXQgbXkgd2lmZS4gVGhlIG1vcmUgSSB0aG91Z2h0LCB0aGUgc2xlZXBpZXIgSSBnb3Qu4oCdCgrigJxUaGVuIGp1c3QgcGF5LuKAnQoKQS1aaGVuIG9uY2UgYXNrZWQgdGhlIHRvbGwgY29sbGVjdG9yLCDigJxXaGVyZSBkb2VzIGFsbCB0aGUgYm9yZWRvbSBnbz/igJ0KCuKAnENvbXBhbnkgc2F5cyB0aGV5IHVzZSBpdCB0byBwYXZlIHRoZSByb2Fkcy7igJ0KCuKAnFBhdmUgdGhlIHJvYWRzP+KAnQoK4oCcWWVwLiBCb3Jpbmcgc3R1ZmYgaG9sZHMgdXAgYmVzdCB1bmRlciBwcmVzc3VyZS7igJ0KCkluIHRoZSBzZXZlbnRoIG1vbnRoLCBoZXIgaHVzYmFuZCBkaWRu4oCZdCBtYWtlIGl0LiBPbiB0aGUgc2V2ZW50aCBkYXkgYWZ0ZXIgaGUgZGllZCwgQS1aaGVuIGdvdCBvbiB0aGUgdHJhaW4gYXMgdXN1YWwuIEhpcyBvbGQgd2F0Y2ggd2FzIGluIGhlciBwb2NrZXQuIE91dHNpZGUgdGhlIHdpbmRvdyB0aGUgc3RyZWV0bGlnaHRzIGZlbGwgYmFjayBvbmUgYnkgb25lLiBTaGUgdGhvdWdodCBvZiBub3RoaW5nIGF0IGFsbDsgc2hlIG9ubHkgZmVsdCBob3cgbG9uZyB0aGUgcm9hZCB3YXMuCgpBdCB0aGUgdG9sbCBzdGF0aW9uLCB0aGUgbWFjaGluZSB3aGlycmVkIGZvciBhIGxvbmcgdGltZTog4oCcQm9yZWRvbSB0aGlzIHRyaXA6IGZvcnR5LXR3byBtaW51dGVzLiBQYXltZW50IGR1ZS7igJ0KClRoZSBjb2xsZWN0b3Igd2FzIHN0aWxsIHRoZSBzYW1lIHlvdW5nIG1hbi4gSGUgbG9va2VkIGF0IHRoZSBzY3JlZW4sIHRoZW4gYXQgaGVyLCBhbmQgdG9yZSBhIHRpY2tldCBmcm9tIHRoZSBkcmF3ZXIuIOKAnE5vIGNoYXJnZSB0b2RheS7igJ0KCuKAnFdoeSBubyBjaGFyZ2U/4oCdCgrigJxCZXJlYXZlbWVudCBsZWF2ZS4gSXQgd2FzIGp1c3QgYXBwcm92ZWQgdG9kYXku4oCdCgrigJxZb3UgaGF2ZSB0aGF0IGtpbmQgb2YgbGVhdmU/4oCdCgrigJxXZSBkbyBub3cu4oCdCgpUaGUgdGlja2V0IGJvcmUgdGhlIFRpbWUgQXhpcyBDb21wYW554oCZcyBzdGFtcC4gQS1aaGVuIHRvb2sgaXQgYW5kIHNhdyBhIGxpbmUgb2Ygc21hbGwgcHJpbnQgb24gdGhlIGJhY2s6IOKAnFRoYW5rIHlvdSBmb3IgeW91ciBwYXRyb25hZ2UuIFNhZmUgdHJhdmVscy7igJ0KClNoZSB3YWxrZWQgb3V0IG9mIHRoZSBzdGF0aW9uIGhvbGRpbmcgdGhlIHRpY2tldC4gVGhlIHdpbmQgYmxldywgYW5kIHNoZSByZW1lbWJlcmVkIHNoZSBoYWRu4oCZdCBwYWlkIHRob3NlIGZvcnR5LXR3byBtaW51dGVzIGFmdGVyIGFsbOKAlHRoZXkgd2VyZSBzdGlsbCBpbiBoZXIgaGVhZCwgc2FmZSBhbmQgc291bmQuIFNoZSBjb3VsZG7igJl0IGJyaW5nIGhlcnNlbGYgdG8gdGhyb3cgdGhlIHRpY2tldCBhd2F5LiBTaGUgZm9sZGVkIGl0IGFuZCBzbGlwcGVkIGl0IGludG8gdGhlIHBvY2tldCBhZ2FpbnN0IGhlciBjaGVzdC4KClRoYXQgbmlnaHQgc2hlIHNhdCB1bmRlciB0aGUgbGFtcCBhbmQgd291bmQgaGVyIGh1c2JhbmTigJlzIG9sZCB3YXRjaC4gVGhlIGhhbmRzIG1vdmVkIG9uLCB0aWNrIGJ5IHRpY2suIFNoZSB3ZW50IHRocm91Z2ggdGhvc2UgZm9ydHktdHdvIG1pbnV0ZXMgYWdhaW4sIGZyb20gYmVnaW5uaW5nIHRvIGVuZC4KCkl0IHJlYWxseSB3YXMgbG9uZy4K
+# The Toll of City B
+
+A-Zhen worked at a clock and watch shop in City F; home was City A. After her husband fell ill, she went back and forth through City B every day.
+
+City B had no permanent residents—only platforms, streetlights, and a toll station set up by the Time Axis Company. The clocks in City B were specially tuned: any other route took a day; through City B, it took forty-two minutes. The road was laid by the Time Axis Company too, flat and cold. A notice on the toll window read: “Toll: the boredom of your commute through City B.”
+
+The first time she crossed, A-Zhen clutched her bag tight, afraid they would take away all the hours she had spent thinking about her husband. The machine swept over her and beeped: “Boredom this trip: zero minutes.” She breathed out.
+
+The toll collector stuck half his head out. “Big sister, not a single boring minute the whole way?”
+
+“No time for it,” she said.
+
+“Then no charge. Next.”
+
+After that she got off free every day. Her fellow passengers asked for her secret. “Think about the person you love most, and you won’t be bored,” she said. One of them tried it and came back shaking his head. “I thought about my wife. The more I thought, the sleepier I got.”
+
+“Then just pay.”
+
+A-Zhen once asked the toll collector, “Where does all the boredom go?”
+
+“Company says they use it to pave the roads.”
+
+“Pave the roads?”
+
+“Yep. Boring stuff holds up best under pressure.”
+
+In the seventh month, her husband didn’t make it. On the seventh day after he died, A-Zhen got on the train as usual. His old watch was in her pocket. Outside the window the streetlights fell back one by one. She thought of nothing at all; she only felt how long the road was.
+
+At the toll station, the machine whirred for a long time: “Boredom this trip: forty-two minutes. Payment due.”
+
+The collector was still the same young man. He looked at the screen, then at her, and tore a ticket from the drawer. “No charge today.”
+
+“Why no charge?”
+
+“Bereavement leave. It was just approved today.”
+
+“You have that kind of leave?”
+
+“We do now.”
+
+The ticket bore the Time Axis Company’s stamp. A-Zhen took it and saw a line of small print on the back: “Thank you for your patronage. Safe travels.”
+
+She walked out of the station holding the ticket. The wind blew, and she remembered she hadn’t paid those forty-two minutes after all—they were still in her head, safe and sound. She couldn’t bring herself to throw the ticket away. She folded it and slipped it into the pocket against her chest.
+
+That night she sat under the lamp and wound her husband’s old watch. The hands moved on, tick by tick. She went through those forty-two minutes again, from beginning to end.
+
+It really was long.

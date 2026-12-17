@@ -1,1 +1,57 @@
-IyBJZiB0aGUgVGhpcmQgRG9vciBIYWQgT3BlbmVkIG9uIHRoZSBGaXJzdCBEYXkKCk9uIHRoZSBmaXJzdCBkYXkgdGhlIEZyb250IEhhbGwgd2FzIGNvbXBsZXRlZCwgdGhlIHRoaXJkIGRvb3Igd2FzIGFscmVhZHkgb3Blbi4KCk9sZCBTaHVhbiBjYW1lIGluIHRocm91Z2ggdGhlIHNlY29uZCBkb29yLCBoaXMgc2hvZXMgc3RpbGwgZHJpcHBpbmcgd2F0ZXIuIEhlIGxvb2tlZCB1cCBhdCB0aGUgd2VzdCB3YWxsOiB0aGUgZmlyc3QgZG9vciB3YXMgbG93LCB0aGUgc2Vjb25kIG5hcnJvdywgdGhlIHRoaXJkIHdpZGUgb3Blbi4gSGUgYXNrZWQgbWU6IOKAnFdobyB1bmxvY2tlZCB0aGlzP+KAnQoK4oCcVGhlcmUgd2FzIG5ldmVyIGEgbG9jay7igJ0gSSBoYWQgYSBwaWVjZSBvZiBjaGFtb2lzIGluIG15IGhhbmQuIEknZCBjb21lIHRvIHdpcGUgdGhlIGhhbmRsZSwgYnV0IHRoZSBoYW5kbGUgd2FzIGNvdmVyZWQgaW4gdmVyZGlncmlzOyBub2JvZHkgaGFkIGV2ZXIgd2lwZWQgaXQuIFRoZSBkb29yIGRpZG4ndCBldmVuIGhhdmUgYSBrZXlob2xlLiDigJxJdCdzIGJlZW4gbGlrZSB0aGlzIGZyb20gdGhlIHN0YXJ0LuKAnQoKQS1MaWFuIGNhbWUgdXAgZnJvbSB0aGUgcml2ZXIsIHVuYWJsZSB0byBnbyBiYWNrLCBhbmQgc2F0IGRvd24gYnkgdGhlIGRvb3IuIFNoZSBsb29rZWQgaW4gdGhyb3VnaCB0aGUgdGhpcmQgZG9vcjog4oCcU3RlcHMuIEdvaW5nIHVwLuKAnSBBdW50IFpob3UsIGEgd292ZW4gc2FjayBvbiBoZXIgYmFjaywgaGFkIGp1c3QgZmluaXNoZWQgYXNraW5nIHdoZXJlIHRoZSBsaWJyYXJ5IHdhcyBhbmQgbGVhbmVkIGluIHRvIGxvb2sgdG9vOiDigJxBbnkgZHVzdCB1cCB0aGVyZT/igJ0KCuKAnERvbid0IGtub3cu4oCdCgrigJxJJ2xsIGdvIHVwIGFuZCBzZWUu4oCdCgpBbmQgdXAgc2hlIHdlbnQuIE9sZCBTaHVhbiBmb2xsb3dlZCBiZWhpbmQsIEEtTGlhbiBmb2xsb3dlZCwgYW5kIEkgZm9sbG93ZWQgdG9vLiBUZW4gdGhvdXNhbmQgc3RlcHMsIGtub3duIG9ubHkgdG8gdGhlIGZlZXQuIEF0IHRoZSB0b3AsIHdpbmQgY2FtZSBmcm9tIGFsbCBmb3VyIHNpZGVzLCBhbiBlbXB0eSBjaGFpciwgYSBjcmFjayBiZXR3ZWVuIHRoZSBicmlja3MuIFRoZXJlIHdhcyBubyBkb29yLCBhbmQgbm8gb25lIGVsc2UuIEF1bnQgWmhvdSBiZW50IGRvd24gYW5kIHdpcGVkIHRoZSBjcmFjayB3aXRoIGEgZmluZ2VyOiDigJxTdHJhbmdlLiBObyBkdXN0LuKAnQoKQWZ0ZXIgdGhleSBjYW1lIGJhY2ssIE9sZCBTaHVhbiB3cm90ZSBpbiB0aGUgRG9vciBMZWRnZXI6IOKAnFRoaXJkIGRvb3IsIG9wZW4gb24gdGhlIGZpcnN0IGRheS4gVXAgaXMgdGhlIHRvcC4gV2luZCwgY2hhaXIu4oCdIFRoZW4gaGUgdHVybmVkIHRvIHRoZSBjb2x1bW4gbWFya2VkIOKAnFdoYXQgSWbigJ0gYW5kIHBhdXNlZCBmb3IgYSBtb21lbnQuIFRoZSBjb2x1bW4gd2FzIGVtcHR5LgoKTm8gb25lIHNhaWQg4oCcV2hhdCBpZi7igJ0gVGhlIGRvb3Igd2FzIG9wZW4sIGFuZCB0aGUgdG9wIHdhcyBrbm93biB0byBiZSB0aGVyZTsgd2hlbiBndWVzdHMgY2FtZSB0aGV5IGNsaW1iZWQgaXQsIGNhbWUgZG93biwgaGFkIGEgY3VwIG9mIHRlYSwgYW5kIGxlZnQuIEV2ZXJ5IGRheSBiZWZvcmUgY2xvc2luZywgT2xkIFNodWFuIGNhbGxlZCBpbnRvIHRoZSBzZWNvbmQgZG9vcjog4oCcQW55b25lIHN0aWxsIGhlcmU/4oCdIEEtTGlhbiBjYWxsZWQgd2l0aCBoaW0uIFRoZW4gdGhlIHR3byBvZiB0aGVtIGFuc3dlcmVkIHRoZW1zZWx2ZXM6IOKAnE5vIG9uZS7igJ0gQXVudCBaaG91IHN3ZXB0IHRoZSBzdGFpcnMgdGhyZWUgdGltZXMgYSBkYXkuIE15IGNoYW1vaXMgd2VudCB1bnVzZWQ7IEkgdG9vayBpdCB0byB3aXBlIHRoZSByaW0gb2YgdGhlIGZvdW50YWluLgoKV2hlbiBpdCBjYW1lIHRpbWUgdG8gdHVybiBvZmYgdGhlIGxpZ2h0cywgT2xkIFNodWFuIHN3aXRjaGVkIHRoZW0gb2ZmIG9uZSBieSBvbmXigJRhIGh1bmRyZWQgYW5kIHR3ZW50eSBsYW1wcywgYWxsIG91dC4KCuKAnE5vdCBsZWF2aW5nIG9uZSBvbj/igJ0gSSBhc2tlZC4KCuKAnEZvciB3aG9tP+KAnSBoZSBzYWlkLgoKVGhlIGRvb3Igd2FzIG9wZW4uIEV2ZXJ5b25lIHdobyB3YXMgbWVhbnQgdG8gY29tZSBoYWQgY29tZS4KCkd1ZXN0cyBvZnRlbiBhc2tlZDog4oCcV2hhdCdzIHRoZSBzdG9yeSBiZWhpbmQgdGhpcyBkb29yP+KAnQoK4oCcTm8gc3Rvcnks4oCdIE9sZCBTaHVhbiBzYWlkLiDigJxJdCdzIGJlZW4gb3BlbiBzaW5jZSB0aGUgZmlyc3QgZGF5LuKAnQoKVGhlIGd1ZXN0IHdvdWxkIHNheSDigJxPaCzigJ0gYW5kIGdvIHVwLgoKT25lIG5pZ2h0LCBPbGQgU2h1YW4gd3JvdGUgYSBsaW5lIGluIHRoZSBibGFuayBjb2x1bW4gb2YgdGhlIERvb3IgTGVkZ2VyOiDigJxXaGF0IGlmIHRoaXMgZG9vciBoYWQgb3BlbmVkIGEgZmV3IHllYXJzIGxhdGVyP+KAnQoKVGhlIG1vbWVudCBoZSBzZXQgZG93biBoaXMgcGVuLCBhIG5ldyBkb29yIGdyZXcgb3V0IG9mIHRoZSB3ZXN0IHdhbGwgd2l0aCBhIGNsaWNrLiBIZSBwdXNoZWQgaXQgb3BlbjsgYmVoaW5kIGl0IHdhcyBhbm90aGVyIEZyb250IEhhbGw6IHRoZSBzYW1lIGxhbXBzLCB0aGUgc2FtZSBnb2xkLXRocmVhZCBjYXJwZXQuIE9ubHkgdGhlcmUsIHRoZSB0aGlyZCBkb29yIHdhcyBzaHV0OyBhIHRocmVhZCBvZiBsaWdodCBsZWFrZWQgdGhyb3VnaCB0aGUgY3JhY2ssIGFuZCB0aGUgaGFuZGxlIHdhcyBwb2xpc2hlZCB0byBhIHNoaW5lLiBBIGdpcmwgd2FzIGNyb3VjaGVkIGJlZm9yZSB0aGUgZG9vciwgd2lwaW5nIGl0IHdpdGggYSBjaGFtb2lzLCBhZ2FpbiBhbmQgYWdhaW4uIEhlciBwcm9maWxlIGxvb2tlZCBsaWtlIG1pbmUuCgrigJxXaG8gYXJlIHlvdT/igJ0gT2xkIFNodWFuIGFza2VkLgoK4oCcVGhlIGRvb3Ita2VlcGVyLuKAnSBTaGUgZGlkbid0IHJhaXNlIGhlciBoZWFkLiDigJxUaGlzIGRvb3IgaXNuJ3Qgb3BlbiB5ZXQuIFdoZW4gaXQgb3BlbnMgc29tZWRheSwgSSdsbCBiZSB0aGUgZmlyc3Qgb25lIGluLuKAnQoKT2xkIFNodWFuIHB1bGxlZCB0aGUgZG9vciBoYWxmLXNodXQgYW5kIHdlbnQgYmFjayB0byBzaXQgZm9yIGEgbG9uZyB3aGlsZS4gQS1MaWFuIGFza2VkOiDigJxXaGF0IGRpZCB5b3Ugc2VlP+KAnQoK4oCcSSBzYXcgdGhhdCB3ZSBuZXZlciBoYWQgdG8gd2FpdC7igJ0KClRoZSBuZXh0IGRheSwgT2xkIFNodWFuIGZvdW5kIGEgbmV3IGNoYW1vaXMgZnJvbSBzb21ld2hlcmUgYW5kIHdlbnQgdG8gc3RhbmQgYmVmb3JlIHRoZSB0aGlyZCBkb29yLgoK4oCcVGhlIGRvb3IncyBvcGVuLiBXaGF0IGFyZSB5b3Ugd2lwaW5nIGl0IGZvcj/igJ0KCuKAnFRvIG1ha2UgaXQgYnJpZ2h0ZXIs4oCdIGhlIHNhaWQuIOKAnE92ZXIgdGhlcmUsIGl0IGlzbid0IG9wZW4geWV0LuKAnQoKRnJvbSB0aGVuIG9uLCB0aGUgaGFuZGxlIG9mIHRoZSB0aGlyZCBkb29yIHdhcyB3aXBlZCB0aHJlZSB0aW1lcyBhIGRheeKAlG5vdCByZWNvcmRlZCBpbiB0aGUgRG9vciBMZWRnZXIuIE9wZW4gb3Igbm90LCBpdCB3YXMgd2lwZWQuCgpUaGUgbmV3IGRvb3Igd2FzIG5vdCBjbG9zZWQuIE5vdyBhbmQgdGhlbiBJIHdlbnQgb3ZlciB0byBsb29rOiB0aGUgZG9vciBvbiB0aGF0IHNpZGUgd2FzIHN0aWxsIHNodXQsIGFuZCBhbm90aGVyIG1lIGNyb3VjaGVkIGJlZm9yZSBpdCwgd2lwaW5n4oCUb25jZSwgdHdpY2UsIHRocmVlIHRpbWVzLgoKU2hlIHdpcGVkIHRocmVlIHRpbWVzOyBJIGNvdW50ZWQgdGhyZWUgdGltZXMu
+# If the Third Door Had Opened on the First Day
+
+On the first day the Front Hall was completed, the third door was already open.
+
+Old Shuan came in through the second door, his shoes still dripping water. He looked up at the west wall: the first door was low, the second narrow, the third wide open. He asked me: “Who unlocked this?”
+
+“There was never a lock.” I had a piece of chamois in my hand. I'd come to wipe the handle, but the handle was covered in verdigris; nobody had ever wiped it. The door didn't even have a keyhole. “It's been like this from the start.”
+
+A-Lian came up from the river, unable to go back, and sat down by the door. She looked in through the third door: “Steps. Going up.” Aunt Zhou, a woven sack on her back, had just finished asking where the library was and leaned in to look too: “Any dust up there?”
+
+“Don't know.”
+
+“I'll go up and see.”
+
+And up she went. Old Shuan followed behind, A-Lian followed, and I followed too. Ten thousand steps, known only to the feet. At the top, wind came from all four sides, an empty chair, a crack between the bricks. There was no door, and no one else. Aunt Zhou bent down and wiped the crack with a finger: “Strange. No dust.”
+
+After they came back, Old Shuan wrote in the Door Ledger: “Third door, open on the first day. Up is the top. Wind, chair.” Then he turned to the column marked “What If” and paused for a moment. The column was empty.
+
+No one said “What if.” The door was open, and the top was known to be there; when guests came they climbed it, came down, had a cup of tea, and left. Every day before closing, Old Shuan called into the second door: “Anyone still here?” A-Lian called with him. Then the two of them answered themselves: “No one.” Aunt Zhou swept the stairs three times a day. My chamois went unused; I took it to wipe the rim of the fountain.
+
+When it came time to turn off the lights, Old Shuan switched them off one by one—a hundred and twenty lamps, all out.
+
+“Not leaving one on?” I asked.
+
+“For whom?” he said.
+
+The door was open. Everyone who was meant to come had come.
+
+Guests often asked: “What's the story behind this door?”
+
+“No story,” Old Shuan said. “It's been open since the first day.”
+
+The guest would say “Oh,” and go up.
+
+One night, Old Shuan wrote a line in the blank column of the Door Ledger: “What if this door had opened a few years later?”
+
+The moment he set down his pen, a new door grew out of the west wall with a click. He pushed it open; behind it was another Front Hall: the same lamps, the same gold-thread carpet. Only there, the third door was shut; a thread of light leaked through the crack, and the handle was polished to a shine. A girl was crouched before the door, wiping it with a chamois, again and again. Her profile looked like mine.
+
+“Who are you?” Old Shuan asked.
+
+“The door-keeper.” She didn't raise her head. “This door isn't open yet. When it opens someday, I'll be the first one in.”
+
+Old Shuan pulled the door half-shut and went back to sit for a long while. A-Lian asked: “What did you see?”
+
+“I saw that we never had to wait.”
+
+The next day, Old Shuan found a new chamois from somewhere and went to stand before the third door.
+
+“The door's open. What are you wiping it for?”
+
+“To make it brighter,” he said. “Over there, it isn't open yet.”
+
+From then on, the handle of the third door was wiped three times a day—not recorded in the Door Ledger. Open or not, it was wiped.
+
+The new door was not closed. Now and then I went over to look: the door on that side was still shut, and another me crouched before it, wiping—once, twice, three times.
+
+She wiped three times; I counted three times.

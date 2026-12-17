@@ -1,1 +1,64 @@
-IyBUaGUgRmlyc3QgV2FyCgpJbiB0aGUgdGhpcmQgeWVhciBvZiB0aGUgRmlyc3QgV2FyLCBJIHdhcyB0cmFuc2ZlcnJlZCB0byBDaXR5IEIgTm9ydGggU3RhdGlvbiB0byB3b3JrIGFzIGEgY2xlcmsgYXQgdGhlIFZvbHVudGFyeSBFcmFzdXJlIFJlZ2lzdHJ5LgoKQSBmb2xkaW5nIHRhYmxlLCB0d28gY2hhaXJzLCBhIHN0YWNrIG9mIEFwcGxpY2F0aW9ucyBmb3IgVm9sdW50YXJ5IEVyYXN1cmUuIFRoZSBsaW5lIHJhbiBmcm9tIG9uZSBlbmQgb2YgdGhlIHBsYXRmb3JtIHRvIHRoZSBvdGhlciwgcGVyZmVjdGx5IHF1aWV04oCUbm8gY3J5aW5nLCBubyBmdXNzLiBQZW9wbGUgd2hvIGhhdmUgZm91Z2h0IGZvciB0aHJlZSB5ZWFycyBhcmUgdmVyeSBwb2xpdGUuCgpUaGUgYXBwbGljYXRpb24gaGFkIG9ubHkgdGhyZWUgY2xhdXNlczoKCkkuIEksIHRoZSB1bmRlcnNpZ25lZCwgYW0gYmVpbmcgZXJhc2VkIG9mIG15IG93biBmcmVlIHdpbGwuIFRoaXMgaXMgbmVpdGhlciBtdXJkZXIgbm9yIHN1aWNpZGUuCklJLiBBZnRlciBlcmFzdXJlIEkgc2hhbGwgbm8gbG9uZ2VyIGV4aXN0LCBhbmQgYWxsIHJlY29yZHMgY29uY2VybmluZyBtZSBzaGFsbCB2YW5pc2ggd2l0aCBtZS4KSUlJLiBGYW1pbHkgbWVtYmVycyBhcmUgYXNrZWQgbm90IHRvIHNlYXJjaCBmb3IgbWUuCgpUaGUgdGhpcmQgY2xhdXNlIHdhcyBhIHByaW50aW5nIGVycm9yLiBBZnRlciBlcmFzdXJlLCB3aGF0IGZhbWlseSB3b3VsZCB0aGVyZSBiZT8gQnV0IHdoZW4gcGVvcGxlIGdvdCB0byB0aGF0IGZpZWxkLCB0aGV5IHN0aWxsIHdyb3RlIGEgbmFtZS4KCuKAnE5hbWU/4oCdCuKAnFpob3UgWGlhb21hbi7igJ0K4oCcQWdlP+KAnQrigJxOaW5ldGVlbi7igJ0K4oCcUmVhc29uIGZvciBlcmFzdXJlP+KAnQrigJxJbmZpbml0ZSBSZXRyb3NwZWN0aW9uLuKAnQoKVGhpcyB3YXMgdGhlIHNpeHR5LXNlY29uZCB0aW1lIEnigJlkIGhlYXJkIGl0IHRvZGF5LiBNb3N0IHBlb3BsZSB3aG8gY2FtZSBmaWxsZWQgaW4gdGhvc2UgZm91ciB3b3Jkcy4gSW5maW5pdGUgUmV0cm9zcGVjdGlvbiBtZWFudCBiZWluZyBzZW50IGJhY2sgdG8gYmVmb3JlIHRoZSBzaGVsbCBsYW5kZWQsIHRvIGJlIGhpdCBhbGwgb3ZlciBhZ2FpbjsgYW5kIHdoZW4gaXQgd2FzIG92ZXIsIGJhY2sgdG8gdGhhdCBzZWNvbmQgb25jZSBtb3JlLiBJbiB0aGUgZmlyc3QgZGF5cyBvZiB0aGUgd2FyLCBldmVyeW9uZSB0aG91Z2h0IGl0IHdhcyBhIGZpbmUgdGhpbmc6IHRoZSBsb29rYmFjayBkZXZpY2VzIHRoZSBUaW1lIEF4aXMgQ29tcGFueSBoYW5kZWQgb3V0IGxldCB0aGVtIHJlZG8gYSBzdHJheSBzaGVsbCwgcmVkbyBhIG1hbiB3aG8gZGllZCBieSBtaXN0YWtlLiBPbmx5IGxhdGVyIGRpZCB0aGV5IHVuZGVyc3RhbmQgdGhhdCBvbmx5IHRoZSB0aW1lIGNvdWxkIGJlIHJlZG9uZTsgbm90IG9uZSBiaXQgb2YgdGhlIHBhaW4gd2FzIHNwYXJlZC4KCuKAnFdoeSBub3QgZ28gdG8gdGhlIEh1bWFuIFNlbGVjdGlvbj/igJ0gSSBhc2tlZC4g4oCcSSBoZWFyIHRoZSBkZWFkIGNhbiBiZSByZWJvcm4gdGhlcmUu4oCdCuKAnEnigJl2ZSBiZWVuLiBTaXggdGltZXMuIEV2ZXJ5IHRpbWUsIEkgd2FzIHRoZSBvbmUgbGVmdCBzdGFuZGluZyBhdCB0aGUgZW5kLuKAnSBTaGUgcGF1c2VkLiDigJxUb28gbXVjaCBsdWNrIGlzIGFuIGlsbG5lc3MgdG9vLuKAnQoK4oCcSG93IG1hbnkgdGltZXMgZGlkIHlvdSBkaWU/4oCdCuKAnEkgY291bnQgdG8gYSB0aG91c2FuZCwgdGhlbiBpdCBzdGFydHMgb3ZlciwgYW5kIG9uY2UgaXQgc3RhcnRzIG92ZXIgSeKAmXZlIGZvcmdvdHRlbiB3aGVyZSBJIGdvdCB0by4gSSBzY3JhdGNoZWQgdGFsbHkgbWFya3Mgb24gdGhlIHdhbGwsIGJ1dCB0aGUgbmV4dCBkYXkgaXQgd2FzIHR3byBv4oCZY2xvY2sgYWdhaW4sIGFuZCB0aGUgd2FsbCB3YXMgY2xlYW4u4oCdCuKAnFlvdeKAmXZlIHRob3VnaHQgaXQgdGhyb3VnaD/igJ0K4oCcSeKAmXZlIHRob3VnaHQgaXQgdGhyb3VnaC7igJ0K4oCcVGhpcyBpc27igJl0IHN1aWNpZGU/4oCdCuKAnE5vLuKAnQrigJxUaGVuIHdoYXQgaXMgaXQ/4oCdCuKAnEl04oCZcyBjbG9ja2luZyBvdXQu4oCdCgpJIHN0YW1wZWQgdGhlIGZvcm0uIFNoZSB3YWxrZWQgdGhyb3VnaCB0aGUgZG9vciwgYW5kIHRoZSBuYW1lIG9uIHRoZSBwYXBlciBmYWRlZC4gSSB0dXJuZWQgdG8gdGhlIG5leHQgcGFnZS4gSXQgd2FzIGNsZWFuLgoKVGhhdCBkYXkgSSBzdGFtcGVkIG1vcmUgdGhhbiB0d28gdGhvdXNhbmQgdGltZXMuIEF0IG5pZ2h0IEkgd2FzIHRoZSBvbmx5IG9uZSBsZWZ0IGluIHRoZSB3aG9sZSBidWlsZGluZy4gSSBsb29rZWQgZG93biBhdCB0aGUgcGVuIGluIG15IGhhbmQsIHRoZW4gYXQgdGhlIGJsYW5rIGFwcGxpY2F0aW9ucyBvbiB0aGUgZGVzay4KClNvbWVvbmUgY2FsbGVkIGZyb20gb3V0c2lkZSB0aGUgZG9vcjog4oCcQ2xlcmssIHRpbWUgdG8gZ28hIENpdHkgQiBpcyBidWlsZGluZyBhIG5ldyBzdGF0aW9uIeKAnQoKSSBwaWNrZWQgdXAgdGhlIHBlbiBhbmQgd3JvdGUgbXkgbmFtZSBpbiB0aGUgYXBwbGljYW50IGZpZWxkLiBJbiB0aGUgcmVhc29uIGZpZWxkLCBJIHRob3VnaHQgZm9yIGEgbW9tZW50LCB0aGVuIHdyb3RlOiBUaXJlZC4KClRoZSBuZXh0IGRheSwgbXkgc3VwZXJ2aXNvciBzZW50IG15IGZvcm0gYmFjay4g4oCcQSBjbGVyayBjYW7igJl0IGJlIGVyYXNlZC4gSWYgeW91IGdvLCB3aG/igJlzIGdvaW5nIHRvIHJlY29yZCB0aGVzZSBuYW1lcz/igJ0KCuKAnFRoZXkgYWxsIGZhZGUgYW55d2F5LuKAnQoK4oCcRmFkZWQgb3Igbm90LCBzb21lYm9keSBoYXMgdG8gdHVybiB0aGUgcGFnZXMu4oCdCgpMYXRlciwgQ2l0eSBCIGJ1aWx0IHRoZSBsYXJnZXN0IHN0YXRpb24gaW4gdGhlIHdob2xlIHRlcnJpdG9yeS4gQWxsIHRoZSBsZXR0ZXIgY2l0aWVzIHdlcmUgY29ubmVjdGVkIGJ5IHJvYWRzIHRoYXQgcmFuIHRocm91Z2ggQ2l0eSBCOyBDaXR5IEMgd2FzIHRoZSBzdW0gb2YgYWxsIHRob3NlIHJvYWRzLiBBdCB0aGUgcmliYm9uLWN1dHRpbmcsIHRoZSBvZmZpY2lhbCBvbnN0YWdlIHNhaWQgdGhhdCBmcm9tIG5vdyBvbiwgbm8gb25lIHdvdWxkIGV2ZXIgZ2V0IGxvc3QgYWdhaW4uCgpBZnRlciB0aGUgd2FyIEkgd2FzIHRyYW5zZmVycmVkIHRvIHNlbGwgdGlja2V0cyBhdCB0aGUgbmV3IHN0YXRpb24uIENpdHkgQiBoYWQgbm8gcGVybWFuZW50IHJlc2lkZW50czsgZXZlcnlvbmUgd2hvIHBhc3NlZCB0aHJvdWdoIHdhcyBjaGFuZ2luZyB0cmFpbnMuIFlvdSBkaWRu4oCZdCBuZWVkIGEgbmFtZSB0byBidXkgYSB0aWNrZXTigJR0aGUgc3R1YiBwcmludGVkIG9ubHkgdGhlIHNlYXQgbnVtYmVyLgoKU29tZW9uZSBoYW5kZWQgbWUgYSBjcnVtcGxlZCBhcHBsaWNhdGlvbiBmb3JtIGFuZCBhc2tlZCBpZiBpdCBjb3VsZCBiZSByZWZ1bmRlZC4KCkkgc2FpZCwg4oCcTm8gcmVmdW5kcy7igJ0KCuKAnEl0IHNheXMgdm9sdW50YXJ5IGVyYXN1cmUgb24gaXQu4oCdCgrigJxZZXMu4oCdCgrigJxXZWxsLCBJIGRvbuKAmXQgd2FudCB0byBiZSB2b2x1bnRhcnkgYW55bW9yZS7igJ0KCkkgbG9va2VkIGF0IGhpbSwgdGhlbiBhdCB0aGUgcGVvcGxlIHF1ZXVpbmcgYmVoaW5kIGhpbS4g4oCcTmV4dC7igJ0K
+# The First War
+
+In the third year of the First War, I was transferred to City B North Station to work as a clerk at the Voluntary Erasure Registry.
+
+A folding table, two chairs, a stack of Applications for Voluntary Erasure. The line ran from one end of the platform to the other, perfectly quiet—no crying, no fuss. People who have fought for three years are very polite.
+
+The application had only three clauses:
+
+I. I, the undersigned, am being erased of my own free will. This is neither murder nor suicide.
+II. After erasure I shall no longer exist, and all records concerning me shall vanish with me.
+III. Family members are asked not to search for me.
+
+The third clause was a printing error. After erasure, what family would there be? But when people got to that field, they still wrote a name.
+
+“Name?”
+“Zhou Xiaoman.”
+“Age?”
+“Nineteen.”
+“Reason for erasure?”
+“Infinite Retrospection.”
+
+This was the sixty-second time I’d heard it today. Most people who came filled in those four words. Infinite Retrospection meant being sent back to before the shell landed, to be hit all over again; and when it was over, back to that second once more. In the first days of the war, everyone thought it was a fine thing: the lookback devices the Time Axis Company handed out let them redo a stray shell, redo a man who died by mistake. Only later did they understand that only the time could be redone; not one bit of the pain was spared.
+
+“Why not go to the Human Selection?” I asked. “I hear the dead can be reborn there.”
+“I’ve been. Six times. Every time, I was the one left standing at the end.” She paused. “Too much luck is an illness too.”
+
+“How many times did you die?”
+“I count to a thousand, then it starts over, and once it starts over I’ve forgotten where I got to. I scratched tally marks on the wall, but the next day it was two o’clock again, and the wall was clean.”
+“You’ve thought it through?”
+“I’ve thought it through.”
+“This isn’t suicide?”
+“No.”
+“Then what is it?”
+“It’s clocking out.”
+
+I stamped the form. She walked through the door, and the name on the paper faded. I turned to the next page. It was clean.
+
+That day I stamped more than two thousand times. At night I was the only one left in the whole building. I looked down at the pen in my hand, then at the blank applications on the desk.
+
+Someone called from outside the door: “Clerk, time to go! City B is building a new station!”
+
+I picked up the pen and wrote my name in the applicant field. In the reason field, I thought for a moment, then wrote: Tired.
+
+The next day, my supervisor sent my form back. “A clerk can’t be erased. If you go, who’s going to record these names?”
+
+“They all fade anyway.”
+
+“Faded or not, somebody has to turn the pages.”
+
+Later, City B built the largest station in the whole territory. All the letter cities were connected by roads that ran through City B; City C was the sum of all those roads. At the ribbon-cutting, the official onstage said that from now on, no one would ever get lost again.
+
+After the war I was transferred to sell tickets at the new station. City B had no permanent residents; everyone who passed through was changing trains. You didn’t need a name to buy a ticket—the stub printed only the seat number.
+
+Someone handed me a crumpled application form and asked if it could be refunded.
+
+I said, “No refunds.”
+
+“It says voluntary erasure on it.”
+
+“Yes.”
+
+“Well, I don’t want to be voluntary anymore.”
+
+I looked at him, then at the people queuing behind him. “Next.”

@@ -1,1 +1,37 @@
-IyBNZW1vcnkgSXMgYSBNaWxsc3RvbmUKCihGdXR1cmUgWWVhciDCtyBMZXR0ZXIgVGhyZWUpCgpGZW1hbGUgWWU6CgpZb3UncmUgb3V0LiBUaGUgY2hhaXIgaW4gdGhlIHNlY29uZCByb3cgYnkgdGhlIEFyY2hpdmUncyBlYXN0IHdhbGwgaGFzIHNvbWVvbmUgaW4gaXQgYWdhaW4uIEkgd2Fsa2VkIHBhc3QgdHdpY2UgYW5kIGRpZG4ndCBkYXJlIHRvIGJlIHN1cmU7IGl0IHdhcyB5b3Ugd2hvIGxvb2tlZCB1cCBmaXJzdCBhbmQgY2FsbGVkIG91dCDigJxtYWxlIFllLuKAnQoKSSB3ZW50IHRvIGFzayB0aGUgc3VwZXJ2aXNvci4gWW91ciBsZWF2ZSBzbGlwIHNheXM6IGFkbWl0dGVkIFdlZG5lc2RheSwgZGlzY2hhcmdlZCBXZWRuZXNkYXksIG9uZSBkYXkuCgooSW5zaWRlLCB5b3UgY291bnRlZCBmb3J0eS10d28gdHViZXMgb2YgdG9vdGhwYXN0ZS4pCgpPbmUgZGF5IGNhbid0IGhvbGQgZm9ydHktdHdvIHR1YmVzIG9mIHRvb3RocGFzdGUuIEkgdGhvdWdodCBhYm91dCBpdCB0aGUgd2hvbGUgd2F5IGJhY2suIFRoZSBBeGlzIG9ubHkgcmVjb3JkcyBncmFkdWF0aW9uczogeW91IG9jY3VweSBvbmUgbWFyayBvbiB0aGUgQXhpcywgYW5kIFdlZG5lc2RheSBvY2N1cGllcyBvbmUgbWFyaywgbm8gbW9yZSwgbm8gbGVzcy4gQnV0IHRoZSBBeGlzIGNhbiBtZWFzdXJlIHdoZXJlIHlvdSBhcmU7IGl0IGNhbid0IG1lYXN1cmUgaG93IGxvbmcgeW91IHNwZW50IHRoZXJlLiBEYXlzIGFyZW4ndCBsaXZlZCBieSB0aGUgbWFyay4gRGF5cyBoYXZlIHRvIGJlIGdyb3VuZC4KCllvdSBhc2tlZCBtZSB3aGF0IG1lbW9yeSBpcy4gSSBzYWlkLCBhIG1pbGxzdG9uZS4KClRoZSB1cHBlciBzdG9uZSBpcyB5ZXN0ZXJkYXksIHRoZSBsb3dlciBzdG9uZSBpcyB0b2RheS4gVGhlIHdoZWF0IHNsaXBzIGRvd24gdGhyb3VnaCB0aGUgZXllIG9mIHRoZSBtaWxsIGFuZCBjb21lcyBvdXQgZmluZSBhbmQgd2hpdGU7IGxldCBnbyB3aXRoIHlvdXIgaGFuZCBhbmQgaXQgZmxpZXMuIE5vYm9keSBjYW4gcGljayBhIHNpbmdsZSBncmFpbiBvZiB3aGVhdCBiYWNrIG91dCBvZiB0aGUgZmxvdXIuIEJ1dCBpdCBjYW4ndCBub3QgYmUgZ3JvdW5kOiB3aGVhdCBsZWZ0IGluIGEgZGFtcCBwbGFjZSB3aWxsIHNwcm91dCwgYW5kIG9uY2UgaXQgc3Byb3V0cyBpdCBjYW4ndCBiZSBtYWRlIGludG8gYSBtZWFsLiBUaGUgc2hlbHZlcyBpbiB0aGUgQXJjaGl2ZSBwcmVzcyBvbmUgdGllciBvbiBhbm90aGVyIGFuZCBuZXZlciBsZWF2ZSBhIHNwYWNlIGVtcHR5OyBhIG1pbGxzdG9uZSBkb2Vzbid0IHR1cm4gZW1wdHkgZWl0aGVy4oCUd2l0aCBubyBuZXcgd2hlYXQsIGl0IGdyaW5kcyB0aGUgb2xkLiBPbiB0aGUgZGF5cyB5b3Ugd2VyZSBnb25lLCBJIGdyb3VuZCBub3RoaW5nIGJ1dCB0aGUgb2xkLgoKKEkgbGlrZSB0byBzbGlwIGluIGFzaWRlcyB3aGVuIEkgbGVjdHVyZS4gTXkgc3R1ZGVudHMgc2F5IE1yLiBZZSdzIHBhcmVudGhlc2VzIGFyZSBsb25nZXIgdGhhbiB0aGUgdGV4dC4gVGhleSBkb24ndCBrbm93IHRoYXQgdGhlIHRleHQgaXMgZm9yIHRoZSBBY2FkZW1pYyBBZmZhaXJzIE9mZmljZSwgYW5kIHRoZSBwYXJlbnRoZXNlcyBhcmUgZm9yIHlvdSBhbG9uZS4pCgpZb3UncmUgYWZyYWlkIHlvdSdsbCBmb3JnZXQgbXkgbmFtZS4gSSd2ZSB0aG91Z2h0IGl0IG92ZXIgZm9yIHlvdTogaWYgeW91IGZvcmdldCwgYXNrLiBZb3UgYXNrIG9uY2UgYSBkYXksIGFuZCBJIGFuc3dlciBvbmNlIGEgZGF5LiBTaXggaHVuZHJlZCB0aW1lcyBhIHllYXIsIHNpeCB0aG91c2FuZCB0aW1lcyBpbiB0ZW4geWVhcnMuIEEgbWlsbHN0b25lIHR1cm5pbmcgdGhhdCBsb25nIHdvdWxkIGJlIHBvbGlzaGVkIGJyaWdodC4gV2hlbiB5b3UgYXNrLCBkb24ndCBjYWxsIG91dCDigJxZZSBZYW93ZW7igJ3igJRjYWxsIOKAnG1hbGUgWWUu4oCdIEknbGwgdHVybiBteSBoZWFkIGZhc3Rlci4KCihUb2RheSB1cHN0YWlycyBhIHN0dWRlbnQgY2FsbGVkIG91dCDigJxZZSBZYW93ZW4u4oCdIEkgdHVybmVkIG15IGhlYWQgZmFzdGVyIHRoYW4gZXZlcuKAlG9ubHkgdGhlbiByZW1lbWJlcmluZyB0aGF0IGl0IHdhc24ndCBtZSBiZWluZyBjYWxsZWQuKQoKTGFzdCB0aW1lIGF0IFdhbmdzZW5kZSwgSSBzdG9vZCBhdCB0aGUgZG9vciBmb3IgZm9ydHkgbWludXRlcyBhbmQgZ290IG91dCBvbmx5IHRocmVlIHdvcmRzOiB5b3UndmUgbG9zdCB3ZWlnaHQuCgooVGhlcmUgd2FzIG1vcmUgdGhhbiB0aHJlZSB3b3Jkcycgd29ydGggSSB3YW50ZWQgdG8gc2F5LiBJdCB3YXMgYWxsIHdyaXR0ZW4gZG93biBpbiB0aGUgcGFyZW50aGVzZXM7IGJ5IHRoZSB0aW1lIGl0IHJlYWNoZWQgbXkgbGlwcywgb25seSB0aG9zZSB0aHJlZSB3ZXJlIGxlZnQuKQoKSSBoYXZlIG5vIGNsYXNzIHRvbW9ycm93IGFmdGVybm9vbi4gV2hlbiB5b3UgZ2V0IG9mZiB3b3JrLCBJJ2xsIHdhaXQgZm9yIHlvdSBvdXRzaWRlIHRoZSBzZWNvbmQgcm93IGJ5IHRoZSBlYXN0IHdhbGwuIFdlJ2xsIHdhbGvigJRubyBiaWN5Y2xlLiBMYXN0IHRpbWUgeW91IHNhaWQgeW91J2Qgd2Fsa2VkIHRoZSBjb3JyaWRvciBmcm9tIG9uZSBlbmQgdG8gdGhlIG90aGVyOyB0aGlzIHRpbWUgd2UnbGwgdGFrZSBhIHNob3J0ZXIgd2F5LgoK4oCUIFllIFlhb3dlbiAobWFsZSkKClAuUy4gSGF2ZSB5b3UgdXNlZCB0aGUgcmVnaXN0ZXI/IFNhdmUgMDAxIGZvciBtZS4gV2hvZXZlcidzIHNlY29uZCBoYXMgdG8gYXNrIG1lIGZpcnN0LgoKQWxzbzogdGhpcyBxdWVzdGlvbiB3b24ndCBiZSBvbiB0aGUgZXhhbS4KCkFkZGVuZHVtOiBNeSBzdHVkZW50cyB1c2VkIHRvIGFzaywg4oCcV2hlcmUgZG8gd2UgY29tZSBmcm9tP+KAnSBJIGFuc3dlcmVkLCDigJxGcm9tIHRoZSB3b3JkIOKAmGNvbWXigJku4oCdIE5vdyBJJ2xsIGFkZCBoYWxmIGEgc2VudGVuY2U6IGFsc28gZnJvbSB0aGUgd29yZCDigJhyZXR1cm4u4oCZIEFuIG91dGVyIGZyYW1lIGFuZCBhbiBpbm5lciBtb3V0aOKAlHRoZSBkb29yIGlzbid0IGxvY2tlZCwgc28gYSBwZXJzb24gY2FuIGNvbWUgYmFjayBpbi4K
+# Memory Is a Millstone
+
+(Future Year · Letter Three)
+
+Female Ye:
+
+You're out. The chair in the second row by the Archive's east wall has someone in it again. I walked past twice and didn't dare to be sure; it was you who looked up first and called out “male Ye.”
+
+I went to ask the supervisor. Your leave slip says: admitted Wednesday, discharged Wednesday, one day.
+
+(Inside, you counted forty-two tubes of toothpaste.)
+
+One day can't hold forty-two tubes of toothpaste. I thought about it the whole way back. The Axis only records graduations: you occupy one mark on the Axis, and Wednesday occupies one mark, no more, no less. But the Axis can measure where you are; it can't measure how long you spent there. Days aren't lived by the mark. Days have to be ground.
+
+You asked me what memory is. I said, a millstone.
+
+The upper stone is yesterday, the lower stone is today. The wheat slips down through the eye of the mill and comes out fine and white; let go with your hand and it flies. Nobody can pick a single grain of wheat back out of the flour. But it can't not be ground: wheat left in a damp place will sprout, and once it sprouts it can't be made into a meal. The shelves in the Archive press one tier on another and never leave a space empty; a millstone doesn't turn empty either—with no new wheat, it grinds the old. On the days you were gone, I ground nothing but the old.
+
+(I like to slip in asides when I lecture. My students say Mr. Ye's parentheses are longer than the text. They don't know that the text is for the Academic Affairs Office, and the parentheses are for you alone.)
+
+You're afraid you'll forget my name. I've thought it over for you: if you forget, ask. You ask once a day, and I answer once a day. Six hundred times a year, six thousand times in ten years. A millstone turning that long would be polished bright. When you ask, don't call out “Ye Yaowen”—call “male Ye.” I'll turn my head faster.
+
+(Today upstairs a student called out “Ye Yaowen.” I turned my head faster than ever—only then remembering that it wasn't me being called.)
+
+Last time at Wangsende, I stood at the door for forty minutes and got out only three words: you've lost weight.
+
+(There was more than three words' worth I wanted to say. It was all written down in the parentheses; by the time it reached my lips, only those three were left.)
+
+I have no class tomorrow afternoon. When you get off work, I'll wait for you outside the second row by the east wall. We'll walk—no bicycle. Last time you said you'd walked the corridor from one end to the other; this time we'll take a shorter way.
+
+— Ye Yaowen (male)
+
+P.S. Have you used the register? Save 001 for me. Whoever's second has to ask me first.
+
+Also: this question won't be on the exam.
+
+Addendum: My students used to ask, “Where do we come from?” I answered, “From the word ‘come’.” Now I'll add half a sentence: also from the word ‘return.’ An outer frame and an inner mouth—the door isn't locked, so a person can come back in.

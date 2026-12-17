@@ -1,1 +1,67 @@
-IyBOZXZlciBUZXN0IFlvdXIgT3duIERvb3IKCldoZW4gWmh1IFd1cGluZyB0b29rIG1lIG9uIGFzIGhlciBhcHByZW50aWNlLCB0aGUgZmlyc3QgZGF5IHNoZSB0YXVnaHQgbWUgb25seSBvbmUgcnVsZToKCuKAnE5ldmVyIHRlc3QgeW91ciBvd24gZG9vci7igJ0KClNoZSBjYXJ2ZWQgdGhpcyBydWxlIGludG8gdGhlIGNvcm5lciBvZiB0aGUgZGVzaywgZGVlcCBlbm91Z2ggdG8gZ3JpcCBhIGNvaW4uIEJlc2lkZSBpdCB3ZXJlIHRocmVlIG1vcmUgbGluZXMgaW4gc21hbGwgbGV0dGVyczogRG9uJ3QgcHVzaCB0aGUgZG9vcjsgZG9uJ3QgY2hvb3NlIGZvciBwZW9wbGU7IGRvbid0IHNheSDigJhjZXJ0YWlubHku4oCZCgrigJxXaHkgaXMgdGhpcyBvbmUgY2FydmVkIHRoZSBkZWVwZXN0IG9mIGFsbD/igJ0gSSBhc2tlZC4KCuKAnFdoZW4geW91IHRlc3Qgc29tZW9uZSBlbHNlJ3MgZG9vciwgeW91J3JlIHN0YW5kaW5nIG91dHNpZGUgaXQuIEF0IG1vc3QgeW91J3JlIGEgd2VhdGhlcm1hbizigJ0gc2hlIHNhaWQuIOKAnFdoZW4geW91IHRlc3QgeW91ciBvd24gZG9vciwgdGhlIHlvdSBiZWhpbmQgdGhlIGRvb3IgaXMgdGVzdGluZyB5b3UgdG9vLuKAnQoK4oCcVGVzdGluZyBtZSBmb3Igd2hhdD/igJ0KCuKAnFdoZXRoZXIgeW91IHJlZ3JldCBpdC7igJ0KCkkgZGlkbid0IGFzayBmdXJ0aGVyLiBMYXRlciBJIGxlYXJuZWQgdG8gc2NhdHRlciBkb29yLXNsaXQgZ3Jhc3MsIGxpZ2h0IGluY2Vuc2UsIGFuZCByZWFkIGZsb3dlcnMuIEFmdGVyIGNsb3NpbmcgdXAgYXQgbmlnaHQsIEkgcHJhY3RpY2VkIGluIHRoZSBiYWNrIHJvb20uCgpPbmUgbmlnaHQgWmh1IFd1cGluZyB3ZW50IHVwc3RhaXJzIHRvIGRlbGl2ZXIgZ3Jhc3MgYW5kIHdhc24ndCBpbiB0aGUgc2hvcC4gSSB3YXMgc3RhcmluZyBhdCB0aGUgYmFjayB3YWxsIHdoZW4gYSBzZW50ZW5jZSBzdWRkZW5seSBzbGlwcGVkIG91dCBvZiBteSBtb3V0aDog4oCcSWYgb25seSBJIGhhZCBrZXB0IGhlciB0aGF0IGRheS7igJ0KCkJlZm9yZSB0aGUgd29yZHMgaGFkIGRpZWQgYXdheSwgYSBkb29yIHNsb3dseSBidWxnZWQgb3V0IGZyb20gdGhlIGZvb3Qgb2YgdGhlIHdhbGwuIEl0IHdhcyB2ZXJ5IGxvdywgaXRzIHBhaW50IHBlZWxpbmcsIGJ1dCB0aGUgbGV0dGVyaW5nIG9uIGl0cyBwbGF0ZSB3YXMgbmV3OiDigJxJZiBvbmx5IEkgaGFkIGtlcHQgaGVyIHRoYXQgZGF5LuKAnQoKSSB0b2xkIG15c2VsZjogZG9uJ3QgdGVzdC4gQnV0IG15IGhhbmQgd2FzIGFscmVhZHkgaW4gdGhlIHRpbiBib3gsIHJlYWNoaW5nIGZvciB0aGUgZ3Jhc3MuCgpJIGxpdCB0aGUgaW5jZW5zZS4gVGhlIGZsb3dlcnMgb3BlbmVkIG9uZSBhZnRlciBhbm90aGVyLCBtb3JlIHZpZ29yb3VzbHkgdGhhbiBhbnkgdGVzdCBJJ2QgZXZlciBkb25lIGZvciBhbnlvbmU6CgpQb3NzaWJseSBpdCByYWluZWQgdGhhdCBkYXksIHNoZSBoYWQgbm8gdW1icmVsbGEsIGFuZCBzaGUgbmV2ZXIgZ290IHRvIGxlYXZlLgpQb3NzaWJseSBzaGUgc3RheWVkLCBhbmQgd2Ugc3BlbnQgaGFsZiBvdXIgbGl2ZXMgYXJndWluZyBvdmVyIHdob3NlIHR1cm4gaXQgd2FzIHRvIHdhc2ggdGhlIGRpc2hlcy4KUG9zc2libHkgdGhlIGNoaWxkcmVuIGFyZSBhbGwgZ3Jvd24gbm93LCBhbmQgdGhleSBsb29rIGxpa2UgaGVyLgpQb3NzaWJseSBzaGUgbGVmdCBhZnRlciBhbGwsIG9ubHkgdGVuIHllYXJzIGxhdGVyLgpQb3NzaWJseSBJIG5ldmVyIG9uY2UgYXNrZWQgaGVyLCDigJxXaGVyZSBkbyB5b3Ugd2FudCB0byBnbz/igJ0KClRoZSBsYXN0IGZsb3dlciBvcGVuZWQgc2xvd2VzdCwgYSBmYWRlZCBibHVlLiBJIHB1dCBteSBlYXIgdG8gaXQuIFNvbWVvbmUgaW5zaWRlIGtub2NrZWQgb24gdGhlIGRvb3IgdGhyZWUgdGltZXMuCgrigJxGaW5pc2hlZCB0ZXN0aW5nP+KAnSBUaGUgdm9pY2Ugd2FzIGZhbWlsaWFyOyBJIGhlYXJkIGl0IGV2ZXJ5IG1vcm5pbmcgd2hpbGUgYnJ1c2hpbmcgbXkgdGVldGguCgrigJxGaW5pc2hlZC7igJ0KCuKAnFRoZW4gbGV0IG1lIGFzayB5b3Ugb25lLuKAnSBUaGUgbWUgYmVoaW5kIHRoZSBkb29yIHNtaWxlZDog4oCcT24geW91ciBzaWRl4oCUZGlkIHNoZSBsZWF2ZT/igJ0KCuKAnFNoZSBsZWZ0LuKAnQoK4oCcT24gbXkgc2lkZSwgc2hlIHN0YXllZCzigJ0gaGUgc2FpZC4g4oCcQnV0IEkgYWx3YXlzIHdvbmRlcjogaWYgSSBoYWRuJ3Qga2VwdCBoZXIgdGhhdCBkYXksIHdvdWxkIHNoZSBoYXZlIGdvdCB0byBnbyB3aGVyZSBzaGUgd2FudGVkPyBXaGF0IGFib3V0IHlvdXIgc2lkZeKAlGlzIHNoZSBkb2luZyB3ZWxsP+KAnQoKSSBvcGVuZWQgbXkgbW91dGgsIGFuZCBvbmx5IHR3byB3b3JkcyBjYW1lIG91dDog4oCcUG9zc2libHkgc28u4oCdCgpJbnNpZGUgdGhlIGRvb3IgdGhlcmUgd2FzIGEgcGF1c2UuIOKAnFRoYXQncyBlbm91Z2gu4oCdCgpBIHBpbmNoIG9mIGRvb3Itc2xpdCBncmFzcyB3YXMgcHVzaGVkIG91dCB1bmRlciB0aGUgZG9vciwgZXhhY3RseSB0aGUgc2FtZSBhcyB0aGUgZ3Jhc3MgaW4gbXkgYm94LiBJIHB1dCBteSBlYXIgYmFjayB0byBpdCBhbmQgaGVhcmQgb25seSB0aGUgc291bmQgb2YgYSBzdG9vbCBiZWluZyBwdWxsZWQgb3V0LCBhbmQgYSBib3dsIHRhcHBpbmcgc29mdGx5IG9uIHRoZSBjb3JuZXIgb2YgdGhlIHRhYmxlLgoKRWFybHkgdGhlIG5leHQgbW9ybmluZyBaaHUgV3VwaW5nIGNhbWUgYmFjaywgc2F3IHRoZSBkb29yIGluIHRoZSBiYWNrIHdhbGwsIGFuZCB0aGUgZmxvd2VycyBmYWxsZW4gYWxsIG92ZXIgdGhlIGZsb29yLiBTaGUgZGlkbid0IHNjb2xkIG1lLiBTaGUgY3JvdWNoZWQgZG93biBhbmQgZ2F0aGVyZWQgdGhlIGZhbGxlbiBmbG93ZXJzIGludG8gaGVyIHBhbG0sIG9uZSBieSBvbmUuCgrigJxXaGF0IGRpZCB5b3UgZmluZCBvdXQ/4oCdCgrigJxUaGF0IGhlIGhhcyBoaXMgb3duIOKAmGlmIG9ubHnigJkgdG9vLuKAnQoKU2hlIG5vZGRlZCBhbmQgdGlwcGVkIHRoZSBmbG93ZXJzIGludG8gdGhlIGJyYXppZXI6IOKAnFJlbWVtYmVyOiB0aGF0IHlvdSBiZWhpbmQgdGhlIGRvb3IgaXMgY2FycnlpbmcgYW4g4oCYaWYgb25seeKAmSBpbiBoaXMgaGVhcnQgdG9vLiBXaGVuIHR3byDigJhpZiBvbmx54oCZcyBtZWV0IGZhY2UgdG8gZmFjZSwgYSBwZXJzb24gaXMgYXB0IHRvIHRha2UgYSB3cm9uZyB0dXJuLuKAnQoK4oCcVGhlbiB3aGF0IGRvIHdlIGRvIGFib3V0IHRoaXMgZG9vcj/igJ0KCuKAnEtlZXAgaXQu4oCdIFNoZSBnb3QgdXAgYW5kIGR1c3RlZCB0aGUgYXNoIGZyb20gaGVyIGhhbmRzLiDigJxZb3UndmUgdGVzdGVkIGl0LCBhbmQgaXQncyByZWNvZ25pemVkIHlvdSB0b28uIEZyb20gbm93IG9uLCB3aGVuIHlvdSBmaW5pc2ggd29yaywgcmVtZW1iZXIgdG8gc2F5IGEgd29yZCB0byBpdC7igJ0KCuKAnFNheSB3aGF0P+KAnQoK4oCcVGhhdCB5b3VyIGRheSB3YXMgYWxsIHJpZ2h0LuKAnQoKSSBsb29rZWQgYmFjayBvbmNlLiBBIHRoaW4gbGluZSBvZiBsaWdodCBsZWFrZWQgdGhyb3VnaCB0aGUgZG9vciBzbGl0LCBmaW5lIGFuZCB0aGluIGFzIG9uIGFueSBvdGhlciBkb29yLiBPbmx5IHRoaXMgdGltZSwgSSBrbmV3IHRoZXJlIHdhcyBzb21lb25lIG9uIHRoZSBvdGhlciBzaWRlLgo=
+# Never Test Your Own Door
+
+When Zhu Wuping took me on as her apprentice, the first day she taught me only one rule:
+
+“Never test your own door.”
+
+She carved this rule into the corner of the desk, deep enough to grip a coin. Beside it were three more lines in small letters: Don't push the door; don't choose for people; don't say ‘certainly.’
+
+“Why is this one carved the deepest of all?” I asked.
+
+“When you test someone else's door, you're standing outside it. At most you're a weatherman,” she said. “When you test your own door, the you behind the door is testing you too.”
+
+“Testing me for what?”
+
+“Whether you regret it.”
+
+I didn't ask further. Later I learned to scatter door-slit grass, light incense, and read flowers. After closing up at night, I practiced in the back room.
+
+One night Zhu Wuping went upstairs to deliver grass and wasn't in the shop. I was staring at the back wall when a sentence suddenly slipped out of my mouth: “If only I had kept her that day.”
+
+Before the words had died away, a door slowly bulged out from the foot of the wall. It was very low, its paint peeling, but the lettering on its plate was new: “If only I had kept her that day.”
+
+I told myself: don't test. But my hand was already in the tin box, reaching for the grass.
+
+I lit the incense. The flowers opened one after another, more vigorously than any test I'd ever done for anyone:
+
+Possibly it rained that day, she had no umbrella, and she never got to leave.
+Possibly she stayed, and we spent half our lives arguing over whose turn it was to wash the dishes.
+Possibly the children are all grown now, and they look like her.
+Possibly she left after all, only ten years later.
+Possibly I never once asked her, “Where do you want to go?”
+
+The last flower opened slowest, a faded blue. I put my ear to it. Someone inside knocked on the door three times.
+
+“Finished testing?” The voice was familiar; I heard it every morning while brushing my teeth.
+
+“Finished.”
+
+“Then let me ask you one.” The me behind the door smiled: “On your side—did she leave?”
+
+“She left.”
+
+“On my side, she stayed,” he said. “But I always wonder: if I hadn't kept her that day, would she have got to go where she wanted? What about your side—is she doing well?”
+
+I opened my mouth, and only two words came out: “Possibly so.”
+
+Inside the door there was a pause. “That's enough.”
+
+A pinch of door-slit grass was pushed out under the door, exactly the same as the grass in my box. I put my ear back to it and heard only the sound of a stool being pulled out, and a bowl tapping softly on the corner of the table.
+
+Early the next morning Zhu Wuping came back, saw the door in the back wall, and the flowers fallen all over the floor. She didn't scold me. She crouched down and gathered the fallen flowers into her palm, one by one.
+
+“What did you find out?”
+
+“That he has his own ‘if only’ too.”
+
+She nodded and tipped the flowers into the brazier: “Remember: that you behind the door is carrying an ‘if only’ in his heart too. When two ‘if only’s meet face to face, a person is apt to take a wrong turn.”
+
+“Then what do we do about this door?”
+
+“Keep it.” She got up and dusted the ash from her hands. “You've tested it, and it's recognized you too. From now on, when you finish work, remember to say a word to it.”
+
+“Say what?”
+
+“That your day was all right.”
+
+I looked back once. A thin line of light leaked through the door slit, fine and thin as on any other door. Only this time, I knew there was someone on the other side.

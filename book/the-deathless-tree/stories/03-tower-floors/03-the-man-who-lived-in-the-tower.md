@@ -1,1 +1,53 @@
-IyBUaGUgTWFuIFdobyBMaXZlZCBpbiB0aGUgVG93ZXIKClRhc2hlbmcgd2FzIGJvcm4gaW4gdGhlIHRvd2VyIGFuZCBoYWQgbm90IGJlZW4gZG93biBvdXQgb2YgaXQgaW4gc2V2ZW50ZWVuIHllYXJzLiBIaXMgbW90aGVyIHNhaWQ6IG5hbWUgYSBjaGlsZCBhZnRlciB3aGVyZSBoZSdzIGJvcm4gYW5kIHlvdSBzYXZlIHlvdXJzZWxmIGEgZGljdGlvbmFyeS4KCkhlIGxpdmVkIGluIGhhbGYgYSByb29tIGF0IHRoZSB0dXJuIG9mIHRoZSBzdGFpcnM7IHRoZSBkb29ycGxhdGUgYm9yZSBhIHNpbmdsZSB3b3JkOiDigJxIYWxmLuKAnSBUaGV5IGNhbGxlZCBpdCBhIGhhbGYtbGF5ZXIsIHRob3VnaCBpdCBmaXQgb25seSBhIGJlZCBhbmQgYSBzdG92ZS4gSGlzIG1vdGhlciBiYWtlZCBmbGF0YnJlYWQgb24gdGhlIHN0b3ZlLCBhbmQgdGhlIHNtZWxsIGRyaWZ0ZWQgdXAgdGhlIHN0YWlyY2FzZSwgc3RvcHBpbmcgYXQgd2hhdGV2ZXIgbGF5ZXIgaXQgcmVhY2hlZC4KCkl0IHdhc24ndCB0aGF0IGhlJ2QgbmV2ZXIgdHJpZWQgdG8gZ28gZG93bi4gVGhlIGZpcnN0IHRpbWUsIGhlIGdvdCB0byB0aGUgU2V2ZW50aCBMYXllciBhbmQgcmVtZW1iZXJlZCB0aGUgc291cCBzdGlsbCBzaW1tZXJpbmcgb24gdGhlIHN0b3ZlLiBUaGUgc2Vjb25kLCBoZSBnb3QgdG8gdGhlIEZpZnRoIExheWVyLCBhbmQgdGhlIHN0YWlycyBkZWxpdmVyZWQgaGltIGludG8gc29tZW9uZSBlbHNlJ3MgZHJlYW0uIFRoZSB0aGlyZCwgaGlzIG1vdGhlciBjYWxsZWQg4oCcQ29tZSBiYWNrIeKAnSBmcm9tIHRoZSBzdGFpcmhlYWQsIGFuZCBiYWNrIGhlIGNhbWUuCgpUaGF0IGRheSBoZSBjYW1lIGRvd24gdG8gdGhlIEZyb250IEhhbGwgZm9yIHRoZSBmaXJzdCB0aW1lLiBUaHJlZSBodW5kcmVkIHN0ZXBzOiBoZSBjb3VudGVkIHRoZW0gdGhyZWUgdGltZXMsIGFuZCBvbmx5IG9uY2UgZ290IHRocmVlIGh1bmRyZWQuCgrigJxPbGQgU2h1YW4sIHdoYXQgZG9lcyDigJhiYXJyaWVyLWZyZWUgY29tbXVuaWNhdGlvbuKAmSBtZWFuP+KAnQoK4oCcV2hlcmUgZGlkIHlvdSBoZWFyIHRoYXQ/4oCdCgrigJxJdCdzIG9uIHRoZSBzaWduLiDigJhNYXkgcGVvcGxlIG9mIGFsbCB3b3JsZHMgY29tbXVuaWNhdGUgaGVyZSB3aXRob3V0IGJhcnJpZXJzLuKAmeKAnSBIZSByZWFkIHRoZSBwaHJhc2Ugb2ZmIG1vcmUgc21vb3RobHkgdGhhbiBoaXMgb3duIG5hbWUuIOKAnEJhcnJpZXItZnJlZSBtZWFucyBubyBiYXJyaWVycy4gSW4gdGhlIHRvd2VyIGFsbCBlYXJzIGFyZSBjb25uZWN0ZWQ7IHdob2V2ZXIgc3BlYWtzLCBldmVyeW9uZSB1bmRlcnN0YW5kcy4gU28gd2hhdCBpcyB0aGVyZSBsZWZ0IHRvIHdpc2ggZm9yP+KAnQoKT2xkIFNodWFuIGRpZG4ndCBhbnN3ZXIuIEhlIGNhbGxlZCB0b3dhcmQgdGhlIGZvdW50YWluOiDigJxBLUxpYW4sIGNvbWUgaGVyZS7igJ0KCkEtTGlhbiBjYW1lIG92ZXIgd2lwaW5nIGhlciBoYW5kczog4oCcQWJvdXQgdGhpbmdzIGRvd24gYmVsb3figJR5b3UnZCBiZXR0ZXIgYXNrIG1lLCBub3QgaGltLuKAnQoK4oCcQ2FuJ3QgeW91IHVuZGVyc3RhbmQgZWFjaCBvdGhlciBkb3duIGJlbG93P+KAnQoK4oCcV2UgY2FuJ3Qs4oCdIHNhaWQgQS1MaWFuLiDigJxJdCdzIHRoZSBzb3VuZHMgaW4gdGhlIHJpdmVy4oCUYmVmb3JlIG9uZSBzZW50ZW5jZSBpcyBmaW5pc2hlZCwgYW5vdGhlciBrbm9ja3MgaW50byBpdC4gTm9ib2R5IGhlYXJzIGFueWJvZHkgY2xlYXJseS4gSWYgeW91IHdhbnQgdG8gZ2V0IGEgd29yZCBpbiwgeW91IGhhdmUgdG8gc2hvdXQu4oCdCgrigJxBbmQgaWYgeW91IHNob3V0LCB5b3UncmUgaGVhcmQ/4oCdCgrigJxJZiB5b3Ugc2hvdXQsIGFsbCB5b3UgaGVhciBpcyBzdGlsbCB5b3VyIG93bi7igJ0KClRhc2hlbmcgdGhvdWdodCBmb3IgYSBsb25nIHdoaWxlLiDigJxUaGVuIHlvdSBjb21lIHVwIGhlcmUgZm9yIHRoZSBiYXJyaWVyLWZyZWUgcGFydD/igJ0KCuKAnFdlIGNvbWUgdXAgdG8gZmluZCBhIHBsYWNlIHdoZXJlIGEgc2VudGVuY2UgY2FuIGJlIGZpbmlzaGVkLOKAnSBBLUxpYW4gc2FpZC4KClRhc2hlbmcgZmVsbCBzaWxlbnQuIEhlIHdhbGtlZCBvdmVyIHRvIHRoZSB3ZXN0IHdhbGwuIEEgZ3Vlc3Qgd2l0aCBhIGJ1bmRsZSBvbiBoaXMgYmFjayBzdG9vZCBiZXNpZGUgdGhlIGZpcnN0IGRvb3IsIG9uZSBmb290IGluc2lkZSwgb25lIGZvb3Qgb3V0c2lkZSwgYW5kIGRpZG4ndCBtb3ZlIGZvciBhIGxvbmcgdGltZS4KCuKAnFdoeSBkb2Vzbid0IGhlIGNvbWUgaW4/4oCdCgrigJxBZnJhaWQgb2YgZ2V0dGluZyBoaXMgc2hvZXMgZGlydHks4oCdIHNhaWQgT2xkIFNodWFuLgoK4oCcVGhlIGNhcnBldCdzIGdvbGQuIEknZCBiZSBhZnJhaWQgdG9vLuKAnQoK4oCcSXQncyBub3QgdGhlIGNhcnBldCBoZSdzIGFmcmFpZCBvZi7igJ0gT2xkIFNodWFuIHNsdW5nIGhpcyByYWcgb3ZlciBoaXMgc2hvdWxkZXIuIOKAnEl0J3MgdGhlIHNpdHRpbmcu4oCdCgpUYXNoZW5nIHdhdGNoZWQgZm9yIGEgd2hpbGUsIHRoZW4gd2Fsa2VkIG92ZXIuIEhlIGRpZG4ndCBhc2sgYW5kIGhlIGRpZG4ndCBpbnZpdGUuIEhlIGJlbnQgZG93biwgdG9vayBvZmYgaGlzIG93biBzaG9lcywgc2V0IHRoZW0gb3V0c2lkZSB0aGUgdGhyZXNob2xkLCB3YWxrZWQgYmFjayBiYXJlZm9vdCwgYW5kIHNhdCBkb3duIG9uIHRoZSBlZGdlIG9mIHRoZSBzb2ZhLgoKVGhlIGd1ZXN0IGxvb2tlZCBhdCB0aG9zZSBzaG9lcywgdGhlbiBhdCBoaXMgb3duLCB0b29rIGhpcyBvZmYgdG9vLCBjYW1lIGluIGFmdGVyIGhpbSwgYW5kIHBlcmNoZWQgb24gdGhlIG90aGVyIGhhbGYgb2YgdGhlIGVkZ2UuCgpUYXNoZW5nIGFza2VkIGluIGEgbG93IHZvaWNlOiDigJxPbGQgU2h1YW4sIGRvZXMgdGhpcyBjb3VudCBhcyBiYXJyaWVyLWZyZWU/4oCdCgrigJxObyzigJ0gc2FpZCBPbGQgU2h1YW4uIOKAnFRoaXMgaXMgY2FsbGVkIHNvbWVvbmUgc2l0dGluZyBkb3duIGZpcnN0LuKAnQoK4oCcVGhlbiB3aGF0IGFib3V0IGJhcnJpZXItZnJlZSBjb21tdW5pY2F0aW9uP+KAnQoK4oCcV2hhdCdzIHRoZSBodXJyeS7igJ0gT2xkIFNodWFuIHNuYXBwZWQgb3V0IGhpcyByYWcuIOKAnFNpdCBmaXJzdC7igJ0K
+# The Man Who Lived in the Tower
+
+Tasheng was born in the tower and had not been down out of it in seventeen years. His mother said: name a child after where he's born and you save yourself a dictionary.
+
+He lived in half a room at the turn of the stairs; the doorplate bore a single word: “Half.” They called it a half-layer, though it fit only a bed and a stove. His mother baked flatbread on the stove, and the smell drifted up the staircase, stopping at whatever layer it reached.
+
+It wasn't that he'd never tried to go down. The first time, he got to the Seventh Layer and remembered the soup still simmering on the stove. The second, he got to the Fifth Layer, and the stairs delivered him into someone else's dream. The third, his mother called “Come back!” from the stairhead, and back he came.
+
+That day he came down to the Front Hall for the first time. Three hundred steps: he counted them three times, and only once got three hundred.
+
+“Old Shuan, what does ‘barrier-free communication’ mean?”
+
+“Where did you hear that?”
+
+“It's on the sign. ‘May people of all worlds communicate here without barriers.’” He read the phrase off more smoothly than his own name. “Barrier-free means no barriers. In the tower all ears are connected; whoever speaks, everyone understands. So what is there left to wish for?”
+
+Old Shuan didn't answer. He called toward the fountain: “A-Lian, come here.”
+
+A-Lian came over wiping her hands: “About things down below—you'd better ask me, not him.”
+
+“Can't you understand each other down below?”
+
+“We can't,” said A-Lian. “It's the sounds in the river—before one sentence is finished, another knocks into it. Nobody hears anybody clearly. If you want to get a word in, you have to shout.”
+
+“And if you shout, you're heard?”
+
+“If you shout, all you hear is still your own.”
+
+Tasheng thought for a long while. “Then you come up here for the barrier-free part?”
+
+“We come up to find a place where a sentence can be finished,” A-Lian said.
+
+Tasheng fell silent. He walked over to the west wall. A guest with a bundle on his back stood beside the first door, one foot inside, one foot outside, and didn't move for a long time.
+
+“Why doesn't he come in?”
+
+“Afraid of getting his shoes dirty,” said Old Shuan.
+
+“The carpet's gold. I'd be afraid too.”
+
+“It's not the carpet he's afraid of.” Old Shuan slung his rag over his shoulder. “It's the sitting.”
+
+Tasheng watched for a while, then walked over. He didn't ask and he didn't invite. He bent down, took off his own shoes, set them outside the threshold, walked back barefoot, and sat down on the edge of the sofa.
+
+The guest looked at those shoes, then at his own, took his off too, came in after him, and perched on the other half of the edge.
+
+Tasheng asked in a low voice: “Old Shuan, does this count as barrier-free?”
+
+“No,” said Old Shuan. “This is called someone sitting down first.”
+
+“Then what about barrier-free communication?”
+
+“What's the hurry.” Old Shuan snapped out his rag. “Sit first.”

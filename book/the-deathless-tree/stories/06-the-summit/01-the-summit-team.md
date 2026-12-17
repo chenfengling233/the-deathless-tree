@@ -1,1 +1,50 @@
-IyBUaGUgU3VtbWl0IFRlYW0KCkVhcmx5IG9uIHRoZSBmaXJzdCBkYXkgb2Ygc3ByaW5nLCBhIG5vdGljZSB3ZW50IHVwIG9uIGEgcGlsbGFyIGluIHRoZSBGcm9udCBIYWxsOiDigJxTdW1taXQgVGVhbSByZWNydWl0aW5nLiBUaHJlZSBwbGFjZXMuIEJyZWFrZmFzdCBwcm92aWRlZCwgcmV0dXJuIHRyaXAgbm90LiBTZWUgT2xkIFhpYW5nIHRvIHNpZ24gdXAu4oCdCgpPbGQgWGlhbmcgd2FzIGEgZ3VpZGUuIEhlIG5ldmVyIHdlbnQgdG8gdGhlIHRvcC4gQSByZWQgY29yZCB3YXMgdGllZCBhcm91bmQgaGlzIHdhaXN0LCBpdHMgb3RoZXIgZW5kIGZhc3RlbmVkIHRvIHRoZSBsZWcgb2YgdGhlIGNvdW50ZXIuIEluIHRoaXJ0eSB5ZWFycyBoZSBoYWQgc2VlbiBvZmYgZm9ydHktb25lIHRlYW1zLCBhbmQgbm90IG9uZSBoYWQgY29tZSBiYWNrIHRvIHJlcG9ydCDigJxBcnJpdmVkLuKAnQrigJxXaHkgZG9u4oCZdCB5b3UgZ28gdXAgeW91cnNlbGY/4oCdCuKAnEkgc2VlIHBlb3BsZSBvZmYuIEkgZG9u4oCZdCBnbyB0byB0aGUgdG9wLuKAnSBIZSBwYXR0ZWQgdGhlIHJlZCBjb3JkLiDigJxBcyBmYXIgYXMgdGhlIGNvcmQgcmVhY2hlcywgdGhhdOKAmXMgaG93IGZhciBJIGdvLiBUaGUgcmVzdCBvZiB0aGUgd2F5LCB0aGV5IGhhdmUgdG8gd2FsayB0aGVtc2VsdmVzLuKAnQrigJxEbyB5b3UgYmVsaWV2ZSB0aGVyZeKAmXMgYSB0b3A/4oCdCuKAnEkgZG8uIElmIEkgZGlkbuKAmXQsIHdoZXJlIHdvdWxkIEkgYmUgc2VuZGluZyB0aGVtIGV2ZXJ5IGRheT/igJ0K4oCcVGhlIHJlZCBjb3JkIGtub3dzIHBlb3BsZS7igJ0gSGUgYWRkZWQsIOKAnElmIHNvbWVvbmXigJlzIG1pbmQgd2FuZGVycywgaXQgc3RvcHMgZm9yIGEgbW9tZW50IGZpcnN0LuKAnQoKSGUgY2hvc2UgcGVvcGxlIGJ5IGFza2luZyBvbmx5IG9uZSBxdWVzdGlvbjog4oCcT25jZSB5b3XigJlyZSB1cCB0aGVyZSwgd2hvIGRvIHlvdSBtb3N0IHdhbnQgdG8gdGVsbD/igJ0KT2xkIFN1biwgd2hvIHNvbGQgbGFkZGVycywgc2FpZDog4oCcTXkgY3VzdG9tZXJzLiBUaGlydHkgeWVhcnMgc2VsbGluZyBsYWRkZXJzLCBhbmQgbm90IG9uZSB3YXMgbG9uZyBlbm91Z2guIEnigJlsbCBoYXZlIHRvIG1lYXN1cmUgaXQgbXlzZWxmLCBzbyB0aGUgbmV4dCBvbmUgY29tZXMgb3V0IHJpZ2h0LuKAnQpPbGQgV3UsIHdobyBjYXJyaWVkIHRoZSBwb3QsIHNhaWQ6IOKAnE15IHdpZmUuIFNoZSBkb2VzbuKAmXQgYmVsaWV2ZSB0aGVyZeKAmXMgYSBraXRjaGVuIGF0IHRoZSB0b3Agb2YgdGhlIHRvd2VyLiBJZiB0aGVyZeKAmXMgbm8ga2l0Y2hlbiwgd2hhdCB3aWxsIGV2ZXJ5b25lIGVhdCB1cCB0aGVyZT/igJ0KWGlhb21hbiwgd2hvIHdhcyBjYXJyeWluZyBhIG1lc3NhZ2UgZm9yIGhlciBncmFuZG1vdGhlciwgc2FpZDog4oCcTXkgZ3JhbmRtb3RoZXLigJlzIHNvbiB3ZW50IHVwIHNldmVudGVlbiB5ZWFycyBhZ28uIFNoZSB0b2xkIG1lIHRvIHNob3V0IHdoZW4gSSBnb3QgdG8gdGhlIHRvcDogZGlubmVy4oCZcyByZWFkeS7igJ0KT2xkIFhpYW5nIG5vZGRlZC4g4oCcU2hvcnQgc2VudGVuY2VzLiBUaGUgdG93ZXIgY2FuIGhlYXIgdGhlbS7igJ0KCk9uIHRoZSBkYXkgdGhleSBzZXQgb3V0LCBPbGQgWGlhbmcgZ2F2ZSBlYWNoIG9mIHRoZW0gYSBzdGVhbWVkIGJ1biBmb3IgYnJlYWtmYXN0LiBIZSBhbHNvIHNtZWFyZWQgYSBsaXR0bGUgZm91bnRhaW4gd2F0ZXIgb24gdGhlIHNvbGUgb2YgZWFjaCBzaG9lLiDigJxTdGVwIGZpcm0uIFRoZSBzdGFpcnMga25vdyB0aG91Z2h0czogdGhpbmsgb2YgdGhlIHRvcCBhbmQgdGhleSBoZWFkIGZvciB0aGUgdG9wLiBJZiBzb21lb25lIHJlbWVtYmVycyBzb21ldGhpbmcgZWxzZSBoYWxmd2F5IHVwLCB0aGV54oCZbGwgdGFrZSB5b3UgdG8gdGhhdCBkb29yLiBJZiB5b3UgdGhpbmsgb2Ygc29tZXRoaW5nLCBzYXkgc28sIGFuZCB3ZeKAmWxsIHdhaXQgZm9yIHlvdS7igJ0KT2xkIFd1IHNhaWQgcXVpZXRseTog4oCcSeKAmXZlIGp1c3QgcmVtZW1iZXJlZCBteSBwb3QgbWlnaHQgbm90IGhhdmUgYSBsaWQu4oCdCuKAnFlvdeKAmXZlIG9ubHkgbW92ZWQgb25lIGxlZy7igJ0K4oCcU2hvdWxkIEkgZ28gYmFjayBhbmQgY292ZXIgaXQ/4oCdCk9sZCBYaWFuZyBpZ25vcmVkIGhpbSBhbmQgd291bmQgdGhlIHJlZCBjb3JkIHRocmVlIHRpbWVzIGFyb3VuZCBoaXMgd3Jpc3QuIEF0IHRoZSBjb3VudGVyIGVuZCwgT2xkIFNodWFuIGhlbGQgaXQgdGlnaHQgZm9yIGhpbS4KCuKAnFdoZW4geW91IGdldCB0byB0aGUgdG9wLCBkb27igJl0IHNob3V0IOKAmElzIHRoaXMgaXQ/4oCZ4oCdIE9sZCBYaWFuZyBzYWlkLiDigJxTaXQgZm9yIGEgd2hpbGUgZmlyc3Qu4oCdCuKAnEhvdyBsb25nP+KAnQrigJxVbnRpbCB5b3Ugd2FudCB0byBjb21lIGRvd24u4oCdCgpUaGV5IHdlbnQgaW50byB0aGUgc3RhaXJ3YXkuIFRoZSByZWQgY29yZCBjcmVwdCBvdXQgaW5jaCBieSBpbmNoLiBObyBvbmUgaW4gdGhlIEZyb250IEhhbGwgc3Bva2UuIEkgZm9sbG93ZWQgYmVoaW5kIE9sZCBYaWFuZywgd2Fsa2luZyB1cCBhbG9uZyB0aGUgY29yZC4KVGhlIGNvcmQgc3RvcHBlZC4K4oCcQXQgdGhlIHRvcD/igJ0gSSBhc2tlZC4K4oCcTm8u4oCdIE9sZCBYaWFuZ+KAmXMgZXllcyB3ZXJlIHNodXQuIOKAnFRoZSBjb3JkIGhhc27igJl0IHJ1biBvdXQuIFNvbWVvbmUgaGFzIHJlbWVtYmVyZWQgc29tZXRoaW5nIGVsc2Uu4oCdCgpYaWFvbWFuIHN0b29kIGJlZm9yZSBhIGRvb3IsIGhlciBoYW5kIHJhaXNlZCwgbm90IGtub2NraW5nLiBMaWdodCBzaG93ZWQgdGhyb3VnaCwgYWxvbmcgd2l0aCB0aGUgY2xhdHRlciBvZiBib3dscyBhbmQgY2hvcHN0aWNrcy4K4oCcV2hhdCBpcyBpdD/igJ0K4oCcSSBzaG91dGVkIHRoYXQgZGlubmVyIHdhcyByZWFkeS7igJ0gSGVyIHZvaWNlIHRyZW1ibGVkLiDigJxTb21lb25lIGFuc3dlcmVkIGZyb20gaW5zaWRlLuKAnQrigJxXaG8/4oCdCuKAnFNvdW5kZWQgbGlrZSBteSBncmFuZG1vdGhlcuKAmXMgc29uLuKAnQpPbGQgWGlhbmcgcmFpc2VkIGhpcyBoYW5kIGFuZCBrbm9ja2VkIHR3aWNlLiDigJxHdWVzdCwgeW91ciBtb3RoZXLigJlzIHdhaXRpbmcgZm9yIHlvdSB0byBlYXQu4oCdCkEgbWFu4oCZcyB2b2ljZSBhbnN3ZXJlZCBmcm9tIGluc2lkZTog4oCcQ29taW5n4oCU4oCdClhpYW9tYW4gc2V0IGhlciBidW5kbGUgb24gdGhlIHRocmVzaG9sZC4g4oCcU2hvdWxkIEkgc3RpbGwgZ28gdXA/4oCdCuKAnFRoZSBtZXNzYWdlIGhhcyBiZWVuIGRlbGl2ZXJlZC4gV2hldGhlciB5b3UgZ28gdXAgaXMgdXAgdG8geW91LuKAnQpYaWFvbWFuIHRpZWQgaGVyIHNob2VsYWNlcyB0aWdodC4g4oCcSeKAmW0gZ29pbmcuIFRoZSBtZWFs4oCZcyBkZWxpdmVyZWQsIGJ1dCBJIHN0aWxsIGhhdmVu4oCZdCBzZWVuIHRoZSB0b3Au4oCdCk9sZCBYaWFuZyBsYXVnaGVkIGFuZCBzbHVuZyB0aGUgcmVkIGNvcmQgb3ZlciBoaXMgc2hvdWxkZXIuIOKAnExldOKAmXMgZ28u4oCdCgpUaGUgcmVkIGNvcmQgcmFuIG91dC4gT2xkIFhpYW5nIHN0b3BwZWQuIEluIGZyb250IG9mIGhpcyBmZWV0IHdhcyB0aGUgbGFzdCBzdGVwIGhlIGNvdWxkIHRha2UuCuKAnEkgY2FuIG9ubHkgZ28gdGhpcyBmYXIu4oCdIEhlIGNhbGxlZCB1cHdhcmQsIOKAnFJlbWVtYmVy4oCUc2l0IGZvciBhIHdoaWxlIGZpcnN0IeKAnQpTZXZlcmFsIHZvaWNlcyBvdmVybGFwcGVkIGZyb20gYWJvdmU6IOKAnFdlIGtub3ch4oCdCk9sZCBYaWFuZyBzYXQgZG93biBvbiB0aGUgc3RlcCwgbGFpZCB0aGUgcmVkIGNvcmQgYWNyb3NzIGhpcyBrbmVlcywgYW5kIGNsb3NlZCBoaXMgZXllcy4K4oCcV2lsbCB0aGV5IG1ha2UgaXQ/4oCdIEkgYXNrZWQuCuKAnERvbuKAmXQga25vdyzigJ0gaGUgc2FpZC4g4oCcV2FpdGluZyBmb3IgcGVvcGxlIGlzbuKAmXQgZmFzdGVyIHRoYW4gY2xpbWJpbmcu4oCdCg==
+# The Summit Team
+
+Early on the first day of spring, a notice went up on a pillar in the Front Hall: “Summit Team recruiting. Three places. Breakfast provided, return trip not. See Old Xiang to sign up.”
+
+Old Xiang was a guide. He never went to the top. A red cord was tied around his waist, its other end fastened to the leg of the counter. In thirty years he had seen off forty-one teams, and not one had come back to report “Arrived.”
+“Why don’t you go up yourself?”
+“I see people off. I don’t go to the top.” He patted the red cord. “As far as the cord reaches, that’s how far I go. The rest of the way, they have to walk themselves.”
+“Do you believe there’s a top?”
+“I do. If I didn’t, where would I be sending them every day?”
+“The red cord knows people.” He added, “If someone’s mind wanders, it stops for a moment first.”
+
+He chose people by asking only one question: “Once you’re up there, who do you most want to tell?”
+Old Sun, who sold ladders, said: “My customers. Thirty years selling ladders, and not one was long enough. I’ll have to measure it myself, so the next one comes out right.”
+Old Wu, who carried the pot, said: “My wife. She doesn’t believe there’s a kitchen at the top of the tower. If there’s no kitchen, what will everyone eat up there?”
+Xiaoman, who was carrying a message for her grandmother, said: “My grandmother’s son went up seventeen years ago. She told me to shout when I got to the top: dinner’s ready.”
+Old Xiang nodded. “Short sentences. The tower can hear them.”
+
+On the day they set out, Old Xiang gave each of them a steamed bun for breakfast. He also smeared a little fountain water on the sole of each shoe. “Step firm. The stairs know thoughts: think of the top and they head for the top. If someone remembers something else halfway up, they’ll take you to that door. If you think of something, say so, and we’ll wait for you.”
+Old Wu said quietly: “I’ve just remembered my pot might not have a lid.”
+“You’ve only moved one leg.”
+“Should I go back and cover it?”
+Old Xiang ignored him and wound the red cord three times around his wrist. At the counter end, Old Shuan held it tight for him.
+
+“When you get to the top, don’t shout ‘Is this it?’” Old Xiang said. “Sit for a while first.”
+“How long?”
+“Until you want to come down.”
+
+They went into the stairway. The red cord crept out inch by inch. No one in the Front Hall spoke. I followed behind Old Xiang, walking up along the cord.
+The cord stopped.
+“At the top?” I asked.
+“No.” Old Xiang’s eyes were shut. “The cord hasn’t run out. Someone has remembered something else.”
+
+Xiaoman stood before a door, her hand raised, not knocking. Light showed through, along with the clatter of bowls and chopsticks.
+“What is it?”
+“I shouted that dinner was ready.” Her voice trembled. “Someone answered from inside.”
+“Who?”
+“Sounded like my grandmother’s son.”
+Old Xiang raised his hand and knocked twice. “Guest, your mother’s waiting for you to eat.”
+A man’s voice answered from inside: “Coming—”
+Xiaoman set her bundle on the threshold. “Should I still go up?”
+“The message has been delivered. Whether you go up is up to you.”
+Xiaoman tied her shoelaces tight. “I’m going. The meal’s delivered, but I still haven’t seen the top.”
+Old Xiang laughed and slung the red cord over his shoulder. “Let’s go.”
+
+The red cord ran out. Old Xiang stopped. In front of his feet was the last step he could take.
+“I can only go this far.” He called upward, “Remember—sit for a while first!”
+Several voices overlapped from above: “We know!”
+Old Xiang sat down on the step, laid the red cord across his knees, and closed his eyes.
+“Will they make it?” I asked.
+“Don’t know,” he said. “Waiting for people isn’t faster than climbing.”

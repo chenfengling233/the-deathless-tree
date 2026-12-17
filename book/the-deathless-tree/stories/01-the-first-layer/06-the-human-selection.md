@@ -1,1 +1,53 @@
-IyBUaGUgSHVtYW4gU2VsZWN0aW9uCgpBdCBlaWdodCBv4oCZY2xvY2sgb24gRnJpZGF5IG5pZ2h0LCB0aGUgbGlnaHRzIG9mIENpdHkgQeKAmXMgQ2VudHJhbCBTcXVhcmUgY2FtZSBvbiByaWdodCBvbiB0aW1lLCBicmlnaHQgYXMgYSBzdW4gd29ya2luZyBvdmVydGltZS4gVGhlIEh1bWFuIFNlbGVjdGlvbiB3YXMgaGVsZCBvbmNlIGEgd2VlaywgcmFpbiBvciBzaGluZS4gQXMgZm9yIHdobyBhcnJhbmdlZCBpdCwgbm9ib2R5IGtuZXcsIGFuZCBub2JvZHkgYXNrZWQuCgpObyBvbmUgY291bGQgc2F5IGNsZWFybHkgd2h5IGl0IHdhcyBjYWxsZWQgdGhlIEh1bWFuIFNlbGVjdGlvbiBlaXRoZXIuIFNvbWUgc2FpZCBpdCB3YXMgYSBzZWxlY3Rpb24gb2YgcGVvcGxlOyBzb21lIHNhaWQgb2Ygc2VlZHMuIFRoZSBmbG93ZXIgZ3Jvd2VyIGF0IHRoZSB3ZXN0IGVuZCBvZiB0aGUgc3F1YXJlIHNhaWQ6IHNlZWRzLgoK4oCcRmlyc3QgdGltZT/igJ0gSSBzYXQgYnkgdGhlIGZvdW50YWluIGFuZCBhc2tlZCB0aGUgZ2lybCBiZXNpZGUgbWUsIHdobyB3YXMgZ25hd2luZyBhIGNvbGQgYnVuLiBBbiB1bm9wZW5lZCBib3R0bGUgb2Ygd2F0ZXIgc2F0IGJ5IGhlciBmZWV0LgoK4oCcWWVhaC4gSG93IG1hbnkgdGltZXMgZm9yIHlvdT/igJ0KCuKAnExvc3QgY291bnQuIEnigJltIGhlcmUgZXZlcnkgRnJpZGF5IGFueXdheSwgc2FtZSBhcyBnb2luZyB0byB3b3JrLuKAnQoKVGhlIGxvdWRzcGVha2VyIGNyYWNrbGVkOiDigJxDaXRpemVucywgdGhpcyB3ZWVr4oCZcyBIdW1hbiBTZWxlY3Rpb24gYmVnaW5zIG5vdy4gVW50aWwgZGF3biwgeW91IG1heSB1c2UgZm9yY2UgaW4gdGhlIHNxdWFyZTsgZWxzZXdoZXJlLCB0aGluZ3MgYXJlIGFzIHVzdWFsLiBTdWljaWRlIGlzIG5vdCBwZXJtaXR0ZWQuIFRob3NlIHdobyBzdXJ2aXZlLCBjYXJyeSBvbiB3aXRoIGxpZmUgdG9tb3Jyb3cu4oCdCgpTaGUgYXNrZWQsIOKAnFlvdSByZWFsbHkgY2Fu4oCZdCBraWxsIHlvdXJzZWxmP+KAnQoK4oCcUmVhbGx5IGNhbuKAmXQuIElmIHlvdSB3YW50IHRvIGRpZSwgeW91IGNhbiBvbmx5IGNvbWUgaGVyZSBhbmQgYXNrIHNvbWVvbmUgZWxzZSB0byBoZWxwLiBTbyBpcyB0aGF0IHdoeSB5b3XigJlyZSBoZXJlP+KAnQoKU2hlIHJvbGxlZCB1cCBoZXIgc2xlZXZlLiBPbiBoZXIgd3Jpc3Qgd2FzIGEgbGluZSBpbiBiYWxscG9pbnQsIGNyb29rZWQ6IOKAnERvbuKAmXQgbGV0IG1lIGJlIHJlYm9ybi7igJ0gU2hlIHNhaWQsIOKAnEkgd3JvdGUgaXQuIEkgZG9u4oCZdCByZW1lbWJlciB3aHksIGJ1dCBJIHdhbnQgdG8gbGlzdGVuIHRvIGhlci7igJ0KCkkgbm9kZGVkLiBOb3RlcyBsaWtlIHRoYXQgd2VyZSBub3QgcmFyZSBhdCB0aGUgSHVtYW4gU2VsZWN0aW9uLiBUaG9zZSByZWJvcm4ga2VwdCB0aGVpciBvbGQgYXBwZWFyYW5jZSBidXQgaGFkIHRoZWlyIG1lbW9yaWVzIHdpcGVkIGNsZWFuLCBzbyBzb21lIGxlZnQgd29yZCBmb3IgdGhlIG5leHQgdmVyc2lvbiBvZiB0aGVtc2VsdmVzIGluIGFkdmFuY2UuIFRoZSBtb3N0IGNvbW1vbiBtZXNzYWdlIHdhcyB0aHJlZSB3b3JkczogRG9u4oCZdCBjb21lIGJhY2suCgpBIHdoaXN0bGUgYmxldy4KCkxhdGUgdGhhdCBuaWdodCwgc2hlIGZlbGwgYXQgbXkgZmVldC4gSSBkaWRu4oCZdCBzZWUgd2hvIGRpZCBpdDsgYWxsIG92ZXIgdGhlIHNxdWFyZSBwZW9wbGUgd2VyZSBhdCBpdCwgYW5kIHlvdSBjb3VsZG7igJl0IHRlbGwgd2hvIHdhcyB3aG8uIFNoZSBkaWRu4oCZdCBzZWVtIHRvIHN1ZmZlci4gU2hlIHdhcyBsaWtlIGEga2l0ZSB3aXRoIGl0cyBzdHJpbmcgY3V0LCBsZXR0aW5nIG91dCBvbmUgYnJlYXRoIGFuZCBnb2luZyBkb3duLiBTb29uIGEgamFzbWluZSBwdXNoZWQgdXAgZnJvbSB1bmRlciBoZXIgY2xvdGhlcy4gSXRzIGxlYXZlcyB3ZXJlIHdhcm0sIGl0cyBwZXRhbHMgdGhlIGNvbG9yIG9mIGZsZXNoLCBzdGlsbCBjYXJyeWluZyBhIHRyYWNlIG9mIGhlciBjb29sbmVzcy4gSXQgYmxvb21lZCBzbG93bHksIHdpdGggYSBydXN0bGUsIGxpa2Ugc29tZW9uZSB0dXJuaW5nIHBhZ2VzIHRvIGZpbmQgdGhlIHJpZ2h0IHdvcmQuCgpJIGNhcnJpZWQgaXQgdG8gdGhlIGVhc3Qgc2lkZSBvZiB0aGUgc3F1YXJlLCB3aGVyZSB0d28gbG9uZyB0YWJsZXMgc3Rvb2Q6IG9uZSB3YXMgbWFya2VkIEJVUk4sIHRoZSBvdGhlciBQTEFOVC4gVGhlIFBMQU5UIGxpbmUgY3VydmVkIGJhY2sgb24gaXRzZWxmIHRocmVlIHRpbWVzOyB0aGUgQlVSTiBzaWRlIGhhZCBvbmx5IG9uZSBwZXJzb24sIGFza2luZyB3aGV0aGVyIGhlIGNvdWxkIGJ1cm4gaGltc2VsZiBlYXJseS4KCuKAnFNoZSBzYWlkIHNoZSB3YW50ZWQgdG8gYmUgYnVybmVkLuKAnSBJIHBvaW50ZWQgb3V0IHRoZSBsaW5lIG9uIGhlciB3cmlzdCB0byB0aGUgYXVudGllIGF0IHRoZSByZWdpc3RyYXRpb24gdGFibGUuCgpXaXRob3V0IGxpZnRpbmcgaGVyIGhlYWQsIHRoZSB3b21hbiBhc2tlZCwg4oCcRm9ybT/igJ0KCuKAnE5vIGZvcm0u4oCdCgrigJxObyBmb3JtIG1lYW5zIGRlZmF1bHQgcHJvY2Vzc2luZy7igJ0gU2hlIHN0YW1wZWQgdGhlIHN0ZW0gd2l0aCBhIGdyZWVuIHNlYWwuIOKAnE5leHQu4oCdCgrigJxCdXQgc2hlIHdyb3RlIGl0IGhlcnNlbGbigJTigJ0KCuKAnFlvdW5nIG1hbiwgaWYgbm90ZXMgd29ya2VkLCB3ZeKAmWQgaGF2ZSBnb25lIGhvbWUgaG91cnMgYWdvLuKAnQoKVGhlIGZsb3dlciB3YXMgdG9zc2VkIGludG8gYSB3b3ZlbiBzYWNrIHByaW50ZWQgUExBTlQuIFRoZSBzYWNrIHdhcyB0aWVkIHNodXQsIGxpa2UgYSBiYWcgb2YgcG90YXRvZXMuCgpUaGUgc2Vjb25kIEZyaWRheSwgSSB3ZW50IHRvIHRoZSBzcXVhcmUgYXMgdXN1YWwgYW5kIHNhdCBieSB0aGUgZm91bnRhaW4gYXMgdXN1YWwuIEFub3RoZXIgZ2lybCBzYXQgZG93biBiZXNpZGUgbWUsIGduYXdpbmcgYSBjb2xkIGJ1biwgYW4gdW5vcGVuZWQgYm90dGxlIG9mIHdhdGVyIGF0IGhlciBmZWV0LgoK4oCcRmlyc3QgdGltZT/igJ0gSSBhc2tlZC4KCuKAnFllYWgu4oCdIFNoZSByb2xsZWQgdXAgaGVyIHNsZWV2ZS4g4oCcSG93IG1hbnkgdGltZXMgZm9yIHlvdT/igJ0KClRoZSBjcm9va2VkIGxpbmUgd2FzIHN0aWxsIHRoZXJlOiBEb27igJl0IGxldCBtZSBiZSByZWJvcm4uCgpJIGxvb2tlZCBhdCBpdCBmb3IgYSBsb25nIHRpbWUgYW5kIHNhaWQsIOKAnExvc3QgY291bnQu4oCdCgpUaGUgbG91ZHNwZWFrZXIgY3JhY2tsZWQuIFRoaXMgdGltZSwgSSBkaWRu4oCZdCBjYXRjaCB3aGF0IGl0IHNhaWQuCg==
+# The Human Selection
+
+At eight o’clock on Friday night, the lights of City A’s Central Square came on right on time, bright as a sun working overtime. The Human Selection was held once a week, rain or shine. As for who arranged it, nobody knew, and nobody asked.
+
+No one could say clearly why it was called the Human Selection either. Some said it was a selection of people; some said of seeds. The flower grower at the west end of the square said: seeds.
+
+“First time?” I sat by the fountain and asked the girl beside me, who was gnawing a cold bun. An unopened bottle of water sat by her feet.
+
+“Yeah. How many times for you?”
+
+“Lost count. I’m here every Friday anyway, same as going to work.”
+
+The loudspeaker crackled: “Citizens, this week’s Human Selection begins now. Until dawn, you may use force in the square; elsewhere, things are as usual. Suicide is not permitted. Those who survive, carry on with life tomorrow.”
+
+She asked, “You really can’t kill yourself?”
+
+“Really can’t. If you want to die, you can only come here and ask someone else to help. So is that why you’re here?”
+
+She rolled up her sleeve. On her wrist was a line in ballpoint, crooked: “Don’t let me be reborn.” She said, “I wrote it. I don’t remember why, but I want to listen to her.”
+
+I nodded. Notes like that were not rare at the Human Selection. Those reborn kept their old appearance but had their memories wiped clean, so some left word for the next version of themselves in advance. The most common message was three words: Don’t come back.
+
+A whistle blew.
+
+Late that night, she fell at my feet. I didn’t see who did it; all over the square people were at it, and you couldn’t tell who was who. She didn’t seem to suffer. She was like a kite with its string cut, letting out one breath and going down. Soon a jasmine pushed up from under her clothes. Its leaves were warm, its petals the color of flesh, still carrying a trace of her coolness. It bloomed slowly, with a rustle, like someone turning pages to find the right word.
+
+I carried it to the east side of the square, where two long tables stood: one was marked BURN, the other PLANT. The PLANT line curved back on itself three times; the BURN side had only one person, asking whether he could burn himself early.
+
+“She said she wanted to be burned.” I pointed out the line on her wrist to the auntie at the registration table.
+
+Without lifting her head, the woman asked, “Form?”
+
+“No form.”
+
+“No form means default processing.” She stamped the stem with a green seal. “Next.”
+
+“But she wrote it herself—”
+
+“Young man, if notes worked, we’d have gone home hours ago.”
+
+The flower was tossed into a woven sack printed PLANT. The sack was tied shut, like a bag of potatoes.
+
+The second Friday, I went to the square as usual and sat by the fountain as usual. Another girl sat down beside me, gnawing a cold bun, an unopened bottle of water at her feet.
+
+“First time?” I asked.
+
+“Yeah.” She rolled up her sleeve. “How many times for you?”
+
+The crooked line was still there: Don’t let me be reborn.
+
+I looked at it for a long time and said, “Lost count.”
+
+The loudspeaker crackled. This time, I didn’t catch what it said.

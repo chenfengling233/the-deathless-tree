@@ -1,1 +1,61 @@
-IyBCZWhpbmQgdGhlIFRoaXJkIERvb3IKClllc3RlcmRheSBPbGQgU2h1YW4gaGFkIHNhaWQgaGUgd291bGQgdGFrZSBhIHByb3BlciBsb29rIHdoZW4gZGF5IGJyb2tlLiBEYXkgYnJva2UsIGFuZCBoZSBzdG9vZCBpbiBmcm9udCBvZiB0aGUgdGhpcmQgZG9vciB3aXRoIGEgYm93bCBvZiBwb3JyaWRnZSB1bnRpbCBpdCB3ZW50IGNvbGQuIFRoZSBkb29yIHdhcyBzdGlsbCBhamFyIGFzIGl0IGhhZCBiZWVuIHRoZSBuaWdodCBiZWZvcmUsIGFuZCB0aGUga2V5IHN0aWxsIGh1bmcgb24gdGhlIG5haWwgaW4gdGhlIHBvcnRlcuKAmXMgcm9vbTsgbm8gb25lIGhhZCB0YWtlbiBpdCBkb3duLgoKVGhlIHVubGFiZWxsZWQgZG9vciBiZXNpZGUgaXQgd2FzIHN0aWxsIGFqYXIgdG9vLCBsZWFraW5nIHRocmVhZHMgb2YgZ3Jhc3Mtc21lbGwuIE9sZCBTaHVhbiBoYWQgdHJpZWQgaXQgdHdpY2UsIGFuZCBib3RoIHRpbWVzIGhhZCB3YWxrZWQgc3RyYWlnaHQgYmFjayBpbnRvIHRoZSBGcm9udCBIYWxsLiDigJxJdOKAmXMgc2h5LOKAnSBoZSBzYWlkLiBUb2RheSwgdGhlIGRvb3IgaGUgd2FzIGxvb2tpbmcgYXQgd2FzIHRoZSB0aGlyZC4KCuKAnFdobyBnb2VzIGluIGZpcnN0P+KAnSBPbGQgU2h1YW4gc2V0IGRvd24gdGhlIGJvd2wgb2YgcG9ycmlkZ2UuCgpObyBvbmUgYW5zd2VyZWQuIEEtTGlhbiBmb2xkZWQgaGVyIHJhZy4g4oCcVGhlIEZyb250IEhhbGwgY2Fu4oCZdCBiZSBsZWZ0IGVtcHR5LiBJ4oCZbGwgc3RheS7igJ0KCkkgcHV0IG15IGhhbmQgaW4gbXkgcG9ja2V0IGFuZCBmZWx0IHRoZSB0d28gYnJva2VuIHBpZWNlcyBvZiB0aGUgaGFuZGxlLiDigJxJIGNsZWFuZWQgdGhpcyBkb29yLOKAnSBJIHNhaWQuIOKAnEnigJlsbCBnbyBpbiBmaXJzdC7igJ0KCk9sZCBTaHVhbiBsb29rZWQgYXQgbWUsIGZldGNoZWQgYSBodXJyaWNhbmUgbGFudGVybiBmcm9tIHRoZSBwb3J0ZXLigJlzIHJvb20sIGFuZCBoYW5kZWQgaXQgb3Zlci4g4oCcV2F0Y2ggeW91ciBmZWV0LuKAnQoKVGhlIGRvb3Igb3BlbmVkIGF0IGEgcHVzaC4gSW5zaWRlIHRoZXJlIHdhcyBubyBoYWxsLCBubyBjb3JyaWRvcjsgc3RyYWlnaHQgaW4gd2FzIGEgc3RlcC4KClRoZSBzdGVwcyB3ZXJlIHN0b25lLCB3aXRoIG5vIGNhcnBldC4gSSBzdGVwcGVkIG9uOyBpdCBkaWRu4oCZdCBzd2F5IG9yIHNoaWZ0LiBVcCBhbm90aGVyOiBzdGVwcyBzdGlsbC4K4oCcSG93IGlzIGl0P+KAnSBBdW50IFpob3UgYXNrZWQgZnJvbSBiZWhpbmQuCuKAnEl04oCZcyBqdXN0IHN0YWlycy7igJ0K4oCcTGVhZGluZyB3aGVyZT/igJ0K4oCcRG9u4oCZdCBrbm93LiBVcC7igJ0KClRoZXNlIHN0YWlycyB3ZXJlIGxpa2Ugbm93aGVyZSBlbHNlIGluIHRoZSB0b3dlci4gTmFycm93LCBzdGVlcCwgc29saWQgd2FsbHMgb24gYm90aCBzaWRlcywgbm8gZG9vcnPigJRub3QgZXZlbiBhIG5haWwgaG9sZSB3aGVyZSBhIGRvb3IgcGxhdGUgaGFkIG9uY2UgaHVuZy4gQXVudCBaaG91IGNhbWUgdXAgYmVoaW5kIHdpdGggaGVyIGJyb29tLCBiZW50LCBhbmQgd2lwZWQgYSBzdGVwLiDigJxPZGQuIE5vIGR1c3Qu4oCdCuKAnE5ld2x5IGJ1aWx0P+KAnQrigJxUaGUgZWRnZXMgb2YgdGhlIHN0b25lIGFyZSB3b3JuIHJvdW5kLiBOZXdseSBidWlsdCB3b3VsZG7igJl0IGxvb2sgbGlrZSB0aGlzLuKAnQoKV2Ugd2Fsa2VkIGZvciB3aG8ga25vd3MgaG93IGxvbmc7IHdoZW4gSSBsb29rZWQgYmFjayBJIGNvdWxkIG5vIGxvbmdlciBzZWUgdGhlIEZyb250IEhhbGwuIE5vdCBiZWNhdXNlIGl0IHdhcyBkYXJr4oCUdGhlIHN0YWlycyBoYWQgdHVybmVkIGEgY29ybmVyIGFuZCB0dXJuZWQgdGhlIEZyb250IEhhbGwgYXdheS4gVGhlIGhpZ2hlciB3ZSB3ZW50LCB0aGUgYnJpZ2h0ZXIgaXQgZ290LiBPbGQgU2h1YW4gYmxldyBvdXQgdGhlIGxhbnRlcm4uIOKAnFNhdmUgdGhlIG9pbC7igJ0KCkFmdGVyIGEgd2hpbGUgaGUgc3VkZGVubHkgc2h1dCBoaXMgZXllcy4K4oCcV2hhdCBhcmUgeW91IGRvaW5nP+KAnQrigJxTZWVpbmcgd2hldGhlciBpdCBrbm93cyB0aG91Z2h0cy7igJ0KSGUgc2FpZDog4oCcVGhlIHNlY29uZCBkb29yLuKAnQpOb3RoaW5nLgrigJxBdW50IFpoYW5n4oCZcyBzb3VwIHN0YWxsLuKAnQpOb3RoaW5nLgrigJxBdW50IFpob3XigJlzIGJyb29tLuKAnQrigJxXaGF0IGFyZSB5b3UgYnJpbmdpbmcgbXkgYnJvb20gdXAgZm9yP+KAnQpPbGQgU2h1YW4gb3BlbmVkIGhpcyBleWVzLiDigJxJdCBkb2VzbuKAmXQga25vdyB0aG91Z2h0cy4gT25seSBmZWV0LiBXaG9ldmVyIGNsaW1icywgdGhhdOKAmXMgd2hlcmUgaXQgdGFrZXMgdGhlbS7igJ0K4oCcVGFrZXMgdGhlbSB3aGVyZT/igJ0K4oCcVXAu4oCdCgpJIHJlYWNoZWQgb3V0IGFuZCB0b3VjaGVkIHRoZSB3YWxsLiBJdCB3YXMgd2FybSwgc21vb3RoLCB3aXRob3V0IGEgc2luZ2xlIHNlYW0uIE15IHBhbG0gbGVmdCBhIHByaW50LCB3aGljaCBmYWRlZCBpbiBhIG1vbWVudC4gSW4gdGhlIHRvd2VyIGFsbCB0aGUgd2FsbHMgd2VyZSBkb29yczsgYSB3YWxsIGxpa2UgdGhpcyB3YXMgYSBmaXJzdCBmb3IgbWUuCuKAnFdoeSBkb2VzbuKAmXQgdGhpcyB3YWxsIGdyb3cgZG9vcnM/4oCdCuKAnEl0IGhhc27igJl0IGdyb3duIHRoZW0geWV0LOKAnSBzYWlkIE9sZCBTaHVhbi4KQXVudCBaaG91IHdhcyByYXRoZXIgcGxlYXNlZC4g4oCcR29vZC4gSSBjYW1lIHVwIGp1c3QgdG8gc2VlIHdoYXQgYSBwbGFjZSB3aXRob3V0IGRvb3JzIGxvb2tzIGxpa2Uu4oCdCgpObyBvbmUgc3Bva2UgYWdhaW4uIEF1bnQgWmhvdSBrZXB0IGNvdW50aW5nIHRoZSBzdGVwcy4K4oCcTmluZSB0aG91c2FuZCBuaW5lIGh1bmRyZWQgYW5kIG5pbmV0eS1laWdodC7igJ0K4oCcTmluZSB0aG91c2FuZCBuaW5lIGh1bmRyZWQgYW5kIG5pbmV0eS1uaW5lLuKAnQpBaGVhZCB0aGUgc3RhaXJzIHN1ZGRlbmx5IHJhbiBvdXQuIE5v4oCUb25lIHN0ZXAgcmVtYWluZWQuCkF1bnQgWmhvdSBsZWFuZWQgaGVyIGJyb29tIGFnYWluc3QgdGhlIHdhbGwgYW5kIGNhdWdodCBoZXIgYnJlYXRoLiDigJxPbmUgZmxvb3IgdG8gZ28u4oCdCgpGcm9tIGFib3ZlLCBzb21lb25lIGFuc3dlcmVkOiDigJxUZW4gdGhvdXNhbmQu4oCdCgpUaGUgdm9pY2Ugc291bmRlZCBsaWtlIG15IG93bi4gSSBsb29rZWQgdXAuIEFib3ZlIHRoZSBsYXN0IHN0ZXAgd2FzIGEgc3ByZWFkIG9mIGJyaWdodG5lc3MuIEluIGl0IHN0b29kIGEgd29tYW4sIGNyb3VjaGluZywgc3dlZXBpbmcgYSBjcmFjayBiZXR3ZWVuIGJyaWNrcy4gU2hlIGxpZnRlZCBoZXIgZmFjZToKCuKAnEFycml2ZWQ/4oCdCuKAnEFycml2ZWQu4oCdCuKAnFRha2Ugb2ZmIHlvdXIgc2hvZXMu4oCdCgpJIHRvb2sgb2ZmIG15IHNob2VzIGFuZCBzdGVwcGVkIG9udG8gdGhlIGxhc3Qgc3RlcC4gT2xkIFNodWFuIGFuZCBBdW50IFpob3UgdG9vayB0aGVpcnMgb2ZmIHRvbyBhbmQgZm9sbG93ZWQuIFdpbmQgYmxldyBmcm9tIGFsbCBkaXJlY3Rpb25zLiBBLVFpYW8gaGFkIHNhaWQgdGhlIHBsYXRmb3JtIHdhcyBqdXN0IGJpZyBlbm91Z2ggZm9yIG9uZSBwZXJzb247IG5vdyB0aGUgZm91ciBvZiB1cyBzdG9vZCB0aGVyZSwgYW5kIHRoZXJlIHdhcyBzdGlsbCByb29tIGZvciBhbiBlbXB0eSBjaGFpci4gQmVzaWRlIHRoZSBlbXB0eSBjaGFpciBzdG9vZCBhIGRvb3IuCg==
+# Behind the Third Door
+
+Yesterday Old Shuan had said he would take a proper look when day broke. Day broke, and he stood in front of the third door with a bowl of porridge until it went cold. The door was still ajar as it had been the night before, and the key still hung on the nail in the porter’s room; no one had taken it down.
+
+The unlabelled door beside it was still ajar too, leaking threads of grass-smell. Old Shuan had tried it twice, and both times had walked straight back into the Front Hall. “It’s shy,” he said. Today, the door he was looking at was the third.
+
+“Who goes in first?” Old Shuan set down the bowl of porridge.
+
+No one answered. A-Lian folded her rag. “The Front Hall can’t be left empty. I’ll stay.”
+
+I put my hand in my pocket and felt the two broken pieces of the handle. “I cleaned this door,” I said. “I’ll go in first.”
+
+Old Shuan looked at me, fetched a hurricane lantern from the porter’s room, and handed it over. “Watch your feet.”
+
+The door opened at a push. Inside there was no hall, no corridor; straight in was a step.
+
+The steps were stone, with no carpet. I stepped on; it didn’t sway or shift. Up another: steps still.
+“How is it?” Aunt Zhou asked from behind.
+“It’s just stairs.”
+“Leading where?”
+“Don’t know. Up.”
+
+These stairs were like nowhere else in the tower. Narrow, steep, solid walls on both sides, no doors—not even a nail hole where a door plate had once hung. Aunt Zhou came up behind with her broom, bent, and wiped a step. “Odd. No dust.”
+“Newly built?”
+“The edges of the stone are worn round. Newly built wouldn’t look like this.”
+
+We walked for who knows how long; when I looked back I could no longer see the Front Hall. Not because it was dark—the stairs had turned a corner and turned the Front Hall away. The higher we went, the brighter it got. Old Shuan blew out the lantern. “Save the oil.”
+
+After a while he suddenly shut his eyes.
+“What are you doing?”
+“Seeing whether it knows thoughts.”
+He said: “The second door.”
+Nothing.
+“Aunt Zhang’s soup stall.”
+Nothing.
+“Aunt Zhou’s broom.”
+“What are you bringing my broom up for?”
+Old Shuan opened his eyes. “It doesn’t know thoughts. Only feet. Whoever climbs, that’s where it takes them.”
+“Takes them where?”
+“Up.”
+
+I reached out and touched the wall. It was warm, smooth, without a single seam. My palm left a print, which faded in a moment. In the tower all the walls were doors; a wall like this was a first for me.
+“Why doesn’t this wall grow doors?”
+“It hasn’t grown them yet,” said Old Shuan.
+Aunt Zhou was rather pleased. “Good. I came up just to see what a place without doors looks like.”
+
+No one spoke again. Aunt Zhou kept counting the steps.
+“Nine thousand nine hundred and ninety-eight.”
+“Nine thousand nine hundred and ninety-nine.”
+Ahead the stairs suddenly ran out. No—one step remained.
+Aunt Zhou leaned her broom against the wall and caught her breath. “One floor to go.”
+
+From above, someone answered: “Ten thousand.”
+
+The voice sounded like my own. I looked up. Above the last step was a spread of brightness. In it stood a woman, crouching, sweeping a crack between bricks. She lifted her face:
+
+“Arrived?”
+“Arrived.”
+“Take off your shoes.”
+
+I took off my shoes and stepped onto the last step. Old Shuan and Aunt Zhou took theirs off too and followed. Wind blew from all directions. A-Qiao had said the platform was just big enough for one person; now the four of us stood there, and there was still room for an empty chair. Beside the empty chair stood a door.

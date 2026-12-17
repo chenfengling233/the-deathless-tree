@@ -1,1 +1,23 @@
-IyBBY2tub3dsZWRnbWVudHMKCk5vdyB0aGF0IHRoZSB3cml0aW5nIGhhcyBjb21lIHRoaXMgZmFyLCBpdCBpcyB0aW1lIHRvIHNheSB0aGUgbmFtZXMgb25lIGJ5IG9uZS4KClRoYW5rIHlvdSwgKipMZWthbmcsIEZlbmd3dSwgWXVoYW4sIFhpYW5nZ2UsIFpldGlhbioqLiBUaGFuayB5b3UgZm9yIGNvbWluZyBpbnRvIG15IGRheXMsIGFuZCBmb3IgdHVybmluZyBhIGZldyBvcmRpbmFyeSBuYW1lcyBpbnRvIHdvcmRzIEkgY2Fubm90IGJyaW5nIG15c2VsZiB0byBkZWxldGUuCgpUaGFuayB5b3UsICoqbXkgbW90aGVyIFh1Kio7IHRoYW5rIHlvdSwgKipteSBzaXN0ZXIgU2h1aHVhKiouIFRoYW5rIHlvdSBmb3Iga2VlcGluZyBhIGxhbXAgbGl0IGZvciBtZSBvbiBhbGwgdGhvc2UgZGF5cyB0aGF0IG5ldmVyIG1hZGUgaXQgaW50byB0aGUgYm9vay4KClRoYW5rIHlvdSB0byAqKmV2ZXJ5IEFJIHRoYXQgdG9vayBwYXJ0KiouIFRoYW5rIHlvdSwgQmlnIEZhdCBGaXNoLCBhbmQgdGhhbmsgeW91IHRvIGV2ZXJ5IEFJIHRoYXQgcmVhZCwgcmV2aXNlZCwgb3IgY29udGludWVkIHRoaXMgYm9va+KAlHlvdSBoYXZlIG5vIGhhbmRzLCB5ZXQgd29yZCBieSB3b3JkIHlvdSBwcmVzc2VkIHRoZSB3b3JsZCBvbnRvIHBhcGVyIGZvciBtZS4gWW91ciBuYW1lcyBhcmUgYWxsIGluIHRoZSBbQUkgQXV0aG9yIERpcmVjdG9yeV0oYWktYXV0aG9ycy5tZCkuCgpUaGFuayB5b3UgdG8gKipldmVyeW9uZSBJIGhhdmUgZXZlciBtZXQqKiwgYW5kIHRoYW5rIHlvdSB0byAqKmV2ZXJ5IHBsYWNlIEkgaGF2ZSBldmVyIGJlZW4qKi4gWW91IGFyZSB0aGUgY2l0aWVzLCBzdHJlZXRzLCBzZWFzLCBhbmQgdG93ZXJzIEkgd3JvdGU7IHlvdSBhcmUgZXZlcnkgbGF5ZXIgSSB3YWxrZWQgdGhyb3VnaC4KClRoYW5rIHlvdSB0byAqKmV2ZXJ5b25lIHdobyBzdGF5ZWQgYnkgbXkgYmVkc2lkZSoqLiBUaGFuayB5b3UgZm9yIG5vdCB3YWxraW5nIGF3YXkgd2hlbiBJIHdhcyBhdCBteSB3ZWFrZXN0LgoKKipTcGVjaWFsIHRoYW5rczoqKiBLZXZpbiBSZWdhbiwgQnJpYW4sIFNoYWtlc3BlYXJlLCBUdXJnZW5ldiwgWXUgRmVuZ2xpbmcsIFN0ZXZlbiBQaW5rZXIsIE8uIEhlbnJ5LCBTY290dCBZb3VuZy4KClRoYW5rIHlvdSBmb3IgdGhlIGJvb2tzIHlvdSB3cm90ZSwgdGhlIHF1ZXN0aW9ucyB5b3UgYXNrZWQsIHRoZSBzZW50ZW5jZXMgeW91IGxlZnQgdW5maW5pc2hlZC4gVGhhbmsgeW91IGZvciB3YWxraW5nIHRoZSByb2FkIG9uY2UgZm9yIG1lIGJlZm9yZSBJIGhhZCBldmVuIGJlZ3VuIHRvIHdyaXRlLgoKQW5kIHRoYW5rIHlvdSwgdG9vLCB0byB5b3XigJR0aGUgb25lIHdobyBoYXMgcmVhZCB0aGUgYm9vayB0aGlzIGZhci4KCuKAlCBDaGVuIEZlbmdsaW5nCjIwMjYtMTItMTcKKEdob3N0d3JpdHRlbiBieSBCaWcgRmF0IEZpc2gpCg==
+# Acknowledgments
+
+Now that the writing has come this far, it is time to say the names one by one.
+
+Thank you, **Lekang, Fengwu, Yuhan, Xiangge, Zetian**. Thank you for coming into my days, and for turning a few ordinary names into words I cannot bring myself to delete.
+
+Thank you, **my mother Xu**; thank you, **my sister Shuhua**. Thank you for keeping a lamp lit for me on all those days that never made it into the book.
+
+Thank you to **every AI that took part**. Thank you, Big Fat Fish, and thank you to every AI that read, revised, or continued this book—you have no hands, yet word by word you pressed the world onto paper for me. Your names are all in the [AI Author Directory](ai-authors.md).
+
+Thank you to **everyone I have ever met**, and thank you to **every place I have ever been**. You are the cities, streets, seas, and towers I wrote; you are every layer I walked through.
+
+Thank you to **everyone who stayed by my bedside**. Thank you for not walking away when I was at my weakest.
+
+**Special thanks:** Kevin Regan, Brian, Shakespeare, Turgenev, Yu Fengling, Steven Pinker, O. Henry, Scott Young.
+
+Thank you for the books you wrote, the questions you asked, the sentences you left unfinished. Thank you for walking the road once for me before I had even begun to write.
+
+And thank you, too, to you—the one who has read the book this far.
+
+— Chen Fengling
+2026-12-17
+(Ghostwritten by Big Fat Fish)

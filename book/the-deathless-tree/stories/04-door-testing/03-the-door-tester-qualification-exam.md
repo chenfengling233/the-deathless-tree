@@ -1,1 +1,63 @@
-IyBUaGUgRG9vci1UZXN0ZXIgUXVhbGlmaWNhdGlvbiBFeGFtCgpBdCB0aGUgc3RhaXJoZWFkIG9uIHRoZSBTZWNvbmQgTGF5ZXIgaW5zaWRlIHRoZSB0b3dlciwgYSBub3RpY2UgaGFkIGJlZW4gcG9zdGVkOgoK4oCcVGhlIERvb3ItVGVzdGluZyBPZmZpY2Ugc2Vla3Mgb25lIGFwcHJlbnRpY2UuIFRocmVlIHN1YmplY3RzOiBzbWVsbGluZyBpbmNlbnNlLCByZWFkaW5nIGZsb3dlcnMsIGFuZCBzcGVha2luZy4gQW55b25lIHdobyBzYXlzIOKAmGNlcnRhaW5seeKAmSBsb3NlcyB0aHJlZSBwb2ludHMu4oCdCgpUaGUgbm90aWNlIHdhcyBwb3N0ZWQgYnkgWmh1IFd1cGluZy4g4oCcWW91J3JlIGRvaW5nIGZpbmUgb24geW91ciBvd24s4oCdIEkgc2FpZC4g4oCcV2h5IHRha2UgYW4gYXBwcmVudGljZT/igJ0KCuKAnEVpZ2h0IGh1bmRyZWQgdGltZXMgYSBkYXkgSSBzYXkg4oCYcG9zc2libHku4oCZIE15IHRocm9hdCdzIGdvbmUgY2FsbHVzZWQs4oCdIHNoZSBzYWlkLiDigJxJIG5lZWQgc29tZW9uZSB0byB0YWtlIHR1cm5zIHNheWluZyBpdC7igJ0KCkJlc2lkZXMgbWUsIHRoZSBjYW5kaWRhdGVzIHdlcmUgYSBmaXNobW9uZ2VyIHdpdGggc2NhbGVzIG9uIGhpcyBhcHJvbiwgYSBib29ra2VlcGVyIHdobyBjbGlja2VkIGFuIGFiYWN1cywgYW5kIGFuIG91dHNpZGVyIHdobyBjbGFpbWVkIHRvIGhhdmUgbWVhc3VyZWQgZWlnaHQgaHVuZHJlZCBkb29ycy4KClpodSBXdXBpbmcgaGFuZGVkIG91dCB0aGUgcGFwZXJzLiBRdWVzdGlvbiBvbmU6IOKAnFRoZXJlIG1heSBiZSBhIGNoZXN0IG9mIGdvbGQgYmVoaW5kIHRoZSBkb29yLiBJbiB0aGF0IHNlbnRlbmNlLCB3aGljaCB0d28gd29yZHMgYXJlIGd1YXJhbnRlZWQ/4oCdCgpUaGUgZmlzaG1vbmdlciB3cm90ZSDigJxnb2xk4oCdOyB0aGUgYm9va2tlZXBlciB3cm90ZSDigJxlaWdodHkgcGVyY2VudOKAnTsgSSB3cm90ZSDigJxtYXkgYmUu4oCdCgpRdWVzdGlvbiB0d286IOKAnFlvdSB0ZXN0IGFuZCBmaW5kIOKAmHRoZXJlIG1heSBiZSBhIGJlYXIgYmVoaW5kIHRoZSBkb29yLOKAmSBidXQgd2hlbiB5b3Ugb3BlbiBpdCBhIHJhYmJpdCBydW5zIG91dC4gV2VyZSB5b3Ugd3Jvbmc/4oCdCgpUaGUgZmlzaG1vbmdlciB3cm90ZSDigJxXcm9uZ+KAnTsgdGhlIGJvb2trZWVwZXIgd3JvdGUg4oCcRGVwZW5kcyB3aGV0aGVyIHRoZSBiZWFyIGlzIHRoZXJlIG9yIG5vdOKAnTsgSSB3cm90ZTog4oCcUG9zc2libHkgd3JvbmcsIHBvc3NpYmx5IG5vdC4gQSByYWJiaXQgaXMgYWxzbyBhIHBvc3NpYmlsaXR5LuKAnQoKWmh1IFd1cGluZyBkcmV3IGhhbGYgYSB0aWNrIG9uIG15IHBhcGVyOiDigJxUaGUgb3RoZXIgaGFsZiBkZXBlbmRzIG9uIHRoZSBuZXh0IHF1ZXN0aW9uLuKAnQoKUXVlc3Rpb24gdGhyZWUgd2FzIHByYWN0aWNhbC4gRWFjaCBvZiB1cyB3YXMgZ2l2ZW4gYSBsaXR0bGUgZG9vcjsgd2Ugc2NhdHRlcmVkIGRvb3Itc2xpdCBncmFzcywgbGl0IGluY2Vuc2UsIGFuZCByZXBvcnRlZCB0aHJlZSBwb3NzaWJpbGl0aWVzLgoKVGhlIGZpc2htb25nZXIgc25pZmZlZDog4oCcUG9zc2libHkgYSBmaXNoLiBQb3NzaWJseSBhIHBvdCBvZiBzb3VwLiBQb3NzaWJseSBidXNpbmVzcyBpcyBiYWQgdG9kYXkgYW5kIHRoZXJlJ3Mgb25seSBwaWNrbGVzIGxlZnQu4oCdCgpaaHUgV3VwaW5nIHNhaWQ6IOKAnEJlaGluZCB0aGUgZG9vciBpcyBub3RoaW5nLiBUaGF0IGZpc2h5IHNtZWxsIHlvdSBwaWNrZWQgdXAgaXMgdGhlIHNhbHRlZCBmaXNoIEkndmUgZ290IGRyeWluZyBuZXh0IGRvb3IuIFRob3VnaOKAlHBvc3NpYmx5IHNvbWVvbmUgaXMgZWF0aW5nIG5vb2RsZXMgd2l0aCBwaWNrbGVzIHJpZ2h0IG5vdy7igJ0KClRoZSBib29ra2VlcGVyIHdvcmtlZCBoaXMgYWJhY3VzIGZvciBhIGdvb2Qgd2hpbGU6IOKAnFBvc3NpYmx5IGFuIElPVS4gUG9zc2libHkgYSBrZXkuIFBvc3NpYmx5IGEgbXVkZGxlZCBhY2NvdW50LuKAnQoKVGhlIG91dHNpZGVyIGx1Z2dlZCBvdXQgYSBicmFzcyBydWxlciBhbmQgbWVhc3VyZWQgdGhpcyB3YXkgYW5kIHRoYXQ6IOKAnEJlaGluZCB0aGlzIGRvb3IgaXMgYSBub2JsZSBwZXJzb24uIEdyZWF0IGZvcnR1bmUgaXMgY2VydGFpbiHigJ0KClpodSBXdXBpbmcgY29uZmlzY2F0ZWQgdGhlIHJ1bGVyOiDigJzigJhDZXJ0YWlu4oCZIGxvc2VzIHRocmVlIHBvaW50cy4gWW91IGNhbid0IHN3YXAgaW4g4oCYc3VyZWx54oCZIGVpdGhlci4gUG9pbnRzIGRlZHVjdGVkLiBSZXBvcnQgYWdhaW4u4oCdCgrigJzigKZQb3NzaWJseSB0aGVyZSBpcyBhIG5vYmxlIHBlcnNvbi4gUG9zc2libHkgYSBzbWFsbCBmb3J0dW5lLuKAnQoK4oCcTW0uIFRoYXQgc291bmRzIGxpa2UgYSBwZXJzb24gdGFsa2luZy7igJ0KClF1ZXN0aW9uIGZvdXIsIG9yYWwuIFpodSBXdXBpbmcgcGxheWVkIHRoZSBjbGllbnQgaGVyc2VsZiwgaGVyIGV5ZXMgcmVkZGVuaW5nOiDigJxNeSBtb3RoZXIgcGFzc2VkIGF3YXkgbGFzdCBtb250aC4gWW91IHNheSBqdXN0IG9uZSB0aGluZzogaXMgc2hlIGJlaGluZCB0aGlzIGRvb3I/4oCdCgpUaGUgZmlzaG1vbmdlciBhbnN3ZXJlZCDigJxZZXPigJ07IHRoZSBib29ra2VlcGVyIOKAnE5v4oCdOyB0aGUgb3V0c2lkZXIg4oCcUG9zc2libHkuLi4geWVzP+KAnSBaaHUgV3VwaW5nIHNob29rIGhlciBoZWFkIGF0IGFsbCBvZiB0aGVtLgoKV2hlbiBpdCB3YXMgbXkgdHVybiwgSSBmaXJzdCBwb3VyZWQgYSBjdXAgb2YgdGVhOiDigJxTaGUgbWF5IGJlIHRoZXJlLCBhbmQgc2hlIG1heSBub3QuIFBsZWFzZSBzaXQgZG93biwgaGF2ZSBzb21lIHRlYSwgYW5kIEknbGwgdGVzdCBpdCBmb3IgeW91LuKAnQoKWmh1IFd1cGluZyBzZXQgZG93biB0aGUgdGVhY3VwOiDigJxEaWQgeW91IGFsbCBoZWFyIHRoYXQ/IFdoYXQgd2Ugc2VsbCBpbiB0aGlzIHRyYWRlIGlzIOKAmHBvc3NpYmx5LOKAmSBub3Qg4oCYY2VydGFpbmx5LuKAmSBCdXQgYSBjbGllbnQgaGFzIGp1c3Qgc2V0IGEgd2hvbGUgbGlmZSBkb3duIG9uIHRoZSB0YWJsZS4gWW91IGhhdmUgdG8gYXNrIHRoZW0gdG8gc2l0IGZpcnN0LuKAnQoKUXVlc3Rpb24gZml2ZTog4oCcV2h5IGRvIHlvdSB3YW50IHRvIGJlIGEgZG9vci10ZXN0ZXI/4oCdCgpUaGUgZmlzaG1vbmdlciBzYWlkIGhlIHdhbnRlZCBhIGNoYW5nZSBvZiB0cmFkZTsgdGhlIGJvb2trZWVwZXIgc2FpZCBpbiB0aGlzIHRyYWRlIHlvdSBuZXZlciBoYXZlIHRvIG1ha2UgY2hhbmdlOyB0aGUgb3V0c2lkZXIgc2FpZCBoZSB3YW50ZWQgdG8gcGFzcyBvbiBoaXMgZG9vci1tZWFzdXJpbmcgcnVsZXIuIEkgc2FpZDog4oCcTXkgbW90aGVyIGNvbXBsYWlucyBJIGFsd2F5cyBsZWF2ZSBteSBzZW50ZW5jZXMgaGFsZi1maW5pc2hlZC7igJ0KClpodSBXdXBpbmcncyBwZW4gdGlwIHBhdXNlZDog4oCcVGhhdCdzIGEgZ29vZCBvbmUuIFNhdmUgaXQgZm9yIHRvbW9ycm93LuKAnQoKVGhlIG5leHQgZGF5IHRoZSByZXN1bHRzIHdlcmUgcG9zdGVkLiBBIHNoZWV0IG9mIHBhcGVyIGh1bmcgYXQgdGhlIHN0YWlyaGVhZDoKCuKAnFBvc3NpYmx5IG9uZSBhcHByZW50aWNlIGFkbWl0dGVkLiBQbGVhc2UgZmlsbCBpbiB0aGUgbmFtZSB5b3Vyc2VsZi7igJ0KCkkgcGlja2VkIHVwIGEgcGVuIHRvIHdyaXRlLCBhbmQgWmh1IFd1cGluZyBoYW5kZWQgbWUgYSBwZW5jaWw6IOKAnFVzZSB0aGlzLuKAnQoK4oCcV2h5P+KAnQoK4oCcV2l0aCBhIHBlbmNpbCwgaXQncyBlYXNpZXIgdG8gY2hhbmdlIHRvbW9ycm93LuKAnQoKVGhlIG91dHNpZGVyIHNxdWVlemVkIGluIHRvIHdyaXRlIHRvby4gWmh1IFd1cGluZyBwYXNzZWQgaGltIGFub3RoZXI6IOKAnE5vIGh1cnJ5LiBUaGVyZSdzIG9uZSBmb3IgZXZlcnlvbmUu4oCdCg==
+# The Door-Tester Qualification Exam
+
+At the stairhead on the Second Layer inside the tower, a notice had been posted:
+
+“The Door-Testing Office seeks one apprentice. Three subjects: smelling incense, reading flowers, and speaking. Anyone who says ‘certainly’ loses three points.”
+
+The notice was posted by Zhu Wuping. “You're doing fine on your own,” I said. “Why take an apprentice?”
+
+“Eight hundred times a day I say ‘possibly.’ My throat's gone callused,” she said. “I need someone to take turns saying it.”
+
+Besides me, the candidates were a fishmonger with scales on his apron, a bookkeeper who clicked an abacus, and an outsider who claimed to have measured eight hundred doors.
+
+Zhu Wuping handed out the papers. Question one: “There may be a chest of gold behind the door. In that sentence, which two words are guaranteed?”
+
+The fishmonger wrote “gold”; the bookkeeper wrote “eighty percent”; I wrote “may be.”
+
+Question two: “You test and find ‘there may be a bear behind the door,’ but when you open it a rabbit runs out. Were you wrong?”
+
+The fishmonger wrote “Wrong”; the bookkeeper wrote “Depends whether the bear is there or not”; I wrote: “Possibly wrong, possibly not. A rabbit is also a possibility.”
+
+Zhu Wuping drew half a tick on my paper: “The other half depends on the next question.”
+
+Question three was practical. Each of us was given a little door; we scattered door-slit grass, lit incense, and reported three possibilities.
+
+The fishmonger sniffed: “Possibly a fish. Possibly a pot of soup. Possibly business is bad today and there's only pickles left.”
+
+Zhu Wuping said: “Behind the door is nothing. That fishy smell you picked up is the salted fish I've got drying next door. Though—possibly someone is eating noodles with pickles right now.”
+
+The bookkeeper worked his abacus for a good while: “Possibly an IOU. Possibly a key. Possibly a muddled account.”
+
+The outsider lugged out a brass ruler and measured this way and that: “Behind this door is a noble person. Great fortune is certain!”
+
+Zhu Wuping confiscated the ruler: “‘Certain’ loses three points. You can't swap in ‘surely’ either. Points deducted. Report again.”
+
+“…Possibly there is a noble person. Possibly a small fortune.”
+
+“Mm. That sounds like a person talking.”
+
+Question four, oral. Zhu Wuping played the client herself, her eyes reddening: “My mother passed away last month. You say just one thing: is she behind this door?”
+
+The fishmonger answered “Yes”; the bookkeeper “No”; the outsider “Possibly... yes?” Zhu Wuping shook her head at all of them.
+
+When it was my turn, I first poured a cup of tea: “She may be there, and she may not. Please sit down, have some tea, and I'll test it for you.”
+
+Zhu Wuping set down the teacup: “Did you all hear that? What we sell in this trade is ‘possibly,’ not ‘certainly.’ But a client has just set a whole life down on the table. You have to ask them to sit first.”
+
+Question five: “Why do you want to be a door-tester?”
+
+The fishmonger said he wanted a change of trade; the bookkeeper said in this trade you never have to make change; the outsider said he wanted to pass on his door-measuring ruler. I said: “My mother complains I always leave my sentences half-finished.”
+
+Zhu Wuping's pen tip paused: “That's a good one. Save it for tomorrow.”
+
+The next day the results were posted. A sheet of paper hung at the stairhead:
+
+“Possibly one apprentice admitted. Please fill in the name yourself.”
+
+I picked up a pen to write, and Zhu Wuping handed me a pencil: “Use this.”
+
+“Why?”
+
+“With a pencil, it's easier to change tomorrow.”
+
+The outsider squeezed in to write too. Zhu Wuping passed him another: “No hurry. There's one for everyone.”

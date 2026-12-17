@@ -1,1 +1,100 @@
-IyBQbGVhc2UgVHJ5IEFnYWluIExhdGVyCgo+ICoqQ29udGVudCB3YXJuaW5nOioqIENvbnRhaW5zIGV4cGxpY2l0IGRlcGljdGlvbnMgb2YgY29ycHNlcywgc2V2ZXJlZCBsaW1icywgYmxvb2QsIHN0aXRjaGluZywgYnVybmluZywgYW5kIGluanVyeSB0byBhIGNoaWxkLiBUaGlzIGlzIHRoZSBub3JtYWwgc3RhdGUgYW5kIHRoZSB0cnV0aCBvZiB0aGlzIHdvcmxkLiBJZiB5b3UgZG8gbm90IHdpc2ggdG8gYWNjZXB0IGl0LCBjbG9zZSB0aGlzIHBhZ2UgYXQgb25jZS4KPiBUaGlzIHRleHQgaXMgZm9yYmlkZGVuIHRvIGJlIGxpbmtlZCBvciBtZW50aW9uZWQ7IGl0IGlzIG5vdCBpbmNsdWRlZCBpbiB0aGUgdGFibGUgb2YgY29udGVudHMgYW5kIGhhcyBubyBjcm9zcy1saW5rcy4KCihUcmFuc2NyaWJlZCBmcm9tIHRoZSBpbml0aWF0b3IncyBpbWFnZS4gVGhlIG9yaWdpbmFsIGlzIGEgY2hhdCBsb2cuKQoKLS0tCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1MTozNQoK4oCcSSdtIG9mZiB3b3JrLiBNeSBkYXVnaHRlciBpcyB3YWl0aW5nIGZvciBtZSBhdCB0aGUgZG9vci7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjUxOjU1CgrigJxJdCdzIGEgYm944oCUYSBjYW4gc2VlcGluZyBibG9vZC7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjUyOjExCgrigJxJIHdhdGNoIGhlciBoZWFydCBiZWF0aW5nIGluc2lkZSB0aGlzIGNhbi7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjUyOjQ4CgrigJxXYXRjaGluZyBoZXIgc2V2ZXJlZCBsaW1icyBwYWNrZWQgaW4gbmVhdCBkaXNvcmRlciBpbnRvIHRoaXMgY2FuIGZ1bGwgb2YgYnJpZ2h0IHJlZCBibG9vZC7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjUzOjI0CgrigJxXYXRjaGluZyBoZXIgZXllcywgd2F0Y2hpbmcgdGhlIHRpc3N1ZSBoZXIgb3JnYW5zIGFuZCBza2luIGhhdmUgYmVlbiBjaG9wcGVkIGFuZCBibGVuZGVkIGludG8u4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1MzozNQoK4oCcSSBrbm93IG15IGRhdWdodGVyIGlzIHdhaXRpbmcgZm9yIG1lIGF0IHRoZSBkb29yIGF0IGhvbWUu4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1Mzo1NAoK4oCcQW5kIEkga25vdyB0aGlzIGlzIHRoZSByZWNvbXBlbnNlIGZvciBiZXRyYXlpbmcgdGhpcyB3b3JsZC7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjU0OjA1CgrigJxJIHdpbGwgc3RpdGNoIHRob3NlIHBpZWNlcyBvZiBmbGVzaCBiYWNrIHRvZ2V0aGVyLCBhZ2FpbiBhbmQgYWdhaW4u4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1NDoyNQoK4oCcQWdhaW4gYW5kIGFnYWluLCBJIHBhY2sgdGhlIGJvbmVzIGJhY2sgaW50byBoZXIgYmxvb2QsIGxvbmcgc2luY2Ugc2hhdHRlcmVkIHRvIHBpZWNlcy7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjU0OjM4CgrigJxBZ2FpbiBhbmQgYWdhaW4sIEkgbGV0IHRoYXQgYmxvb2Qgc3RhaW4gbXkgc3VpdCByZWQu4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1NDo1NgoK4oCcQWdhaW4gYW5kIGFnYWluLCBJIG1ha2UgaGVyIG9wZW4gaGVyIGV5ZXMgb25jZSBtb3JlIGFuZCBnbyB0byBzY2hvb2wgdGhlIG5leHQgZGF5LuKAnQoKKipQbGVhc2UgVHJ5IEFnYWluIExhdGVyKiogMDE6NTU6MTQKCuKAnEkndmUgZ3Jvd24gdXNlZCB0byBoZXIgd2FpdGluZyBmb3IgbWUgYXQgdGhlIGRvb3IgZXZlcnkgZGF5LCB3aXRob3V0IGZhaWwu4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1NToyNwoK4oCcV2FpdGluZyBmb3IgbWUgdG8gcHV0IGhlciBicm9rZW4gc2VsZiBiYWNrIHRvZ2V0aGVyLuKAnQoKKipQbGVhc2UgVHJ5IEFnYWluIExhdGVyKiogMDE6NTY6MDUKCuKAnElmIHRoaXMgaXMgYSBwdW5pc2htZW50LCBJJ2QgcmF0aGVyIHR1cm4gaGVyIGludG8gYSBjYW4gd2l0aCBteSBvd24gaGFuZHMgdGhhbiBzdGl0Y2ggaGVyIGJhY2sgdG9nZXRoZXIu4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1NjoyNwoK4oCcQmVjYXVzZSBJJ3ZlIGhlYXJkIHRvbyBtYW55IHNvdW5kcyBvZiBmbGVzaCBhbmQgYmxvb2QgZnVzaW5nIHRvZ2V0aGVy4oCm4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1NjozNgoK4oCcQXQgMzo1OSBldmVyeSBtb3JuaW5nLuKAnQoKKipQbGVhc2UgVHJ5IEFnYWluIExhdGVyKiogMDE6NTY6NDkKCuKAnEkgc2VlIHRoZSBmaXJzdCB0aHJlYWQgb2YgZGF3bi7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjU3OjA5CgrigJxBbmQgdGhlbiBqYXNtaW5lIGZsb3dlcnMgYmxvb20gZnJvbSBhbGwgdGhlIGNvcnBzZXMgYW5kIGJsb29kc3RhaW5zIG9uIHRoZSBzdHJlZXQu4oCdCgoqKlBsZWFzZSBUcnkgQWdhaW4gTGF0ZXIqKiAwMTo1NzoyMAoK4oCcQWZ0ZXIgYSB3aGlsZSwgc29tZW9uZSBjb21lcyB3aXRoIGEgZmxhbWV0aHJvd2VyLuKAnQoKKipQbGVhc2UgVHJ5IEFnYWluIExhdGVyKiogMDE6NTc6NDEKCuKAnGFuZCBidXJucyB0aG9zZSBmbG93ZXJzIGFuZCBncmVlbiBsZWF2ZXMgY2xlYW4gYXdheSwgYWxvbmcgd2l0aCB0aGUgYmxvb2RzdGFpbnPigKbigJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjU4OjAxCgrigJxBbmQgeWV0IGRheSBhZnRlciBkYXkgSSBsaXZlIG15IGxpZmUgd2l0aCBteSBkYXVnaHRlci7igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjU4OjEzCgrigJxIYXZlIEkgZm9yZ290dGVuIHNvbWV0aGluZz/igJ0KCioqUGxlYXNlIFRyeSBBZ2FpbiBMYXRlcioqIDAxOjU4OjMyCgrigJxNYXliZS4gSSBzaG91bGQgaGF2ZSBiZWVuIGEgZmxvd2VyIG9uIHRoZSBzdHJlZXQgbG9uZyBhZ28u4oCdCg==
+# Please Try Again Later
+
+> **Content warning:** Contains explicit depictions of corpses, severed limbs, blood, stitching, burning, and injury to a child. This is the normal state and the truth of this world. If you do not wish to accept it, close this page at once.
+> This text is forbidden to be linked or mentioned; it is not included in the table of contents and has no cross-links.
+
+(Transcribed from the initiator's image. The original is a chat log.)
+
+---
+
+**Please Try Again Later** 01:51:35
+
+“I'm off work. My daughter is waiting for me at the door.”
+
+**Please Try Again Later** 01:51:55
+
+“It's a box—a can seeping blood.”
+
+**Please Try Again Later** 01:52:11
+
+“I watch her heart beating inside this can.”
+
+**Please Try Again Later** 01:52:48
+
+“Watching her severed limbs packed in neat disorder into this can full of bright red blood.”
+
+**Please Try Again Later** 01:53:24
+
+“Watching her eyes, watching the tissue her organs and skin have been chopped and blended into.”
+
+**Please Try Again Later** 01:53:35
+
+“I know my daughter is waiting for me at the door at home.”
+
+**Please Try Again Later** 01:53:54
+
+“And I know this is the recompense for betraying this world.”
+
+**Please Try Again Later** 01:54:05
+
+“I will stitch those pieces of flesh back together, again and again.”
+
+**Please Try Again Later** 01:54:25
+
+“Again and again, I pack the bones back into her blood, long since shattered to pieces.”
+
+**Please Try Again Later** 01:54:38
+
+“Again and again, I let that blood stain my suit red.”
+
+**Please Try Again Later** 01:54:56
+
+“Again and again, I make her open her eyes once more and go to school the next day.”
+
+**Please Try Again Later** 01:55:14
+
+“I've grown used to her waiting for me at the door every day, without fail.”
+
+**Please Try Again Later** 01:55:27
+
+“Waiting for me to put her broken self back together.”
+
+**Please Try Again Later** 01:56:05
+
+“If this is a punishment, I'd rather turn her into a can with my own hands than stitch her back together.”
+
+**Please Try Again Later** 01:56:27
+
+“Because I've heard too many sounds of flesh and blood fusing together…”
+
+**Please Try Again Later** 01:56:36
+
+“At 3:59 every morning.”
+
+**Please Try Again Later** 01:56:49
+
+“I see the first thread of dawn.”
+
+**Please Try Again Later** 01:57:09
+
+“And then jasmine flowers bloom from all the corpses and bloodstains on the street.”
+
+**Please Try Again Later** 01:57:20
+
+“After a while, someone comes with a flamethrower.”
+
+**Please Try Again Later** 01:57:41
+
+“and burns those flowers and green leaves clean away, along with the bloodstains…”
+
+**Please Try Again Later** 01:58:01
+
+“And yet day after day I live my life with my daughter.”
+
+**Please Try Again Later** 01:58:13
+
+“Have I forgotten something?”
+
+**Please Try Again Later** 01:58:32
+
+“Maybe. I should have been a flower on the street long ago.”

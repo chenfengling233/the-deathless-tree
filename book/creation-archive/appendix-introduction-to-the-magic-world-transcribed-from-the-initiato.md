@@ -1,1 +1,16 @@
-IyBBcHBlbmRpeDogSW50cm9kdWN0aW9uIHRvIHRoZSBNYWdpYyBXb3JsZCAodHJhbnNjcmliZWQgZnJvbSB0aGUgaW5pdGlhdG9yJ3MgaW1hZ2VzKQoKU291cmNlOiBwaG9uZSBub3RlIHNjcmVlbnNob3QsIG1hcmtlZCDigJxBcHJpbCAyOSwgMjI6NDAgfCAxNjEgY2hhcmFjdGVyc+KAnS4KCi0gVGhlIHBlb3BsZSBoZXJlIGxpdmUgaW4gYSB3b3JsZCBvZiAqKm1lZGlldmFsIHRlY2hub2xvZ2ljYWwgbGV2ZWwqKi4KLSBBIHdvcmxkIGxpbmtlZCBieSAqKmEgZ3JlYXQgZG9vciBhdCB0aGUgdmVyeSBib3R0b20gb2YgQmFiZWwgVG93ZXIqKi4KLSBJdCBpcyBub3QgdGhhdCB0aGV5IGRpZCBub3Qgd2FudCB0byBkZXZlbG9wIHRlY2hub2xvZ3k6ICoqbWFnaWMgdG9vayBpdHMgcGxhY2UqKi4KLSBUaGUgKipGaXJzdCBXaXRjaCoqIHdyb3RlIGFsbCBtYWdpYywgYW5kIHRoZSAqKlR3ZWx2ZSBCZWxpZXZlcnMqKiBzcHJlYWQgaXRzIG15c3Rlcmllcy4KLSBUaGUgRmlyc3QgV2l0Y2ggaXMgKiphZ2VsZXNzIGFuZCBkZWF0aGxlc3MqKjsgb2YgdGhlIFR3ZWx2ZSBCZWxpZXZlcnMsIGl0IGlzIHVua25vd24gaG93IG1hbnkgYXJlIHN0aWxsIGFsaXZlLgotIEFuICoqZXRlcm5hbCB3b3JsZCoqLCBhYmxlIHRvIGhvbGQgYWxsIHRoZSBwZW9wbGUgb2YgdGhlIEZpcnN0IExheWVyLCBidXQgb25lIGNhbm5vdCBzdGF5IGxvbmcuIE91dHNpZGVycyB3aG8gZW50ZXIgY2FuIG1vc3RseSBzdGF5IG9ubHkgKioxMiBtb250aHMqKiBpbiB0aGlzIHdvcmxkOyBsaWtlIGRpdmluZywgb25lIGNhbm5vdCBzdGF5IHRvbyBsb25nIGluIGRlZXAgd2F0ZXIuCgojIyBBZGRpdGlvbnMgKGZyb20gdGhlIGluaXRpYXRvcidzIG9yYWwgYWNjb3VudCkKCi0gVGhlIE1hZ2ljIFdvcmxkIGlzIGEgc2VwYXJhdGUgdm9sdW1lIGZyb20gKlRoZSBEZWF0aGxlc3MgVHJlZSogYW5kICpTYW5kY2FzdGxlKiwgYW4gYXBwZW5kaXggdG8gKlRoZSBEZWF0aGxlc3MgVHJlZSouCi0gQmVjYXVzZSB0aGUgaGlzdG9yeSBvZiB0aGUgTWFnaWMgV29ybGQgaXMgZml4ZWQgYW5kIG9uZS1kaXJlY3Rpb25hbCwgcGVvcGxlIGZyb20gdGhlIE1hZ2ljIFdvcmxkIGFwcGVhciBpbiAqU2FuZGNhc3RsZSosIGJ1dCB0aGVyZSBhcmUgbm8gTWFnaWMgV29ybGQgc3RvcmllcyBpbiBpdC4KLSBPbmUgb2YgdGhlIHRocmVlIGRvb3JzIGluIHRoZSBmaXJzdCBmbG9vciBpbnNpZGUgQmFiZWwgVG93ZXIncyBGb3VydGggTGF5ZXIgbGVhZHMgdG8gdGhlIE1hZ2ljIFdvcmxkLgo=
+# Appendix: Introduction to the Magic World (transcribed from the initiator's images)
+
+Source: phone note screenshot, marked “April 29, 22:40 | 161 characters”.
+
+- The people here live in a world of **medieval technological level**.
+- A world linked by **a great door at the very bottom of Babel Tower**.
+- It is not that they did not want to develop technology: **magic took its place**.
+- The **First Witch** wrote all magic, and the **Twelve Believers** spread its mysteries.
+- The First Witch is **ageless and deathless**; of the Twelve Believers, it is unknown how many are still alive.
+- An **eternal world**, able to hold all the people of the First Layer, but one cannot stay long. Outsiders who enter can mostly stay only **12 months** in this world; like diving, one cannot stay too long in deep water.
+
+## Additions (from the initiator's oral account)
+
+- The Magic World is a separate volume from *The Deathless Tree* and *Sandcastle*, an appendix to *The Deathless Tree*.
+- Because the history of the Magic World is fixed and one-directional, people from the Magic World appear in *Sandcastle*, but there are no Magic World stories in it.
+- One of the three doors in the first floor inside Babel Tower's Fourth Layer leads to the Magic World.

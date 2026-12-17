@@ -1,1 +1,59 @@
-IyBDOiBBbGwtQ2hhbm5lbCBEZWNsYXJhdGlvbiBvZiBXYXIKCihDb21wYW55IGVtcGxveWVlIGxldHRlciDCtyBQYXN0IFllYXIgwrcgQWxsLUNoYW5uZWwgZHV0eSBsb2cpCgpUaGUgSGVhcnQgb2YgQ29udGFjdCdzIEFsbC1DaGFubmVsIGR1dHkgcm9vbSBoYXMgb25seSBvbmUgcGVyc29uIGluIGl0LCBhbmQgbXkgY29sbGVhZ3VlcyBqdXN0IGNhbGwgbWUgQWxsLUNoYW5uZWwuIE15IGpvYiBpcyB0byBzYXkgdGhlIHNhbWUgc2VudGVuY2UgMTIwOCB0aW1lcyBhY3Jvc3MgMTIwOCBjaGFubmVscy4KCuKAnEFsbC1DaGFubmVsIERlY2xhcmF0aW9uIG9mIFdhcuKAnSBpcyB0aGUgY29tcGFueSdzIG1vc3QgZXhwZW5zaXZlIHNlcnZpY2UgdGllci4gVGhlIGxhc3QgdGltZSBpdCB3YXMgdXNlZCB3YXMgdGhlIEZpcnN0IFdhci4KCjE5OjQwIEEgbWVzc2FnZSBmcm9tIHRoZSBtYWluIGRlc2s6IHRvbmlnaHQsIGFsbC1jaGFubmVsIGRlY2xhcmF0aW9uIG9mIHdhci4gT25lIHNjcmlwdCBhdHRhY2hlZC4KClRoZSBzY3JpcHQgd2FzIGZvcnR5LWVpZ2h0IGNoYXJhY3RlcnM6CgrigJxUbyBhbGwgY2l0aWVzLCBhbGwgY2hhbm5lbHM6IGFzIG9mIGVpZ2h0IG8nY2xvY2sgdG9uaWdodCwgYWxsLWNoYW5uZWwgZGVjbGFyYXRpb24gb2Ygd2FyLiBBbGwgY2hhbm5lbHMgd2lsbCBjb250aW51ZSBicm9hZGNhc3RpbmcgYXMgdXN1YWwuIERvIG5vdCBhc2sgYWdhaW5zdCB3aG9tIHdhciBpcyBkZWNsYXJlZC4gRG8gbm90IGFzayB3aHkuIEhlYXJ0IG9mIENvbnRhY3Qu4oCdCgpJIGNvdW50ZWQgdHdpY2U6IGZvcnR5LXNldmVuLiBPbmUgc2hvcnQsIHNvIGJlIGl0LiBOb2JvZHkncyBwYWlkIGJ5IHRoZSBjaGFyYWN0ZXIgYW55d2F5LgoKMTk6NDIgSSBjYWxsZWQgdGhlIG1haW4gZGVzayB0byBhc2s6IGFnYWluc3Qgd2hvbSBhcmUgd2UgZGVjbGFyaW5nIHdhcj8KClRoZSBtYWluIGRlc2sgc2FpZDogZG9lc24ndCB0aGUgc2NyaXB0IHNheSBub3QgdG8gYXNrPwoKSSBzYWlkOiBJJ20gdGhlIGR1dHkgb3BlcmF0b3IsIG5vdCBhIGNoYW5uZWwuCgpUaGUgbWFpbiBkZXNrIGh1bmcgdXAuCgoxOTo1MCBBY2NvcmRpbmcgdG8gcHJvY2VkdXJlLCB0aHJlZSBtaW51dGVzIG9mIHRlc3QgcGljdHVyZSBtdXN0IHByZWNlZGUgdGhlIGRlY2xhcmF0aW9uLiBUaGF0J3MgYW4gb2xkIHJ1bGUgbGVmdCBvdmVyIGZyb20gdGhlIEZpcnN0IFdhci4gVGhlIHBpY3R1cmUgaXMgYSBncmlkIG9mIHJlZCBhbmQgZ3JlZW4gc3F1YXJlcy4gTXkgbWVudG9yJ3MgaW5zdHJ1Y3Rpb25zOiBydW4gdGhlIGZ1bGwgdGhyZWUgbWludXRlcy4gUGVvcGxlIGhhdmUgdG8gbG9vayBhdCBlbm91Z2ggdXNlbGVzcyB0aGluZ3MgYmVmb3JlIHRoZXknbGwgYmVsaWV2ZSB3aGF0IGNvbWVzIGFmdGVyIGlzIHJlYWwuCgoxOTo1MSBJIHByZXNzZWQgdGhlIHRlc3Qga2V5LiBJbiBlbGV2YXRvcnMsIGhvc3BpdGFsIHdhaXRpbmcgcm9vbXMsIG9uIHRoZSBjaGVja291dCBzY3JlZW5zIG9mIGNvcm5lciBzaG9wc+KAlGV2ZXJ5IHNjcmVlbiBzdGlsbCBvbiBiZWNhbWUgYSBncmlkIG9mIHJlZCBhbmQgZ3JlZW4uIE91dCBvbiB0aGUgc3RyZWV0cyBvZiB0aGUgVGhpcnR5LVR3by1ZZWFyIENpdHksIHBlb3BsZSBzdG9wcGVkIGFuZCBsb29rZWQgdXAuCgoxOTo1NCBUaGUgdGVzdCBlbmRlZC4gSSBzd2l0Y2hlZCBiYWNrIHRvIHRoZSBzdHVkaW87IHRoZSBkZWNsYXJhdGlvbiB3YXMgc3RpbGwgamFtbWVkIGluIHRoZSB0cmFuc21pc3Npb24gc2xvdC4KCjE5OjU1IFJlc2VuZC4gU3lzdGVtIG5vdGljZTogQ2hhbm5lbCAwMDAxIGlzIGN1cnJlbnRseSBicm9hZGNhc3RpbmcgRXZlbmluZyBOZXdzLiBQbGVhc2Ugd2FpdCBpbiB0aGUgcXVldWUuCgoyMDoxMCAwMDAxIGZpbmlzaGVkLiBUaGUgbWFpbiBkZXNrIGNhbGxlZDogdGhlIENpdHkgSSBicmFuY2ggaGFzbid0IHN1Ym1pdHRlZCBhIHByb2dyYW0gc2NoZWR1bGUgc2luY2UgbGFzdCBuaWdodC4gRG9uJ3Qgd2FpdCBmb3IgaXQuCgpJIHNhaWQ6IGFsbC1jaGFubmVsLiBIb3cgY2FuIHdlIG5vdCB3YWl0PwoKMjA6MTEgSSBzd2l0Y2hlZCBvbiAwMDAxLgoyMDoxMiAwMDAyLgoyMDoxMyAwMDAzLgoKLi4uCgpBIGZldyBvZiB0aGVtIHdlcmUgbGVzcyBjb29wZXJhdGl2ZSBhbG9uZyB0aGUgd2F5LiAwNzAxLCB0aGUgY2hpbGRyZW4ncyBjaGFubmVsLCBjaGFuZ2VkIOKAnGRlY2xhcmF0aW9uIG9mIHdhcuKAnSB0byDigJxzcHJpbmcgY2xlYW5pbmcu4oCdIDA2NjYgcmVhZCB0aGUgd2VhdGhlciBmb3JlY2FzdCB0byB0aGUgZW5kIG9mIHRoZSBzY3JpcHQsIHRoZW4gYWRkZWQ6IGNsZWFyIHRvbW9ycm93LCB3aXRoIHdhciBpbiBpc29sYXRlZCBhcmVhcy4gMDk5OSB3YXMgYnJvYWRjYXN0aW5nIGEgd2VkZGluZzsgdGhlIGdyb29tIGhlYXJkIHRoZSBzY3JpcHQgYW5kIHNhaWQsIOKAnEkgZG8u4oCdIDA4MTUgd2FzIGEgaG9zcGl0YWwncyBxdWV1ZSBzY3JlZW47IGFmdGVyIHRoZSBzY3JpcHQgaXQgY2FsbGVkIHRoZSBuZXh0IG51bWJlciBhcyB1c3VhbDogcGxlYXNlIHNlbmQgQTA0NyB0byBDb25zdWx0aW5nIFJvb20gMy4KCjEyMDggaXMgYW4gZW1wdHkgY2hhbm5lbOKAlG5vdGhpbmcgYnV0IHN0YXRpYy4gSSByZWFkIHRoZSB3aG9sZSB0aGluZyBvbmUgbGFzdCB0aW1lIHRvIHRoZSBzdGF0aWMuIFdobyB3YXMgSSByZWFkaW5nIHRvPyBBbGwgY2hhbm5lbHMsIGFmdGVyIGFsbC4KCjAxOjE4IE9ubHkgYWZ0ZXIgSSBmaW5pc2hlZCBkaWQgSSByZWFsaXplIHRoZSBmaWdodGluZyBvdXRzaWRlIGhhZCBzdGFydGVkIGxvbmcgYWdvLiBUaGF0IG5pZ2h0LCAxMjA4IGNoYW5uZWxzIGRlY2xhcmVkIHdhciBvbmUgYWZ0ZXIgYW5vdGhlciwgZWFjaCBhIGxpdHRsZSBsYXRlLiBPbmx5IHRoZSByZWQgYW5kIGdyZWVuIHNxdWFyZXMgYXJyaXZlZCBhdCB0aGUgc2FtZSB0aW1lLgoKMDY6MDAgSGFuZG92ZXIuIEEgY29ycmVjdGlvbiBjYW1lIGRvd24gZnJvbSB0aGUgbWFpbiBkZXNrOiBjaGFuZ2Ug4oCcZGVjbGFyYXRpb24gb2Ygd2Fy4oCdIHRvIOKAnHNlbGYtZGVmZW5zZSBjb3VudGVyYXR0YWNr4oCdOyByZWJyb2FkY2FzdCBzdGFydGluZyBmcm9tIENoYW5uZWwgMDAwMS4KClRoZSBuZXh0IHNoaWZ0IGFza2VkIG1lOiB0aGVuIHdoYXQgd2FzIGxhc3QgbmlnaHQ/CgpJIHNhaWQ6IGNvdW50IGl0IGFzIHRoZSB0ZXN0IHBpY3R1cmUuCgpMYXRlciBzb21lIHN0dWRlbnRzIGZyb20gdGhlIEFjYWRlbXkgcGhvbmVkIHRvIGFzazogd2h5IGlzIHRoZSBjYW1wdXMgY2xvc2VkLWNpcmN1aXQgVFYgc2hvd2luZyByZWQgYW5kIGdyZWVuIHNxdWFyZXMgdG9vPyBXZSBuZXZlciBwYWlkIGEgVFYgbGljZW5zZSBmZWUuCgpJIHNhaWQ6IGFsbC1jaGFubmVsLgoK4oCUSGVhcnQgb2YgQ29udGFjdCDCtyBBbGwtQ2hhbm5lbCBEdXR5IFJvb20=
+# C: All-Channel Declaration of War
+
+(Company employee letter · Past Year · All-Channel duty log)
+
+The Heart of Contact's All-Channel duty room has only one person in it, and my colleagues just call me All-Channel. My job is to say the same sentence 1208 times across 1208 channels.
+
+“All-Channel Declaration of War” is the company's most expensive service tier. The last time it was used was the First War.
+
+19:40 A message from the main desk: tonight, all-channel declaration of war. One script attached.
+
+The script was forty-eight characters:
+
+“To all cities, all channels: as of eight o'clock tonight, all-channel declaration of war. All channels will continue broadcasting as usual. Do not ask against whom war is declared. Do not ask why. Heart of Contact.”
+
+I counted twice: forty-seven. One short, so be it. Nobody's paid by the character anyway.
+
+19:42 I called the main desk to ask: against whom are we declaring war?
+
+The main desk said: doesn't the script say not to ask?
+
+I said: I'm the duty operator, not a channel.
+
+The main desk hung up.
+
+19:50 According to procedure, three minutes of test picture must precede the declaration. That's an old rule left over from the First War. The picture is a grid of red and green squares. My mentor's instructions: run the full three minutes. People have to look at enough useless things before they'll believe what comes after is real.
+
+19:51 I pressed the test key. In elevators, hospital waiting rooms, on the checkout screens of corner shops—every screen still on became a grid of red and green. Out on the streets of the Thirty-Two-Year City, people stopped and looked up.
+
+19:54 The test ended. I switched back to the studio; the declaration was still jammed in the transmission slot.
+
+19:55 Resend. System notice: Channel 0001 is currently broadcasting Evening News. Please wait in the queue.
+
+20:10 0001 finished. The main desk called: the City I branch hasn't submitted a program schedule since last night. Don't wait for it.
+
+I said: all-channel. How can we not wait?
+
+20:11 I switched on 0001.
+20:12 0002.
+20:13 0003.
+
+...
+
+A few of them were less cooperative along the way. 0701, the children's channel, changed “declaration of war” to “spring cleaning.” 0666 read the weather forecast to the end of the script, then added: clear tomorrow, with war in isolated areas. 0999 was broadcasting a wedding; the groom heard the script and said, “I do.” 0815 was a hospital's queue screen; after the script it called the next number as usual: please send A047 to Consulting Room 3.
+
+1208 is an empty channel—nothing but static. I read the whole thing one last time to the static. Who was I reading to? All channels, after all.
+
+01:18 Only after I finished did I realize the fighting outside had started long ago. That night, 1208 channels declared war one after another, each a little late. Only the red and green squares arrived at the same time.
+
+06:00 Handover. A correction came down from the main desk: change “declaration of war” to “self-defense counterattack”; rebroadcast starting from Channel 0001.
+
+The next shift asked me: then what was last night?
+
+I said: count it as the test picture.
+
+Later some students from the Academy phoned to ask: why is the campus closed-circuit TV showing red and green squares too? We never paid a TV license fee.
+
+I said: all-channel.
+
+—Heart of Contact · All-Channel Duty Room

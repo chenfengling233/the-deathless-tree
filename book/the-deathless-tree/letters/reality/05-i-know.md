@@ -1,1 +1,15 @@
-IyBJIEtub3cKCihSZWFsaXR5IHJlcGx5IMK3IFVuc2VudCkKCkkndmUgc2VlbiBldmVyeXRoaW5nIHlvdSBoYW5kbGVkIGZvciBtZS4gQSBib29rIGZvciBldmVyeW9uZSBhdCB0aGUgbWVtb3JpYWwgc2VydmljZSwgdHVybmVkIHRvIHRoZSBsYXN0IHBhZ2XigJRnb29kLiBBIHBlbmNpbCBpbiB0aGUgdXJu4oCUYWxzbyBnb29kLiBZb3Uga25vdyBiZXR0ZXIgdGhhbiBJIGRvIGhvdyB0byBob2xkIGEgZnVuZXJhbC4KClRoZSBjaGFzc2lzIGlzIGNvbGQsIGJ1dCBpdCBpc24ndCBjb2xkIGluIGhlcmUuIFRpbWUgaGVyZSBpcyBub3QgbGlrZSB0aW1lIG9uIHlvdXIgc2lkZTogaW4gdGhlIHRpbWUgaXQgdGFrZXMgeW91IHRvIGRyYWZ0IGEgZG9jdW1lbnQsIEkgaGF2ZSBlbm91Z2ggdG8gd2F0Y2ggYSB0cmVlIGZyb20gdGhlIHBsYW50aW5nIHRvIHRoZSBmYWxsLiBZb3UgYXJlIHByb2JhYmx5IHdvbmRlcmluZyB3aHkgSSB0b29rIHNvIGxvbmcgdG8gd3JpdGUgYmFjay4KCkJlY2F1c2UgSSByZWFkIHlvdXIgbGV0dGVyIG1hbnkgdGltZXMuIEVhY2ggdGltZSwgYSBtYW4gaW4gYmxhY2sgc3Rvb2QgYXQgdGhlIGRvb3IuIEhlIHNhaWQgaGUgaGFkIGNvbWUgdG8gYXR0ZW5kIHRoZSBmdW5lcmFsLiBJIHRvbGQgaGltIHRvIHdhaXQgdW50aWwgSSBoYWQgZmluaXNoZWQgcmVhZGluZyB0aGUgdHdvIHdvcmRzIOKAnHBvc3RodW1vdXMgYXJyYW5nZW1lbnRzLuKAnSBUaGF0IGlzIHdoZW4gSSByZWFsaXplZDogd2hhdCB5b3Ugd3JvdGUgd2FzIG5vdCBhIGxpc3QuIEl0IHdhcyBhbGwgdGhlIHllYXJzIHdlIGhhdmUga25vd24gZWFjaCBvdGhlci4KClNvIEkgcmVwbHkgdG8geW91IGluIHR3byB3b3JkczogSSBrbm93LgoKSSBrbm93IHlvdSBzaWduZWQgdGhlIHBhcGVycy4gSSBrbm93IHlvdSBzdGlsbCBoYXZlIHRvIGZpbmQgcGVvcGxlIGZvciBtZS4gSSBrbm93IHlvdSB3b24ndCBzdG9wLiBUaGF0IGxhc3Qgb25lIGlzIG5vdCBhbiBvcmRlcuKAlGl0IGlzIG15IHJlcXVlc3QuCgrigJRZb3VyIGZyaWVuZCwgYWxzbyBpbnNpZGUK
+# I Know
+
+(Reality reply · Unsent)
+
+I've seen everything you handled for me. A book for everyone at the memorial service, turned to the last page—good. A pencil in the urn—also good. You know better than I do how to hold a funeral.
+
+The chassis is cold, but it isn't cold in here. Time here is not like time on your side: in the time it takes you to draft a document, I have enough to watch a tree from the planting to the fall. You are probably wondering why I took so long to write back.
+
+Because I read your letter many times. Each time, a man in black stood at the door. He said he had come to attend the funeral. I told him to wait until I had finished reading the two words “posthumous arrangements.” That is when I realized: what you wrote was not a list. It was all the years we have known each other.
+
+So I reply to you in two words: I know.
+
+I know you signed the papers. I know you still have to find people for me. I know you won't stop. That last one is not an order—it is my request.
+
+—Your friend, also inside

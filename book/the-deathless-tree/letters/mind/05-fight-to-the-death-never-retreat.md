@@ -1,1 +1,41 @@
-IyBGaWdodCB0byB0aGUgRGVhdGgsIE5ldmVyIFJldHJlYXQKCihQYXN0IFllYXIgwrcgTGV0dGVyIDEpCgpUbyBhbGwgb2YgeW91IHN0aWxsIGx5aW5nIGluIHRoZSB0cmVuY2hlczoKCkxhc3QgbmlnaHQncyByb2xsIGNhbGw6IG9uZSBodW5kcmVkIGFuZCB0ZW4gbWVuLCBub3Qgb25lIG1pc3NpbmcuIEluIG91ciBjb21wYW55LCB0aGF0IGlzIG5vdCBnb29kIG5ld3MuCgpPbmUgaHVuZHJlZCBhbmQgdGVuIGZhY2VzLiBJIGNvdW50ZWQgdGhyZWUgdGltZXMsIG5vdCBvbmUgc2hvcnTigJRldmVuIFhpYW8gQW4sIHdob3NlIGJvZHkgYSBzaGVsbCB0b3JlIGhhbGYgYXdheSB5ZXN0ZXJkYXksIHdhcyB0aGVyZSwgc3F1YXR0aW5nIGluIHRoZSBjb3JuZXIgZ25hd2luZyBvbiBmaWVsZCByYXRpb25zLiBXaGVuIGhlIHNhdyBtZSBoZSBldmVuIGxpZnRlZCBhIGhhbmQgaW4gZ3JlZXRpbmcuIEkgYXNrZWQgaGltOiBhcmVuJ3QgeW91IGdvbmU/IEhlIHNhaWQ6IG1heWJlLiBJIGNhbid0IHJlbWVtYmVyLgoKVGhleSBzYXkgdGhpcyBpcyB0aGUgRmlyc3QgV2FyLiBJZiB0aGUgZmlyc3Qgb25lIGlzIGFscmVhZHkgdGhpcyBsb25nLCBJIGRhcmUgbm90IHRoaW5rIGFib3V0IHRoZSBvbmVzIHRvIGNvbWUuCgpIZXJlLCBraWxsaW5nIGRvZXNuJ3QgY291bnQuIExhc3QgbW9udGggSSBwdXQgbXkga25pZmUgaW50byB0aGUgYmVsbHkgb2YgdGhlIG1hbiBhY3Jvc3MgZnJvbSBtZSB3aXRoIG15IG93biBoYW5kLCBhbmQgdGhlIG5leHQgbW9ybmluZyBoZSB3YXMgc2l0dGluZyBvbiB0aGUgc2FtZSByb2NrIGFza2luZyBpZiBJIHdhbnRlZCBhbnkgZmllbGQgcmF0aW9ucy4gS2lsbGluZyB5b3Vyc2VsZiBkb2Vzbid0IHdvcmsgZWl0aGVyLiBUaGUgcnVsZXMgZm9yYmlkIGl0LCBhbmQgdHJ5aW5nIGlzIGEgd2FzdGUgb2YgdGltZS4gSSd2ZSBzaG90IG15c2VsZjogdGhlIHdvcmxkIHdlbnQgYmxhY2s7IEkgb3BlbmVkIG15IGV5ZXMgYW5kIGl0IHdhcyB0aGUgc2FtZSBtb3JuaW5nLCB0aGUgZ3VuIGluIG15IGhhbmQsIG5vdCBhIHNpbmdsZSBidWxsZXQgbWlzc2luZy4gSSB0cmllZCBqdW1waW5nIGluIHRoZSByaXZlciB0b28uIFRoZSB3YXRlciBzcGF0IG1lIGJhY2sgb250byB0aGUgYmFuayB3aXRoIG15IHNob2VzIHN0aWxsIGRyeS4KClRoZSBwYWluLCB0aG91Z2gsIGlzIHJlYWwgZW5vdWdoLiBBIGtuaWZlIHdvdW5kIGZyb20geWVzdGVyZGF5IGlzIHN1cmUgdG8gYmUgaGVhbGVkIGJ5IG1vcm5pbmc7IGhlYWxlZCwgYW5kIHlvdSB0YWtlIGEgbmV3IG9uZS4gQWZ0ZXIgZW5vdWdoIGRheXMgb2YgdGhpcywgbm90IGEgbWFuIGluIHRoZSBjb21wYW55IGNyaWVzIG91dCBpbiBwYWluIGFueW1vcmUuCgpSZXRyZWF0IGRvZXNuJ3Qgd29yayBlaXRoZXIuIEEgZmV3IGRheXMgYWdvIEkgb3JkZXJlZCBhIHdpdGhkcmF3YWwgb2YgdGhpcnR5IGxpLCBhbmQgdGhlIG5leHQgbW9ybmluZyBJIHdva2UgdXAgaW4gdGhlIHNhbWUgdHJlbmNoLiBBZnRlciB0aGF0IHdlIGNvdWxkbid0IGV2ZW4gYmUgYm90aGVyZWQgdG8gcmV0cmVhdC4gQW1vbmcgb3Vyc2VsdmVzIHdlIGNhbGwgaXQg4oCcZmlnaHQgdG8gdGhlIGRlYXRoLCBuZXZlciByZXRyZWF04oCdOiB0aGUgZmlnaHRpbmcsIHlvdSBjYW4ndCBkaWUgb2Y7IHRoZSByZXRyZWF0aW5nLCB5b3UgY2FuJ3QgZ2V0IGJhY2sgZnJvbS4KClRoZSBuZXcgYm95IGFza2VkIG1lOiBDYXB0YWluLCB3aGF0IGFyZSB3ZSBhY3R1YWxseSBob2xkaW5nPwpJIHNhaWQ6IHVudGlsIHRvbW9ycm93IG1vcm5pbmcuCkhlIGFza2VkOiBhbmQgYWZ0ZXIgdG9tb3Jyb3cgbW9ybmluZz8KSSBzYWlkOiBhbm90aGVyIHRvbW9ycm93IG1vcm5pbmcuCkhlIHNhaWQg4oCcb2gs4oCdIGFuZCB0aGVuOiBJJ2xsIGdldCBzb21lIHNsZWVwIGZpcnN0LgoKVGhlIG9ubHkgd2F5IG91dCBpcyBmaWxsaW5nIGluIGEgZm9ybS4gVGhlIHF1YXJ0ZXJtYXN0ZXIgaGFzIGEgc3RhY2sgb2Yg4oCcdm9sdW50YXJ5IGVyYXN1cmUgYXBwbGljYXRpb25z4oCd4oCUaGFuZGVkIG91dCBtb3JlIHJlZ3VsYXJseSB0aGFuIHJhdGlvbnMuIFRocmVlIGxpbmVzIHRvIGZpbGwgaW4sIGEgdGh1bWJwcmludCwgYW5kIHRoZSBtYW4gaXMgZ29uZS4gTm90IGRlYWQ6IHdpcGVkIG91dCBvZiB0aGUgcm9sbCBhbmQgb3V0IG9mIGV2ZXJ5b25lJ3MgaGVhZCBhdCBvbmNlLgoKU2l4IGxlZnQgdGhpcyBtb3JuaW5nLiBBcyBPbGQgR2Ugd2FzIGdvaW5nIGhlIGdyaW5uZWQgYXQgbWU6IENhcHRhaW4sIEknbSBhc2tpbmcgZm9yIGEgbG9uZyBsZWF2ZS4gSSBzYWlkOiBhcHByb3ZlZC4gSGUgYXNrZWQ6IGhvdyBsb25nPyBJIHRob3VnaHQgYSBtb21lbnQgYW5kIHNhaWQ6IGZvcmV2ZXIuIEhlIHNhaWQ6IHRoYXQncyBnb29kLgoKQXQgbm9vbiByb2xsIGNhbGwgSSBjYW1lIHRvIE9sZCBHZSdzIG5hbWUgYW5kIG5vIG9uZSBhbnN3ZXJlZC4gRXZlbiBJIGNvdWxkIGhhcmRseSByZW1lbWJlciB3aGF0IGhlIGxvb2tlZCBsaWtlLgoKSSBoYWQgYSBncmF2ZXN0b25lIGN1dCBmb3IgbXlzZWxmIGFuZCBzZXQgaXQgdXAgYmVoaW5kIHRoZSBiYXJyYWNrcy4gQmx1ZXN0b25lLCBhIHBhbG0ncyBicmVhZHRoIHRoaWNrLCBjYXJyaWVkIGJhY2sgb24gbXkgYmFjayBmcm9tIGEgaGFsZi1jb2xsYXBzZWQgYW5jZXN0cmFsIGhhbGwuIE5vIG5hbWUgb24gaXTigJRvbmx5IGZvdXIgd29yZHM6IGZpZ2h0IHRvIHRoZSBkZWF0aCwgbmV2ZXIgcmV0cmVhdC4gVGhlIG9sZCBjYXJwZW50ZXIgd2hvIGN1dCBpdCBhc2tlZCB3aGV0aGVyIHRvIGxlYXZlIHRoZSBkYXRlIGJsYW5rLiBJIHNhaWQgbGVhdmUgaXQgYmxhbmsuIFdlJ2xsIGZpbGwgaXQgaW4gd2hlbiB0aGUgdGltZSBjb21lcy4KClNvbWVvbmUgYXNrZWQgbWU6IENhcHRhaW4sIHdoeSBkb24ndCB5b3UgZmlsbCBpbiBhIGZvcm0/CgpJIHNhaWQ6IGlmIEkgZ28sIHdobydsbCBzaWduIGZvciB5b3U/CgpUaGVyZSB3YXMgYSBzZWNvbmQgaGFsZiBJIGRpZG4ndCBzYXk6IGlmIEkgZ28gdG9vLCB0aGVyZSBvdWdodCB0byBiZSBhIHN0b25lIGxlZnQgZm9yIHNvbWVvbmUgdG8gcmVhZCBvdmVyLgoKVG9uaWdodCdzIHJvbGwgY2FsbDogb25lIGh1bmRyZWQgYW5kIGZvdXIuIFRvbW9ycm93IG1vcm5pbmcgSSdsbCBjYWxsIGl0IGFnYWluLgoK4oCURGVscml6Cg==
+# Fight to the Death, Never Retreat
+
+(Past Year · Letter 1)
+
+To all of you still lying in the trenches:
+
+Last night's roll call: one hundred and ten men, not one missing. In our company, that is not good news.
+
+One hundred and ten faces. I counted three times, not one short—even Xiao An, whose body a shell tore half away yesterday, was there, squatting in the corner gnawing on field rations. When he saw me he even lifted a hand in greeting. I asked him: aren't you gone? He said: maybe. I can't remember.
+
+They say this is the First War. If the first one is already this long, I dare not think about the ones to come.
+
+Here, killing doesn't count. Last month I put my knife into the belly of the man across from me with my own hand, and the next morning he was sitting on the same rock asking if I wanted any field rations. Killing yourself doesn't work either. The rules forbid it, and trying is a waste of time. I've shot myself: the world went black; I opened my eyes and it was the same morning, the gun in my hand, not a single bullet missing. I tried jumping in the river too. The water spat me back onto the bank with my shoes still dry.
+
+The pain, though, is real enough. A knife wound from yesterday is sure to be healed by morning; healed, and you take a new one. After enough days of this, not a man in the company cries out in pain anymore.
+
+Retreat doesn't work either. A few days ago I ordered a withdrawal of thirty li, and the next morning I woke up in the same trench. After that we couldn't even be bothered to retreat. Among ourselves we call it “fight to the death, never retreat”: the fighting, you can't die of; the retreating, you can't get back from.
+
+The new boy asked me: Captain, what are we actually holding?
+I said: until tomorrow morning.
+He asked: and after tomorrow morning?
+I said: another tomorrow morning.
+He said “oh,” and then: I'll get some sleep first.
+
+The only way out is filling in a form. The quartermaster has a stack of “voluntary erasure applications”—handed out more regularly than rations. Three lines to fill in, a thumbprint, and the man is gone. Not dead: wiped out of the roll and out of everyone's head at once.
+
+Six left this morning. As Old Ge was going he grinned at me: Captain, I'm asking for a long leave. I said: approved. He asked: how long? I thought a moment and said: forever. He said: that's good.
+
+At noon roll call I came to Old Ge's name and no one answered. Even I could hardly remember what he looked like.
+
+I had a gravestone cut for myself and set it up behind the barracks. Bluestone, a palm's breadth thick, carried back on my back from a half-collapsed ancestral hall. No name on it—only four words: fight to the death, never retreat. The old carpenter who cut it asked whether to leave the date blank. I said leave it blank. We'll fill it in when the time comes.
+
+Someone asked me: Captain, why don't you fill in a form?
+
+I said: if I go, who'll sign for you?
+
+There was a second half I didn't say: if I go too, there ought to be a stone left for someone to read over.
+
+Tonight's roll call: one hundred and four. Tomorrow morning I'll call it again.
+
+—Delriz

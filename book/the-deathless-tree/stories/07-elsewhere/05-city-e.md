@@ -1,1 +1,83 @@
-IyBDaXR5IEUKCknigJl2ZSBzb2xkIHRpY2tldHMgYXQgdGhlIHN0YXRpb24gZm9yIGZvdXJ0ZWVuIHllYXJzLgoKVGhlIHJvdXRlIG1hcCBhdCB0aGUgc3RhdGlvbiB3YXMgcml2ZXRlZCB0byBzaGVldCBpcm9uOiBBLCBCLCBDLCBELCBGLiBCZXR3ZWVuIEQgYW5kIEYgdGhlcmUgaGFkIG9uY2UgYmVlbiBhbm90aGVyIHNsb3QuIFRoZSBpcm9uIGJ1bGdlZCBhIGxpdHRsZSB0aGVyZSwgYXMgaWYgc29tZW9uZSBoYWQgZHVnIGF0IGl0IHdpdGggYSBmaW5nZXJuYWlsLgoKQSBjaGlsZCBwb2ludGVkIGF0IGl0IGFuZCBhc2tlZDog4oCcQXVudGllLCBob3cgY29tZSB0aGVyZeKAmXMgbm8gd29yZCBoZXJlP+KAnQoK4oCcVGhlcmXigJlzIG5vIHN1Y2ggc3RvcC7igJ0KCuKAnEJ1dCBpdOKAmXMgZW1wdHkgaGVyZS7igJ0KCuKAnEVtcHR5IGRvZXNu4oCZdCBtZWFuIHRoZXJlIGhhcyB0byBiZSBzb21ldGhpbmcu4oCdCgpUaGF04oCZcyB3aGF0IEkgc2FpZC4gQnV0IGV2ZXJ5IHRpbWUgc29tZW9uZSBhc2tlZCwgSSBoYWQgdG8gcHJlc3MgdGhhdCBwYXRjaCBvZiBpcm9uIHdpdGggbXkgaGFuZC4gSXQgd2FzIGhvdC4KCk9uIEZyaWRheSBhZnRlcm5vb25zIGFuIG9sZCBtYW4gaW4gYSBncmV5IGphY2tldCBhbHdheXMgY2FtZSB0byBidXkgYSB0aWNrZXQ6IOKAnENpdHkgRS7igJ0KCuKAnFRoZXJl4oCZcyBubyBDaXR5IEUu4oCdCgpIZSBwdXNoZWQgdGhpcnR5IGNlbnRzIHRvd2FyZCBtZS4g4oCcVGhlcmUgaXMuIFByaW50IGEgdGlja2V0LiBJdCBjYW4gc2F5IGFueXdoZXJlLuKAnQoKVGhlIHRpY2tldCBtYWNoaW5lIG9ubHkgcmVjb2duaXplZCB0aGUgcm91dGUgbWFwLiBJIHByaW50ZWQgaGltIG9uZSB0byBDaXR5IEYuIEhlIGdsYW5jZWQgYXQgaXQuIOKAnEZpbmUuIEnigJlsbCBnZXQgb2ZmIGF0IENpdHkgRC7igJ0KClRoZSBuZXh0IHdlZWsgaGUgY2FtZSBhZ2Fpbi4gVGhpcnR5IGNlbnRzIGFnYWluLCBhbmQg4oCcSeKAmWxsIGdldCBvZmYgYXQgQ2l0eSBE4oCdIGFnYWluLiBJIGFza2VkIGhpbTog4oCcU2lyLCB3aGVyZSBleGFjdGx5IGlzIENpdHkgRT/igJ0KCuKAnEhhdmUgeW91IGJlZW4gdG8gbG9vaz/igJ0KCuKAnE5vLuKAnQoK4oCcWW91IGhhdmVu4oCZdCBsb29rZWQsIGhvdyBjYW4geW91IHNheSBpdOKAmXMgbm90IHRoZXJlP+KAnQoKVGhpcnR5IGNlbnRzIGxhbmRlZCBvbiB0aGUgY291bnRlciB3aXRoIGEgcmluZy4gQXMgaWYgcG9zc2Vzc2VkLCBJIHByaW50ZWQgYW5vdGhlciB0aWNrZXQgYW5kIHdyb3RlIGFuIEUgaW4gdGhlIGNvcm5lciB3aXRoIGEgYmFsbHBvaW50IHBlbi4KCkhlIGhlbGQgdGhlIHRpY2tldCBhbmQgc21pbGVkLiDigJxUaGF0IEUgbG9va3MganVzdCBsaWtlIG91ciBDaXR5IEUgY2xvY2sgdG93ZXIu4oCdCgrigJxDaXR5IEUgaGFzIGEgY2xvY2sgdG93ZXI/4oCdCgrigJxJdCBkb2VzLiBBbmQgZml2ZSBzdHJlZXRzLCBhbmQgYSBwb3N0IG9mZmljZS4gTmV4dCBkb29yIHRvIHRoZSBwb3N0IG9mZmljZSB0aGV5IHNlbGwgdGVhIGVnZ3MsIHR3byBjZW50cyBlYWNoLuKAnQoK4oCcWW91IHJlbWVtYmVyIGl0IGNsZWFybHku4oCdCgrigJxJIGxpdmVkIGl0IGRheSBieSBkYXku4oCdCgpBZnRlciB3b3JrIHRoYXQgZGF5IEkgZ290IG9uIHRoZSB0cmFpbiB3aXRoIGhpbS4gQXQgQ2l0eSBEIGhlIGRpZG7igJl0IGdldCBvZmYuIFRoZSB0cmFpbiB3ZW50IG9uIGFub3RoZXIgcXVhcnRlciBvZiBhbiBob3VyOyB0aGUgaG91c2VzIG91dHNpZGUgdGhlIHdpbmRvdyByYW4gb3V0IGFuZCB0aGVyZSB3YXMgb25seSBncmFzcy4gVGhlIG9sZCBtYW4gc3Rvb2QgdXA6IOKAnEhlcmUgd2UgYXJlLuKAnSBUaGUgZHJpdmVyIGFjdHVhbGx5IGRpZCBicmFrZS4KCkkgZm9sbG93ZWQgaGltIG9mZi4gVGhlIGdyYXNzIGNhbWUgdXAgdG8gbXkga25lZXMsIGEgc3RyZXRjaCBvZiB3aWxkIGxhbmQsIHdpdGhvdXQgZXZlbiBhIHN0YXRpb24gc2lnbi4KCuKAnFdoZXJl4oCZcyBDaXR5IEU/4oCdCgrigJxUaGlzIGlzIGl0LuKAnQoK4oCcVGhlcmXigJlzIG5vdGhpbmcgaGVyZS7igJ0KCuKAnE1tLuKAnSBIZSBkcmV3IGFuIG9sZCB0aWNrZXQgZnJvbSBpbnNpZGUgaGlzIGNvYXQuIFByaW50ZWQgb24gaXQ6IEZyb20gRSwgVG8gQS4gVGhlIGNvcm5lcnMgd2VyZSB3b3JuIGZ1enp5LiDigJxUaGUgdGlja2V04oCZcyBzdGlsbCBoZXJlLuKAnQoK4oCcV2hhdCBnb29kIGlzIHRoZSB0aWNrZXQ/4oCdCgrigJxBcyBsb25nIGFzIHRoZSB0aWNrZXQgaXMgaGVyZSwgc29tZW9uZSBvbmNlIGJvYXJkZWQgYSB0cmFpbiBoZXJlLuKAnQoKV2Ugc2F0IHVudGlsIGRhcmsuIEhlIHRvbGQgbWUgYWJvdXQgQ2l0eSBFIGFzIGl0IGhhZCBiZWVuOiB0aGUgbWFya2V0LCB0aGUgdGhlYXRyZSwgdGhlIGNsb2NrIHRvd2VyLCB0aGUgcG9zdCBvZmZpY2UuIEhlIHNhaWQgdGhhdCBvbmUgeWVhciB0aGVyZSB3YXMgaGVhdnkgc25vdywgYW5kIHRoZSB3aG9sZSBjaXR5IHdlbnQgdG8gc2hvdmVsIHRoZSBzdGF0aW9uIGNsZWFyLiBUaGV5IHNob3ZlbGVkIHVudGlsIG1pZG5pZ2h0LCBhbmQgZWFjaCBwZXJzb24gZ290IGEgYm93bCBvZiBnaW5nZXIgc291cC4KCuKAnEFuZCB0aGVuP+KAnQoK4oCcVGhlbiB0aGUgaGlnaGVyLXVwcyBpc3N1ZWQgYSBub3RpY2U6IENpdHkgRSB3YXMgbm90IHBlcm1pdHRlZCB0byBleGlzdC4gSSB3ZW50IHRvIHNsZWVwLCB3b2tlIHVwLCBhbmQgdGhlIHN0cmVldHMgd2VyZSBnb25lIGFuZCB0aGUgcGVvcGxlIHdlcmUgZ29uZS4gT25seSBJIHdhcyBsZWZ0LuKAnQoK4oCcVGhlbiB3aHkgZG8geW91IGtlZXAgY29taW5nIGJhY2s/4oCdCgrigJxJZiBJIGRvbuKAmXQgY29tZSBiYWNrLCB3aG/igJlsbCBrZWVwIHRoZSBsaWdodHMgb24gZm9yIGl0P+KAnQoKSGUgcmVhY2hlZCBvdXQgYW5kIHB1bGxlZCBhIGxpbmUgYWNyb3NzIHRoZSBlbXB0eSBncm91bmQuIFdoZXJlIHRoZSBvdGhlciBlbmQgbGVkIEkgZG9u4oCZdCBrbm93OyB3aXRoIGEgc25hcCwgYSBzdHJlZXRsYW1wIGNhbWUgb24uIFVuZGVyIHRoZSBsYW1wIHdlcmUgZ3Jhc3MsIHdpbmQsIGFuZCB0aGUgc2hhZG93cyBvZiB0aGUgdHdvIG9mIHVzLgoKTm90IGxvbmcgYWZ0ZXIgdGhlIGxhbXAgY2FtZSBvbiwgdGhlIGxhc3QgdHJhaW4gYXJyaXZlZC4gSGUgdXJnZWQgbWUgb250byBpdDog4oCcR28gb24gYmFjay4gWW914oCZdmUgZ290IHRpY2tldHMgdG8gc2VsbCB0b21vcnJvdy7igJ0KCkJhY2sgYXQgdGhlIHN0YXRpb24sIG9uIHRoZSBidWxnaW5nIGlyb24gYmV0d2VlbiBEIGFuZCBGLCBJIGNhcnZlZCBhbiBFIHdpdGggYW4gYXdsLiBJdCBjYW1lIG91dCBjcm9va2VkLCBidXQgZGVlcC4KClRoZSBuZXh0IGRheSB0aGUgb2xkIG1hbiBjYW1lIHRvIGJ1eSBhIHRpY2tldCBhZ2Fpbjog4oCcQ2l0eSBFLuKAnQoK4oCcVGhpcnR5IGNlbnRzLuKAnQoKVGhlcmUgd2FzIG5vIEUgb24gdGhlIG1hY2hpbmUgYW5kIGl0IHdvdWxkbuKAmXQgcHJpbnQgb25lLiBTbyBJIGFkZGVkIG9uZSBieSBoYW5kIGluIHRoZSBjb3JuZXIgd2l0aCBhIGJhbGxwb2ludCBwZW4uCgpDcm9va2VkLCBldmVyeSBvbmUgb2YgdGhlbSwgSSBhZGRlZCBpdC4K
+# City E
+
+I’ve sold tickets at the station for fourteen years.
+
+The route map at the station was riveted to sheet iron: A, B, C, D, F. Between D and F there had once been another slot. The iron bulged a little there, as if someone had dug at it with a fingernail.
+
+A child pointed at it and asked: “Auntie, how come there’s no word here?”
+
+“There’s no such stop.”
+
+“But it’s empty here.”
+
+“Empty doesn’t mean there has to be something.”
+
+That’s what I said. But every time someone asked, I had to press that patch of iron with my hand. It was hot.
+
+On Friday afternoons an old man in a grey jacket always came to buy a ticket: “City E.”
+
+“There’s no City E.”
+
+He pushed thirty cents toward me. “There is. Print a ticket. It can say anywhere.”
+
+The ticket machine only recognized the route map. I printed him one to City F. He glanced at it. “Fine. I’ll get off at City D.”
+
+The next week he came again. Thirty cents again, and “I’ll get off at City D” again. I asked him: “Sir, where exactly is City E?”
+
+“Have you been to look?”
+
+“No.”
+
+“You haven’t looked, how can you say it’s not there?”
+
+Thirty cents landed on the counter with a ring. As if possessed, I printed another ticket and wrote an E in the corner with a ballpoint pen.
+
+He held the ticket and smiled. “That E looks just like our City E clock tower.”
+
+“City E has a clock tower?”
+
+“It does. And five streets, and a post office. Next door to the post office they sell tea eggs, two cents each.”
+
+“You remember it clearly.”
+
+“I lived it day by day.”
+
+After work that day I got on the train with him. At City D he didn’t get off. The train went on another quarter of an hour; the houses outside the window ran out and there was only grass. The old man stood up: “Here we are.” The driver actually did brake.
+
+I followed him off. The grass came up to my knees, a stretch of wild land, without even a station sign.
+
+“Where’s City E?”
+
+“This is it.”
+
+“There’s nothing here.”
+
+“Mm.” He drew an old ticket from inside his coat. Printed on it: From E, To A. The corners were worn fuzzy. “The ticket’s still here.”
+
+“What good is the ticket?”
+
+“As long as the ticket is here, someone once boarded a train here.”
+
+We sat until dark. He told me about City E as it had been: the market, the theatre, the clock tower, the post office. He said that one year there was heavy snow, and the whole city went to shovel the station clear. They shoveled until midnight, and each person got a bowl of ginger soup.
+
+“And then?”
+
+“Then the higher-ups issued a notice: City E was not permitted to exist. I went to sleep, woke up, and the streets were gone and the people were gone. Only I was left.”
+
+“Then why do you keep coming back?”
+
+“If I don’t come back, who’ll keep the lights on for it?”
+
+He reached out and pulled a line across the empty ground. Where the other end led I don’t know; with a snap, a streetlamp came on. Under the lamp were grass, wind, and the shadows of the two of us.
+
+Not long after the lamp came on, the last train arrived. He urged me onto it: “Go on back. You’ve got tickets to sell tomorrow.”
+
+Back at the station, on the bulging iron between D and F, I carved an E with an awl. It came out crooked, but deep.
+
+The next day the old man came to buy a ticket again: “City E.”
+
+“Thirty cents.”
+
+There was no E on the machine and it wouldn’t print one. So I added one by hand in the corner with a ballpoint pen.
+
+Crooked, every one of them, I added it.

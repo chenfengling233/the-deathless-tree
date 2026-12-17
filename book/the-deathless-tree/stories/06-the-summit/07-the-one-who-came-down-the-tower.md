@@ -1,1 +1,103 @@
-IyBUaGUgT25lIFdobyBDYW1lIERvd24gdGhlIFRvd2VyCgpUaGUgbmV4dCBhZnRlcm5vb24gYSB3b21hbiBjYW1lIGludG8gdGhlIEZyb250IEhhbGwuIFNoZSB3b3JlIHRoaW4tc29sZWQgY2xvdGggc2hvZXMgYW5kIGNhcnJpZWQgYSBicm9vbS4KClllc3RlcmRheeKAmXMgbmV3cyBoYWQgYWxyZWFkeSBzcHJlYWQgdGhyb3VnaCB0aGUgRnJvbnQgSGFsbDogYmVoaW5kIHRoZSB0aGlyZCBkb29yIHdlcmUgc3RhaXJzLCBhdCB0aGUgZW5kIG9mIHRoZSBzdGFpcnMgd2FzIGEgZG9vciwgYW5kIGJlaGluZCB0aGUgZG9vciB3YXMgc29tZW9uZSB3aG8gaGFkbuKAmXQgZ290IHVwIHlldC4KCuKAnE1pc3MsIHNpdCBkb3duIGZpcnN0LOKAnSBzYWlkIE9sZCBTaHVhbi4KCuKAnE5vLCB0aGFuayB5b3UuIEnigJl2ZSBjb21lIGRvd24gd2l0aCBhIG1lc3NhZ2Uu4oCdCgrigJxEb3duIGZyb20gd2hlcmU/4oCdCgrigJxUaGUgdG9wLuKAnQoKVGhlIEZyb250IEhhbGwgd2VudCBzdGlsbC4gQS1MaWFuIHdhcyB0b3BwaW5nIHVwIHRoZSBmb3VudGFpbjsgaGVyIGxhZGxlIHN0b3BwZWQgaW4gbWlkYWlyLgoK4oCcVGhlcmXigJlzIGEgZG9vciBhdCB0aGUgdG9wLOKAnSBzaGUgc2FpZC4g4oCcU29tZSBvZiB5b3UgZnJvbSB0aGUgRnJvbnQgSGFsbCBoYXZlIGJlZW4gdXAuIEnigJltIHRoZSBvbmUgd2hvIHN3ZWVwcyB1cCB0aGVyZS4gVGhpcyBtb3JuaW5nIHRoZSBvbmUgaW5zaWRlIHRoZSBkb29yIGdvdCB1cCwgYW5kIHNlbnQgbWUgZG93biB0byBpbnZpdGUgdGhlIHBlb3BsZSBvZiB0aGUgRnJvbnQgSGFsbCB1cCBmb3IgYSB2aXNpdC7igJ0KCuKAnFdoaWNoIG9uZT/igJ0KCuKAnFRoZSBvbmUgaW5zaWRlIHRoZSBkb29yLuKAnQoK4oCcV2hhdCBkb2VzIGhlIGxvb2sgbGlrZT/igJ0KCuKAnEkgY291bGRu4oCZdCBzZWUgY2xlYXJseS4gSGUgc3Rvb2QgaW5zaWRlIHRoZSBkb29yIGFuZCBkaWRu4oCZdCBjb21lIG91dC4gSGUgb25seSBzYWlkOiDigJhJ4oCZbSB1cC4gTGVhdmUgdGhlIGxhbXAgb24sIHRoYXTigJlzIGFsbC4gQW55b25lIHdob+KAmWQgbGlrZSB0byBjb21lIHVwIGFuZCBzaXQgZm9yIGEgd2hpbGUgaXMgd2VsY29tZS7igJnigJ0KCuKAnENvbWUgdXAgYW5kIHNpdD/igJ0gQSBndWVzdCBsYXVnaGVkLiDigJxDbGltYiB0ZW4gdGhvdXNhbmQgc3RlcHMganVzdCB0byBzaXQgZm9yIGEgd2hpbGU/4oCdCgrigJxIZSBzYWlkLCB0YWtlIHR1cm5zIHNpdHRpbmcu4oCdCgpBdW50IFpob3UgbGVhbmVkIGluIHRvIGxvb2sgYXQgaGVyIHNob2VzLiDigJxUaGluIHNvbGVzIHRvbz/igJ0KCuKAnEFueW9uZSB3aG8gY2xpbWJzIHVwIGVuZHMgdXAgd2l0aCBzaG9lcyBsaWtlIHRoZXNlLuKAnQoKQS1RaWFvIHdhbGtlZCBvdmVyIGZyb20gdGhlIGtpdGNoZW4gZG9vcndheSBhbmQgc3RhcmVkIGF0IGhlciBmb3IgYSBsb25nIHRpbWUuIOKAnEl04oCZcyB5b3UuIFlvdSB0b2xkIG1lIHRvIHRha2Ugb2ZmIG15IHNob2VzLuKAnQoKVGhlIHdvbWFuIGxvb2tlZCBkb3duIGF0IEEtUWlhb+KAmXMgYmFyZSBmZWV0LiDigJxPaC4gV2hlcmUgYXJlIHlvdXIgc2hvZXM/4oCdCgrigJxTdGlsbCBvbiB0aGUgY291bnRlci7igJ0KCuKAnExhc3QgdGltZSB5b3Ugc2F0IGEgbGl0dGxlIHdoaWxlIGFuZCB0aGVuIGxlZnQs4oCdIHRoZSB3b21hbiBzYWlkLiDigJxJIHRob3VnaHQgeW914oCZZCBjb21lIGJhY2su4oCdCgrigJxJIGRpZCBjb21lIGJhY2sgdG8gbG9vayzigJ0gc2FpZCBBLVFpYW8uIOKAnFRoZSBzdGFpcnMgb24gdGhlIGVhc3Qgc2lkZSB3ZXJlIGdvbmUu4oCdCgrigJxTdGFpcnMgZG9u4oCZdCBzdGF5IGluIG9uZSBwbGFjZSzigJ0gc2FpZCB0aGUgd29tYW4uCgpObyBvbmUgaW4gdGhlIEZyb250IEhhbGwgc3Bva2UuIEFmdGVyIGEgd2hpbGUgYSBndWVzdCBtdXR0ZXJlZDog4oCcQWxsIHRob3NlIHllYXJzIG9mIGNsaW1iaW5nLCBhbmQgYXQgdGhlIHRvcCB0aGVyZeKAmXMganVzdCBzb21lb25lIHdobyBoYXNu4oCZdCBnb3QgdXAgeWV0P+KAnQoK4oCcSGXigJlzIHVwLOKAnSBzYWlkIHRoZSB3b21hbi4KCuKAnFdobyBzYXcgaGltP+KAnQoK4oCcSSBkaWQu4oCdCgrigJxXaG8gZWxzZT/igJ0KCuKAnE5vIG9uZS7igJ0KCk9sZCBYaWFuZyBoYWQgYmVlbiBjcm91Y2hpbmcgYnkgdGhlIGNvdW50ZXIsIG5vdCByYWlzaW5nIGhpcyBoZWFkIGFsbCB0aGlzIHdoaWxlLiBOb3cgaGUgYXNrZWQ6IOKAnFdoYXQgYWJvdXQgdGhlIHBlb3BsZSBJIHNlbnQgdXA/4oCdCgrigJxUaGVyZeKAmXMgb25seSBvbmUgY2hhaXIgYXQgdGhlIHRvcCzigJ0gdGhlIHdvbWFuIHNhaWQuIOKAnEkgaGF2ZW7igJl0IHNlZW4gYW55b25lIGVsc2Uu4oCdCgrigJxOb3Qgb25lP+KAnQoK4oCcT25seSBvbmUsIGJhcmVmb290LuKAnQoKT2xkIFhpYW5nIHdvdW5kIHRoZSByZWQgY29yZCB0d2ljZSBhcm91bmQgaGlzIGhhbmQgYW5kIGFza2VkIG5vIG1vcmUuCgpUaGVuIE9sZCBTaHVhbiBzcG9rZTog4oCcRGlkIGhlIHNheSBhbnl0aGluZyBlbHNlP+KAnQoKVGhlIHdvbWFuIHRob3VnaHQuIOKAnEhlIHNhaWQgeW91IGxlZnQgYSBsYW1wIG9uIGZvciBoaW0gaGVyZSBsYXN0IG5pZ2h0LuKAnQoKT2xkIFNodWFuIGRpZG7igJl0IGFuc3dlcjsgaGUgb25seSBmb2xkZWQgaGlzIHJhZy4KCuKAnEkgYmVsaWV2ZSBoZXIs4oCdIHNhaWQgQS1MaWFuLiDigJxTaGUga25vd3MgQS1RaWFvLuKAnQoK4oCcS25vd2luZyBoZXLigJR3aGF0IGtpbmQgb2YgcHJvb2YgaXMgdGhhdD/igJ0gc2FpZCB0aGUgZ3Vlc3QuIOKAnFdobyBrbm93cyBpZiB0aGV5IGRpZG7igJl0IGNvb2sgaXQgdXAgdG9nZXRoZXIu4oCdCgrigJxDb29rIGl0IHVwIHdpdGggaGVyP+KAnSBBLVFpYW8gZ2F2ZSBhIGNvbGQgbGF1Z2guIOKAnEFsbCB0aGVzZSBkYXlzLCBoYXMgYW55IG9mIHlvdSBiZWxpZXZlZCBtZT/igJ0KCuKAnEkgYmVsaWV2ZSB5b3Us4oCdIHNhaWQgT2xkIFNodWFuLgoK4oCcV2hhdCBtYWtlcyB5b3UgYmVsaWV2ZSBoZXI/4oCdCgrigJxTaGUgY2FtZSBkb3duIGZyb20gdXAgdGhlcmUsIGFuZCBzaGXigJlzIHN0aWxsIGNhcnJ5aW5nIGEgYnJvb20u4oCdIE9sZCBTaHVhbiBzbHVuZyBoaXMgcmFnIG92ZXIgaGlzIHNob3VsZGVyLiDigJxMaWFycyBkb27igJl0IGNhcnJ5IHRoZXNlLuKAnQoK4oCcVGhlbiB3aGF0IGFyZSB3ZSB3YWl0aW5nIGZvcj8gV2hv4oCZcyBnb2luZyB1cD/igJ0KCkZvciBhIG1vbWVudCBubyBvbmUgYW5zd2VyZWQuIFRoZSBndWVzdCBmcm9tIGJlZm9yZSBkcmV3IGhpcyBuZWNrIGluLiDigJxOb3QgbWUuIFdoYXQgaWYgSSBjYW7igJl0IGdldCBiYWNrIGRvd24/4oCdCgrigJxUaGVuIGRvbuKAmXQgZ28s4oCdIHNhaWQgT2xkIFNodWFuLiDigJxUaGVyZeKAmXMgb25seSBvbmUgY2hhaXIu4oCdCgpPbGQgUXUgc3F1ZWV6ZWQgdGhyb3VnaCB0aGUgY3Jvd2Qgd2l0aCBoYWxmIGEgYm93bCBvZiBzb3VwIGFuZCBzZXQgdGhlIGJvd2wgb24gdGhlIGNvdW50ZXIuIOKAnE1lLuKAnQoK4oCcWW91IGtub3cgdGhlIHdheT/igJ0KCuKAnE5vLiBZb3UganVzdCB3YWxrLuKAnQoKSGUgbm9kZGVkIHRvIHRoZSB3b21hbi4g4oCcT25lIGZsb29yIHRvIGdvP+KAnQoK4oCcTm90IGFueW1vcmUs4oCdIHNoZSBzYWlkLiDigJxPbmx5IHRoZSBsYXN0IHN0ZXAgaXMgbGVmdC7igJ0KClRoZSB3b21hbiBzaG91bGRlcmVkIGhlciBicm9vbSBhbmQgd2VudCB1cCB0aGUgc3RhaXJzIGFoZWFkIG9mIGV2ZXJ5b25lLgo=
+# The One Who Came Down the Tower
+
+The next afternoon a woman came into the Front Hall. She wore thin-soled cloth shoes and carried a broom.
+
+Yesterday’s news had already spread through the Front Hall: behind the third door were stairs, at the end of the stairs was a door, and behind the door was someone who hadn’t got up yet.
+
+“Miss, sit down first,” said Old Shuan.
+
+“No, thank you. I’ve come down with a message.”
+
+“Down from where?”
+
+“The top.”
+
+The Front Hall went still. A-Lian was topping up the fountain; her ladle stopped in midair.
+
+“There’s a door at the top,” she said. “Some of you from the Front Hall have been up. I’m the one who sweeps up there. This morning the one inside the door got up, and sent me down to invite the people of the Front Hall up for a visit.”
+
+“Which one?”
+
+“The one inside the door.”
+
+“What does he look like?”
+
+“I couldn’t see clearly. He stood inside the door and didn’t come out. He only said: ‘I’m up. Leave the lamp on, that’s all. Anyone who’d like to come up and sit for a while is welcome.’”
+
+“Come up and sit?” A guest laughed. “Climb ten thousand steps just to sit for a while?”
+
+“He said, take turns sitting.”
+
+Aunt Zhou leaned in to look at her shoes. “Thin soles too?”
+
+“Anyone who climbs up ends up with shoes like these.”
+
+A-Qiao walked over from the kitchen doorway and stared at her for a long time. “It’s you. You told me to take off my shoes.”
+
+The woman looked down at A-Qiao’s bare feet. “Oh. Where are your shoes?”
+
+“Still on the counter.”
+
+“Last time you sat a little while and then left,” the woman said. “I thought you’d come back.”
+
+“I did come back to look,” said A-Qiao. “The stairs on the east side were gone.”
+
+“Stairs don’t stay in one place,” said the woman.
+
+No one in the Front Hall spoke. After a while a guest muttered: “All those years of climbing, and at the top there’s just someone who hasn’t got up yet?”
+
+“He’s up,” said the woman.
+
+“Who saw him?”
+
+“I did.”
+
+“Who else?”
+
+“No one.”
+
+Old Xiang had been crouching by the counter, not raising his head all this while. Now he asked: “What about the people I sent up?”
+
+“There’s only one chair at the top,” the woman said. “I haven’t seen anyone else.”
+
+“Not one?”
+
+“Only one, barefoot.”
+
+Old Xiang wound the red cord twice around his hand and asked no more.
+
+Then Old Shuan spoke: “Did he say anything else?”
+
+The woman thought. “He said you left a lamp on for him here last night.”
+
+Old Shuan didn’t answer; he only folded his rag.
+
+“I believe her,” said A-Lian. “She knows A-Qiao.”
+
+“Knowing her—what kind of proof is that?” said the guest. “Who knows if they didn’t cook it up together.”
+
+“Cook it up with her?” A-Qiao gave a cold laugh. “All these days, has any of you believed me?”
+
+“I believe you,” said Old Shuan.
+
+“What makes you believe her?”
+
+“She came down from up there, and she’s still carrying a broom.” Old Shuan slung his rag over his shoulder. “Liars don’t carry these.”
+
+“Then what are we waiting for? Who’s going up?”
+
+For a moment no one answered. The guest from before drew his neck in. “Not me. What if I can’t get back down?”
+
+“Then don’t go,” said Old Shuan. “There’s only one chair.”
+
+Old Qu squeezed through the crowd with half a bowl of soup and set the bowl on the counter. “Me.”
+
+“You know the way?”
+
+“No. You just walk.”
+
+He nodded to the woman. “One floor to go?”
+
+“Not anymore,” she said. “Only the last step is left.”
+
+The woman shouldered her broom and went up the stairs ahead of everyone.

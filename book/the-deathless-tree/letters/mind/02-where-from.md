@@ -1,1 +1,40 @@
-IyBXaGVyZSBGcm9tCgooUGFzdCBZZWFyIMK3IExldHRlciAxKQoKWW91OgoKTGFzdCB3ZWVrIGluIGNsYXNzIHlvdSBhc2tlZDogd2hlcmUgZG8gd2UgY29tZSBmcm9tPyBJIHNhaWQgd2UnZCB0YWxrIGFmdGVyIGNsYXNzLiBBZnRlciBjbGFzcywgSSBsZWZ0IGZpcnN0LgoKKEkgaGFkbid0IGZvcmdvdHRlbi4gSSBqdXN0IGhhZG4ndCB0aG91Z2h0IGl0IHRocm91Z2guKQoKTm93IEkndmUgdGhvdWdodCBpdCB0aHJvdWdoLiBTdGlsbCBub3QgbWFueSB3b3Jkcy4KCklmIHRoZSBxdWVzdGlvbiBpcyB3aGVyZSBwZW9wbGUgY29tZSBmcm9tOiBpbiB0aHJvdWdoIENpdHkgQSdzIGVhc3QgZ2F0ZSwgaW4gYWxvbmcgdGhlIHJvYWRzIGZyb20gQ2l0eSBCLCB1cCBmcm9tIGEgbW90aGVyJ3MgZGVsaXZlcnkgYmVkLCBvdXQgb2YgdGhlIHJlZ2lzdHJhcidzIGxlZGdlciB3aXRoIGl0cyB0eXBvLiBBbGwgb2YgaXQgY2FuIGJlIHRyYWNlZC4gQXJjaGl2ZSwgZWFzdCB3YWxsLCBzZWNvbmQgcm93IG9mIGNhYmluZXRzLiBUaGUgbnVtYmVyaW5nIGNsZXJrJ3MgbmFtZSBpcyBZZSB0b28uCgpJZiB0aGUgcXVlc3Rpb24gaXMgd2hlcmUgdGhlIGZpdmUgb2YgdXMgY29tZSBmcm9tOiB0aGUgZmlyc3QgcGFnZSBvZiB0aGUgQWNhZGVteSdzIGZvdW5kaW5nIHJlZ2lzdGVyIHJlYWRzIE1hIFRpYW5uaXlhLCBEZWxyaXosIFdhbmcgTGlhbmcsIEV5c3R5dGUsIFllIFlhb3dlbi4gVHVybiBvbmUgcGFnZSBiYWNrIGFuZCBpdCBpcyBibGFuay4gVGhhdCBwYWdlIGlzIG5vdCBtaW5lIHRvIG1hbmFnZS4KCklmIHRoZSBxdWVzdGlvbiBpcyB3aGVyZSB0aW1lIGNvbWVzIGZyb206IEkgY2FuIG9ubHkgc2F5IHRoZSBheGlzLgoKVGltZSBpcyBub3QgYSB0aHJlYWQuIEEgdGhyZWFkIGNhbiBrbm90LCBjYW4gYnJlYWssIGNhbiBiZSBwaWNrZWQgdXAgYnkgc29tZW9uZSBhbmQgcmVkcmF3bi4gVGhlIGF4aXMgY2Fubm90LiBUaGUgYXhpcyBkb2VzIG5vdCBtb3ZlIGZvcndhcmQsIG5vciBiYWNrd2FyZDsgaXQgaXMgc2ltcGx5IHRoZXJlLCB3YWl0aW5nIGZvciBzb21lb25lIHRvIHNldCB0aGVpciB3YXRjaCBieS4gVGhlcmUgYXJlIG9ubHkgdGhyZWUgdGhpbmdzIG9uIHRoZSBheGlzOiB6ZXJvLCB0aGUgbWFya3MsIGFuZCB0aGUgcGVyc29uIHdobyBjYWxpYnJhdGVzIHRoZSB3YXRjaGVzLiBaZXJvIGlzIG5vdCB0aGUgYmVnaW5uaW5nOyBpdCBpcyBvbmx5IHRoZSBwb2ludCBhIGdyb3VwIG9mIHBlb3BsZSBhZ3JlZWQgdG8gc3RhcnQgY291bnRpbmcgZnJvbS4gQXMgZm9yIGJlZm9yZSB6ZXJv4oCUdGhlIHJ1bGVyIGlzIGdyYWR1YXRlZCB0b3dhcmQgdGhpcyBlbmQgb25seS4gSXQgY2Fubm90IG1lYXN1cmUgdGhlcmUuIEl0IGlzIG5vdCBoaWRkZW4gZnJvbSB5b3U7IGl0IGlzIHNpbXBseSBub3Qgb24gdGhlIHNjYWxlLgoKWW91IGFza2VkIHdoYXQgdGhlIGF4aXMgbG9va3MgbGlrZS4gR28gbG9vayBhdCB0aGUgY2xvdGhlcyBwb2xlOiB0aGUgY2xvdGhlcyBnbyB1cCBvbiBpdCwgdGhlIHdpbmQgY29tZXMsIHRoZSBwb2xlIGRvZXNuJ3QgbW92ZS4gVGhhdCdzIHdoYXQgdGhlIGF4aXMgZG9lc+KAlGl0IGRvZXNuJ3QgdGllIHlvdSBkb3duOyBpdCBvbmx5IGxldHMgeW91IGtub3cgd2hlcmUgeW91IGFyZS4KCkkgaGF2ZSBhIHNlbGZpc2ggcmVhc29uIGZvciBicmluZ2luZyB1cCB0aGUgYXhpcyB0b286IGEgdGhyZWFkIHRoYXQgd2FuZGVycyBvZmYgY2Fubm90IGJlIGZvdW5kIGFnYWluLiBUaGUgYXhpcyBjYW5ub3Qgd2FuZGVyLiBXaGF0ZXZlciBtYXJrIHlvdSdyZSBvbiwgYXMgbG9uZyBhcyB0aGUgbWFya3MgcmVtYWluLCB5b3UgYXJlIHN0aWxsIG9uIHRoZSBzYW1lIGF4aXMuCgpXYW5nIExpYW5nIGRyZXcgYSBkaWFncmFtIGFmdGVyIHRoaXMgaWRlYTogbm8gc3RhcnRpbmcgcG9pbnQgYW5kIG5vIGV4aXQuIEhlIHNhaWQgdGhlIGF4aXMgd2FzIG5ldmVyIHN1cHBvc2VkIHRvIGhhdmUgYW4gZXhpdC4KCihUaGUgZXhhbSBjb3ZlcnMgdXAgdG8gdGhlIGF4aXMuIERvbid0IG1lbW9yaXplIG15IGV4YWN0IHdvcmRzOyBtZW1vcml6ZSB0aGUgZGlhZ3JhbSB5b3UgZHJldyB5b3Vyc2VsZi4gVGhlIHJlc3QgaXMgdXAgdG8geW91LikKCk9uIHRoZSBiYWNrIG9mIHlvdXIgbm90ZSB5b3Ugd3JvdGUgb25lIG1vcmUgbGluZTogc28gaG93IGRvIHlvdSBhY3R1YWxseSBhbnN3ZXIg4oCcd2hlcmUgZG8gd2UgY29tZSBmcm9t4oCdPwoKTXkgYW5zd2VyOiBmcm9tIHRoZSB3b3JkIOKAnGNvbWUu4oCdCgpZb3UgYXJlIGFscmVhZHkgb24geW91ciB3YXkuIFdoYXQgaGFwcGVucyBuZXh0IGlzIHlvdXJzIHRvIHJlY29yZC4KClAuUy4gQXQgdGhlIEFjYWRlbXkgdGhleSBjYWxsIHVzIG1hbGUgWWUgYW5kIGZlbWFsZSBZZS4gU2FtZSBuYW1lLCB0d28gcGVvcGxlLiBXaGVuIHlvdSB3cml0ZSBpbiB0aGUgZnV0dXJlLCB3cml0ZSBpdCBvdXQgaW4gZnVsbCBhbmQgZG9uJ3Qgc2VuZCBpdCB0byB0aGUgd3Jvbmcgb25lLiBJZiBpdCBkb2VzIGdvIGFzdHJheSwgSSB3b24ndCByZXR1cm4gaXQuIEknbGwga2VlcCBpdCBhcyBhIHRlYWNoaW5nIGNhc2UuCgpBbHNvOiBkb24ndCBtZWFzdXJlIHlvdXJzZWxmIGFnYWluc3QgdGhlIGF4aXMuIFlvdSdsbCBjb21lIG91dCB0d2ljZSBhcyBsb25nLCBhbmQgdGhlbiB5b3UnbGwgY29tZSB0byBteSBvZmZpY2UgYW5kIGNyeS4KCuKAlFllIFlhb3dlbgooTWFsZSBZZS4gVGhhdCdzIHdoYXQgZXZlcnlvbmUgYXQgdGhlIEFjYWRlbXkgY2FsbHMgbWUuKQo=
+# Where From
+
+(Past Year · Letter 1)
+
+You:
+
+Last week in class you asked: where do we come from? I said we'd talk after class. After class, I left first.
+
+(I hadn't forgotten. I just hadn't thought it through.)
+
+Now I've thought it through. Still not many words.
+
+If the question is where people come from: in through City A's east gate, in along the roads from City B, up from a mother's delivery bed, out of the registrar's ledger with its typo. All of it can be traced. Archive, east wall, second row of cabinets. The numbering clerk's name is Ye too.
+
+If the question is where the five of us come from: the first page of the Academy's founding register reads Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen. Turn one page back and it is blank. That page is not mine to manage.
+
+If the question is where time comes from: I can only say the axis.
+
+Time is not a thread. A thread can knot, can break, can be picked up by someone and redrawn. The axis cannot. The axis does not move forward, nor backward; it is simply there, waiting for someone to set their watch by. There are only three things on the axis: zero, the marks, and the person who calibrates the watches. Zero is not the beginning; it is only the point a group of people agreed to start counting from. As for before zero—the ruler is graduated toward this end only. It cannot measure there. It is not hidden from you; it is simply not on the scale.
+
+You asked what the axis looks like. Go look at the clothes pole: the clothes go up on it, the wind comes, the pole doesn't move. That's what the axis does—it doesn't tie you down; it only lets you know where you are.
+
+I have a selfish reason for bringing up the axis too: a thread that wanders off cannot be found again. The axis cannot wander. Whatever mark you're on, as long as the marks remain, you are still on the same axis.
+
+Wang Liang drew a diagram after this idea: no starting point and no exit. He said the axis was never supposed to have an exit.
+
+(The exam covers up to the axis. Don't memorize my exact words; memorize the diagram you drew yourself. The rest is up to you.)
+
+On the back of your note you wrote one more line: so how do you actually answer “where do we come from”?
+
+My answer: from the word “come.”
+
+You are already on your way. What happens next is yours to record.
+
+P.S. At the Academy they call us male Ye and female Ye. Same name, two people. When you write in the future, write it out in full and don't send it to the wrong one. If it does go astray, I won't return it. I'll keep it as a teaching case.
+
+Also: don't measure yourself against the axis. You'll come out twice as long, and then you'll come to my office and cry.
+
+—Ye Yaowen
+(Male Ye. That's what everyone at the Academy calls me.)

@@ -1,1 +1,63 @@
-IyBTYW5kY2FzdGxlCgpCZWhpbmQgdGhlIGRvb3IgYXQgdGhlIHRvcCwgdGhlcmUgd2FzIG9yaWdpbmFsbHkgbm90aGluZyBhdCBhbGwuIE9sZCBTaHVhbiBzYWlkIGl0IHdhcyB0aGUgb25seSBlbXB0eSBwbGFjZSBpbiB0aGUgd2hvbGUgdG93ZXI7IEF1bnQgWmhvdSBzYWlkIGVtcHR5IHdhcyBnb29k4oCUZW1wdHkgaXMganVzdCB3aGF0IHlvdSBuZWVkIGZvciBtb3ZpbmcgdGhpbmdzIGluLgoKVGhlIGZpcnN0IHRoaW5nIG1vdmVkIGluIHdhcyB0aGUgc2VhLgoKVGhhdCBtb3JuaW5nLCB0aGUgb25lIHVwc3RhaXJzIHB1c2hlZCB0aGUgZG9vciBvcGVuIGFuZCBmcm96ZS4gVGhlcmUgd2VyZSBubyB3YWxscyBpbnNpZGU7IGEgd2hpdGUgc2FuZCBiZWFjaCBzdHJldGNoZWQgdG8gdGhlIHdhdGVyJ3MgZWRnZS4gQSB3YXZlIHB1c2hlZCBpbiwgc2h1c2hlZCwgYW5kIGRyZXcgYmFjaywgbGVhdmluZyBhIHdldCBtYXJrLiBUaGUgd2luZCB3YXMgc2FsdHkuCgrigJxXaGVyZSBkaWQgdGhlIHNlYSBjb21lIGZyb20/4oCdCgpUaGUgc3dlZXBpbmcgd29tYW4gbGVhbmVkIG9uIGhlciBicm9vbSBhbmQgbG9va2VkLiDigJxJdCdzIGJlZW4gaGVyZSBhbGwgYWxvbmcuIFlvdSBnb3QgdXAgbGF0ZSwgdGhhdCdzIGFsbC7igJ0KCuKAnFdoYXQncyB0aGlzIHBsYWNlIGNhbGxlZD/igJ0KCuKAnEl0IGRvZXNuJ3QgaGF2ZSBhIG5hbWUs4oCdIHNoZSBzYWlkLgoKVGhleSB3ZW50IGRvd24gdG8gZmV0Y2ggcGVvcGxlLiBCZWZvcmUgbG9uZywgT2xkIFNodWFuLCBBdW50IFpob3UsIEEtTGlhbiwgT2xkIFhpYW5nLCBPbGQgUXUsIGFuZCBBLVFpYW8gYWxsIGNhbWUgdXAuIEEtUWlhbyB3YXMgYmFyZWZvb3QsIGFuZCBzaGUgd2FzIGZpcnN0IHRvIHN0ZXAgaW50byB0aGUgc2FuZC4gQS1MaWFuIHRhc3RlZCB0aGUgc2Vhd2F0ZXIgYW5kIHdyaW5rbGVkIGhlciBicm93OiDigJxOb3QgYXMgc3dlZXQgYXMgdGhlIHJpdmVyLuKAnSBPbGQgWGlhbmcgc3R1Y2sgaGlzIHJlZCByb3BlIGludG8gdGhlIHNhbmQ6IOKAnExvbmcgZW5vdWdoIHRoaXMgdGltZS7igJ0gQXVudCBaaG91IGdyYWJiZWQgYSBoYW5kZnVsIG9mIHNhbmQsIGxldCBpdCBydW4gb3V0IGJldHdlZW4gaGVyIGZpbmdlcnMsIGFuZCBncmFiYmVkIGFub3RoZXI6IOKAnENhbid0IHN3ZWVwIGl0IGNsZWFuLiBJIGxpa2UgaXQu4oCdCgpUaGV5IHNldCB0byBidWlsZGluZyBhIGNpdHkuIFRocmVlIGh1bmRyZWQgc3RlcHMsIHR3ZWx2ZSBmb3VudGFpbnMsIGEgaHVuZHJlZCBhbmQgdHdlbnR5IHNoZWxsIGxhbXBzLCBzZXQgb25lIGJ5IG9uZSBhbG9uZyB0aGUgY2l0eSB3YWxsLiBPbGQgUXUgY3JvdWNoZWQgYXQgdGhlIGNpdHkgZ2F0ZSBhbmQgYnVpbHQgYSBzb3VwIHN0YWxsLiBPbGQgWGlhbmcgc3RydW5nIGEgc3RyYXcgcm9wZSBhbG9uZyB0aGUgdG9wIG9mIHRoZSB3YWxsLiBPbGQgU2h1YW4gbWFkZSB0aGUgY2l0eSBnYXRlIHNvbGlkLCB3aXRoIG5vIGhhbmRsZTog4oCcT3BlbnMgZnJvbSB0aGUgaW5zaWRlLuKAnQoKRm9sbG93aW5nIHdoYXQgdGhlIGxldHRlciBzYWlkLCB0aGUgb25lIHVwc3RhaXJzIGJ1aWx0IGEgbGFuZSBpbiBhIGNvcm5lciBvZiB0aGUgY2l0eSwgdHdvIHBvdHMgb2Ygc2NhbGxpb25zLCBhbmQgYSBwb3Qgb2Ygc295IG1pbGs6IOKAnEZvdXIgVGhpcnR5LuKAnSBPbGQgU2h1YW4gYXNrZWQsIOKAnEhhdmUgeW91IGJlZW4gdGhlcmU/4oCdIEhlIHNhaWQsIOKAnE5vdCB5ZXQuIEknbSBidWlsZGluZyBvbmUgZmlyc3Qu4oCdCgpIZSBhbHNvIGJ1aWx0IGEgc21hbGwgcGxhdGZvcm0gYXQgdGhlIHZlcnkgdG9wLCBhbmQgYSBjaGFpci4gT2xkIFNodWFuIGFza2VkLCDigJxUaGlzIGNpdHkgbmVlZHMgYSBuYW1lLCBkb2Vzbid0IGl0P+KAnQoK4oCcQ2FsbCBpdCBTYW5kY2FzdGxlLOKAnSBoZSBzYWlkLiDigJxNYWRlIG9mIHNhbmQuIFRoZSB0aWRlIGNvbWVzIGluIGFuZCBpdCdzIGdvbmUu4oCdCgpPbGQgU2h1YW4gd3JvdGUgdGhlIG5hbWUg4oCcU2FuZGNhc3RsZeKAnSBvbiB0aGUgY2l0eSBnYXRlIHdpdGggaGlzIGZpbmdlci4gQ3Jvb2tlZCBhbmQgd29iYmx5LgoKT2xkIFhpYW5nIGRpZG4ndCBiZWxpZXZlIGEgd29yZCBvZiBpdC4gSGUgc3Rvb2Qgb3V0c2lkZSB0aGUgY2l0eSBhbmQgc2hvdXRlZCBhdCB0aGUgc2FuZCBjaXR5OiDigJxJZiBvbmx5IG15IHJvcGUgd2VyZSBsb25nIGVub3VnaCHigJ0KCkEgY29ybmVyIG9mIHRoZSB3YWxsIGNvbGxhcHNlZC4KCuKAnElmIG9ubHkgdGhlcmUgd2VyZSBhbm90aGVyIGJvd2wgb2Ygc291cCHigJ0KCkFub3RoZXIgY29ybmVyIGNvbGxhcHNlZC4KCuKAnEtlZXAgeW91ciB2b2ljZSBkb3duLOKAnSBBdW50IFpob3Ugc2FpZC4KCk9sZCBTaHVhbiBicnVzaGVkIHRoZSBzYW5kIGZyb20gaGlzIGhhbmRzLiDigJxJbiB0aGUgdG93ZXIsIOKAmGlmIG9ubHnigJlzIGdyb3cgZG9vcnMuIFRoZSBvbmVzIHRoYXQgY2FuJ3QgZ3JvdyBmYWxsIGRvd24gaGVyZSBhbmQgYmVjb21lIHNhbmQu4oCdCgpPbGQgWGlhbmcgbG9va2VkIGF0IHRoZSBmYWxsZW4gd2FsbC4gQWZ0ZXIgYSBsb25nIG1vbWVudCwgaGUgY3JvdWNoZWQgYmFjayBkb3duIGFuZCBwYXRjaGVkIGl0IGJpdCBieSBiaXQuCgpXaGVuIHRoZSB0aWRlIGNhbWUsIGl0IHdhc2hlZCBvdmVyIHRoZWlyIGZlZXQgZmlyc3QuIE5vYm9keSByYW4uIFRoZXkgc3Rvb2QgaW4gdGhlIHdhdGVyIGFuZCB3YXRjaGVkIHRoZSBjaXR5IHNpbmsgbGl0dGxlIGJ5IGxpdHRsZS4gVGhlIHNoZWxsIGxhbXBzIHdlbnQgb3V0IG9uZSBieSBvbmXigJRhbGwgaHVuZHJlZCBhbmQgdHdlbnR5LCBub3Qgb25lIGxlZnQuIFRoZSB3YXZlIGRyZXcgYmFjaywgYW5kIHRoZSBzYW5kIHdhcyBmbGF0IGFzIGEgc2hlZXQgb2YgdW53cml0dGVuIHBhcGVyLgoKVGhlIG9uZSB1cHN0YWlycyBjcm91Y2hlZCBkb3duIGFuZCB3cm90ZSBvbiB0aGUgd2V0IHNhbmQ6IOKAnElmIHdlIGNvbWUgYWdhaW4gdG9tb3Jyb3cu4oCdCgpUaGUgd29yZHMgZGlkbid0IGxhc3QgdG8gdGhlIHNlY29uZCB3YXZlLgoKRWFybHkgdGhlIG5leHQgbW9ybmluZywgdGhlIHRpZGUgaGFkIGdvbmUgb3V0LiBPbGQgU2h1YW4gbmFpbGVkIGEgd29vZGVuIHNpZ24gYmVzaWRlIHRoZSBkb29yLiBUd28gd29yZHMgb24gaXQ6IFNhbmRjYXN0bGUuIE5vIG9wZW5pbmcgaG91cnMuCgpUaGUgb25lIHVwc3RhaXJzIHN0b29kIGF0IHRoZSBkb29yIGhvbGRpbmcgaGlzIHNob2VzLCBsb29rZWQgZm9yIGEgd2hpbGUsIHRoZW4gYmVudCBkb3duIGFuZCBkcmV3IHRoZSBmaXJzdCBsaW5lLgoK4oCcQnVpbGQgaXQgYWdhaW4/4oCdCgrigJxCdWlsZCBpdC7igJ0KCuKAnFRoZSBzYW1lIG9uZT/igJ0KCuKAnEEgZGlmZmVyZW50IG9uZS7igJ0KCuKAnFdoYXQga2luZD/igJ0KCuKAnEhhdmVuJ3QgZGVjaWRlZCB5ZXQu4oCdCg==
+# Sandcastle
+
+Behind the door at the top, there was originally nothing at all. Old Shuan said it was the only empty place in the whole tower; Aunt Zhou said empty was good—empty is just what you need for moving things in.
+
+The first thing moved in was the sea.
+
+That morning, the one upstairs pushed the door open and froze. There were no walls inside; a white sand beach stretched to the water's edge. A wave pushed in, shushed, and drew back, leaving a wet mark. The wind was salty.
+
+“Where did the sea come from?”
+
+The sweeping woman leaned on her broom and looked. “It's been here all along. You got up late, that's all.”
+
+“What's this place called?”
+
+“It doesn't have a name,” she said.
+
+They went down to fetch people. Before long, Old Shuan, Aunt Zhou, A-Lian, Old Xiang, Old Qu, and A-Qiao all came up. A-Qiao was barefoot, and she was first to step into the sand. A-Lian tasted the seawater and wrinkled her brow: “Not as sweet as the river.” Old Xiang stuck his red rope into the sand: “Long enough this time.” Aunt Zhou grabbed a handful of sand, let it run out between her fingers, and grabbed another: “Can't sweep it clean. I like it.”
+
+They set to building a city. Three hundred steps, twelve fountains, a hundred and twenty shell lamps, set one by one along the city wall. Old Qu crouched at the city gate and built a soup stall. Old Xiang strung a straw rope along the top of the wall. Old Shuan made the city gate solid, with no handle: “Opens from the inside.”
+
+Following what the letter said, the one upstairs built a lane in a corner of the city, two pots of scallions, and a pot of soy milk: “Four Thirty.” Old Shuan asked, “Have you been there?” He said, “Not yet. I'm building one first.”
+
+He also built a small platform at the very top, and a chair. Old Shuan asked, “This city needs a name, doesn't it?”
+
+“Call it Sandcastle,” he said. “Made of sand. The tide comes in and it's gone.”
+
+Old Shuan wrote the name “Sandcastle” on the city gate with his finger. Crooked and wobbly.
+
+Old Xiang didn't believe a word of it. He stood outside the city and shouted at the sand city: “If only my rope were long enough!”
+
+A corner of the wall collapsed.
+
+“If only there were another bowl of soup!”
+
+Another corner collapsed.
+
+“Keep your voice down,” Aunt Zhou said.
+
+Old Shuan brushed the sand from his hands. “In the tower, ‘if only’s grow doors. The ones that can't grow fall down here and become sand.”
+
+Old Xiang looked at the fallen wall. After a long moment, he crouched back down and patched it bit by bit.
+
+When the tide came, it washed over their feet first. Nobody ran. They stood in the water and watched the city sink little by little. The shell lamps went out one by one—all hundred and twenty, not one left. The wave drew back, and the sand was flat as a sheet of unwritten paper.
+
+The one upstairs crouched down and wrote on the wet sand: “If we come again tomorrow.”
+
+The words didn't last to the second wave.
+
+Early the next morning, the tide had gone out. Old Shuan nailed a wooden sign beside the door. Two words on it: Sandcastle. No opening hours.
+
+The one upstairs stood at the door holding his shoes, looked for a while, then bent down and drew the first line.
+
+“Build it again?”
+
+“Build it.”
+
+“The same one?”
+
+“A different one.”
+
+“What kind?”
+
+“Haven't decided yet.”

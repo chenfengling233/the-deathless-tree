@@ -1,1 +1,63 @@
-IyBJZiB0aGUgUmVhbG0gb2YgTm8gRW1wdGluZXNzIEhhZCBhbiBFbXB0eSBSb29tCgpTaXN0ZXIgWHUgY2FtZSBhZ2Fpbiwgc3RpbGwgY2FycnlpbmcgdGhhdCBzYW1lIGVtcHR5IGJ1Y2tldC4gU2hlIGhhZCBzcGVudCBoYWxmIGhlciBsaWZlIGNsZWFuaW5nIGEgc21hbGwgaW5uOyB0aGUgZ3Vlc3RzIGxlZnQsIHRoZSBzaGVldHMgd2VyZSBjaGFuZ2VkLCB0aGUgd2luZG93cyBvcGVuZWQsIGFuZCB0aGUgcm9vbSB3YXMgc3RpbGwgZnVsbOKAlGNpZ2FyZXR0ZSBzbW9rZSwgZm9vdHByaW50cywgYSBkZW50IGluIHRoZSBwaWxsb3csIGEgbG9uZyBzdHJhbmQgb2YgaGFpciBpbiB0aGUgY2FycGV0IHNlYW0uCgrigJxJJ20gbm90IGxvb2tpbmcgZm9yIOKAmGlmIG9ubHnigJkgYW55bW9yZSzigJ0gc2hlIHNhaWQuIOKAnEknbSBqdXN0IGxvb2tpbmcgZm9yIGFuIGVtcHR5IHJvb20gd2hlcmUgbm8g4oCYaWYgb25seeKAmSBoYXMgZXZlciBncm93bi7igJ0KCk9sZCBTaHVhbiBzbHVuZyBoaXMgcmFnIG92ZXIgaGlzIHNob3VsZGVyOiDigJxUaGVyZSBhcmUgbm8gZW1wdHkgcm9vbXMgaW4gdGhlIFJlYWxtIG9mIE5vIEVtcHRpbmVzcy7igJ0KCuKAnFRoZW4gSSdsbCBmaW5kIG9uZSBteXNlbGYu4oCdCgpTaGUgd2Fsa2VkIGFsb25nIHRoZSB3YWxsIG9mIHRoZSBGcm9udCBIYWxsLCBjaGVja2luZyB0aGUgbmFtZXBsYXRlIG9uIGVhY2ggZG9vci4gQXQgdGhlIGZhciBlbmQgb2YgdGhlIHdlc3Qgd2FsbCBzaGUgc2F3IGEgbG93IGRvb3IuIEl0cyBwYW5lbCB3YXMgb2xkIGFuZCBibGFja2VuZWQsIGFuZCBpdCBoYWQgbm8gbmFtZXBsYXRlLgoK4oCcT2xkIFNodWFuLCB3aGF0J3MgdGhpcyBvbmU/4oCdCgpPbGQgU2h1YW4gY2FtZSBvdmVyIGFuZCBsb29rZWQgZm9yIGEgbG9uZyB3aGlsZTog4oCcTmV2ZXIgc2VlbiBpdC4gSXQncyBub3QgaW4gdGhlIERvb3IgTGVkZ2VyLuKAnQoK4oCcVGhlbiBjYW4gaXQgb3Blbj/igJ0KCuKAnEEgZG9vciB0aGF0J3MgbmV2ZXIgYmVlbiByZWNvcmRlZOKAlGhhcmQgdG8gc2F5LuKAnQoKU2lzdGVyIFh1IHNldCBoZXIgYnVja2V0IG91dHNpZGUgdGhlIHRocmVzaG9sZCBhbmQgcHVzaGVkLiBUaGUgZG9vciBvcGVuZWQuCgpJbnNpZGU6IHdoaXRlIHdhbGxzLCB3aGl0ZSBmbG9vciwgbm8gbGFtcC4gU2hlIHN0ZXBwZWQgaW4gYXMgaWYgZW50ZXJpbmcgc29tZW9uZSBlbHNlJ3MgaG91c2UuIFRoZSBkb29yIHNodXQgYmVoaW5kIGhlci4KClNoZSBzdG9vZCBmb3IgYSB3aGlsZS4gTm8gc21lbGwgb2Ygc21va2UsIG5vIGZvb3RwcmludHMsIG5vIGRlbnQgaW4gYSBwaWxsb3csIG5vIGxvbmcgc3RyYW5kIG9mIGhhaXIgaW4gdGhlIGNhcnBldCBzZWFtLgoKU2hlIHJlY2l0ZWQsIG9uZSBieSBvbmUsIGV2ZXJ5IOKAnGlmIG9ubHnigJ0gc2hlIGhhZCBzYXZlZCB1cCBpbiBoZXIgbGlmZS4gVGhlIHdhbGwgZGlkbid0IG1vdmUsIHRoZSBmbG9vciBkaWRuJ3QgbW92ZSwgbm90aGluZyBncmV3LgoKU2hlIGNyb3VjaGVkIGFuZCB3aXBlZCB0aGUgZmxvb3Igd2l0aCBoZXIgc2xlZXZlLiBXaGVuIHNoZSdkIGZpbmlzaGVkIGEgcGF0Y2gsIHNoZSBzdG9vZCBhbmQgbG9va2VkOiBzdGlsbCB3aGl0ZeKAlGltcG9zc2libGUgdG8gdGVsbCB3aGV0aGVyIGl0IGhhZCBiZWVuIHdpcGVkIG9yIG5vdC4gQWZ0ZXIgaGFsZiBhIGxpZmV0aW1lIG9mIGNsZWFuaW5nLCBmb3IgdGhlIGZpcnN0IHRpbWUgaGVyIGhhbmRzIGhhZCBub3doZXJlIHRvIGdvLgoKU28gc2hlIHNpbXBseSBzYXQgZG93biBhZ2FpbnN0IHRoZSB3YWxsLiBObyBvbmUgY2FsbGVkIGhlciwgbm8gcm9vbSB0byBjaGVjayBvdXQgb2YsIG5vIHNoZWV0cyB0byBjaGFuZ2UuIFNoZSBkb3plZCBvZmYuCgpXaGVuIHNoZSB3b2tlLCB0aGUgcm9vbSB3YXMgc3RpbGwgd2hpdGUuIFNoZSBzdWRkZW5seSBsYXVnaGVkOiDigJxTbyBhIHRydWx5IGVtcHR5IHJvb20gaXMgb25lIHRoYXQncyBzdGlsbCBlbXB0eSBldmVuIHdpdGggbWUgY291bnRlZCBpbi7igJ0KClNoZSBvcGVuZWQgdGhlIGRvb3IgYW5kIGNhbWUgb3V0LiBPbGQgU2h1YW4gd2VudCBpbiBmb3IgYSBsb29rIHRvby4gV2hlbiBoZSBjYW1lIG91dCwgaGUgZGlkbid0IHNheSBhIHdvcmQgZm9yIGEgbG9uZyB3aGlsZS4KCuKAnFdoYXQ/4oCdCgrigJzigKZSZWFsbHkgZW1wdHkuIE5vdCBldmVuIGFuIOKAmGlmIG9ubHku4oCZ4oCdCgrigJxJcyBpdCBlbXB0eT/igJ0gaGUgYXNrZWQgU2lzdGVyIFh1LgoK4oCcRW1wdHku4oCdCgrigJxTdGlsbCBsb29raW5nP+KAnQoK4oCcTm8gbW9yZS7igJ0KCuKAnEhvdyBkbyBJIHJlY29yZCB0aGlzIGRvb3I/4oCdCgrigJxEb24ndC4gUmVjb3JkIGl0LCBhbmQgaXQncyBvbmUgbW9yZSDigJhpZiBvbmx5LuKAmeKAnQoKT2xkIFNodWFuIG9wZW5lZCB0aGUgRG9vciBMZWRnZXIuIFRoYXQgcGFnZSB3YXMgYmxhbmsuIEhlIGxvb2tlZCBhdCBpdCBmb3IgYSBsb25nIHRpbWUsIHRoZW4gc2h1dCB0aGUgbGVkZ2VyOiDigJxUaGVuIHdlIHdvbid0IHJlY29yZCBpdC7igJ0KCkZyb20gdGhhdCBkYXkgb24sIFNpc3RlciBYdSBjYW1lIGJ5IGV2ZXJ5IGZldyBkYXlzIHRvIHNpdCBmb3IgYSB3aGlsZS4gSWYgdGhlIGRvb3Igd2FzIHRoZXJlLCBzaGUgd2VudCBpbjsgaWYgaXQgd2Fzbid0LCB0aGUgd2FsbCB3YXMgZmxhdCwgYW5kIHNoZSBkaWRuJ3QgYXNr4oCUc2hlIGp1c3QgcGlja2VkIHVwIGhlciBlbXB0eSBidWNrZXQgYW5kIHdlbnQgYmFjay4KClNvbWVvbmUgYXNrZWQgT2xkIFNodWFuOiDigJxJcyB0aGVyZSByZWFsbHkgYW4gZW1wdHkgcm9vbSBpbiB0aGUgUmVhbG0gb2YgTm8gRW1wdGluZXNzP+KAnQoKT2xkIFNodWFuIHNhaWQ6IOKAnE5vLuKAnQoKQWZ0ZXIgdGhlIHZpc2l0b3IgbGVmdCwgaGUgYmVudCB0byB3aXBlIGEgZG9vciBoYW5kbGUuIEhhbGZ3YXkgdGhyb3VnaCwgaGUgYWRkZWQgaW4gYSBsb3cgdm9pY2U6CgrigJxUaGVyZSBpcy4gS2VlcCBpdCBxdWlldC4gR2V0IHRvbyBtYW55IHBlb3BsZSwgYW5kIGl0IHdvbid0IGJlIGVtcHR5IGFueW1vcmUu4oCdCg==
+# If the Realm of No Emptiness Had an Empty Room
+
+Sister Xu came again, still carrying that same empty bucket. She had spent half her life cleaning a small inn; the guests left, the sheets were changed, the windows opened, and the room was still full—cigarette smoke, footprints, a dent in the pillow, a long strand of hair in the carpet seam.
+
+“I'm not looking for ‘if only’ anymore,” she said. “I'm just looking for an empty room where no ‘if only’ has ever grown.”
+
+Old Shuan slung his rag over his shoulder: “There are no empty rooms in the Realm of No Emptiness.”
+
+“Then I'll find one myself.”
+
+She walked along the wall of the Front Hall, checking the nameplate on each door. At the far end of the west wall she saw a low door. Its panel was old and blackened, and it had no nameplate.
+
+“Old Shuan, what's this one?”
+
+Old Shuan came over and looked for a long while: “Never seen it. It's not in the Door Ledger.”
+
+“Then can it open?”
+
+“A door that's never been recorded—hard to say.”
+
+Sister Xu set her bucket outside the threshold and pushed. The door opened.
+
+Inside: white walls, white floor, no lamp. She stepped in as if entering someone else's house. The door shut behind her.
+
+She stood for a while. No smell of smoke, no footprints, no dent in a pillow, no long strand of hair in the carpet seam.
+
+She recited, one by one, every “if only” she had saved up in her life. The wall didn't move, the floor didn't move, nothing grew.
+
+She crouched and wiped the floor with her sleeve. When she'd finished a patch, she stood and looked: still white—impossible to tell whether it had been wiped or not. After half a lifetime of cleaning, for the first time her hands had nowhere to go.
+
+So she simply sat down against the wall. No one called her, no room to check out of, no sheets to change. She dozed off.
+
+When she woke, the room was still white. She suddenly laughed: “So a truly empty room is one that's still empty even with me counted in.”
+
+She opened the door and came out. Old Shuan went in for a look too. When he came out, he didn't say a word for a long while.
+
+“What?”
+
+“…Really empty. Not even an ‘if only.’”
+
+“Is it empty?” he asked Sister Xu.
+
+“Empty.”
+
+“Still looking?”
+
+“No more.”
+
+“How do I record this door?”
+
+“Don't. Record it, and it's one more ‘if only.’”
+
+Old Shuan opened the Door Ledger. That page was blank. He looked at it for a long time, then shut the ledger: “Then we won't record it.”
+
+From that day on, Sister Xu came by every few days to sit for a while. If the door was there, she went in; if it wasn't, the wall was flat, and she didn't ask—she just picked up her empty bucket and went back.
+
+Someone asked Old Shuan: “Is there really an empty room in the Realm of No Emptiness?”
+
+Old Shuan said: “No.”
+
+After the visitor left, he bent to wipe a door handle. Halfway through, he added in a low voice:
+
+“There is. Keep it quiet. Get too many people, and it won't be empty anymore.”

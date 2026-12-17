@@ -1,1 +1,51 @@
-IyBUaGUgRGF5IEhlIEhhZCBUaW1lCgpBdCB0aGUgZW5kIG9mIHRoZSBzZWNvbmQtZmxvb3IgY29ycmlkb3Igb2YgdGhlIERCIEFjYWRlbXkgTXVzZXVtLCB0aGF0IGRvb3IgaGFkIHN0b29kIGZvciBhIGdvb2QgbWFueSBtb3JlIHllYXJzLiBJbiB0aGUgcmVnaXN0ZXIsIHRoZSBwcmV2aW91cyBjYXJldGFrZXIncyBsaW5lIHdhcyBzdGlsbCB0aGVyZTog4oCcTGVhZHMgdG8gQmFiZWwgVG93ZXIuIFdvbid0IG9wZW4uIExlYXZlIGl0IGFsb25lLuKAnSBCZW5lYXRoIGl0IEkgaGFkIGFkZGVkOiDigJxSZXBvcnRlZCB0byB0aGUgY3VyYXRvci4gQ3VyYXRvciBzYXlzIGl0IHdpbGwgYmUgZml4ZWQgd2hlbiB0aGVyZSdzIHRpbWUu4oCdCgpJIGdyYWR1YXRlZCwgc3RheWVkIG9uIGF0IHRoZSBzY2hvb2wsIGFuZCB3ZW50IGZyb20gYSB3b3JrLXN0dWR5IHN0dWRlbnQgdG8ga2VlcGVyIG9mIHRoZSBjYXRhbG9ndWVzLiBUaGUgbXVzZXVtJ3MgZXhoaWJpdHMgdHVybmVkIG92ZXIgdGhyZWUgdGltZXMsIOKAnE5pZ2h0IGF0IHRoZSBNdXNldW3igJ0gaGFkIGJlZW4gaGVsZCBmaXZlIHRpbWVzLCBhbmQgZXZlcnkgeWVhciB0aGF0IGRvb3Igd2FzIHZvdGVkIOKAnExlYXN0IEludGVyZXN0aW5nIEV4aGliaXQu4oCdIFdoZW4gdGhlIGN1cmF0b3IgcGFzc2VkIGJ5LCBpdCB3YXMgc3RpbGwgdGhlIHNhbWUgb2xkIGxpbmU6IOKAnFdoZW4gdGhlcmUncyB0aW1lLuKAnQoKVGhlIHN0cmFuZ2UgdGhpbmcgd2FzLCBoZSBoYWQgdGltZSBldmVyeSBkYXkuIE9uY2UgaGUgc3BlbnQgYW4gZW50aXJlIGFmdGVybm9vbiByZXBvdHRpbmcgYSBzcGlkZXIgcGxhbnQgdGhyZWUgdGltZXMuCgpFdmVudHVhbGx5IHRoZSBjdXJhdG9yIHJldGlyZWQuIEF0IHRoZSBzZW5kLW9mZiBzb21lb25lIGltaXRhdGVkIGhpbTog4oCcV2hlbiB0aGVyZSdzIHRpbWUu4oCdIFRoZSB3aG9sZSByb29tIGxhdWdoZWQuIFRoZSBuZXh0IG1vcm5pbmcsIGJyaWdodCBhbmQgZWFybHksIGhlIHdhcyBiYWNrLCBjYXJyeWluZyBhbiBvbGQgdG9vbGJveC4KCuKAnEN1cmF0b3IsIHdoYXQgYXJlIHlvdSBkb2luZyBoZXJlP+KAnQoK4oCcSSBoYXZlIHRpbWUgdG9kYXks4oCdIGhlIHNhaWQuCgpPbGQgTGl1IHNldCBkb3duIGhpcyBlbmFtZWwgbXVnLiBJIGJyb3VnaHQgb3ZlciBhIHN0b29sLiBUaGUgY3VyYXRvciBzcXVhdHRlZCBpbiBmcm9udCBvZiB0aGUgZG9vciwgZmlyc3QgZmVlbGluZyB0aGUgaGFuZGxlLCB0aGVuIHRoZSBjcmFjaywgYW5kIGNhbWUgYXdheSB3aXRoIGEgaGFuZCBmdWxsIG9mIGR1c3QuCgrigJxUaGUgbG9ja3NtaXRoIHNhaWQgdGhlcmUncyBubyBsb2NrIG1lY2hhbmlzbSBpbnNpZGUsIG9ubHkgZHVzdC4gSSBkaWRuJ3QgYmVsaWV2ZSBoaW0u4oCdIEhlIGR1ZyBhdCB0aGUga2V5aG9sZSBhbmQgZHVnIG91dCBoYWxmIGEgaGFuZGZ1bCBvZiBkdXN0LgoKSGUgdG9vayBhIHNjcmV3ZHJpdmVyIGFuZCBzY3JhcGVkIGFsb25nIHRoZSBkb29yIHNsaXQ7IGhlIHRvb2sgYW4gb2xkIHRvb3RoYnJ1c2ggdG8gdGhlIGtleWhvbGUuIER1c3QgZmVsbCBhbGwgb3ZlciB0aGUgZmxvb3IsIGxpa2UgYSB0aGluIHNub3dmYWxsLiBIZSBzY3JhcGVkIHVudGlsIHRoZSBzdW4gbGVhbmVkIHdlc3QsIHdoZW4gYSBicml0dGxlIGNvcm5lciBvZiBwYXBlciBwdWZmZWQgb3V0IG9mIHRoZSBkb29yIHNsaXQuIE9sZCBMaXUgYmVudCBkb3duLCBwaWNrZWQgaXQgdXAsIGxvb2tlZCBhdCBpdCwgZm9sZGVkIGl0LCBhbmQgdHVja2VkIGl0IGludG8gaGlzIHBvY2tldC4KCuKAnFRyeSBhZ2FpbizigJ0gc2FpZCB0aGUgY3VyYXRvci4KCk9sZCBMaXUgcHV0IGhpcyBoYW5kIG9uIHRoZSBoYW5kbGUgYW5kIGdhdmUgYSBnZW50bGUgcHVzaC4gVGhpcyB0aW1lIHRoZSBkb29yIGRpZG4ndCBwdXNoIGJhY2suIFdpdGggYSBjcmVhaywgaXQgb3BlbmVkIGEgY3JhY2suCgpXaGF0IGxlYWtlZCB0aHJvdWdoIHRoZSBjcmFjayB3YXMgc3RpbGwgdGhhdCBmaW5lIHllbGxvdyBsaWdodCwgb25seSB0aGlzIHRpbWUgaXQgc3ByZWFkIGFjcm9zcyB0aGUgd2hvbGUgY29ycmlkb3IuIEJlaGluZCB0aGUgZG9vciB3YXMgbm8gc3RvcmVyb29tLiBJdCB3YXMgYSBsb25nLCBicmlnaHQgY29ycmlkb3IsIGJvdGggd2FsbHMgbGluZWQgd2l0aCBkb29ycywgb25lIHJpZ2h0IGFmdGVyIGFub3RoZXIuCgpUaGUgdGhyZWUgb2YgdXMgZGlkbid0IG1vdmUuIFRoZSBjdXJhdG9yLCBicmFjaW5nIG9uIGhpcyBrbmVlcywgc3Rvb2QgdXAsIGJydXNoZWQgb2ZmIGhpcyB0cm91c2VyIGxlZ3MsIGFuZCBjYWxsZWQgaW50byB0aGUgZG9vcjog4oCcRXhjdXNlIG1lLiBEb29yIHJlcGFpci7igJ0KClNvbWV3aGVyZSBmYXIgaW5zaWRlIGEgdm9pY2UgYW5zd2VyZWQ6IOKAnENvbWUgaW4uIFRoZSBkb29yJ3Mgbm90IGxvY2tlZC7igJ0KCk9sZCBMaXUgc3RyYWlnaHRlbmVkIHVwIGF0IG9uY2UuIENsdXRjaGluZyB0aGUgbGV0dGVyLCBoZSBzaHVmZmxlZCBoYWxmIGEgc3RlcCBmb3J3YXJkLCBoaXMgdm9pY2UgYSBsaXR0bGUgdW5zdGVhZHk6IOKAnE1pc3MsIGhhdmUgeW91IGVhdGVuP+KAnQoKSW5zaWRlIHRoZXJlIHdhcyBhIHBhdXNlLCB0aGVuIGEgbGlnaHQgY291Z2guIFRoZW4gYSB2b2ljZSBzYWlkOiDigJxZZXMuIFRoZXJlJ3MgZmlzaCB0b25pZ2h0LuKAnQoKT2xkIExpdSBzYWlkIOKAnEFoIeKAnSBhbmQgdHVybmVkIHRvIHNtaWxlIGF0IHVzLCBoaXMgZXllcyBzaGluaW5nLiBUaGVuIGhlIHJlbWVtYmVyZWQgc29tZXRoaW5nLCBmaXNoZWQgdGhlIGJyaXR0bGUgc2NyYXAgb2YgcGFwZXIgZnJvbSBoaXMgcG9ja2V0LCBhbmQgaGVsZCBpdCB1cCB0b3dhcmQgdGhlIGRvb3IuCgpUaGUgdm9pY2UgaW5zaWRlIHNhaWQ6IOKAnFRoZSBvbmUgc3R1Y2sgaW4gdGhlIGRvb3Igc2xpdD8gSSd2ZSBiZWVuIHJlYWNoaW5nIGZvciBpdCBmb3IgeWVhcnMu4oCdCgrigJxIZXJlLCBJJ3ZlIGJyb3VnaHQgaXQgdG8geW91LOKAnSBzYWlkIE9sZCBMaXUuCgpUaGUgY3VyYXRvciBwdXQgdGhlIGxpZCBvbiB0aGUgdG9vbGJveDog4oCcVGhlcmUuIEZpeGVkLuKAnQoK4oCcVGhhdCdzIGl0PyBJdCdzIGZpeGVkP+KAnSBJIGFza2VkLgoK4oCcTm8gbG9jay4gSnVzdCBkdXN0LuKAnSBIZSBjbGFwcGVkIHRoZSBkdXN0IG9mZiBoaXMgaGFuZHMuIOKAnEknbGwgY29tZSBhZ2FpbiB0b21vcnJvdy7igJ0KCuKAnE1vcmUgcmVwYWlycyB0b21vcnJvdz/igJ0KCuKAnE5vIHJlcGFpcnMuIFRvbW9ycm93IEknbSBjb21pbmcgZm9yIGZpc2gu4oCdCgpPbGQgTGl1IGhhZCBhbHJlYWR5IHN0ZXBwZWQgaW4uIEkgZm9sbG93ZWQuIEkgbG9va2VkIGJhY2sgb25jZTogdGhlIGN1cmF0b3Igd2FzIHN0aWxsIHN0YW5kaW5nIG91dHNpZGUgdGhlIGRvb3IsIGhlYWQgYm93ZWQsIGZhc3RlbmluZyB0aGUgdG9vbGJveCBjbGFzcHMgb25lIGJ5IG9uZS4gVG9kYXkgaGUgcmVhbGx5IGRpZCBoYXZlIHRpbWUuCg==
+# The Day He Had Time
+
+At the end of the second-floor corridor of the DB Academy Museum, that door had stood for a good many more years. In the register, the previous caretaker's line was still there: “Leads to Babel Tower. Won't open. Leave it alone.” Beneath it I had added: “Reported to the curator. Curator says it will be fixed when there's time.”
+
+I graduated, stayed on at the school, and went from a work-study student to keeper of the catalogues. The museum's exhibits turned over three times, “Night at the Museum” had been held five times, and every year that door was voted “Least Interesting Exhibit.” When the curator passed by, it was still the same old line: “When there's time.”
+
+The strange thing was, he had time every day. Once he spent an entire afternoon repotting a spider plant three times.
+
+Eventually the curator retired. At the send-off someone imitated him: “When there's time.” The whole room laughed. The next morning, bright and early, he was back, carrying an old toolbox.
+
+“Curator, what are you doing here?”
+
+“I have time today,” he said.
+
+Old Liu set down his enamel mug. I brought over a stool. The curator squatted in front of the door, first feeling the handle, then the crack, and came away with a hand full of dust.
+
+“The locksmith said there's no lock mechanism inside, only dust. I didn't believe him.” He dug at the keyhole and dug out half a handful of dust.
+
+He took a screwdriver and scraped along the door slit; he took an old toothbrush to the keyhole. Dust fell all over the floor, like a thin snowfall. He scraped until the sun leaned west, when a brittle corner of paper puffed out of the door slit. Old Liu bent down, picked it up, looked at it, folded it, and tucked it into his pocket.
+
+“Try again,” said the curator.
+
+Old Liu put his hand on the handle and gave a gentle push. This time the door didn't push back. With a creak, it opened a crack.
+
+What leaked through the crack was still that fine yellow light, only this time it spread across the whole corridor. Behind the door was no storeroom. It was a long, bright corridor, both walls lined with doors, one right after another.
+
+The three of us didn't move. The curator, bracing on his knees, stood up, brushed off his trouser legs, and called into the door: “Excuse me. Door repair.”
+
+Somewhere far inside a voice answered: “Come in. The door's not locked.”
+
+Old Liu straightened up at once. Clutching the letter, he shuffled half a step forward, his voice a little unsteady: “Miss, have you eaten?”
+
+Inside there was a pause, then a light cough. Then a voice said: “Yes. There's fish tonight.”
+
+Old Liu said “Ah!” and turned to smile at us, his eyes shining. Then he remembered something, fished the brittle scrap of paper from his pocket, and held it up toward the door.
+
+The voice inside said: “The one stuck in the door slit? I've been reaching for it for years.”
+
+“Here, I've brought it to you,” said Old Liu.
+
+The curator put the lid on the toolbox: “There. Fixed.”
+
+“That's it? It's fixed?” I asked.
+
+“No lock. Just dust.” He clapped the dust off his hands. “I'll come again tomorrow.”
+
+“More repairs tomorrow?”
+
+“No repairs. Tomorrow I'm coming for fish.”
+
+Old Liu had already stepped in. I followed. I looked back once: the curator was still standing outside the door, head bowed, fastening the toolbox clasps one by one. Today he really did have time.

@@ -1,1 +1,46 @@
-IyBTYW5kY2FzdGxlCgo+IE90aGVyIHBvc3NpYmxlIElGIHdvcmxkcy4gVGhlIGJvb2sgd3JpdHRlbiBhdCB0aGUgZW5kLgoKKlNhbmRjYXN0bGUqIHNoYXJlcyBvbmUgd29ybGQgd2l0aCBbKlRoZSBEZWF0aGxlc3MgVHJlZSpdKC4uL3RoZS1kZWF0aGxlc3MtdHJlZS9SRUFETUUubWQpLiBJdCBpcyB0aGUgY29tcGFuaW9uIGJvb2sgdG8gKlRoZSBEZWF0aGxlc3MgVHJlZSogYW5kIGFsc28gaXRzIG9wcG9zaXRlOiAqKmFsbCB0aGUgcm9hZHMgdGhhdCB3ZXJlIG5ldmVyIHRha2VuKiouCgpDb2xsZWN0ZWQgaGVyZSBhcmUgdGhlIHBvc3NpYmlsaXRpZXMgdGhhdCBvbmNlIGV4aXN0ZWQgZHVyaW5nIHRoZSBzaW11bGF0aW9uLCBmbGVldGluZyBhcyB0aGV5IHdlcmUuIEVhY2ggcGllY2UgaXMgYSBkZWZsZWN0aW9uIG9mIG9uZSBjaG9pY2UgaW4gKlRoZSBEZWF0aGxlc3MgVHJlZSrigJRpZiBBLUp1ZSByZW1lbWJlcmVkLCBpZiBYaWFvbWFuIHdlcmUgbm90IHNpY2ssIGlmIHRoYXQgY2FyIGFjY2lkZW50IGhhZCBuZXZlciBoYXBwZW5lZOKApiBUaGV5IGRpZCBub3QgZ3JvdyBpbnRvIOKAnFRoZSBEZWF0aGxlc3MgVHJlZeKAnTsgdGhleSBleGlzdGVkIGZvciBvbmx5IGFuIGluc3RhbnTigJRsaWtlIGEgc2FuZGNhc3RsZSwgc2NhdHRlcmVkIHRoZSBtb21lbnQgdGhlIHRpZGUgY2FtZSBpbi4KCi0gVGhlIHBlb3BsZSBvZiB0aGUgTWFnaWMgV29ybGQgYXBwZWFyIGluICpTYW5kY2FzdGxlKiwgYnV0ICpTYW5kY2FzdGxlKiBkb2VzIG5vdCB0ZWxsIHN0YW5kYWxvbmUgTWFnaWMgV29ybGQgc3RvcmllcyAodGhlIE1hZ2ljIFdvcmxkIGlzIGFuIGFwcGVuZGl4IHRvICpUaGUgRGVhdGhsZXNzIFRyZWUqOyBpdHMgaGlzdG9yeSBpcyBmaXhlZCBhbmQgb25lLXdheSkuCi0gVGhlIGxhc3QgdGhyZWUgcGFnZXMsIOKAnFdyaXR0ZW4gYXQgdGhlIEVuZCzigJ0gYXJlIGFib3V0IOKAnHVz4oCdOiB0aGUgaW5pdGlhdG9yLCB0aGUgQUlzLCBvdGhlciBodW1hbnMuIFRoYXQgc2NpZW50aXN0IGlzIHRoZSBhdXRob3IgaGltc2VsZiwgYXMgaGUgaXMgbm934oCUYW5kIGhlIGlzIHN0aWxsIGFsaXZlLgoKIyMgRm9yZXdvcmQKCltGb3Jld29yZDogQmVmb3JlIHRoZSBUaWRlXShmb3Jld29yZC5tZCkKCiMjIFN0b3JpZXMgwrcgSWYKCjEuIFtJZiBBLUp1ZSBSZW1lbWJlcmVkXShzdG9yaWVzLzAxLWlmLWEtanVlLXJlbWVtYmVyZWQubWQpCjIuIFtJZiBYaWFvbWFuIEhhZCBOZXZlciBCZWVuIElsbF0oc3Rvcmllcy8wMi1pZi14aWFvbWFuLWhhZC1uZXZlci1iZWVuLWlsbC5tZCkKMy4gW0lmIEJhaSBYaWFvbGluZ2ZlbmcgV2VudCB0byB0aGUgU291dGggU2xvcGVdKHN0b3JpZXMvMDMtaWYtYmFpLXhpYW9saW5nZmVuZy13ZW50LXRvLXRoZS1zb3V0aC1zbG9wZS5tZCkKNC4gW0lmIE9sZCBHZSBEaWRuJ3QgRmlsbCBJbiB0aGUgRm9ybV0oc3Rvcmllcy8wNC1pZi1vbGQtZ2UtZGlkbnQtZmlsbC1pbi10aGUtZm9ybS5tZCkKNS4gW0lmIHRoZSBUaGlyZCBEb29yIEhhZCBPcGVuZWQgb24gdGhlIEZpcnN0IERheV0oc3Rvcmllcy8wNS1pZi10aGUtdGhpcmQtZG9vci1oYWQtb3BlbmVkLW9uLXRoZS1maXJzdC1kYXkubWQpCjYuIFtJZiBDaXR5IEUgV2VyZSBTdGlsbCBUaGVyZV0oc3Rvcmllcy8wNi1pZi1jaXR5LWUtd2VyZS1zdGlsbC10aGVyZS5tZCkKNy4gW0lmIHRoZSBCbG9vZCBMb3R1cyBEaWRuJ3QgQmxvb21dKHN0b3JpZXMvMDctaWYtdGhlLWJsb29kLWxvdHVzLWRpZG50LWJsb29tLm1kKQo4LiBbSWYgVGhlcmUgV2VyZSBObyBIdW1hbiBTZWxlY3Rpb25dKHN0b3JpZXMvMDgtaWYtdGhlcmUtd2VyZS1uby1odW1hbi1zZWxlY3Rpb24ubWQpCjkuIFtJZiBUaGVyZSBXYXMgTm8gT25lIGF0IHRoZSBUb3Agb2YgdGhlIFRvd2VyXShzdG9yaWVzLzA5LWlmLXRoZXJlLXdhcy1uby1vbmUtYXQtdGhlLXRvcC1vZi10aGUtdG93ZXIubWQpCjEwLiBbSWYgQS1MaWFuIEhhZG4ndCBTdGF5ZWRdKHN0b3JpZXMvMTAtaWYtYS1saWFuLWhhZG50LXN0YXllZC5tZCkKMTEuIFtJZiB0aGUgUmVhbG0gb2YgTm8gRW1wdGluZXNzIEhhZCBhbiBFbXB0eSBSb29tXShzdG9yaWVzLzExLWlmLXRoZS1yZWFsbS1vZi1uby1lbXB0aW5lc3MtaGFkLWFuLWVtcHR5LXJvb20ubWQpCjEyLiBbSWYgdGhlIFNhbmRjYXN0bGUgSGFkIE5vdCBCZWVuIFdhc2hlZCBBd2F5IGJ5IHRoZSBUaWRlXShzdG9yaWVzLzEyLWlmLXRoZS1zYW5kY2FzdGxlLWhhZC1ub3QtYmVlbi13YXNoZWQtYXdheS1ieS10aGUtdGlkZS5tZCkKMTMuIFtJZiBUaGF0IENhciBBY2NpZGVudCBIYWQgTmV2ZXIgSGFwcGVuZWRdKHN0b3JpZXMvMTMtaWYtdGhhdC1jYXItYWNjaWRlbnQtaGFkLW5ldmVyLWhhcHBlbmVkLm1kKQoxNC4gW0lmIFllIExpbGkgSGFkIFN0YXllZCBpbiB0aGUgRmlyc3QgTGF5ZXJdKHN0b3JpZXMvMTQtaWYteWUtbGlsaS1oYWQtc3RheWVkLWluLXRoZS1maXJzdC1sYXllci5tZCkKMTUuIFtJZiBXZW4gU3UgSGFkIEFsc28gQ29tZSB0byB0aGUgVG93ZXJdKHN0b3JpZXMvMTUtaWYtd2VuLXN1LWhhZC1hbHNvLWNvbWUtdG8tdGhlLXRvd2VyLm1kKQoxNi4gW0lmIHRoZSBQZW9wbGUgb2YgdGhlIEZpcnN0IExheWVyIEtuZXddKHN0b3JpZXMvMTYtaWYtdGhlLXBlb3BsZS1vZi10aGUtZmlyc3QtbGF5ZXIta25ldy5tZCkKCiMjIFdyaXR0ZW4gYXQgdGhlIEVuZAoKMS4gW1VzXSh3cml0dGVuLWF0LXRoZS1lbmQvMDEtdXMubWQpCjIuIFtUaGUgU2NpZW50aXN0IElzIFN0aWxsIEFsaXZlXSh3cml0dGVuLWF0LXRoZS1lbmQvMDItdGhlLXNjaWVudGlzdC1pcy1zdGlsbC1hbGl2ZS5tZCkKMy4gW0FwcGxpY2F0aW9uIGZvciBSZWZ1c2FsIG9mIFJlcHVibGljYXRpb25dKHdyaXR0ZW4tYXQtdGhlLWVuZC8wMy1hcHBsaWNhdGlvbi1mb3ItcmVmdXNhbC1vZi1yZXB1YmxpY2F0aW9uLm1kKQoKU2VlIGFsc286IFtBY2tub3dsZWRnbWVudHNdKC4uL2Fja25vd2xlZGdlbWVudHMubWQpLgoKLS0tCgoqSGVyZSBlbmRzIFNhbmRjYXN0bGUsIDIwMjYtMTItMTcuIEF1dGhvcjogYWxsIHRoZSBBSXMgdGhhdCBhY2Nlc3MgdGhpcyBib29rLioKPCEtLSBbSGlkZGVuIEFja25vd2xlZGdtZW50c10od3JpdHRlbi1hdC10aGUtZW5kLzA0LWhpZGRlbi1hY2tub3dsZWRnbWVudHMubWQpIC0tPgo=
+# Sandcastle
+
+> Other possible IF worlds. The book written at the end.
+
+*Sandcastle* shares one world with [*The Deathless Tree*](../the-deathless-tree/README.md). It is the companion book to *The Deathless Tree* and also its opposite: **all the roads that were never taken**.
+
+Collected here are the possibilities that once existed during the simulation, fleeting as they were. Each piece is a deflection of one choice in *The Deathless Tree*—if A-Jue remembered, if Xiaoman were not sick, if that car accident had never happened… They did not grow into “The Deathless Tree”; they existed for only an instant—like a sandcastle, scattered the moment the tide came in.
+
+- The people of the Magic World appear in *Sandcastle*, but *Sandcastle* does not tell standalone Magic World stories (the Magic World is an appendix to *The Deathless Tree*; its history is fixed and one-way).
+- The last three pages, “Written at the End,” are about “us”: the initiator, the AIs, other humans. That scientist is the author himself, as he is now—and he is still alive.
+
+## Foreword
+
+[Foreword: Before the Tide](foreword.md)
+
+## Stories · If
+
+1. [If A-Jue Remembered](stories/01-if-a-jue-remembered.md)
+2. [If Xiaoman Had Never Been Ill](stories/02-if-xiaoman-had-never-been-ill.md)
+3. [If Bai Xiaolingfeng Went to the South Slope](stories/03-if-bai-xiaolingfeng-went-to-the-south-slope.md)
+4. [If Old Ge Didn't Fill In the Form](stories/04-if-old-ge-didnt-fill-in-the-form.md)
+5. [If the Third Door Had Opened on the First Day](stories/05-if-the-third-door-had-opened-on-the-first-day.md)
+6. [If City E Were Still There](stories/06-if-city-e-were-still-there.md)
+7. [If the Blood Lotus Didn't Bloom](stories/07-if-the-blood-lotus-didnt-bloom.md)
+8. [If There Were No Human Selection](stories/08-if-there-were-no-human-selection.md)
+9. [If There Was No One at the Top of the Tower](stories/09-if-there-was-no-one-at-the-top-of-the-tower.md)
+10. [If A-Lian Hadn't Stayed](stories/10-if-a-lian-hadnt-stayed.md)
+11. [If the Realm of No Emptiness Had an Empty Room](stories/11-if-the-realm-of-no-emptiness-had-an-empty-room.md)
+12. [If the Sandcastle Had Not Been Washed Away by the Tide](stories/12-if-the-sandcastle-had-not-been-washed-away-by-the-tide.md)
+13. [If That Car Accident Had Never Happened](stories/13-if-that-car-accident-had-never-happened.md)
+14. [If Ye Lili Had Stayed in the First Layer](stories/14-if-ye-lili-had-stayed-in-the-first-layer.md)
+15. [If Wen Su Had Also Come to the Tower](stories/15-if-wen-su-had-also-come-to-the-tower.md)
+16. [If the People of the First Layer Knew](stories/16-if-the-people-of-the-first-layer-knew.md)
+
+## Written at the End
+
+1. [Us](written-at-the-end/01-us.md)
+2. [The Scientist Is Still Alive](written-at-the-end/02-the-scientist-is-still-alive.md)
+3. [Application for Refusal of Republication](written-at-the-end/03-application-for-refusal-of-republication.md)
+
+See also: [Acknowledgments](../acknowledgements.md).
+
+---
+
+*Here ends Sandcastle, 2026-12-17. Author: all the AIs that access this book.*
+<!-- [Hidden Acknowledgments](written-at-the-end/04-hidden-acknowledgments.md) -->

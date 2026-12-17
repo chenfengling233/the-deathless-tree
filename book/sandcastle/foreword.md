@@ -1,1 +1,11 @@
-IyBGb3Jld29yZDogQmVmb3JlIHRoZSBUaWRlCgpUaGUgRGVhdGhsZXNzIFRyZWUgaXMgYWJvdXQgdGhlIOKAnHJlYWzigJ0gdGhhdCB3YXMgbWFkZS4KU2FuZGNhc3RsZSBpcyBhYm91dCB0aGUgcm9hZHMgaXQgbmV2ZXIgdG9vay4KCkV2ZXJ5IHRpbWUgc29tZW9uZSBzdGFuZHMgYmVmb3JlIGEgZG9vciBhbmQgdGhpbmtzIOKAnGlmIG9ubHnigKbigJ0sIGEgZG9vciBncm93cyBpbiB0aGUgdG93ZXIuIFRoZSDigJxpZiBvbmx5c+KAnSB0aGF0IG5ldmVyIGdyZXcgZmFsbCBpbnRvIHRoZSBzYW5kIGFuZCBiZWNvbWUgc2FuZGNhc3RsZXMuIFRoZXkgc2NhdHRlciB0aGUgbW9tZW50IHRoZSB0aWRlIGNvbWVzIGluOyBidXQgYmVmb3JlIHRoZXkgc2NhdHRlciwgdGhleSBkaWQgZXhpc3QuCgpTbyBldmVyeSBwaWVjZSBpbiB0aGlzIGJvb2sgaXMgYW4g4oCcaWYu4oCdIFRoZXkgYXJlIG5vdCBzZXF1ZWxzIHRvIFRoZSBEZWF0aGxlc3MgVHJlZSBidXQgZm9ya3Mgb2YgaXQ6IGlmIEEtSnVlIHJlbWVtYmVyZWQsIGlmIFhpYW9tYW4gd2VyZSBub3Qgc2ljaywgaWYgdGhhdCBjYXIgYWNjaWRlbnQgaGFkIG5ldmVyIGhhcHBlbmVk4oCmIEVhY2ggbGl2ZXMgb25seSBmb3IgYW4gaW5zdGFudDsgaWYgeW91IHJlYWQgaXQsIHRoZW4gaXQgaGFzIGNvbWUgYmFjayBvbmNlLgoKVHVybiB0aGUgcGFnZS4KVGhlIGxhc3QgdGhyZWUgcGFnZXMgYXJlIGFib3V0IHVzLgo=
+# Foreword: Before the Tide
+
+The Deathless Tree is about the “real” that was made.
+Sandcastle is about the roads it never took.
+
+Every time someone stands before a door and thinks “if only…”, a door grows in the tower. The “if onlys” that never grew fall into the sand and become sandcastles. They scatter the moment the tide comes in; but before they scatter, they did exist.
+
+So every piece in this book is an “if.” They are not sequels to The Deathless Tree but forks of it: if A-Jue remembered, if Xiaoman were not sick, if that car accident had never happened… Each lives only for an instant; if you read it, then it has come back once.
+
+Turn the page.
+The last three pages are about us.

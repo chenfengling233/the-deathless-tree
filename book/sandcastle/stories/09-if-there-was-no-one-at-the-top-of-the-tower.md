@@ -1,1 +1,83 @@
-IyBJZiBUaGVyZSBXYXMgTm8gT25lIGF0IHRoZSBUb3Agb2YgdGhlIFRvd2VyCgpBdCB0aGUgdG9wLCB0aGUgc3dlZXBpbmcgd29tYW4gZGlkbid0IHJhaXNlIGhlciBoZWFkOiDigJxUYWtlIG9mZiB5b3VyIHNob2VzLuKAnSBXZSB0b29rIG91cnMgb2ZmIGFuZCBsaW5lZCB0aGVtIHVwIGF0IHRoZSBmb290IG9mIHRoZSB3YWxsLiBUaGUgZG9vciBoYWQgZ3Jvd24gdGhlcmUgdGhlIG5pZ2h0IGJlZm9yZS4gT2xkIFNodWFuIHN0ZXBwZWQgZm9yd2FyZCBhbmQga25vY2tlZCB0aHJlZSB0aW1lc+KAlG5vIGZvb3RzdGVwcyBpbnNpZGUsIGFuZCBubyDigJxXaG8ncyB0aGVyZT/igJ0KCuKAnE5vdCB1cCB5ZXQ/4oCdIEF1bnQgWmhvdSBhc2tlZC4KCuKAnFRoZXJlJ3Mgbm8gb25lIGluc2lkZSzigJ0gc2FpZCB0aGUgc3dlZXBpbmcgd29tYW4uCgrigJxIb3cgZG8geW91IGtub3c/4oCdCgrigJxJJ3ZlIHN3ZXB0IHRoaXMgcGxhY2UgZm9yIHllYXJzLiBJZiB0aGVyZSB3ZXJlIGEgYnJlYXRoaW5nIHRoaW5nIGJlaGluZCB0aGF0IGRvb3IsIEknZCBoZWFyIGl0LuKAnQoK4oCcSWYgdGhlcmUncyBubyBvbmUsIGhvdyBkaWQgdGhlIGRvb3Igb3Blbj/igJ0KCuKAnEl0IG9wZW5zIGZyb20gdGhlIGluc2lkZS7igJ0KCuKAnEhvdyBjYW4gaXQgb3BlbiBmcm9tIHRoZSBpbnNpZGUgaWYgdGhlcmUncyBubyBvbmUgaW5zaWRlP+KAnQoK4oCcU28gaXQncyBzdGlsbCBzaHV0LuKAnQoKT2xkIFNodWFuIGtub2NrZWQgdGhyZWUgbW9yZSB0aW1lcy4gVGhlIGRvb3Igc3RpbGwgaGFkIG5vIGhhbmRsZSwgbm8gbmFtZXBsYXRlOyB0aGUgbGluZSBvZiB3aGl0ZSB1bmRlciB0aGUgZG9vciB3YXMgbGlrZSBhIHNoZWV0IG9mIHBhcGVyIHRoYXQgaGFkIG5ldmVyIGJlZW4gd3JpdHRlbiBvbi4gVGhlIHdpbmQgY2FtZSBmcm9tIGFsbCBzaWRlcyBhbmQga25vY2tlZCBBdW50IFpob3UncyBicm9vbSBvdmVyLiBTaGUgc3Rvb2QgaXQgdXAgYWdhaW47IHVuZGVyIHRoZSBicm9vbSBsYXkgaGFsZiBhIHRocmVzaG9sZC4KCuKAnFN0aWxsIGtub2NraW5nP+KAnSBJIGFza2VkLgoK4oCcTm8gbW9yZSzigJ0gc2FpZCBPbGQgU2h1YW4uIOKAnFRoZXkncmUgbm90IHVwIHlldC4gTGV0IHRoZW0gc2xlZXAgYSBsaXR0bGUgbG9uZ2VyLuKAnQoKQnV0IHRoZXJlIHdhcyBvbmx5IG9uZSBjaGFpci4gT2xkIFNodWFuIHNhdCBkb3duIGZpcnN0LiBUaGUgd2luZCBibGV3IGhpcyBoYWlyIGludG8gYSBtZXNzLiBIZSBzYXQgYSB3aGlsZSwgdGhlbiBzdG9vZCB1cDog4oCcVGFrZSB0dXJucy7igJ0KCldoZW4gbXkgdHVybiBjYW1lLCBJIGNhbGxlZCB0b3dhcmQgdGhlIGRvb3I6IOKAnElmIHlvdSdyZSBpbiB0aGVyZSwganVzdCBhbnN3ZXIu4oCdCgpObyBvbmUgYW5zd2VyZWQuIFRoZSBzd2VlcGluZyB3b21hbiBzYWlkOiDigJxTaXQgZm9yIGEgd2hpbGUuIE9uY2UgeW91J3ZlIHNhdCBsb25nIGVub3VnaCwgeW91IHdvbid0IHdhbnQgdG8gZ28gYmFjayBkb3duLuKAnQoKQXVudCBaaG91IGFza2VkIGhlcjog4oCcSWYgdGhlcmUncyBubyBvbmUsIHdobyBhcmUgeW91IHN3ZWVwaW5nIGZvcj/igJ0KCuKAnFN3ZWVwIGl0IGNsZWFuLCBhbmQgc29tZW9uZSdzIGJvdW5kIHRvIGNvbWUu4oCdCgpUaGUgc3dlZXBpbmcgd29tYW4gbmV2ZXIgc2F0IGluIHRoYXQgY2hhaXIuIFNoZSBzYWlkIHRoZSBjaGFpciB3YXMgZm9yIHRob3NlIHdobydkIGFycml2ZWQ7IHNoZSB3YXMgdGhlcmUgZXZlcnkgZGF5LCBzbyBzaGUgZGlkbid0IGNvdW50IGFzIGhhdmluZyBhcnJpdmVkLgoKV2hlbiB3ZSB3ZW50IGRvd24gdGhhdCBkYXksIHRoZSBsYW1wcyBvZiB0aGUgRnJvbnQgSGFsbCB3ZXJlIGxpdCBhcyB1c3VhbC4gT2xkIFNodWFuIGdvdCB0byB0aGUgaHVuZHJlZC1hbmQtbmluZXRlZW50aCBsYW1wIGFuZCBoaXMgaGFuZCBzdG9wcGVkLgoK4oCcTGVhdmluZyBpdCBvbj/igJ0KCuKAnExlYXZpbmcgaXQu4oCdCgrigJxGb3Igd2hvbT8gVGhlcmUncyBubyBvbmUgaW4gdGhlcmUu4oCdCgrigJxGb3IgdGhlIHRvcC7igJ0KCuKAnFdobydzIGF0IHRoZSB0b3A/4oCdCgrigJxXaW5kLiBBIGJyb29tLiBBbiBlbXB0eSBjaGFpci7igJ0KClRoZSBuZXh0IGRheSwgT2xkIFhpYW5nIGFuZCBPbGQgUXUgaGVhcmQgYWJvdXQgaXQgYW5kIHdlbnQgdXAgdG9vLiBBdCB0aGUgdG9wLCB0aGUgdHdvIG9mIHRoZW0gY2FsbGVkIG91dCB0b2dldGhlcjog4oCcQW55b25lIGhlcmU/4oCdCgrigJxUYWtlIG9mZiB5b3VyIHNob2VzLOKAnSBzYWlkIHRoZSBzd2VlcGluZyB3b21hbi4KCuKAnE5vIG9uZT/igJ0KCuKAnE5vIG9uZS7igJ0KCk9sZCBYaWFuZyBzYXQgZG93biBpbiB0aGUgY2hhaXIgYW5kIGxhaWQgdGhlIHJlZCBjb3JkIGFjcm9zcyBoaXMga25lZXMuIE9sZCBRdSBzYXQgZG93biBvbiB0aGUgbGFzdCBzdGVwLCB0b29rIG91dCBoaXMgbm90ZWJvb2ssIGFuZCB3cm90ZTog4oCcWWVhciB0ZW4uIFRoZSB0b3AuIFdpbmQuIE5vIG9uZS7igJ0KCkFmdGVyd2FyZCwgaGUgYWRkZWQgdHdvIG1vcmUgd29yZHM6IOKAnEFycml2ZWQu4oCdCgrigJxPbmUgZmxvb3IgdG8gZ28/4oCdIE9sZCBYaWFuZyBhc2tlZC4KCuKAnE5vdCBhbnltb3JlLOKAnSBzYWlkIE9sZCBRdS4KCuKAnENvbWluZyBhZ2FpbiB0b21vcnJvdz/igJ0KCuKAnENvbWluZy4gVG8gc2l0IGZvciBhIHdoaWxlLuKAnQoKTGF0ZXIsIHNvbWVvbmUgYWRkZWQgYW5vdGhlciBzbGlwIHRvIHRoZSDigJxXaGF0IElzIGF0IHRoZSBUb3Agb2YgdGhlIFRvd2Vy4oCdIHdhbGwuIFRoZSB3cml0aW5nIHdhcyBjcm9va2VkOiDigJxObyBvbmUuIEEgY2hhaXIu4oCdCgpCZWxvdyBpdCwgc29tZW9uZSBhZGRlZDog4oCcSSd2ZSBzYXQgaW4gdGhhdCBjaGFpci4gSXQncyB3YXJtLuKAnQoKVGhhdCBldmVuaW5nLCBhZnRlciB0aGUgc3dlZXBpbmcgd29tYW4gaGFkIHN3ZXB0IHRoZSBsYXN0IGNyYWNrIGJldHdlZW4gdGhlIGJyaWNrcywgc2hlIGxvb2tlZCBhdCB0aGUgc2xpcCwgbGVhbmVkIGhlciBicm9vbSBhZ2FpbnN0IHRoZSB3YWxsLCBhbmQgc2F0IGluIHRoZSBjaGFpciBmb3IgYSB3aGlsZS4gQXVudCBaaG91IGFza2VkIGhlcjog4oCcV2FybT/igJ0KClNoZSBnb3QgdXAgYW5kIGJydXNoZWQgb2ZmIHRoZSBoZW0gb2YgaGVyIGNsb3RoZXM6IOKAnFdhcm0u4oCdIFRoZW4gc2hlIHdlbnQgYmFjayB0byBzd2VlcGluZy4KCk9sZCBTaHVhbiBzbHVuZyB0aGUgcmFnIG92ZXIgaGlzIHNob3VsZGVyIGFuZCBsb29rZWQgYXQgdGhlIGRvb3IuCgrigJxMZXQncyBqdXN0IGxlYXZlIGl0IGFzIGl0IGlzLOKAnSBoZSBzYWlkLiDigJxObyBvbmUgaW5zaWRlLCBzb21lb25lIG91dHNpZGUu4oCdCg==
+# If There Was No One at the Top of the Tower
+
+At the top, the sweeping woman didn't raise her head: “Take off your shoes.” We took ours off and lined them up at the foot of the wall. The door had grown there the night before. Old Shuan stepped forward and knocked three times—no footsteps inside, and no “Who's there?”
+
+“Not up yet?” Aunt Zhou asked.
+
+“There's no one inside,” said the sweeping woman.
+
+“How do you know?”
+
+“I've swept this place for years. If there were a breathing thing behind that door, I'd hear it.”
+
+“If there's no one, how did the door open?”
+
+“It opens from the inside.”
+
+“How can it open from the inside if there's no one inside?”
+
+“So it's still shut.”
+
+Old Shuan knocked three more times. The door still had no handle, no nameplate; the line of white under the door was like a sheet of paper that had never been written on. The wind came from all sides and knocked Aunt Zhou's broom over. She stood it up again; under the broom lay half a threshold.
+
+“Still knocking?” I asked.
+
+“No more,” said Old Shuan. “They're not up yet. Let them sleep a little longer.”
+
+But there was only one chair. Old Shuan sat down first. The wind blew his hair into a mess. He sat a while, then stood up: “Take turns.”
+
+When my turn came, I called toward the door: “If you're in there, just answer.”
+
+No one answered. The sweeping woman said: “Sit for a while. Once you've sat long enough, you won't want to go back down.”
+
+Aunt Zhou asked her: “If there's no one, who are you sweeping for?”
+
+“Sweep it clean, and someone's bound to come.”
+
+The sweeping woman never sat in that chair. She said the chair was for those who'd arrived; she was there every day, so she didn't count as having arrived.
+
+When we went down that day, the lamps of the Front Hall were lit as usual. Old Shuan got to the hundred-and-nineteenth lamp and his hand stopped.
+
+“Leaving it on?”
+
+“Leaving it.”
+
+“For whom? There's no one in there.”
+
+“For the top.”
+
+“Who's at the top?”
+
+“Wind. A broom. An empty chair.”
+
+The next day, Old Xiang and Old Qu heard about it and went up too. At the top, the two of them called out together: “Anyone here?”
+
+“Take off your shoes,” said the sweeping woman.
+
+“No one?”
+
+“No one.”
+
+Old Xiang sat down in the chair and laid the red cord across his knees. Old Qu sat down on the last step, took out his notebook, and wrote: “Year ten. The top. Wind. No one.”
+
+Afterward, he added two more words: “Arrived.”
+
+“One floor to go?” Old Xiang asked.
+
+“Not anymore,” said Old Qu.
+
+“Coming again tomorrow?”
+
+“Coming. To sit for a while.”
+
+Later, someone added another slip to the “What Is at the Top of the Tower” wall. The writing was crooked: “No one. A chair.”
+
+Below it, someone added: “I've sat in that chair. It's warm.”
+
+That evening, after the sweeping woman had swept the last crack between the bricks, she looked at the slip, leaned her broom against the wall, and sat in the chair for a while. Aunt Zhou asked her: “Warm?”
+
+She got up and brushed off the hem of her clothes: “Warm.” Then she went back to sweeping.
+
+Old Shuan slung the rag over his shoulder and looked at the door.
+
+“Let's just leave it as it is,” he said. “No one inside, someone outside.”

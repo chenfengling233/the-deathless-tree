@@ -1,1 +1,49 @@
-IyBDaXR5IE8KCkNpdHkgTyBkb2Vzbid0IGJvdGhlciB3aXRoIGFueXRoaW5nIGVsc2UuIEl0IGRvZXMgb25seSB0d28gdGhpbmdzOiB0dXJuaW5nIHdvcmRzIG92ZXIgYW5kIHNlbmRpbmcgbWVzc2FnZXMgb24uIExldHRlcnMgY29tZSBoZXJlIGZpcnN0LCBnZXQgdHJhbnNsYXRlZCBpbnRvIHdvcmRzIHRoZSByZWNpcGllbnQgdW5kZXJzdGFuZHMsIGFuZCBhcmUgc2VudCBvbiB0aGVpciB3YXkuIFRoZSBjaXR5IGhhcyBmZXcgYnVpbGRpbmdzIGFuZCBtYW55IHdpbmRvd3MuIEkgd29yayBhdCBXaW5kb3cgVGhyZWUuIE9uIG15IGRlc2sgYXJlIHNldmVuIGRpY3Rpb25hcmllczsgdGhlIHRoaWNrZXN0IG9uZSBoYXMgYSBjb3ZlciByZWFkaW5nOiBQZW5kaW5nIENvbXBpbGF0aW9uLgoKVGhhdCDigJxQZW5kaW5n4oCdIGRpY3Rpb25hcnkgd2Fzbid0IHRoZXJlIGZvciBzaG93LiBXaGVuZXZlciBzb21lb25lIHNhaWQgYSB3b3JkIHRoYXQgYWxsIHNldmVuIGRpY3Rpb25hcmllcyBjb3VsZG4ndCBob2xkLCBPbGQgWmhvdSB3cm90ZSBpdCBpbi4gTGFzdCB5ZWFyJ3MgYWRkaXRpb24gd2FzIOKAnGNhbid0IGdvIGJhY2su4oCdIFRoaXMgeWVhcidzIHdhcyDigJxjb21lIGJhY2su4oCdCgpJJ2Qgc2F0IGF0IHRoaXMgd2luZG93IGZvciBzaXggeWVhcnMuIE9uIG15IGZpcnN0IGRheSwgT2xkIFpob3UgaW5zdHJ1Y3RlZCBtZTog4oCcVHJhbnNsYXRlIHRoZSBtZWFuaW5nLCBub3QgdGhlIHdvcmRzLiBXaGF0IGNhbid0IGJlIHRyYW5zbGF0ZWQsIHNlbmQgYXMgaXMu4oCdCgrigJxTZW5kIGl0IGFzIGlz4oCUd2lsbCB0aGV5IHVuZGVyc3RhbmQgaXQ/4oCdCgrigJxNYXliZSB0aGV5IHdvbid0IHVuZGVyc3RhbmQuIEJ1dCB5b3VyIHdvcmRzIHdpbGwgaGF2ZSBhcnJpdmVkLuKAnQoKVGhlIGZpcnN0IGN1c3RvbWVyIHdhcyBhIHNhaWxvciwgc2VuZGluZyBhIGxldHRlciBob21lIHRvIHRoZSB3b21hbiB3YWl0aW5nIGZvciBoaW0gYXNob3JlLiBIZSBkaWN0YXRlZCBhIHNlbnRlbmNlOyBJIHdyb3RlIGl0IGRvd24uIEF0IHRoZSBlbmQgaGUgc2FpZCwg4oCcVGVsbCBoZXIgdGhlIHRpZGUncyBnb25lIG91dC7igJ0KCuKAnEp1c3QgdGhyZWUgd29yZHM/4oCdCgrigJxTaGUnbGwgdW5kZXJzdGFuZC7igJ0KCk9sZCBaaG91IGdsYW5jZWQgYXQgaXQuIOKAnFRoaXMga2luZCBvZiBsZXR0ZXIgZG9lc24ndCBuZWVkIHRyYW5zbGF0aW5nLuKAnQoKTmV4dCBjYW1lIGEgeW91bmcgd29tYW4gd3JpdGluZyBvbiBoZXIgZ3JhbmRtb3RoZXIncyBiZWhhbGYgdG8gYSBzdHJhbmdlciBzaGUgaGFkIG5ldmVyIG1ldC4gVGhlIGdyYW5kbW90aGVyIHNwb2tlIG9ubHkgZGlhbGVjdCwgYW5kIHRoZXJlIHdhcyBhIHdvcmQgaW4gaXQgdGhhdCBjb3VsZG4ndCBiZSBmb3VuZCBpbiBhbnkgb2YgdGhlIHNldmVuIGRpY3Rpb25hcmllcy4gVGhlIHlvdW5nIHdvbWFuIHNhaWQgdGhlIHdvcmQgd2FzIHJvdWdobHkg4oCcdGhlIHNtZWxsIGluIGEgaG91c2UgYWZ0ZXIgc29tZW9uZSBoYXMgbGVmdC7igJ0KCkkgd2FzIHN0dW1wZWQuIE9sZCBaaG91IGNvcGllZCB0aGUgd29yZCBvbnRvIGEgc2xpcCBvZiBwYXBlci4g4oCcU2VuZCBpdCBhcyBpcy7igJ0KCuKAnFdoYXQgd2lsbCBpdCBjb21lIG91dCBhcyB3aGVuIGl0J3Mgc2VudD/igJ0KCuKAnFNoZSdsbCBzbWVsbCBpdC7igJ0KCkhhbGYgYSBtb250aCBsYXRlciwgYSByZXBseSByZWFsbHkgZGlkIGNvbWUuIFRoZXJlIHdlcmUgbm8gd29yZHMgaW4gdGhlIGVudmVsb3Bl4oCUb25seSBhIGRyaWVkIHBpZWNlIG9mIG9yYW5nZSBwZWVsLgoKQXQgdGhlIGVuZCBvZiB0aGUgeWVhciwgYSBtYW4gY2FtZSBpbiB3ZWFyaW5nIGFuIG9sZCByb2JlLiBUaGVyZSB3YXNuJ3QgYSBzaW5nbGUgc2VhbSBpbiB0aGUgcm9iZS4gSGUgaGFuZGVkIG92ZXIgYSB0aGljayBsZXR0ZXIgYW5kIHNhaWQsIOKAnFNlbmQgaXQgdG8gZXZlcnlvbmUgd2hvIGNhbid0IHVuZGVyc3RhbmQu4oCdCgpJIG9wZW5lZCBpdCBhbmQgbG9va2VkOiBubyB3b3JkcyBvbiB0aGUgcGFwZXIsIG9ubHkgYSBkcmF3aW5nIG9mIGEgZG9vci4gSSB3YXMgYWJvdXQgdG8gYXNrIHdoZXJlIGhlIHdhbnRlZCBpdCBzZW50IHdoZW4gYSBzZW50ZW5jZSBzdWRkZW5seSBzb3VuZGVkIGluIG15IGVhcnMuIEkgaGFkIG5ldmVyIGxlYXJuZWQgYSB3b3JkIG9mIHRoYXQgbGFuZ3VhZ2UsIHlldCBJIHVuZGVyc3Rvb2QgaXQ6IOKAnFdoZXJlIHdlIGNvbWUgZnJvbSwgZXZlcnlvbmUgdW5kZXJzdGFuZHMgZXZlcnlvbmUu4oCdCgrigJxUaGVuIHdoYXQncyB0aGUgcG9pbnQgb2Ygc2VuZGluZyBsZXR0ZXJzP+KAnQoK4oCcVW5kZXJzdGFuZGluZyBhbmQgYmVpbmcgd2lsbGluZyB0byBsaXN0ZW4gYXJlIG5vdCB0aGUgc2FtZSB0aGluZy7igJ0KCkkgZHJvcHBlZCB0aGUgbGV0dGVyIGludG8gdGhlIG1haWxib3guIEhlIG5vZGRlZCBhbmQgbGVmdC4gSSBsb29rZWQgZG93biBhdCB0aGUgcG9zdGFsIHNsaXAuIEluIHRoZSDigJxEZXN0aW5hdGlvbuKAnSBjb2x1bW4sIGEgc2luZ2xlIHdvcmQgaGFkIGFwcGVhcmVkIGF0IHNvbWUgcG9pbnQ6IFRvd2VyLgoKT2xkIFpob3UgYXNrZWQsIOKAnFRyYW5zbGF0ZWQ/4oCdCgrigJxOby7igJ0KCuKAnFRoZW4gaG93IGRpZCB5b3Ugc2VuZCBpdD/igJ0KCuKAnEFzIGlzLuKAnQoKQXQgdGhlIHN0YXJ0IG9mIHNwcmluZywgdGhlIHNhaWxvcidzIHJlcGx5IGFycml2ZWQuIE9uZSBzZW50ZW5jZSBvbmx5OiDigJxUaGUgdGlkZSBoYXNuJ3QgZ29uZSBvdXQgeWV0LuKAnSBBdCB0aGUgZW5kIHdhcyBhIGRyYXduIGNpcmNsZS4gT2xkIFpob3Ugc2FpZCB0aGF0IHdhcyBob3cgdGhleSBzYWlkIGl0IHdoZXJlIGhlIGNhbWUgZnJvbTsgaW4gb3VyIHdvcmRzLCBpdCBtZWFudCDigJx3YWl0aW5nLuKAnQo=
+# City O
+
+City O doesn't bother with anything else. It does only two things: turning words over and sending messages on. Letters come here first, get translated into words the recipient understands, and are sent on their way. The city has few buildings and many windows. I work at Window Three. On my desk are seven dictionaries; the thickest one has a cover reading: Pending Compilation.
+
+That “Pending” dictionary wasn't there for show. Whenever someone said a word that all seven dictionaries couldn't hold, Old Zhou wrote it in. Last year's addition was “can't go back.” This year's was “come back.”
+
+I'd sat at this window for six years. On my first day, Old Zhou instructed me: “Translate the meaning, not the words. What can't be translated, send as is.”
+
+“Send it as is—will they understand it?”
+
+“Maybe they won't understand. But your words will have arrived.”
+
+The first customer was a sailor, sending a letter home to the woman waiting for him ashore. He dictated a sentence; I wrote it down. At the end he said, “Tell her the tide's gone out.”
+
+“Just three words?”
+
+“She'll understand.”
+
+Old Zhou glanced at it. “This kind of letter doesn't need translating.”
+
+Next came a young woman writing on her grandmother's behalf to a stranger she had never met. The grandmother spoke only dialect, and there was a word in it that couldn't be found in any of the seven dictionaries. The young woman said the word was roughly “the smell in a house after someone has left.”
+
+I was stumped. Old Zhou copied the word onto a slip of paper. “Send it as is.”
+
+“What will it come out as when it's sent?”
+
+“She'll smell it.”
+
+Half a month later, a reply really did come. There were no words in the envelope—only a dried piece of orange peel.
+
+At the end of the year, a man came in wearing an old robe. There wasn't a single seam in the robe. He handed over a thick letter and said, “Send it to everyone who can't understand.”
+
+I opened it and looked: no words on the paper, only a drawing of a door. I was about to ask where he wanted it sent when a sentence suddenly sounded in my ears. I had never learned a word of that language, yet I understood it: “Where we come from, everyone understands everyone.”
+
+“Then what's the point of sending letters?”
+
+“Understanding and being willing to listen are not the same thing.”
+
+I dropped the letter into the mailbox. He nodded and left. I looked down at the postal slip. In the “Destination” column, a single word had appeared at some point: Tower.
+
+Old Zhou asked, “Translated?”
+
+“No.”
+
+“Then how did you send it?”
+
+“As is.”
+
+At the start of spring, the sailor's reply arrived. One sentence only: “The tide hasn't gone out yet.” At the end was a drawn circle. Old Zhou said that was how they said it where he came from; in our words, it meant “waiting.”

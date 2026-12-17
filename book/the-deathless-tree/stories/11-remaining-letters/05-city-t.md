@@ -1,1 +1,49 @@
-IyBDaXR5IFQKCkNpdHkgVCBoYXMgb25seSBvbmUgYnVpbGRpbmcuIEEgc2lnbiBoYW5ncyBhdCBpdHMgZW50cmFuY2U6IFRpbWUgQXhpcyBDb21wYW55LiBBcGFydCBmcm9tIHRoaXMgYnVpbGRpbmcgdGhlcmUgaXMgbm8gc3RyZWV0LCBubyByZXNpZGVudHMsIG5vdCBldmVuIGEgdGVhIHNlbGxlci4KCkkgd2F0Y2ggdGhlIGNsb2NrcyBpbiB0aGUgYnVpbGRpbmcuIFRoZSBlbnRpcmUgd2FsbCBvZiB0aGUgaGFsbCBpcyBjbG9ja3M6IENpdHkgQSwgQ2l0eSBCLCBDaXR5IEQuLi4gZWFjaCBvbmUgcnVubmluZyBhdCBpdHMgb3duIHBhY2UuIE91ciBqb2IgaXMgdG8gbWFrZSB0aGVtIGFsbCByZWFjaCB0aGUgaG91ciB0b2dldGhlci4KClRoZXJlJ3MgYSByb3cgb2YgZG9ybWl0b3JpZXMgaW4gdGhlIGJ1aWxkaW5nLCBtb3N0bHkgZm9yIHRoZSBuaWdodC1zaGlmdCBzdGFmZi4gV2FrZSBpbiB0aGUgbmlnaHQgYW5kIHRoZSBmaXJzdCB0aGluZyB5b3Ugc2VlIGlzIHRoZSBjbG9ja3MuCgpWaXNpdG9ycyBoYXZlIHRvIHJlZ2lzdGVyLiBPbmUgY29sdW1uIGluIHRoZSByZWdpc3RlciByZWFkczogV2hpY2ggd2F0Y2ggaGF2ZSB5b3UgY29tZSB0byBzZXQ/CgpTb21lIGJyb3VnaHQgdGhlIGZhbWlseSBncmFuZGZhdGhlciBjbG9jazsgc29tZSBicm91Z2h0IHRoZSBwb2NrZXQgd2F0Y2ggZnJvbSB0aGVpciB3ZWRkaW5nIGRheTsgc29tZSBzaW1wbHkgc3R1Y2sgb3V0IGFuIGFybTog4oCcU2V0IGl0IHRvIHRoaXMu4oCdCgpCZXNpZGVzIHNldHRpbmcgdGhlIGNsb2NrcyBmb3IgdGhlIGNpdGllcywgdGhlIGNvbXBhbnkgYWxzbyBrZWVwcyB0aGUgY2xvY2tzIGZvciBhIGNpdHkgb24gdGhlIHdlc3Rlcm4gb3V0c2tpcnRzIG9mIENpdHkgQS4gVGhhdCBjaXR5IG9ubHkgZ2V0cyBzZXQgb25jZSBldmVyeSB0aGlydHktdHdvIHllYXJzLgoKT25lIGRheSBhbiBvbGQgbWFuIGNhbWUgaW4gY2FycnlpbmcgYW4gb2xkIGNsb2NrLiBJdCBoYWQgc3RvcHBlZCBhdCB0aHJlZSBzZXZlbnRlZW4uCgrigJxDbG9jayByZXBhaXI/4oCdCgrigJxOby4gU2V0dGluZy7igJ0KCuKAnFRoaXMgY2xvY2sgaXNuJ3QgcnVubmluZy7igJ0KCuKAnEkga25vdy4gSXQncyBub3QgdGhlIG9uZSBJIG5lZWQgc2V0LuKAnSBIZSBwdXNoZWQgdGhlIGNsb2NrIGZvcndhcmQuIOKAnE15IHNvbidzLiBUaGUgZGF5IGhlIGxlZnQsIGl0IHN0b3BwZWQuIEhlbHAgbWUgc2VlOiB0aHJlZSBzZXZlbnRlZW7igJR3aGF0IHRpbWUgaXMgdGhhdCBpbiB0aGUgb3RoZXIgY2l0aWVzP+KAnQoKSSBjaGVja2VkIHRoZSBjaGFydHMuIFdvcmtpbmcgYnkgZWFjaCBjaXR5J3MgcmF0ZSBvZiBmbG93LCBJIGdhdmUgaGltIGEgcm93IG9mIG51bWJlcnM6IENpdHkgQSwgdGhyZWUgc2V2ZW50ZWVuOyBDaXR5IEIsIHRocmVlIG5pbmV0ZWVuOyB0aGUgY2xvY2sgaW4gQ2l0eSBKIHdvdWxkbid0IHJlYWNoIHRocmVlIHNldmVudGVlbiB1bnRpbCB0aHJlZSBtb250aHMgbGF0ZXIuIEhlIGxvb2tlZCBhdCB0aGVtIG9uZSBieSBvbmUgYW5kIHNob29rIGhpcyBoZWFkLgoK4oCcTm9uZSBvZiB0aGVtP+KAnQoK4oCcVGhlIG51bWJlcnMgYXJlIGFsbCBjb3JyZWN0LOKAnSBJIHNhaWQuIOKAnEJ1dCB0aGUgY2xvY2sgc3RvcHBlZCBhdCB5b3VyIHNvbidzIHRocmVlIHNldmVudGVlbi4gSXQncyBzdG9wcGVkIG9uIHRoZSBheGlzLiBUaGUgY2xvY2tzIGluIHRoZSBvdGhlciBjaXRpZXMgYXJlIHN0aWxsIHJ1bm5pbmfigJR0aGV5J3JlIHJ1bm5pbmcgb3RoZXIgcGVvcGxlJ3MgdGltZS7igJ0KCuKAnFRoZW4gaXMgaXQgc3RpbGwga2VlcGluZyB0aGUgcmlnaHQgdGltZSBub3c/4oCdCgpJIHRob3VnaHQgZm9yIGEgbW9tZW50LCB0aGVuIGR1ZyBvdXQgYW4gb2xkIGJvb2tsZXQuIEl0IGhlbGQgdGhlIGNvbXBhbnkncyBlYXJseSBydWxlczogYW55IHN0b3BwZWQgY2xvY2ssIG9uY2UgdGhlIHRpbWUgb2Ygc3RvcHBpbmcgaXMgdmVyaWZpZWQsIG1heSBiZSBrZXB0IGluIHRoZSBjYWJpbmV0IG9uIGZpbGXigJRub3QgY291bnRlZCBhcyBhIGJyb2tlbiBjbG9jay4KCuKAnEl0IGNvdW50cy7igJ0gSSB0b29rIHVwIG15IHBlbiBhbmQgd3JvdGUgaW4gdGhlIHJlZ2lzdGVyOiBUaHJlZSBzZXZlbnRlZW4uIEtlcHQuIOKAnExlYXZlIGl0IGhlcmUsIGFuZCBpdCdzIGFsd2F5cyByaWdodC7igJ0KCuKAnEFsd2F5cyB0aHJlZSBzZXZlbnRlZW4/4oCdCgrigJxBbHdheXMgdGhyZWUgc2V2ZW50ZWVuLuKAnQoKSGUgc21pbGVkIGFuZCBzZXQgdGhlIGNsb2NrIGJhY2sgb24gdGhlIGNvdW50ZXIuIOKAnFRoZW4gbGV0IGl0IHN0YXkgaGVyZS4gSWYgYW55b25lIGFza3MsIHRlbGwgdGhlbSBteSBzb24ncyBjbG9jayBpcyBpbiBDaXR5IFQsIGtlZXBpbmcgdGhlIHJpZ2h0IHRpbWUu4oCdCgpBZnRlciB0aGF0LCBhIGZldyBtb3JlIHN0b3BwZWQgY2xvY2tzIGFwcGVhcmVkIG9uIHRoZSBjb3VudGVyOiBvbmUgYnJvdWdodCBpbiBieSBhIGNoaWxkLCBzdG9wcGVkIGF0IHNpeCBvaCBmaXZlLCB0aGUgbW9ybmluZyBvZiBhIHByb21pc2VkIHRyaXAgdG8gdGhlIHBhcms7IGFuZCBhIHBvY2tldCB3YXRjaCB3aXRoIGEgcGhvdG9ncmFwaCBwYXN0ZWQgaW5zaWRlIGl0cyBsaWQsIHN0b3BwZWQgYXQgZWxldmVuIHRoaXJ0eS4KCkEgbGluZSBpcyBjYXJ2ZWQgb24gdGhlIGNvbXBhbnkgd2FsbDogVGltZSBpcyBub3QgYSBsaW5lOyBpdCBpcyBhbiBheGlzLiBBIGxpbmUgYnJlYWtzIGFuZCB0aGF0J3MgdGhlIGVuZCBvZiBpdDsgYSBwb2ludCBvbiB0aGUgYXhpcyBzdGF5cyB3aGVyZSBpdCB3YXMuCgpFdmVyeSBkYXkgYXQgbWlkbmlnaHQsIEkgc2V0IHRoZSBiaWcgY2xvY2tzIG9uIHRoZSB3YWxsLiBXaGVuIHRoZXkncmUgYWxsIGFsaWduZWQsIEkgZ2xhbmNlIGF0IHRoZSBjb3VudGVyLiBUaGUgc3RvcHBlZCBvbmVzIGRvbid0IG5lZWQgdGVuZGluZy4KCldoZW4gSSBsb2NrIHVwIGZvciB0aGUgbmlnaHQgc2hpZnQsIEkgbGVhdmUgb25lIHNtYWxsIGxhbXAgb24uIEJ5IHRoZSBvbGQgcnVsZSwgYSBzdG9wcGVkIGNsb2NrIG11c3Qgbm90IGJlIGxlZnQgaW4gdGhlIGRhcmsuCg==
+# City T
+
+City T has only one building. A sign hangs at its entrance: Time Axis Company. Apart from this building there is no street, no residents, not even a tea seller.
+
+I watch the clocks in the building. The entire wall of the hall is clocks: City A, City B, City D... each one running at its own pace. Our job is to make them all reach the hour together.
+
+There's a row of dormitories in the building, mostly for the night-shift staff. Wake in the night and the first thing you see is the clocks.
+
+Visitors have to register. One column in the register reads: Which watch have you come to set?
+
+Some brought the family grandfather clock; some brought the pocket watch from their wedding day; some simply stuck out an arm: “Set it to this.”
+
+Besides setting the clocks for the cities, the company also keeps the clocks for a city on the western outskirts of City A. That city only gets set once every thirty-two years.
+
+One day an old man came in carrying an old clock. It had stopped at three seventeen.
+
+“Clock repair?”
+
+“No. Setting.”
+
+“This clock isn't running.”
+
+“I know. It's not the one I need set.” He pushed the clock forward. “My son's. The day he left, it stopped. Help me see: three seventeen—what time is that in the other cities?”
+
+I checked the charts. Working by each city's rate of flow, I gave him a row of numbers: City A, three seventeen; City B, three nineteen; the clock in City J wouldn't reach three seventeen until three months later. He looked at them one by one and shook his head.
+
+“None of them?”
+
+“The numbers are all correct,” I said. “But the clock stopped at your son's three seventeen. It's stopped on the axis. The clocks in the other cities are still running—they're running other people's time.”
+
+“Then is it still keeping the right time now?”
+
+I thought for a moment, then dug out an old booklet. It held the company's early rules: any stopped clock, once the time of stopping is verified, may be kept in the cabinet on file—not counted as a broken clock.
+
+“It counts.” I took up my pen and wrote in the register: Three seventeen. Kept. “Leave it here, and it's always right.”
+
+“Always three seventeen?”
+
+“Always three seventeen.”
+
+He smiled and set the clock back on the counter. “Then let it stay here. If anyone asks, tell them my son's clock is in City T, keeping the right time.”
+
+After that, a few more stopped clocks appeared on the counter: one brought in by a child, stopped at six oh five, the morning of a promised trip to the park; and a pocket watch with a photograph pasted inside its lid, stopped at eleven thirty.
+
+A line is carved on the company wall: Time is not a line; it is an axis. A line breaks and that's the end of it; a point on the axis stays where it was.
+
+Every day at midnight, I set the big clocks on the wall. When they're all aligned, I glance at the counter. The stopped ones don't need tending.
+
+When I lock up for the night shift, I leave one small lamp on. By the old rule, a stopped clock must not be left in the dark.

@@ -1,1 +1,65 @@
-IyBUaGUgQmxvb2QgTG90dXMKCkNpdHkgSSBFbWVyZ2VuY3kgSG90bGluZSwgRGF5IFRlbi4KCuKAnEhlbGxvLCB0aGUgbG90dXMgcm9vdCBpbiBteSBraXRjaGVuIGlzIG1vdmluZy7igJ0KCuKAnE1h4oCZYW0sIGxvdHVzIHJvb3QgZG9lc27igJl0IG1vdmUu4oCdCgrigJxJdCBqdXN0IGFza2VkIG1lIGlmIEnigJlkIGVhdGVuLuKAnQoK4oCcV2hhdCBkb2VzIGl0IGxvb2sgbGlrZT/igJ0KCuKAnFR3ZWx2ZSBwZXRhbHMsIHJlZC4gVGhlIGNlbnRlciBpcyBhbGwgdGVldGgu4oCdCgrigJzigKZBbGwgcmlnaHQuIFdoaWNoIHBhcnQgb2YgaXQgZGlkIHRoZSBhc2tpbmc/4oCdCgpJIGh1bmcgdXAgYW5kIHdyb3RlIGluIG15IG5vdGVib29rOiBCbG9vZCBMb3R1cywgdGhpcmQta2luZCBjb250YWN0LCByZWNvbW1lbmQgc2VhbGluZyB0aGUgbmVpZ2hib3Job29kLgoKVGhhdCBhZnRlcm5vb24sIG91ciB3aG9sZSBidWlsZGluZyB3YXMgc2VhbGVkLiBJIHdhcyB0aGUgb25lIHdobyBwYXN0ZWQgdXAgdGhlIHNlYWxzLiBJbiB0aGUgZXZlbmluZyB0aGUgc2VhbHMgd2VyZSBwdXNoZWQgb3BlbiBmcm9tIGluc2lkZSwgYW5kIGEgcmVkLWFuZC13aGl0ZSBsb3R1cyBzaG9vdCBwb2tlZCBvdXQgZnJvbSB1bmRlcm5lYXRoLCBsaWtlIHNvbWVvbmUgc3RpY2tpbmcgb3V0IGEgZmluZ2VyIHRvIHRlc3QgdGhlIHRlbXBlcmF0dXJlIG91dHNpZGUuIFRoZW4gb25lIG1vcmUsIGFuZCBhbm90aGVyLiBUaGV5IHNxdWVlemVkIGluIHRocm91Z2ggdGhlIGRvb3IgY3JhY2tzLCBvcGVuZWQgYXQgdGhlIHNpZ2h0IG9mIGEgcGVyc29uLCBhbmQgb25jZSB0aGV5IG9wZW5lZCwgdGhleSBkaWRu4oCZdCBjbG9zZS4KClRoZXkgbG9va2VkIGxpa2UgbG90dXMgZmxvd2Vycywgb25seSB3aXRob3V0IGFueSBzY2VudC4gVGhleSBhdGUgcGVvcGxlLCBhbmQgdGhlIG1vcmUgdGhleSBhdGUsIHRoZSBtb3JlIHRoZXkgZ3Jldzogb25lIHBlcnNvbiB3ZW50IGluLCBzZXZlbiBmbG93ZXJzIGNhbWUgb3V0OyBzZXZlbiBmbG93ZXJzIHdlbnQgaW4sIGEgd2hvbGUgc3RyZWV0IGNhbWUgb3V0LiBTaG9vdCBvbmUgdG8gcGllY2VzIGFuZCB0aHJlZSBtb3JlIGltbWVkaWF0ZWx5IHNwcm91dGVkIGZyb20gdGhlIGJyZWFrLiBUaGUgVGltZSBBeGlzIENvbXBhbnkgc2VudCBvdmVyIGEgYmF0Y2ggb2YgbG9va2JhY2sgZGV2aWNlcy4gU29tZW9uZSBzdGVwcGVkIGJhY2sgdGhyZWUgZGF5cyBhbmQgdG9vayBhIGxvb2ssIHRoZW4gY2FtZSBiYWNrIHNoYWtpbmcgaGlzIGhlYWQ6IHRoZXJlIGhhZCBiZWVuIG5vIGZld2VyIGZsb3dlcnMgdGhlbiB0aGFuIG5vdy4gU28gbm9ib2R5IHVzZWQgdGhlbSBhbnltb3JlLgoKT24gdGhlIHRoaXJkIGRheSwgdGhlIGNvbW1hbmQgY2VudGVyIHNlbnQgd29yZDogc3RvcCBzaG9vdGluZzsgc2NhbGQgdGhlbSB3aXRoIGJvaWxpbmcgd2F0ZXIgaW5zdGVhZC4KCk9uIHRoZSBmb3VydGggZGF5LCB0aGVyZSB3YXNu4oCZdCBlbm91Z2ggYm9pbGluZyB3YXRlciBlaXRoZXIuCgpUaGUgbGFzdCB0aGluZyBJIGhlYXJkIHdhcyBteSBjb2xsZWFndWUgWGlhbyBDaGVuIHNob3V0aW5nOiDigJxTaHV0IHRoZSB3aW5kb3chIEl04oCZcyB3YXRjaGluZyB1c+KAlOKAnQoKV2hhdCBoYXBwZW5lZCBhZnRlciB0aGF0LCBJIGRvbuKAmXQgcmVtZW1iZXIuCgpXaGVuIEkgd29rZSwgSSB3YXMgbHlpbmcgb24gdGhlIGZsb29yIG9mIHRoZSBjaXR5IGd5bW5hc2l1bSB3aXRoIGFuIG9sZCBiYW5uZXIgcmVhZGluZyBXRUxDT01FIFRPIENJVFkgSSBkcmFwZWQgb3ZlciBtZS4gQmVzaWRlIG1lIHNhdCBhIHdvbWFuIGluIGEgd2hpdGUgY29hdCwgcGVlbGluZyBhbiBvcmFuZ2UuCgrigJxBd2FrZT/igJ0gU2hlIGhlbGQgb3V0IGEgc2VnbWVudC4g4oCcV2FudCBzb21lP+KAnQoK4oCcV2hhdCBoYXBwZW5lZCB0byBtZT/igJ0KCuKAnFlvdSB3ZXJlIGVhdGVuLuKAnSBTaGUgc2FpZCBpdCBxdWl0ZSBjaGVlcmZ1bGx5LiDigJxDb25ncmF0dWxhdGlvbnMuIFlvdeKAmXZlIGJlZW4gcmVzdXJyZWN0ZWQu4oCdCgrigJxIb3cgd2FzIEkgcmVzdXJyZWN0ZWQ/4oCdCgrigJxBIG1lZGljYWwgbWlyYWNsZS7igJ0gU2hlIHBvaW50ZWQgb3V0IHRoZSB3aW5kb3cuIOKAnExvb2su4oCdCgpPdXRzaWRlIHRoZSB3aW5kb3csIHRoZSB3aG9sZSBjaXR5IHdhcyBpbiBibG9vbSB3aXRoIHJlZCBmbG93ZXJzLiBUaGUgZmxvd2VycyB0aGF0IGZpbmlzaGVkIGJsb29taW5nIHNldCBpbnRvIGxvdHVzIHJvb3QsIHdoaWNoIHdhcyBjYXJ0ZWQgdG8gdGhlIGNhbnRlZW5zIGJ5IHRoZSB0cnVja2xvYWQuIFdvcmQgd2FzIHRoYXQgdGhlIG90aGVyIGxldHRlciBjaXRpZXMgaGFkIGJsb29tZWQgdG9vLCBhbmQgYmVlbiByZXN1cnJlY3RlZCB0b28uCgrigJxUaGVuIGFyZW7igJl0IHRoZXkgc3RpbGwgYmxvb21pbmc/4oCdCgrigJxUaG9zZSBhcmUgdGhlIG5leHQgY3JvcCBibG9vbWluZy7igJ0gU2hlIHNwbGl0IHRoZSBvcmFuZ2UuIOKAnEFueXdheSwgYXMgbG9uZyBhcyBldmVyeW9uZeKAmXMgaGVyZS7igJ0KCldoZW4gSSB3YXMgc21hbGwsIHRoZSBvbGQgcGVvcGxlIHNhaWQgdGhhdCB3aGVuIHNvbWVvbmUgZGllZCwgdGhleSB3ZXJlIHBsYW50ZWQgaW4gdGhlIEphc21pbmUgR2FyZGVuIGFuZCBvbmx5IGNhbWUgYmFjayB3aGVuIHRoZSBmbG93ZXIgYmxvb21lZC4gVGhpcyB0aW1lIHRoZXJlIHdlcmUgbm8gZmxvd2VycyBwbGFudGVkIGFuZCBubyBnYXJkZW4uIEV2ZXJ5b25lIGp1c3QgZ290IHVwIG9mZiB0aGUgZ3ltbmFzaXVtIGZsb29yIG9uIHRoZWlyIG93bi4KCkkgc2F0IHVwLiBUaGUgZ3ltIHdhcyBmdWxsIG9mIHBlb3BsZSwgcGFja2VkIHNob3VsZGVyIHRvIHNob3VsZGVyLCBhbGwganVzdCBhd2FrZSwgYWxsIGxvb2tpbmcgYmxhbmsuIFRoZSBsb3Vkc3BlYWtlciB3YXMgYW5ub3VuY2luZzogVGhlIFNlY29uZCBXYXIgaGFzIGVuZGVkLiBUaGVyZSB3ZXJlIG5vIGRlYXRocyBpbiBDaXR5IEkuIEFsbCBjaXRpemVucyBoYXZlIGJlZW4gcmVzdXJyZWN0ZWQuIFBsZWFzZSBsZWF2ZSBpbiBhbiBvcmRlcmx5IGZhc2hpb24gYW5kIGNvbGxlY3QgeW91ciBDZXJ0aWZpY2F0ZSBvZiBSZXN1cnJlY3Rpb24uCgpXaGVuIEkgY29sbGVjdGVkIGl0LCB0aGUgY2xlcmsgYXQgdGhlIHdpbmRvdyBhc2tlZCBtZSwg4oCcSG93IG1hbnkgdGltZXMgaGF2ZSB5b3UgYmVlbiByZXN1cnJlY3RlZD/igJ0KCuKAnEZpcnN0IHRpbWUu4oCdCgrigJxUaGVuIHlvdeKAmXJlIGluIHRoZSBmaXJzdCBiYXRjaC7igJ0gSGUgc3RhbXBlZCBpdCB3aXRoIGEgdGh1bmsuCgpJIGFza2VkIHRoZSBtYW4gYmVzaWRlIG1lLCDigJxEbyB5b3UgcmVtZW1iZXIgaG93IHlvdSBkaWVkP+KAnQoK4oCcTm8s4oCdIGhlIHNhaWQuIOKAnEkganVzdCByZW1lbWJlciBiZWluZyBodW5ncnku4oCdCgpBdCBkaW5uZXIgdGhhdCBkYXkgSSBnb3QgYSBib3dsIG9mIGxvdHVzIHJvb3Qgc291cC4gVmVyeSBzYXZvcnnigJRqdXN0IG5vIGJvbmVzLiBJbiB0aGUgZm9vZCBsaW5lIHdlcmUgcGVvcGxlIGZyb20gQ2l0eSBJIGFuZCB2b2x1bnRlZXJzIGZyb20gZWxzZXdoZXJlLiBFdmVyeW9uZSBoZWxkIHRoZSBzYW1lIGtpbmQgb2YgYm93bC4KClR3byByZWQgcGV0YWxzIGhhZCBzZXR0bGVkIGF0IHRoZSBib3R0b20gb2YgdGhlIGJvd2wuIEkgZmlzaGVkIHRoZW0gb3V0IGFuZCBrZXB0IGRyaW5raW5nLgo=
+# The Blood Lotus
+
+City I Emergency Hotline, Day Ten.
+
+“Hello, the lotus root in my kitchen is moving.”
+
+“Ma’am, lotus root doesn’t move.”
+
+“It just asked me if I’d eaten.”
+
+“What does it look like?”
+
+“Twelve petals, red. The center is all teeth.”
+
+“…All right. Which part of it did the asking?”
+
+I hung up and wrote in my notebook: Blood Lotus, third-kind contact, recommend sealing the neighborhood.
+
+That afternoon, our whole building was sealed. I was the one who pasted up the seals. In the evening the seals were pushed open from inside, and a red-and-white lotus shoot poked out from underneath, like someone sticking out a finger to test the temperature outside. Then one more, and another. They squeezed in through the door cracks, opened at the sight of a person, and once they opened, they didn’t close.
+
+They looked like lotus flowers, only without any scent. They ate people, and the more they ate, the more they grew: one person went in, seven flowers came out; seven flowers went in, a whole street came out. Shoot one to pieces and three more immediately sprouted from the break. The Time Axis Company sent over a batch of lookback devices. Someone stepped back three days and took a look, then came back shaking his head: there had been no fewer flowers then than now. So nobody used them anymore.
+
+On the third day, the command center sent word: stop shooting; scald them with boiling water instead.
+
+On the fourth day, there wasn’t enough boiling water either.
+
+The last thing I heard was my colleague Xiao Chen shouting: “Shut the window! It’s watching us—”
+
+What happened after that, I don’t remember.
+
+When I woke, I was lying on the floor of the city gymnasium with an old banner reading WELCOME TO CITY I draped over me. Beside me sat a woman in a white coat, peeling an orange.
+
+“Awake?” She held out a segment. “Want some?”
+
+“What happened to me?”
+
+“You were eaten.” She said it quite cheerfully. “Congratulations. You’ve been resurrected.”
+
+“How was I resurrected?”
+
+“A medical miracle.” She pointed out the window. “Look.”
+
+Outside the window, the whole city was in bloom with red flowers. The flowers that finished blooming set into lotus root, which was carted to the canteens by the truckload. Word was that the other letter cities had bloomed too, and been resurrected too.
+
+“Then aren’t they still blooming?”
+
+“Those are the next crop blooming.” She split the orange. “Anyway, as long as everyone’s here.”
+
+When I was small, the old people said that when someone died, they were planted in the Jasmine Garden and only came back when the flower bloomed. This time there were no flowers planted and no garden. Everyone just got up off the gymnasium floor on their own.
+
+I sat up. The gym was full of people, packed shoulder to shoulder, all just awake, all looking blank. The loudspeaker was announcing: The Second War has ended. There were no deaths in City I. All citizens have been resurrected. Please leave in an orderly fashion and collect your Certificate of Resurrection.
+
+When I collected it, the clerk at the window asked me, “How many times have you been resurrected?”
+
+“First time.”
+
+“Then you’re in the first batch.” He stamped it with a thunk.
+
+I asked the man beside me, “Do you remember how you died?”
+
+“No,” he said. “I just remember being hungry.”
+
+At dinner that day I got a bowl of lotus root soup. Very savory—just no bones. In the food line were people from City I and volunteers from elsewhere. Everyone held the same kind of bowl.
+
+Two red petals had settled at the bottom of the bowl. I fished them out and kept drinking.

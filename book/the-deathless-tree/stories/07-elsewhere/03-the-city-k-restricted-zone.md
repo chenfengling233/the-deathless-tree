@@ -1,1 +1,61 @@
-IyBUaGUgQ2l0eSBLIFJlc3RyaWN0ZWQgWm9uZQoKT24gdGhlIGJvcmRlciBvZiBDaXR5IEsgc3Rvb2QgYSBib3VuZGFyeSBzdG9uZTogQ0lUWSBLIOKAlCBOTyBFTlRSWS4gQmVoaW5kIHRoZSBzdG9uZSB3YXMgZm9nLCBhbmQgaW4gdGhlIGZvZyB0aGVyZSB3YXMgc2FpZCB0byBiZSBhIGNpdHkuCgpJ4oCZdmUgZ3VhcmRlZCB0aGUgYm91bmRhcnkgc3RvbmUgZm9yIGVsZXZlbiB5ZWFycy4gUGxlbnR5IGNhbWUgdG8gYXNrOyBwbGVudHkgdHJpZWQgdG8gZ2V0IGluLiBTb21lIHJhbiBmb3IgaXQsIHNvbWUgcm9kZSBiaWN5Y2xlcywgYW5kIHNvbWUgc2hvdCB0aGVpciBrZXlzIGludG8gdGhlIGZvZyB3aXRoIGEgc2xpbmdzaG90IGFuZCB3ZW50IHRvIGZldGNoIHRoZW0uIFRoZSBydW5uZXJzIHdvdWxkIHRha2UgdGhpcnR5IHBhY2VzLCBsb29rIGJhY2ssIGFuZCBzdGlsbCBiZSBvdXRzaWRlIHRoZSBzdG9uZS4gVGhlIGN5Y2xpc3Rz4oCZIGNoYWlucyBzbmFwcGVkLiBUaGUgc2xpbmdzaG90IG1hbuKAmXMga2V5IGRpZG7igJl0IGNvbWUgYmFjaywgYW5kIG5laXRoZXIgZGlkIGhlIGdldCBpbi4KCuKAnFdoeT/igJ0gdGhleSBhc2tlZC4KCuKAnEkgZG9u4oCZdCBrbm93LOKAnSBJIHNhaWQuCgpUaGF0IHdhcyB0aGUgdHJ1dGguIFRoZSB5ZWFyIHRoZSBoaWdoZXItdXBzIGRlc2lnbmF0ZWQgQ2l0eSBLIGEgcmVzdHJpY3RlZCB6b25lLCB0aGV5IHNlbnQgbWUgdG8gZ3VhcmQgaXQgYW5kIGdhdmUgbWUgYSBjaGFpciwgYSB0ZWFwb3QsIGFuZCBvbmUgaW5zdHJ1Y3Rpb246IOKAnE5vIG9uZSBnZXRzIGluLuKAnQoKSSBhc2tlZCB0aGUgaGlnaGVyLXVwcyB0b286IOKAnFdoeSBkZXNpZ25hdGUgaXQ/4oCdCgrigJxEb27igJl0IGtub3cu4oCdCgrigJxZb3UgZG9u4oCZdCBrbm93IGFuZCB5b3Ugc3RpbGwgZGVzaWduYXRlIGl0P+KAnQoK4oCcSXTigJlzIGJlY2F1c2Ugd2UgZG9u4oCZdCBrbm93IHRoYXQgaXQgaGFzIHRvIGJlIGZlbmNlZCBvZmYu4oCdCgrigJxGZW5jZSBpdCBvZmYgYW5kIHlvdeKAmWxsIGtub3c/4oCdCgrigJxGZW5jZSBpdCBvZmYsIGFuZCBvdGhlcnMgd29u4oCZdCBoYXZlIHRvIHNoYXJlIHRoZSBub3Qta25vd2luZy7igJ0KCkkgdHJpZWQgb25jZSBteXNlbGYuIFdoZW4gbm8gb25lIHdhcyBhYm91dCwgSSB3YWxrZWQgaW50byB0aGUgZm9nLiBTZXZlbiBzdGVwcyBpbiwgbXkga25lZXMgd2VudCB3ZWFrOyBJIGxvb2tlZCB1cCwgYW5kIHRoZSBib3VuZGFyeSBzdG9uZSB3YXMgc3RpbGwgaW4gZnJvbnQgb2YgbWUsIGFzIGlmIEkgaGFkbuKAmXQgbW92ZWQgYW4gaW5jaC4gQWZ0ZXIgdGhhdCBJIHdhc27igJl0IHNvIGN1cmlvdXMuCgpZZXN0ZXJkYXkgYSB5b3VuZyBtYW4gY2FtZSBieSB3aXRoIGFuIG9sZCBzY2hvb2xiYWcgb24gaGlzIGJhY2suIEhlIHNhaWQgaGlzIG9sZGVyIGJyb3RoZXIgaGFkIGdvbmUgaW4gZml2ZSB5ZWFycyBhZ28uCgrigJxOb2JvZHkgY2FuIGdldCBpbi7igJ0KCuKAnEhlIGdvdCBpbi4gSSB3YWxrZWQgaGltIGhlcmUsIHRvIHRoaXMgdmVyeSBzdG9uZS4gSGUgd2VudCBmb3J3YXJkIGFuZCBJIGNvdW50ZWQ6IG9uZSBzdGVwLCB0d28gc3RlcHMsIHRocmVlLi4uIEF0IHRoZSBuaW50aCBzdGVwIGhlIHR1cm5lZCBhbmQgd2F2ZWQgYXQgbWUuIFRoZW4gdGhlIGZvZyBjbG9zZWQu4oCdCgrigJxIYXMgaGUgY29tZSBvdXQ/4oCdCgrigJxOby4gTm90IGEgbGV0dGVyLCBlaXRoZXIu4oCdCgpJIGxvb2tlZCB0aHJvdWdoIHRoZSBCb3VuZGFyeSBXYXRjaCBMb2cuIE9uIHRoZSBwYWdlIGZvciBmaXZlIHllYXJzIGFnbyB0aGVyZSB3ZXJlIG9ubHkgZm91ciB3b3JkczogTm8gb25lIGhhcyBjcm9zc2VkLgoK4oCcU2VlLuKAnQoKSGUgbG9va2VkIGZvciBhIGxvbmcgd2hpbGUsIHRvb2sgb2ZmIHRoZSBzY2hvb2xiYWcsIGFuZCBzZXQgaXQgYXQgdGhlIGZvb3Qgb2YgdGhlIHN0b25lLiDigJxUaGVyZeKAmXMgcGVhY2ggc2hvcnRicmVhZCBpbiB0aGVyZSwgaGlzIGZhdm91cml0ZS4gSWYgeW91IGV2ZXIgc2VlIGhpbeKAlOKAnQoK4oCcSSBjYW7igJl0IGdldCBpbi7igJ0KCuKAnEkga25vdy7igJ0gSGUgY3JvdWNoZWQgYW5kIHRpZWQgdXAgdGhlIGJhZ+KAmXMgc3RyYXBzLiDigJxJIGNhbuKAmXQgZ2V0IGluIGVpdGhlci4gWWVzdGVyZGF5IEkgdHJpZWQgYWxsIGRheS4gSSBjb3VsZG7igJl0IGdldCBhIHNpbmdsZSBzdGVwIGFjcm9zcy7igJ0KCuKAnEFuZCB5b3Ugc3RpbGwgYnJpbmcgaXQ/4oCdCgrigJxXaGV0aGVyIGl0IGdldHMgdGhlcmUgaXMgYW5vdGhlciBtYXR0ZXIuIFdoZXRoZXIgSSBicmluZyBpdCBpcyBtaW5lLuKAnQoKVGhlIG5leHQgbW9ybmluZyB0aGUgc2Nob29sYmFnIHdhcyBnb25lLiBUaGUgZm9nIGhhZG7igJl0IGxpZnRlZC4gSSB3YWxrZWQgYXJvdW5kIHRoZSBib3VuZGFyeSBzdG9uZSB0d2ljZSBhbmQgZGlkbuKAmXQgZmluZCBldmVuIGEgc2NyYXAgb2YgcGFwZXIuCgpJIGFkZGVkIGEgbGluZSB0byB0aGUgQm91bmRhcnkgV2F0Y2ggTG9nOiBTb21lb25lIGRlbGl2ZXJlZCBvbmUgcGFja2FnZSBvZiBwZWFjaCBzaG9ydGJyZWFkLiBXaGV0aGVyIGl0IHdhcyByZWNlaXZlZCwgdW5rbm93bi4KCkFmdGVyIHRoYXQgdGhlIHlvdW5nIG1hbiBjYW1lIGV2ZXJ5IG1vbnRoLiBTb21ldGltZXMgcGVhY2ggc2hvcnRicmVhZCwgc29tZXRpbWVzIGNpZ2FyZXR0ZXMsIG9uY2UgYSBwYWlyIG9mIGNsb3RoIHNob2VzLiBUaGUgdGhpbmdzIHdlcmUgc2V0IGF0IHRoZSBmb290IG9mIHRoZSBzdG9uZSBhbmQgd2VyZSBhbHdheXMgZ29uZSBieSB0aGUgbmV4dCBkYXkuCgpMYXN0IG1vbnRoIEkgbGVmdCBhIHBhY2sgb2YgY2lnYXJldHRlcyB0b28uIFRoZSBuZXh0IGRheSwgaXQgd2FzIGdvbmUgYXMgd2VsbC4KCkkgYWRkZWQgYW5vdGhlciBsaW5lOiBTb21lb25lIGRlbGl2ZXJlZCBvbmUgcGFjayBvZiBjaWdhcmV0dGVzLiBSZWNlaXZlZC4KCldobyByZWNlaXZlZCB0aGVtPyBJIGRvbuKAmXQga25vdy4gQnV0IGluIHRoZSBsb2csIEkgd3JvdGUg4oCcUmVjZWl2ZWQu4oCdCg==
+# The City K Restricted Zone
+
+On the border of City K stood a boundary stone: CITY K — NO ENTRY. Behind the stone was fog, and in the fog there was said to be a city.
+
+I’ve guarded the boundary stone for eleven years. Plenty came to ask; plenty tried to get in. Some ran for it, some rode bicycles, and some shot their keys into the fog with a slingshot and went to fetch them. The runners would take thirty paces, look back, and still be outside the stone. The cyclists’ chains snapped. The slingshot man’s key didn’t come back, and neither did he get in.
+
+“Why?” they asked.
+
+“I don’t know,” I said.
+
+That was the truth. The year the higher-ups designated City K a restricted zone, they sent me to guard it and gave me a chair, a teapot, and one instruction: “No one gets in.”
+
+I asked the higher-ups too: “Why designate it?”
+
+“Don’t know.”
+
+“You don’t know and you still designate it?”
+
+“It’s because we don’t know that it has to be fenced off.”
+
+“Fence it off and you’ll know?”
+
+“Fence it off, and others won’t have to share the not-knowing.”
+
+I tried once myself. When no one was about, I walked into the fog. Seven steps in, my knees went weak; I looked up, and the boundary stone was still in front of me, as if I hadn’t moved an inch. After that I wasn’t so curious.
+
+Yesterday a young man came by with an old schoolbag on his back. He said his older brother had gone in five years ago.
+
+“Nobody can get in.”
+
+“He got in. I walked him here, to this very stone. He went forward and I counted: one step, two steps, three... At the ninth step he turned and waved at me. Then the fog closed.”
+
+“Has he come out?”
+
+“No. Not a letter, either.”
+
+I looked through the Boundary Watch Log. On the page for five years ago there were only four words: No one has crossed.
+
+“See.”
+
+He looked for a long while, took off the schoolbag, and set it at the foot of the stone. “There’s peach shortbread in there, his favourite. If you ever see him—”
+
+“I can’t get in.”
+
+“I know.” He crouched and tied up the bag’s straps. “I can’t get in either. Yesterday I tried all day. I couldn’t get a single step across.”
+
+“And you still bring it?”
+
+“Whether it gets there is another matter. Whether I bring it is mine.”
+
+The next morning the schoolbag was gone. The fog hadn’t lifted. I walked around the boundary stone twice and didn’t find even a scrap of paper.
+
+I added a line to the Boundary Watch Log: Someone delivered one package of peach shortbread. Whether it was received, unknown.
+
+After that the young man came every month. Sometimes peach shortbread, sometimes cigarettes, once a pair of cloth shoes. The things were set at the foot of the stone and were always gone by the next day.
+
+Last month I left a pack of cigarettes too. The next day, it was gone as well.
+
+I added another line: Someone delivered one pack of cigarettes. Received.
+
+Who received them? I don’t know. But in the log, I wrote “Received.”

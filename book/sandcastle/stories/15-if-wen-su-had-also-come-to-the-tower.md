@@ -1,1 +1,117 @@
-IyBJZiBXZW4gU3UgSGFkIEFsc28gQ29tZSB0byB0aGUgVG93ZXIKClllIExpbGkgd2VudCBiYWNrIHRvIHRoZSBNYWdpYyBXb3JsZCBmb3IgdGhlIG1hcmtldCBmYWlyLiBXaGVuIHNoZSByZXR1cm5lZCwgYSBtYW4gd2l0aCBhIG1lZGljaW5lIGNoZXN0IG9uIGhpcyBiYWNrIHdhcyBmb2xsb3dpbmcgYmVoaW5kIGhlci4KCuKAnFRoZSB0b3dlciBpcyBzaG9ydCBhIGRvY3RvcizigJ0gc2hlIHNhaWQuCgrigJxMZXQncyBnbyB0YWtlIGEgbG9vayzigJ0gaGUgc2FpZC4KCkhpcyBuYW1lIHdhcyBXZW4gU3UuIFdoZW4gdGhleSBjYW1lIGludG8gdGhlIEZyb250IEhhbGwsIE9sZCBTaHVhbiBjYW1lIHVwIHRvIGdyZWV0IHRoZW0gYW5kIGFza2VkIGZpcnN0OiDigJxDaGVja2luZyBpbj/igJ0KCuKAnFNlZWluZyBwYXRpZW50cyzigJ0gc2FpZCBXZW4gU3UuIOKAnElzIHRoZXJlIGFueW9uZSBoZXJlIHdpdGggYSBodXJ0aW5nIGhlYXJ0P+KAnQoK4oCcUGxlbnR5IG9mIGh1cnRpbmcgaGVhcnRzIGhlcmUu4oCdCgrigJxJIHRyZWF0IHRoZW0uIE5vIGNoYXJnZS7igJ0KCkhlIHNldCB1cCBhIHRhYmxlIGJlc2lkZSB0aGUgZm91bnRhaW4gYW5kIHN0b29kIGEgc2lnbiBvbiBpdDog4oCcVHJlYXRzIGhlYXJ0YWNoZS4gTG9vayBvbmx5LCB0YWtlIG5vdGhpbmcu4oCdCgpZZSBMaWxpIHJlYWNoZWQgb3V0IGFuZCBwdWxsZWQgdGhlIHNpZ24gYXdheTog4oCcV2hvIGdhdmUgeW91IHBlcm1pc3Npb24gdG8gd3JpdGUg4oCYdGFrZSBub3RoaW5n4oCZP+KAnQoK4oCcSSBnYXZlIG15c2VsZiBwZXJtaXNzaW9uLuKAnQoK4oCcTGFzdCB0aW1lIHlvdSBnYXZlIHlvdXJzZWxmIHBlcm1pc3Npb24gdG9vLuKAnQoK4oCcTGFzdCB0aW1lIHdhcyBsYXN0IHRpbWUu4oCdCgrigJxMYXN0IHRpbWUgeW91IGV2ZW4gYm9ycm93ZWQgYSBrbmlmZS7igJ0KCuKAnEJ1dCBJIGRpZG4ndCBnZXQgaXQsIGRpZCBJP+KAnQoKVGhlIHR3byBvZiB0aGVtIGFyZ3VlZCBpbiB0aGUgRnJvbnQgSGFsbCwgbG91ZCBlbm91Z2ggZm9yIGFsbCBodW5kcmVkIGFuZCB0d2VudHkgbGFtcHMgdG8gaGVhci4gT2xkIFNodWFuIGNhbWUgb3ZlciB3aXRoIHRlYSB0byBzbW9vdGggdGhpbmdzIG92ZXI6IOKAnERvY3Rvciwgc2VlIGEgcGF0aWVudCBmaXJzdD/igJ0KClRoZSBmaXJzdCB0byBzaXQgZG93biB3YXMgQS1MaWFuLiBTaGUgc2FpZDog4oCcSSB3YW50IHRvIGdvIGJhY2sgdG8gdGhlIHJpdmVyLuKAnQoK4oCcV2FudGluZywgb3IgaHVydGluZz/igJ0KCuKAnElzIHRoZXJlIGEgZGlmZmVyZW5jZT/igJ0KCuKAnFdhbnRpbmcgbWVhbnMgeW91IHN0aWxsIHRoaW5rIGFib3V0IGl0LiBIdXJ0aW5nIG1lYW5zIGl0IHRoaW5rcyBhYm91dCB5b3Uu4oCdCgpBLUxpYW4gdGhvdWdodCBmb3IgYSBsb25nIHRpbWU6IOKAnEEgbGl0dGxlIG9mIGJvdGgu4oCdCgpXZW4gU3Ugd3JvdGUgb24gdGhlIHBhcGVyOiBUaGUgd2FudGluZ+KAlGtlZXAgaXQuIFRoZSBodXJ0aW5n4oCUcHV0IGl0IG9uIGFjY291bnQgZm9yIG5vdy4KCuKAnE5vdCB0YWtpbmcgaXQ/4oCdCgrigJxOb3QgdGFraW5nIGl0LuKAnSBIZSBjYXBwZWQgaGlzIHBlbiBhbmQgdGlsdGVkIGhpcyBjaGluIGJhY2sgb3ZlciBoaXMgc2hvdWxkZXIuIOKAnFNvbWVvbmUgd29uJ3QgbGV0IG1lLuKAnQoKWWUgTGlsaSBzdG9vZCBiZWhpbmQgaGltIHdpdGggaGVyIGFybXMgZm9sZGVkLCBub3QgbW92aW5nIGEgc3RlcCwgbGlrZSBhIGRvb3IgZ29kLgoKQWZ0ZXIgdGhhdCB0aGVyZSB3YXMgYW5vdGhlciBjaGFpciBpbiB0aGUgRnJvbnQgSGFsbC4gV2hvZXZlciBjYW1lIHNhdCBkb3duLCBhbmQgV2VuIFN1IGxpc3RlbmVkLiBIZSBsaXN0ZW5lZCB0byBBLUxpYW4gdGFsayBhYm91dCB0aGUgcml2ZXIsIHRvIEF1bnQgWmhvdSB0YWxrIGFib3V0IHRoZSBwcml2YXRlIHNhdmluZ3MgdW5kZXIgdGhlIHBpY2tsaW5nIGphciwgdG8gT2xkIFNodWFuIHRhbGsgYWJvdXQgdGhlIHBhaXIgb2Ygc2hvZXMgaGUgaGFkIGJlZW4gd2VhcmluZyB0aGUgZGF5IGhlIGNhbWUgdGhyb3VnaCB0aGUgc2Vjb25kIGRvb3IuIE5vIG1lZGljaW5lIHdhcyBwcmVzY3JpYmVkLCBubyBrbmlmZSB3YXMgbGVudCwgbm8gcGFpbiBtb3ZlZCBvbnRvIGhpbXNlbGYuCgpTb21lb25lIGFza2VkOiDigJxEb2VzIHRoaXMgY291bnQgYXMgdHJlYXRtZW50P+KAnQoK4oCcSXQgZG9lcy7igJ0KCuKAnEhvdyBpcyBpdCBiZXR0ZXI/4oCdCgrigJxOZXh0IHRpbWUgeW91IHRhbGsgYWJvdXQgaXQsIGl0IHdvbid0IGZlZWwgc28gc3R1Y2su4oCdCgpPbiB0aGUgdGhpcmQgZGF5LCB0aGUgYm95IGNhbWUgdXAgZnJvbSB0aGUgRmlyc3QgTGF5ZXIsIGNsdXRjaGluZyBhIGhhbGYtbWVsdGVkIGNhbmR5LiBIZSBsb29rZWQgYXQgV2VuIFN1LCB0aGVuIGF0IFllIExpbGk6IOKAnFNvIGhlJ3MgdGhhdCBkb2N0b3I/4oCdCgrigJxNbS7igJ0KCuKAnFRoZSBvbmUgd2hvc2UgcGFpbiB5b3UgdG9vaz/igJ0KCuKAnE1tLuKAnQoKVGhlIGJveSBoZWxkIHRoZSBjYW5keSBvdXQgdG93YXJkIFdlbiBTdTog4oCcVGhlbiB0YWtlIGEgbG9vayBhdCBoaW0gdG9vLuKAnQoK4oCcSSdtIG5vdCBzaWNrLuKAnQoK4oCcU2hlIHRvb2sgdGhlIHBhaW4gZm9yIHlvdS7igJ0KCuKAnE1tLuKAnQoK4oCcVGhlbiB5b3UgaGF2ZSB0byBwYXkgaGVyIGJhY2su4oCdCgrigJxIb3c/4oCdCgrigJxTdGF5IHdpdGggaGVyLuKAnQoKVGhlIGJveSBzdHVmZmVkIHRoZSBjYW5keSBpbnRvIFllIExpbGkncyBoYW5kIGFuZCByYW4uCgpZZSBMaWxpIHVud3JhcHBlZCB0aGUgY2FuZHksIGJyb2tlIG9mZiBoYWxmLCBhbmQgZ2F2ZSBpdCB0byBXZW4gU3U6IOKAnFB1dCBtZSBkb3duIGZvciBhbiBhcHBvaW50bWVudCB0b28u4oCdCgrigJxXaGVyZSBkb2VzIGl0IGh1cnQ/4oCdCgrigJxJIGRvbid0IGtub3cuIExpc3Rlbi7igJ0KCldlbiBTdSBsZWFuZWQgb3ZlciBhbmQgcHV0IGhpcyBlYXIgdG8gaGVyIGNoZXN0LiBUaGUgRnJvbnQgSGFsbCB3ZW50IHF1aWV0LiBFdmVuIHRoZSBmb3VudGFpbiBzdG9wcGVkIGZvciBoYWxmIGEgYmVhdC4gSGUgY291bnRlZCB0byBuaW5ldHkgYmVmb3JlIGEg4oCcdGh1bXDigJ0gY2FtZS4KCkhlIHN0cmFpZ2h0ZW5lZCB1cDog4oCcT25lIGEgeWVhcj/igJ0KCuKAnE9uZSBhIHllYXIu4oCdCgrigJxUb28gc2xvdy7igJ0KCuKAnEkndmUgbGl2ZWQgYSBsb25nIHRpbWUu4oCdCgpIZSBzZXQgZG93biBoaXMgbWVkaWNpbmUgY2hlc3QgYW5kIGRyYWdnZWQgdGhlIGNoYWlyIG92ZXIgdG8gdGhlIGNvdW50ZXI6IOKAnFRoZW4gSSdsbCBoYXZlIHRvIHN0YXkgYSBmZXcgbW9yZSB5ZWFycyBiZWZvcmUgSSBoZWFyIHRoZSBuZXh0IG9uZS7igJ0KCk9sZCBTaHVhbiBsb29rZWQgdXAgZnJvbSB0aGUgRG9vciBMZWRnZXI6IOKAnFRoZSBGcm9udCBIYWxsIGlzIHNob3J0IGEgZG9jdG9yLuKAnQoK4oCcSXQncyBub3Qgc2hvcnQsIGlzIGl0P+KAnQoK4oCcSXQgaXMu4oCdCgrigJxUaGVuIHdoZXJlIGRvIEkgc3RheT/igJ0KCuKAnFRoZSBzb2ZhLOKAnSBzYWlkIE9sZCBTaHVhbi4g4oCcSXQncyBmb3IgZ3Vlc3RzLuKAnQoK4oCcRG8gSSBjb3VudCBhcyBhIGd1ZXN0P+KAnQoK4oCcWW91IGRvLuKAnSBZZSBMaWxpIHB1c2hlZCB0aGUgb3RoZXIgaGFsZiBvZiB0aGUgY2FuZHkgaW50byBoaXMgbW91dGguIOKAnFN0YXkgdW50aWwgeW91IGhlYXIgdGhlIHNlY29uZCBvbmUsIGFuZCB5b3UgY291bnQu4oCdCgpXZW4gU3Ugc2F0IGRvd24gd2l0aCB0aGF0IGhhbGYgY2FuZHkgaW4gaGlzIG1vdXRoLiBUaGUgbGFtcHMgb2YgdGhlIEZyb250IEhhbGwgc3RheWVkIGxpdCBhbGwgbmlnaHQuCg==
+# If Wen Su Had Also Come to the Tower
+
+Ye Lili went back to the Magic World for the market fair. When she returned, a man with a medicine chest on his back was following behind her.
+
+“The tower is short a doctor,” she said.
+
+“Let's go take a look,” he said.
+
+His name was Wen Su. When they came into the Front Hall, Old Shuan came up to greet them and asked first: “Checking in?”
+
+“Seeing patients,” said Wen Su. “Is there anyone here with a hurting heart?”
+
+“Plenty of hurting hearts here.”
+
+“I treat them. No charge.”
+
+He set up a table beside the fountain and stood a sign on it: “Treats heartache. Look only, take nothing.”
+
+Ye Lili reached out and pulled the sign away: “Who gave you permission to write ‘take nothing’?”
+
+“I gave myself permission.”
+
+“Last time you gave yourself permission too.”
+
+“Last time was last time.”
+
+“Last time you even borrowed a knife.”
+
+“But I didn't get it, did I?”
+
+The two of them argued in the Front Hall, loud enough for all hundred and twenty lamps to hear. Old Shuan came over with tea to smooth things over: “Doctor, see a patient first?”
+
+The first to sit down was A-Lian. She said: “I want to go back to the river.”
+
+“Wanting, or hurting?”
+
+“Is there a difference?”
+
+“Wanting means you still think about it. Hurting means it thinks about you.”
+
+A-Lian thought for a long time: “A little of both.”
+
+Wen Su wrote on the paper: The wanting—keep it. The hurting—put it on account for now.
+
+“Not taking it?”
+
+“Not taking it.” He capped his pen and tilted his chin back over his shoulder. “Someone won't let me.”
+
+Ye Lili stood behind him with her arms folded, not moving a step, like a door god.
+
+After that there was another chair in the Front Hall. Whoever came sat down, and Wen Su listened. He listened to A-Lian talk about the river, to Aunt Zhou talk about the private savings under the pickling jar, to Old Shuan talk about the pair of shoes he had been wearing the day he came through the second door. No medicine was prescribed, no knife was lent, no pain moved onto himself.
+
+Someone asked: “Does this count as treatment?”
+
+“It does.”
+
+“How is it better?”
+
+“Next time you talk about it, it won't feel so stuck.”
+
+On the third day, the boy came up from the First Layer, clutching a half-melted candy. He looked at Wen Su, then at Ye Lili: “So he's that doctor?”
+
+“Mm.”
+
+“The one whose pain you took?”
+
+“Mm.”
+
+The boy held the candy out toward Wen Su: “Then take a look at him too.”
+
+“I'm not sick.”
+
+“She took the pain for you.”
+
+“Mm.”
+
+“Then you have to pay her back.”
+
+“How?”
+
+“Stay with her.”
+
+The boy stuffed the candy into Ye Lili's hand and ran.
+
+Ye Lili unwrapped the candy, broke off half, and gave it to Wen Su: “Put me down for an appointment too.”
+
+“Where does it hurt?”
+
+“I don't know. Listen.”
+
+Wen Su leaned over and put his ear to her chest. The Front Hall went quiet. Even the fountain stopped for half a beat. He counted to ninety before a “thump” came.
+
+He straightened up: “One a year?”
+
+“One a year.”
+
+“Too slow.”
+
+“I've lived a long time.”
+
+He set down his medicine chest and dragged the chair over to the counter: “Then I'll have to stay a few more years before I hear the next one.”
+
+Old Shuan looked up from the Door Ledger: “The Front Hall is short a doctor.”
+
+“It's not short, is it?”
+
+“It is.”
+
+“Then where do I stay?”
+
+“The sofa,” said Old Shuan. “It's for guests.”
+
+“Do I count as a guest?”
+
+“You do.” Ye Lili pushed the other half of the candy into his mouth. “Stay until you hear the second one, and you count.”
+
+Wen Su sat down with that half candy in his mouth. The lamps of the Front Hall stayed lit all night.

@@ -1,1 +1,79 @@
-IyBUaGUgV2hvbGUKCk9uIG5pZ2h0IGR1dHkgaW4gdGhlIEZyb250IEhhbGwsIE9sZCBTaHVhbiBoYWQgZ2l2ZW4gbWUgbXkgb3JkZXJzOiDigJxJZiBzb21lb25lIGNvbWVzIGF0IG5pZ2h0LCBkb24ndCBhc2sgd2hvIHRoZXkncmUgbG9va2luZyBmb3IuIFRlbGwgdGhlbSB0byBzaXQgZmlyc3Qu4oCdCgpTb21ldGltZSBhZnRlciBtaWRuaWdodCwgc29tZW9uZSBkaWQgY29tZS4gQSBsb25nLWhhdWwgZHJpdmVyIG5hbWVkIEx1LCBzdGlsbCBjbHV0Y2hpbmcgaGlzIGNhciBrZXlzLiDigJxDb3VsZG4ndCBzbGVlcC4gSSB3YXMgZHJpdmluZyBhbmQgZHJpdmluZywgdG9vayBhIHR1cm4sIGFuZCBoZXJlIEkgd2FzLuKAnQoK4oCcU2l0IGZpcnN0LuKAnQoKSGUgc2F0IGRvd24sIGd1bHBlZCBoYWxmIGEgYm93bCBvZiBjb2xkIHRlYSwgbG9va2VkIHVwIGFuZCBjb3VudGVkIHRoZSBodW5kcmVkIGFuZCB0d2VudHkgbGFtcHMuIOKAnFdoeSBpcyBvbmx5IG9uZSBsaXQ/4oCdCgrigJxJZiB0aGV5IHdlcmUgYWxsIGxpdCwgcGVvcGxlIHdvdWxkIGJlIGV2ZW4gbGVzcyBhYmxlIHRvIHNsZWVwLuKAnQoKVGhlIG5pZ2h0IGRlZXBlbmVkLiBUaGUgdG93ZXIgd2FzIG5vdCBjb21wbGV0ZWx5IHF1aWV0OiBzb21lb25lIHR1cm5lZCBvdmVyIHVwc3RhaXJzLCBhIGNhdCBwYWRkZWQgcGFzdCB0aGUgc3RhaXJoZWFkLCB0aGUgZm91bnRhaW4gd2FzIGNvdW50aW5nIGNvcHBlciBjb2lucy4gQW5kIHRoZXJlIHdhcyBzb21ldGhpbmcgZWxzZeKAlG5lYXIgYW5kIGZhciwgdGhvdXNhbmRzIHVwb24gdGhvdXNhbmRzIG9mIHZvaWNlcy4gTm90IHNwZWVjaC4gVGhvdWdodHMuCgrigJxMaXN0ZW4s4oCdIEkgc2FpZC4KCuKAnExpc3RlbiB0byB3aGF0P+KAnQoK4oCcVGhlIHdob2xlLuKAnQoK4oCcV2hhdCdzIHRoZSB3aG9sZT/igJ0KCuKAnEl0J3MgZXZlcnlvbmUgaW4gdGhlIHRvd2VyLCBhbGwgdGhlaXIgdGhvdWdodHMgdGhhdCB3ZXJlbid0IHNodXQgYXdheSBwcm9wZXJseSwgZ2F0aGVyZWQgaW50byBvbmUuIFRlbiBtaWxsaW9uIHBlb3BsZSdzIG5pZ2h0cywgYWRkZWQgdXAgaW50byBvbmUgcGVyc29uJ3MgbmlnaHQu4oCdCgpNYXN0ZXIgTHUgcHJpY2tlZCB1cCBoaXMgZWFycy4gQXQgZmlyc3QgaGUgaGVhcmQgb25seSBoaXMgb3duIGhlYXJ0IHRodW1waW5nLiBUaGVuIGhlIGhlYXJkIGFuIG9sZCB3b21hbiBjb3VudGluZzog4oCcQSBodW5kcmVkIGFuZCB0aGlydHktc2V2ZW4sIGEgaHVuZHJlZCBhbmQgdGhpcnR5LWVpZ2h0Li4u4oCdIEhlIGhlYXJkIGEgbWFuIHJlY2l0aW5nIGFuIHVuc2VudCBsZXR0ZXIgaW4gaGlzIGhlYWQ7IGhlIGhlYXJkIGEgY2hpbGQgYXNrLCDigJxBcmUgd2UgdGhlcmUgeWV0P+KAnSBhbmQgYXQgb25jZSBzb21lb25lIGFuc3dlcmVkLCDigJxBbG1vc3Qu4oCdCgpNaWxsaW9ucyBvZiDigJhJ4oCZcyBsYXllcmVkIHRvZ2V0aGVy4oCUbGlzdGVuaW5nIHRvIHRoZW0sIHlvdSdkIHRoaW5rIGl0IHdhcyBvbmUgcGVyc29uIHNwZWFraW5nLgoK4oCcVGhleSdyZSBhbGwgc2F5aW5nIOKAmEnigJks4oCdIGhlIHNhaWQuCgrigJxNbS4g4oCYSSdtIHRoaXJzdHkuIEknbSBodW5ncnkuIEkgaGF2ZSB0byBnZXQgdXAgZWFybHkgdG9tb3Jyb3cuIEkgc29ydCBvZiB3YW50IHRvIGNyeS7igJnigJ0KCuKAnEl0J3Mgbm9pc3ksIGFsbCByaWdodC7igJ0KCuKAnE5vaXN5LiBUcnkgc2F5aW5nIHNvbWV0aGluZy7igJ0KCkhlIG9wZW5lZCBoaXMgbW91dGguIOKAnEkuLi7igJ0gSGUgcGF1c2VkLiDigJxJJ20gYSBiaXQgdGlyZWQu4oCdCgpBbGwgYXJvdW5kIHdlbnQgc3RpbGwgZm9yIGEgbW9tZW50LiBUaGVuLCBmcm9tIHdobyBrbm93cyBob3cgbWFueSBmbG9vcnMgYW5kIGhvdyBtYW55IGRvb3JzLCBhbnN3ZXJzIGNhbWUsIG9uZSBhZnRlciBhbm90aGVyOgoK4oCcTWUgdG9vLuKAnQoK4oCcTWUgdG9vLuKAnQoK4oCcTWUgYXMgd2VsbC7igJ0KCuKAnFRha2UgYSByZXN0LuKAnQoKTWFzdGVyIEx1IGhlbGQgaGlzIGJvd2wgYW5kIHNhaWQgbm90aGluZyBmb3IgYSBsb25nIHdoaWxlLiBBZnRlciBhIHRpbWUsIGhlIGxvb2tlZCBkb3duIGFuZCBsYXVnaGVkIG9uY2UuIOKAnEFsbCB0aGVzZSBwZW9wbGUga2VlcGluZyBtZSBjb21wYW55IHdoaWxlIEknbSB1cCBhbGwgbmlnaHQu4oCdCgrigJxUaGVyZSdzIG5vIHNob3J0YWdlIG9mIHNsZWVwbGVzcyBwZW9wbGUgaW4gdGhlIHdob2xlLuKAnQoK4oCcVGhlbiBJIGhhdmUgdG8gYmUgdXAgYXQgZml2ZSB0b21vcnJvdy7igJ0KCuKAnEZpdmUs4oCdIHNvbWVvbmUgYW5zd2VyZWQgZnJvbSB0aGUgZGFyay4KCuKAnEZpdmUgdGhpcnR5IHdvdWxkIGRvLCB0b28s4oCdIGFub3RoZXIgYWRkZWQuCgrigJxMZWF2ZSBoaW0gYSB3aWRlIHJvYWQu4oCdCgpNYXN0ZXIgTHUgZ3Jpbm5lZC4g4oCcQWxsIHRoZXNlIHBlb3BsZSB0aGlua2luZyBvZiBtZS7igJ0KCuKAnEluIHRoZSB3aG9sZSwgbm9ib2R5IGlzIGF3YWtlIGFsb25lLuKAnQoK4oCcVGhlbiB3aGVyZSBkbyBJIHBhcmsgdGhlIGNhcj/igJ0KCuKAnEF0IHRoZSBkb29yLiBUaGUgc3RlZXJpbmcgd2hlZWwgY2FuIHdhaXQgdW50aWwgdG9tb3Jyb3cu4oCdCgpIZSBmZWxsIGFzbGVlcCBsZWFuaW5nIGJhY2sgb24gdGhlIHNvZmEsIHRoZSBjYXIga2V5cyBzdGlsbCBjbGVuY2hlZCBpbiBoaXMgcGFsbS4gSSBzcHJlYWQgYSBibGFua2V0IG92ZXIgaGltLiBUaGUgbmlnaHQgd29yZSBvbjsgdGhlIHdob2xlIHdhcyBzdGlsbCBhd2FrZS4gU29tZW9uZSBjb3VudGVkIHN0YWlycywgc29tZW9uZSByZWNpdGVkIGEgbGV0dGVyLCBzb21lb25lIHR1cm5lZCBvdmVyLgoKSSBzYXQgYmFjayBkb3duIGJlaGluZCB0aGUgY291bnRlciBhbmQgc2FpZCBzb2Z0bHksIOKAnEknbSBhIGxpdHRsZSBzbGVlcHku4oCdCgpBdCBvbmNlIGFsbCB0aG9zZSB2b2ljZXMgZ3JldyBxdWlldGVyLgoK4oCcU2xlZXAu4oCdCgrigJxTbGVlcC7igJ0KCuKAnFdlJ2xsIHdhdGNoIHRoZSBsYW1wcy7igJ0K
+# The Whole
+
+On night duty in the Front Hall, Old Shuan had given me my orders: “If someone comes at night, don't ask who they're looking for. Tell them to sit first.”
+
+Sometime after midnight, someone did come. A long-haul driver named Lu, still clutching his car keys. “Couldn't sleep. I was driving and driving, took a turn, and here I was.”
+
+“Sit first.”
+
+He sat down, gulped half a bowl of cold tea, looked up and counted the hundred and twenty lamps. “Why is only one lit?”
+
+“If they were all lit, people would be even less able to sleep.”
+
+The night deepened. The tower was not completely quiet: someone turned over upstairs, a cat padded past the stairhead, the fountain was counting copper coins. And there was something else—near and far, thousands upon thousands of voices. Not speech. Thoughts.
+
+“Listen,” I said.
+
+“Listen to what?”
+
+“The whole.”
+
+“What's the whole?”
+
+“It's everyone in the tower, all their thoughts that weren't shut away properly, gathered into one. Ten million people's nights, added up into one person's night.”
+
+Master Lu pricked up his ears. At first he heard only his own heart thumping. Then he heard an old woman counting: “A hundred and thirty-seven, a hundred and thirty-eight...” He heard a man reciting an unsent letter in his head; he heard a child ask, “Are we there yet?” and at once someone answered, “Almost.”
+
+Millions of ‘I’s layered together—listening to them, you'd think it was one person speaking.
+
+“They're all saying ‘I’,” he said.
+
+“Mm. ‘I'm thirsty. I'm hungry. I have to get up early tomorrow. I sort of want to cry.’”
+
+“It's noisy, all right.”
+
+“Noisy. Try saying something.”
+
+He opened his mouth. “I...” He paused. “I'm a bit tired.”
+
+All around went still for a moment. Then, from who knows how many floors and how many doors, answers came, one after another:
+
+“Me too.”
+
+“Me too.”
+
+“Me as well.”
+
+“Take a rest.”
+
+Master Lu held his bowl and said nothing for a long while. After a time, he looked down and laughed once. “All these people keeping me company while I'm up all night.”
+
+“There's no shortage of sleepless people in the whole.”
+
+“Then I have to be up at five tomorrow.”
+
+“Five,” someone answered from the dark.
+
+“Five thirty would do, too,” another added.
+
+“Leave him a wide road.”
+
+Master Lu grinned. “All these people thinking of me.”
+
+“In the whole, nobody is awake alone.”
+
+“Then where do I park the car?”
+
+“At the door. The steering wheel can wait until tomorrow.”
+
+He fell asleep leaning back on the sofa, the car keys still clenched in his palm. I spread a blanket over him. The night wore on; the whole was still awake. Someone counted stairs, someone recited a letter, someone turned over.
+
+I sat back down behind the counter and said softly, “I'm a little sleepy.”
+
+At once all those voices grew quieter.
+
+“Sleep.”
+
+“Sleep.”
+
+“We'll watch the lamps.”

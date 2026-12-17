@@ -1,1 +1,80 @@
-IyBUaGUgUm9vbSBXaXRob3V0IGEgRG9vcgoKQXQgdGhlIGVhc3QgZW5kIG9mIHRoZSB0aGlyZCBmbG9vciBvZiB0aGUgREIgQWNhZGVteSBNdXNldW0sIHRoZXJlIGFyZSB0d28gcm9vbXMgd2l0aCBubyBkb29ycy4KCkZvdXIgc29saWQgd2FsbHMgYXBpZWNlLCBub3QgZXZlbiBhIHdpbmRvdy4gV2hhdCB3YXMgaW5zaWRlPyBOb2JvZHkga25ldy4gVGhlIEFjYWRlbWljIEFmZmFpcnMgT2ZmaWNlIHNhaWQsIOKAnFlvdSBhcmUgbm90IHRvIGNvbmNlcm4geW91cnNlbHZlcyB3aXRoIGl0LuKAnSBUaGUgR2VuZXJhbCBBZmZhaXJzIE9mZmljZSBzYWlkLCDigJxUaGF0IGlzIHRoZSBBY2FkZW1pYyBBZmZhaXJzIE9mZmljZeKAmXMgY29uY2Vybi7igJ0KClN0dWRlbnQgSGFuZGJvb2ssIEFydGljbGUgNDE6IERvIG5vdCBwYXNzIGFueXRoaW5nIGludG8gYSByb29tIHdpdGhvdXQgYSBkb29yLgpBcnRpY2xlIDQyOiBEbyBub3Qga25vY2sgb24gdGhlIHdhbGwuCkFydGljbGUgNDM6IERvIG5vdCBwcmVzcyB5b3VyIGVhciB0byB0aGUgd2FsbC4gVGhleSBhcmUgbm90IHRhbGtpbmcgYWJvdXQgeW91LiBVbmxlc3MgdGhleSBhcmUgY2FsbGluZyB5b3VyIG5hbWUuCkFydGljbGUgNDQ6IE5vIHNsZWVwaW5nIGluIHRoZSBsaWJyYXJ5LiBBbnlvbmUgd2hvIGZhaW50cyBzaG91bGQgZHJpbmsgc3VnYXIgd2F0ZXIgdXBvbiB3YWtpbmcuCgpUaGUgbGFzdCBhcnRpY2xlIHdhcyBhZGRlZCBieSB0aGUgc2Nob29sIGRvY3Rvci4gUGVvcGxlIGtlcHQgZmFpbnRpbmcgaW4gdGhlIGxpYnJhcnnigJRtb3JlIHRoYW4gZm9ydHkgaW4gYSB0ZXJtLiBUaGUgZG9jdG9yIHNhaWQgaXQgd2FzIGxvdyBibG9vZCBzdWdhci4gQnV0IHRoZSBsaWJyYXJ5IGRpZG7igJl0IGFsbG93IGZvb2QuIEhvdyBjb3VsZCB5b3UgaGF2ZSBsb3cgYmxvb2Qgc3VnYXI/CgpJIGhhZCBhIHdvcmstc3R1ZHkgam9iIGF0IHRoZSBtdXNldW0uIE15IGRlc2ttYXRlIE1lbmcgQ2hpIGxvdmVkIHRoZSBsaWJyYXJ5IGJlc3Qgb2YgYWxsOyB3aGVuIG90aGVyIHBlb3BsZSBjb3VsZG7igJl0IHNsZWVwLCBoZeKAmWQgcmVhZCB0d28gcGFnZXMgYW5kIGJlIG91dCBjb2xkLiBUaGF0IGRheSBoZSBmYWludGVkIGFnYWluLCBhbmQgSSBjYXJyaWVkIGhpbSBvbiBteSBiYWNrIHRvIHRoZSBpbmZpcm1hcnkuIFRoZSBmaXJzdCB0aGluZyBoZSBzYWlkIHdoZW4gaGUgd29rZSB3YXM6CgrigJxUaGUgU2Nob29sIFJ1bGVzIENvbW1pdHRlZSBpcyB1cCBmb3IgbmV3IGVsZWN0aW9ucy7igJ0KCuKAnFRoZSB3aGF0IGNvbW1pdHRlZT/igJ0KCuKAnFRoZSBvbmUgdGhhdCBtYWtlcyB0aGUgc2Nob29sIHJ1bGVzLiBUaGUgcGVvcGxlIGluc2lkZSB0aGUgd2FsbC7igJ0KCuKAnEhvdyBkbyB5b3Uga25vdz/igJ0KCuKAnFRoZXkgbGV0IG1lIHNpdCBpbi7igJ0KCkhlIHNhaWQgdGhlcmUgd2FzIGEgbG9uZyB0YWJsZSBpbiB0aGUgcm9vbSB3aXRoIHRoZSBkcmFmdCBzY2hvb2wgcnVsZXMgc3ByZWFkIG91dCBvbiBpdCwgYW5kIGFuIGVuYW1lbCBtdWcgb24gdGhlIGNvcm5lciBzdGlsbCBzdGVhbWluZy4gU29tZW9uZSB0b29rIGEgcmVkIHBlbiwgY3Jvc3NlZCBvdXQg4oCcRG8gbm90IGZpZ2h0LOKAnSBhbmQgd3JvdGUgaW5zdGVhZCDigJxGaWdodGluZyBpcyBwZXJtaXR0ZWQsIGJ1dCBub3QgaW4gdGhlIGNvcnJpZG9yLuKAnSBIZSB0b2xkIGl0IHdpdGggY29udmluY2luZyBkZXRhaWwuIEkganVzdCBhc3N1bWVkIGhlIHdhcyBkcmVhbWluZy4KClRoZSBuZXh0IGRheSwgdGhlIG5vdGljZSBib2FyZCByZWFsbHkgZGlkIGhhdmUgbmV3IHNjaG9vbCBydWxlczogQXJ0aWNsZSA0NSwgRmlnaHRpbmcgaXMgcGVybWl0dGVkLCBidXQgbm90IGluIHRoZSBjb3JyaWRvci4KClRoYXQgbmlnaHQgSSBkcmFnZ2VkIE1lbmcgQ2hpIGJhY2sgdXAgdG8gdGhlIHRoaXJkIGZsb29yIG9mIHRoZSBtdXNldW0gYW5kIHByZXNzZWQgbXkgZWFyIHRvIHRoZSB3YWxsLiBPbGQgTGl1LCB0aGUgbmlnaHQgd2F0Y2htYW4sIHdhcyBqdXN0IHR1Y2tpbmcgYSBzaGVldCBvZiBwYXBlciBhZ2FpbnN0IHRoZSBiYXNlIG9mIHRoZSB3YWxsLiBXaGVuIGhlIHNhdyB1cyBjb21pbmcsIGhlIGhlbGQgdXAgb25lIGZpbmdlciwga25vY2tlZCB0aHJlZSB0aW1lcyBvbiB0aGUgd2FsbCwgYW5kIGxlZnQuCgpTdXJlIGVub3VnaCwgdGhlcmUgd2VyZSB2b2ljZXMgaW5zaWRlLgoK4oCcV2hhdCBkbyB3ZSB3cml0ZSBmb3IgdGhlIG5leHQgb25lP+KAnQoK4oCcV3JpdGU6IERvbuKAmXQgcHJlc3MgeW91ciBlYXIgdG8gdGhlIHdhbGwu4oCdCgrigJxBbHJlYWR5IGRpZC4gQXJ0aWNsZSA0My7igJ0KCuKAnFRoZW4gd3JpdGU6IERvbuKAmXQgYXNrIHdoeS7igJ0KCuKAnFRoYXTigJlzIGEgZ29vZCBvbmUu4oCdCgpNZW5nIENoaSBsb3dlcmVkIGhpcyB2b2ljZSBhbmQgY2FsbGVkIGludG8gdGhlIHdhbGzigJR0aGUgcnVsZXMgb25seSBmb3JiYWRlIGtub2NraW5nLCBub3Qgc2hvdXRpbmc6IOKAnFdoYXQgZXhhY3RseSBkbyB5b3UgcGVvcGxlIGRvP+KAnQoKSW5zaWRlLCBldmVyeXRoaW5nIHdlbnQgc3RpbGwgZm9yIGEgbW9tZW50LgoK4oCcV2XigJlyZSB0aGUgQWNhZGVtaWMgQWZmYWlycyBPZmZpY2Uu4oCdCgrigJxJc27igJl0IHRoZSBBY2FkZW1pYyBBZmZhaXJzIE9mZmljZSBpbiB0aGUgU291dGggQnVpbGRpbmc/4oCdCgrigJxUaGUgb25lIGluIHRoZSBTb3V0aCBCdWlsZGluZyBoYW5kbGVzIHRoZSBzdHVkZW50cy4gV2UgaGFuZGxlIHRoZSBzY2hvb2wgcnVsZXMu4oCdCgrigJxJcyB0aGVyZSBhIGRpZmZlcmVuY2U/4oCdCgrigJxUaGVyZSBpcy4gVGhleSBtYW5hZ2UgdXMsIGFuZCB3ZSBtYW5hZ2UgeW91LuKAnQoKSSBjb3VsZG7igJl0IGhlbHAgYXNraW5nLCDigJxUaGVuIHdoeSBkb27igJl0IHlvdSBjb21lIG91dD/igJ0KClRoZSBwZXJzb24gaW5zaWRlIHNpZ2hlZC4g4oCcV2hlcmXigJlzIHRoZSBkb29yP+KAnQoK4oCc4oCmVGhlbiBob3cgZGlkIHlvdSBnZXQgaW4gaW4gdGhlIGZpcnN0IHBsYWNlP+KAnQoK4oCcV2XigJlkIGxpa2UgdG8ga25vdyB0aGF0IHRvby7igJ0KClRoZSBuZXh0IGRheSwgYW5vdGhlciBhcnRpY2xlIGFwcGVhcmVkIG9uIHRoZSBub3RpY2UgYm9hcmQ6IEFydGljbGUgNDYsIERvbuKAmXQgYXNrIHdoeS4KCk1lbmcgQ2hpIHNhaWQsIOKAnFRoZXkgZG8gdGFrZSBhZHZpY2Uu4oCdCgpBIGZldyBkYXlzIGxhdGVyIGNhbWUgQXJ0aWNsZSA0NzogRG8gbm90IGxpbmdlciBvbiB0aGUgdGhpcmQgZmxvb3IgYXQgbmlnaHQuIFNvIHdlIHN0b3BwZWQgZ29pbmcuCgpMYXRlciBvbiwgTWVuZyBDaGkgZmFpbnRlZCBvZnRlbiBhZ2Fpbi4gSSBnb3QgdXNlZCB0byBmZXRjaGluZyBoaW0gc3VnYXIgd2F0ZXIuIE9uY2UsIHdoZW4gaGUgd29rZSwgaGUgdG9sZCBtZSBpbiBhIGNvbnNwaXJhdG9yaWFsIHdoaXNwZXIsIOKAnFRoZXkgc2FpZCBpbnNpZGUgdGhhdCB0aGUgU2Nob29sIFJ1bGVzIENvbW1pdHRlZSBpcyBhIGN1c2h5IGpvYi4gTm8gY2xhc3NlcywgZm9vZCBhbmQgbG9kZ2luZyBpbmNsdWRlZC7igJ0KCuKAnFRoZW4gc2lnbiB1cC7igJ0KCuKAnEkgZGlkLOKAnSBoZSBzYWlkLiDigJxUaGV5IHRvbGQgbWUgdG8gZmFpbnQgZm9yIGEgdGVybSBmaXJzdC7igJ0KCuKAnFdoeT/igJ0KCuKAnFRoZXkgc2FpZCBpdOKAmXMgY2FsbGVkIGEgcHJvYmF0aW9uIHBlcmlvZC7igJ0K
+# The Room Without a Door
+
+At the east end of the third floor of the DB Academy Museum, there are two rooms with no doors.
+
+Four solid walls apiece, not even a window. What was inside? Nobody knew. The Academic Affairs Office said, “You are not to concern yourselves with it.” The General Affairs Office said, “That is the Academic Affairs Office’s concern.”
+
+Student Handbook, Article 41: Do not pass anything into a room without a door.
+Article 42: Do not knock on the wall.
+Article 43: Do not press your ear to the wall. They are not talking about you. Unless they are calling your name.
+Article 44: No sleeping in the library. Anyone who faints should drink sugar water upon waking.
+
+The last article was added by the school doctor. People kept fainting in the library—more than forty in a term. The doctor said it was low blood sugar. But the library didn’t allow food. How could you have low blood sugar?
+
+I had a work-study job at the museum. My deskmate Meng Chi loved the library best of all; when other people couldn’t sleep, he’d read two pages and be out cold. That day he fainted again, and I carried him on my back to the infirmary. The first thing he said when he woke was:
+
+“The School Rules Committee is up for new elections.”
+
+“The what committee?”
+
+“The one that makes the school rules. The people inside the wall.”
+
+“How do you know?”
+
+“They let me sit in.”
+
+He said there was a long table in the room with the draft school rules spread out on it, and an enamel mug on the corner still steaming. Someone took a red pen, crossed out “Do not fight,” and wrote instead “Fighting is permitted, but not in the corridor.” He told it with convincing detail. I just assumed he was dreaming.
+
+The next day, the notice board really did have new school rules: Article 45, Fighting is permitted, but not in the corridor.
+
+That night I dragged Meng Chi back up to the third floor of the museum and pressed my ear to the wall. Old Liu, the night watchman, was just tucking a sheet of paper against the base of the wall. When he saw us coming, he held up one finger, knocked three times on the wall, and left.
+
+Sure enough, there were voices inside.
+
+“What do we write for the next one?”
+
+“Write: Don’t press your ear to the wall.”
+
+“Already did. Article 43.”
+
+“Then write: Don’t ask why.”
+
+“That’s a good one.”
+
+Meng Chi lowered his voice and called into the wall—the rules only forbade knocking, not shouting: “What exactly do you people do?”
+
+Inside, everything went still for a moment.
+
+“We’re the Academic Affairs Office.”
+
+“Isn’t the Academic Affairs Office in the South Building?”
+
+“The one in the South Building handles the students. We handle the school rules.”
+
+“Is there a difference?”
+
+“There is. They manage us, and we manage you.”
+
+I couldn’t help asking, “Then why don’t you come out?”
+
+The person inside sighed. “Where’s the door?”
+
+“…Then how did you get in in the first place?”
+
+“We’d like to know that too.”
+
+The next day, another article appeared on the notice board: Article 46, Don’t ask why.
+
+Meng Chi said, “They do take advice.”
+
+A few days later came Article 47: Do not linger on the third floor at night. So we stopped going.
+
+Later on, Meng Chi fainted often again. I got used to fetching him sugar water. Once, when he woke, he told me in a conspiratorial whisper, “They said inside that the School Rules Committee is a cushy job. No classes, food and lodging included.”
+
+“Then sign up.”
+
+“I did,” he said. “They told me to faint for a term first.”
+
+“Why?”
+
+“They said it’s called a probation period.”

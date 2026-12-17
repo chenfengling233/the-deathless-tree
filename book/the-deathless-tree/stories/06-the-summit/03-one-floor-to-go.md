@@ -1,1 +1,44 @@
-IyBPbmUgRmxvb3IgdG8gR28KCk9sZCBRdSBzZXQgb3V0IGluIHRoZSB5ZWFyIGhlIHJldGlyZWQuIEhlIHRvbGQgaGlzIHdpZmUgdGhhdCBldmVyeSBvdGhlciBmaXJzdCBoYWQgYmVlbiB0YWtlbjsgdGhlIHRvcCBvZiB0aGUgdG93ZXIgd2FzIHN0aWxsIG9wZW4uCuKAnENhbiB5b3UgbWFrZSBpdCB1cD/igJ0K4oCcV29u4oCZdCBrbm93IHRpbGwgSeKAmW0gdXAgdGhlcmUu4oCdCgpGb3IgdGhlIGZpcnN0IHR3byB5ZWFycyBoZSBjb3VudGVkIGZsb29ycy4gQXQgYSB0aG91c2FuZCBoZSBjYXJ2ZWQg4oCcdGhvdXNhbmTigJ0gaW50byB0aGUgaGFuZHJhaWwuIFdoZW4gaGUgc2V0IG91dCB0aGUgbmV4dCBkYXksIHRoYXQg4oCcdGhvdXNhbmTigJ0gd2FzIGx5aW5nIGF0IGhpcyBmZWV0LgpUaGUgdGhpcmQgeWVhciBoZSBzd2l0Y2hlZCB0byBjb3VudGluZyBkYXlzLiBUaGUgZmlmdGggeWVhciBoZSBzdG9wcGVkIGNvdW50aW5nIGRheXMgdG9vLCBhbmQgb25seSBhc2tlZC4KVGhlIGZpcnN0IHBlcnNvbiB0byB0ZWxsIGhpbSDigJxPbmUgZmxvb3IgdG8gZ2/igJ0gd2FzIGEgY29iYmxlci4gVGhlIG1hbiBkaWRu4oCZdCBldmVuIHJhaXNlIGhpcyBoZWFkLiBPbGQgUXUgdGhhbmtlZCBoaW0gYW5kIHdhbGtlZCBvbi4KSGUgYXNrZWQgdGhlIHdhdGVyIHNlbGxlcjog4oCcSXMgdGhlIHRvcCBzdGlsbCBmYXI/4oCdCuKAnE9uZSBmbG9vciB0byBnby7igJ0KSGUgYXNrZWQgdGhlIHdhdGNoIHJlcGFpcmVyOiDigJxPbmUgZmxvb3IgdG8gZ28u4oCdCkhlIGFza2VkIHRoZSBvbmUgaG9sZGluZyBhIGNhdDog4oCcT25lIGZsb29yIHRvIGdvLuKAnQpIZSBhc2tlZCBhIGNoaWxkIHdobyBoYWQgb25seSBqdXN0IGxlYXJuZWQgdG8gd2FsaywgYW5kIHRoZSBjaGlsZCBhbnN3ZXJlZCB0b286IOKAnE9uZSBmbG9vciB0byBnby7igJ0KCkJ5IHRoZSBzZXZlbnRoIHllYXIgT2xkIFF1IGRpZG7igJl0IGhhdmUgdG8gb3BlbiBoaXMgbW91dGguIFRoZSBtb21lbnQgaGUgc3Rvb2QgYmVmb3JlIHNvbWVvbmUsIHRoZXkgYW5zd2VyZWQgZmlyc3Q6IOKAnE9uZSBmbG9vciB0byBnby7igJ0KSGUgdHJpZWQgZ29pbmcgZG93bi4gQWZ0ZXIgb25lIGZsb29yIGhlIGFza2VkIHNvbWVvbmU6IOKAnFdoaWNoIGZsb29yIGlzIHRoaXM/4oCdIFRoZSBhbnN3ZXI6IOKAnERvbuKAmXQga25vdy4gT25lIGZsb29yIHRvIGdvLuKAnSBIZSB0dXJuZWQgYXJvdW5kIGFuZCB3ZW50IGJhY2sgdXAuCgpTZXZlbiBwYWlycyBvZiBzaG9lcy4gSGlzIGtuZWVzIGFjaGVkIHdoZW5ldmVyIHRoZSBza3kgdHVybmVkIGdyZXkuIFRoZSBzaG9lbWFrZXIgc2FpZCBoZSBoYWQgbmV2ZXIgc2VlbiBzaG9lcyB3b3JuIGxpa2UgdGhhdDogdGhlIHVwcGVycyBzdGlsbCBnb29kLCB0aGUgc29sZXMgZ29uZS4KSGlzIHdpZmUgc2V3ZWQgaGltIGEgcGFpciBvZiBpbnNvbGVzIGV2ZXJ5IHllYXIuIEhlIGNvdWxkbuKAmXQgYmVhciB0byB1c2UgdGhlbSBhbmQga2VwdCB0aGVtIGFsbCBpbiBoaXMgYnVuZGxl4oCUbmluZSBwYWlycywgbm90IG9uZSB0b3VjaGVkLgrigJxJ4oCZbGwgcHV0IHRoZW0gaW4gd2hlbiBJIGdldCB0byB0aGUgdG9wLOKAnSBoZSBzYWlkLgpIaXMgd2lmZSBhc2tlZDog4oCcQXQgdGhlIHRvcCwgd2hhdCB3aWxsIHlvdSBuZWVkIHNob2VzIGZvcj/igJ0KSGUgaGFkIG5vIGFuc3dlci4KCk9uY2UgaGUgZmVsbCBhdCBhIHR1cm4gYW5kIGxheSB0aGVyZSBmb3IgYSBsb25nIHdoaWxlLiBXaGVuIGhlIGNhbWUgdG8gaGUgZmVsdCBmb3IgaGlzIHNob2VzIGZpcnN0LCB0aGVuIGxvb2tlZCB1cOKAlHRoZSBzdGFpcnMgd2VyZSBzdGlsbCB0aGVyZSwgc28gaGUgd2VudCBvbi4KQXQgbmlnaHQgaGUgZHJlYW1lZCBoZSByZWFjaGVkIHRoZSB0b3AuIEEgc2lnbiBzdG9vZCB0aGVyZSwgYW5kIGl0IHNhaWQgdGhlIHNhbWUgd29yZHM6IE9uZSBmbG9vciB0byBnby4gSGUgd29rZSBhbmQgY2xpbWJlZCBhbm90aGVyIGZsb29yIGluIHRoZSBkYXJrLgpPbmNlIGhlIGhlYXJkIGhpbXNlbGYgbXV0dGVyaW5nIOKAnE9uZSBmbG9vciB0byBnb+KAnSB0b28uIFRoZXJlIHdhcyBub2JvZHkgYmVzaWRlIGhpbS4gSGUgbGF1Z2hlZCBmb3IgYSBsb25nIHRpbWUsIGFuZCB0aGVuLCBzdGlsbCBsYXVnaGluZywgYnVyaWVkIGhpcyBmYWNlIGluIGhpcyBrbmVlcy4KCkluIHRoZSBhdXR1bW4gb2YgaGlzIG5pbnRoIHllYXIgaGUgc2F0IGRvd24gYXQgYSBzb3VwIHN0YWxsLiBUaGUgc3RhbGwga2VlcGVyLCBBdW50IFpoYW5nLCBsYWRsZWQgaGltIGEgYm93bCBvZiByYWRpc2ggc291cC4K4oCcTG9va2luZyBmb3Igc29tZXRoaW5nP+KAnQrigJxMb29raW5nIGZvciB0aGUgdG9wLuKAnQrigJxXaGF0IGRvZXMgdGhlIHRvcCBsb29rIGxpa2U/4oCdCk9sZCBRdSBvcGVuZWQgaGlzIG1vdXRoLiBOaW5lIHllYXJzLCBhbmQgbm8gb25lIGhhZCBhc2tlZCBoaW0gdGhhdC4K4oCcSSBkb27igJl0IGtub3cu4oCdCuKAnFlvdSBkb27igJl0IGtub3cgYW5kIHlvdeKAmXJlIHN0aWxsIGxvb2tpbmc/4oCdCuKAnFRoZXkgYWxsIHNheSBvbmUgZmxvb3IgdG8gZ28u4oCdCkF1bnQgWmhhbmcga25vY2tlZCBoZXIgbGFkbGUgYWdhaW5zdCB0aGUgcmltIG9mIHRoZSBwb3QuIOKAnEnigJl2ZSBoYWQgdGhpcyBzdGFsbCBmb3IgbmluZSB5ZWFycy4gSeKAmXZlIHNlZW4gdGhlbSBnbyB1cCBhbmQgY29tZSBkb3duLCBhbmQgSeKAmXZlIG5ldmVyIHNlZW4gYW55b25lIGdldCB0byB0aGUgdG9wLiBZb3UgYXNrIHRoZW3igJR3aG8gZG8gdGhleSBhc2s/4oCdCgpPbGQgUXUgc2FpZCBub3RoaW5nLiBUd28gc2xpY2VzIG9mIHJhZGlzaCBmbG9hdGVkIG9uIHRoZSBzb3VwOyBoZSBibGV3IG9uIHRoZW0sIG5vdCBpbiBhIGh1cnJ5IHRvIGRyaW5rLiBOaW5lIHllYXJzLCBhbmQgaGUgaGFkIHBhc3NlZCBjb3VudGxlc3MgYm93bHMgb2Ygc291cDsgdGhpcyB3YXMgdGhlIGZpcnN0IHRpbWUgaGUgaGFkIHNhdCBkb3duIGFuZCBmaW5pc2hlZCBvbmUuCldoZW4gaGUgaGFkIGZpbmlzaGVkLCBoZSB0b29rIG91dCB0aGUgbm90ZWJvb2sgZmlsbGVkIHdpdGggZmxvb3JzLCB0dXJuZWQgdG8gdGhlIGxhc3QgcGFnZSwgYW5kIGFkZGVkIGEgbGluZTog4oCcWWVhciBuaW5lLCBhdXR1bW4uIFNvdXAgc3RhbGwsIEF1bnQgWmhhbmcsIHJhZGlzaCBzb3VwLiBUb28gbXVjaCBzYWx0LuKAnQpUaGVuIGhlIHN0b29kIHVwIGFuZCB3ZW50IG9uIHVwLgoKQSB5b3VuZyBmZWxsb3cgY2FtZSB1cCBmcm9tIGJlbG93LCBvdXQgb2YgYnJlYXRoOiDigJxVbmNsZSwgb25lIGZsb29yIHRvIGdvP+KAnQrigJxPbmUgZmxvb3IgdG8gZ28s4oCdIHNhaWQgT2xkIFF1LiBIZSBwYXVzZWQsIHRoZW4gYWRkZWQ6IOKAnFRoZXJl4oCZcyBhIHNvdXAgc3RhbGwgb24gdGhpcyBmbG9vci4gSXTigJlzIHNhbHR5LuKAnQo=
+# One Floor to Go
+
+Old Qu set out in the year he retired. He told his wife that every other first had been taken; the top of the tower was still open.
+“Can you make it up?”
+“Won’t know till I’m up there.”
+
+For the first two years he counted floors. At a thousand he carved “thousand” into the handrail. When he set out the next day, that “thousand” was lying at his feet.
+The third year he switched to counting days. The fifth year he stopped counting days too, and only asked.
+The first person to tell him “One floor to go” was a cobbler. The man didn’t even raise his head. Old Qu thanked him and walked on.
+He asked the water seller: “Is the top still far?”
+“One floor to go.”
+He asked the watch repairer: “One floor to go.”
+He asked the one holding a cat: “One floor to go.”
+He asked a child who had only just learned to walk, and the child answered too: “One floor to go.”
+
+By the seventh year Old Qu didn’t have to open his mouth. The moment he stood before someone, they answered first: “One floor to go.”
+He tried going down. After one floor he asked someone: “Which floor is this?” The answer: “Don’t know. One floor to go.” He turned around and went back up.
+
+Seven pairs of shoes. His knees ached whenever the sky turned grey. The shoemaker said he had never seen shoes worn like that: the uppers still good, the soles gone.
+His wife sewed him a pair of insoles every year. He couldn’t bear to use them and kept them all in his bundle—nine pairs, not one touched.
+“I’ll put them in when I get to the top,” he said.
+His wife asked: “At the top, what will you need shoes for?”
+He had no answer.
+
+Once he fell at a turn and lay there for a long while. When he came to he felt for his shoes first, then looked up—the stairs were still there, so he went on.
+At night he dreamed he reached the top. A sign stood there, and it said the same words: One floor to go. He woke and climbed another floor in the dark.
+Once he heard himself muttering “One floor to go” too. There was nobody beside him. He laughed for a long time, and then, still laughing, buried his face in his knees.
+
+In the autumn of his ninth year he sat down at a soup stall. The stall keeper, Aunt Zhang, ladled him a bowl of radish soup.
+“Looking for something?”
+“Looking for the top.”
+“What does the top look like?”
+Old Qu opened his mouth. Nine years, and no one had asked him that.
+“I don’t know.”
+“You don’t know and you’re still looking?”
+“They all say one floor to go.”
+Aunt Zhang knocked her ladle against the rim of the pot. “I’ve had this stall for nine years. I’ve seen them go up and come down, and I’ve never seen anyone get to the top. You ask them—who do they ask?”
+
+Old Qu said nothing. Two slices of radish floated on the soup; he blew on them, not in a hurry to drink. Nine years, and he had passed countless bowls of soup; this was the first time he had sat down and finished one.
+When he had finished, he took out the notebook filled with floors, turned to the last page, and added a line: “Year nine, autumn. Soup stall, Aunt Zhang, radish soup. Too much salt.”
+Then he stood up and went on up.
+
+A young fellow came up from below, out of breath: “Uncle, one floor to go?”
+“One floor to go,” said Old Qu. He paused, then added: “There’s a soup stall on this floor. It’s salty.”

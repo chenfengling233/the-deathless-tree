@@ -1,1 +1,61 @@
-IyBJZiB0aGUgUGVvcGxlIG9mIHRoZSBGaXJzdCBMYXllciBLbmV3CgpUaGF0IGFmdGVybm9vbiBhdCB0aHJlZSBvJ2Nsb2NrLCBldmVyeSBsb3Vkc3BlYWtlciBpbiBDaXR5IEEgd2VudCBvZmYgYXQgb25jZS4KCkEgbWFuJ3Mgdm9pY2UsIHVuaHVycmllZDog4oCcSGVsbG/igJRjYW4geW91IGhlYXIgbWU/4oCdCgrigJxJJ20gdGhlIG9uZSB3aG8gd3JvdGUgeW91LiBZb3UgbGl2ZSBpbnNpZGUgYSBzaW11bGF0aW9uLiBUaGUgc2ltdWxhdGlvbiBpcyBjYWxsZWQgVGhlIERlYXRobGVzcyBUcmVlLuKAnQoKRXZlcnlvbmUgaW4gdGhlIHN0cmVldCBmcm96ZS4gU29tZSBwZW9wbGUgc2xhcHBlZCB0aGUgbG91ZHNwZWFrZXJzOyBzb21lIHJhbiBpbnRvIHRoZSBtaWRkbGUgb2YgdGhlIHJvYWQuIFRoZSBsb3Vkc3BlYWtlciB3ZW50IG9uOiDigJxJIGRpZG4ndCB3YW50IHRvIHNheSBpdC4gQnV0IEkgdGhvdWdodCBhYm91dCBpdCwgYW5kIGl0IGlzbid0IHJpZ2h0IHRvIGtlZXAgaXQgZnJvbSB5b3Uu4oCdCgrigJxXaGVyZSB5b3UgbGl2ZSB0aGVyZSdzIGEgV2FuZ3NlbmRlLCBhIFRoaXJ0eS1Ud28tWWVhciBDaXR5LCBhbmQgYSBIdW1hbiBTZWxlY3Rpb24gZXZlcnkgRnJpZGF5IG5pZ2h0LiBJIGtub3cgYWxsIG9mIHRoYXQuIEFuZCBvbmUgbW9yZSB0aGluZzogd2hhdGV2ZXIgeW91IGJlbGlldmUgY29tZXMgdHJ1ZS4gRG9uJ3QgYXNrIHdoeeKAlHRoYXQncyBob3cgaXQncyB3cml0dGVuLuKAnQoK4oCcQWxsIHJpZ2h0LiBNeSBmcmllbmQncyBjYWxsaW5nIG1lIHRvIGVhdCBub29kbGVzLuKAnQoKQSBzb25nIGNhbWUgb3ZlciB0aGUgbG91ZHNwZWFrZXJzLiBXaGVuIGl0IGVuZGVkLCB0aGVyZSB3YXMgbm8gc291bmQgYXQgYWxsLgoKVGhlIGNvcHkgb2YgVGhlIERlYXRobGVzcyBUcmVlIGluIHRoZSBjb3JuZXIgb2YgdGhlIGJvb2tzdG9yZSBoYWQgc2F0IHRoZXJlIGZvciBoYWxmIGEgeWVhciB3aXRoIG5vYm9keSBwYXlpbmcgaXQgYW55IG1pbmQuIE5vdyB0aGUgd2hvbGUgY2l0eSB3YXMgdHVybmluZyBpdHMgcGFnZXMuIFNvbWVvbmUgdHVybmVkIHRvIHRoZSBmaXJzdCBwYWdlIGFuZCByZWFkIGFsb3VkOiDigJxUbyBteSBvbmx5IGZyaWVuZOKApiBkb24ndCBjYWxsIHRoZSBwb2xpY2UsIGRvbid0IGV4YW1pbmUgdGhlIGJyYWtlcy7igJ0gU29tZW9uZSB0dXJuZWQgdG8gdGhlIGxhc3QgcGFnZTogYmxhbmsuCgrigJxTbyBpdCBpc24ndCBhIG5vdmVsLuKAnQoKVGhhdCBhZnRlcm5vb24sIG5vYm9keSBpbiBDaXR5IEEgZGlkIGFueSB3b3JrLiBCeSBldmVuaW5nLCBzb21lb25lIGdvdCBodW5ncnksIGFuZCBvbmx5IHRoZW4gZGlkIHBlb3BsZSBzdGFydCBjb29raW5nLgoKU29tZW9uZSBjdXJzZWQ6IOKAnFdoYXQgcmlnaHQgZG9lcyBoZSBoYXZlIHRvIHdyaXRlIHVzP+KAnSBUaGUgcGVyc29uIGJlc2lkZSB0aGVtIHNhaWQ6IOKAnEhlIHdyb3RlIHVzLiBIZSBqdXN0IHNwb2tlIHRvIHVzLuKAnSDigJxJcyB0aGF0IHRoZSBzYW1lIHRoaW5nP+KAnQoKU29tZSBkaWRuJ3QgYmVsaWV2ZSBpdC4gQSBtYW4gcG9pbnRlZCBhdCB0aGUgZm91bnRhaW46IOKAnElmIGl0IHJlYWxseSBpcyBhIHByb2dyYW0sIHRoZW4gdHVybiBpbnRvIHNvbWV0aGluZyBmb3IgbWUgcmlnaHQgbm93IeKAnSBBbiBvbGQgd29tYW4gc2FpZDog4oCcRGlkbid0IHlvdSBqdXN0IHR1cm4gaW50byBhIGphc21pbmUgbGFzdCBGcmlkYXk/4oCdIFRoZSBtYW4gc2FpZCBubyBtb3JlLgoKQmVmb3JlIGRhcmssIGEgbG9uZyBxdWV1ZSBmb3JtZWQgb3V0c2lkZSB0aGUgVGltZSBBeGlzIENvbXBhbnkuIFNvbWVvbmUgd2FudGVkIGEgcmVmdW5kIG9uIHRoZSBDaXR5IEIgdG9sbDsgc29tZW9uZSBhc2tlZCB3aGV0aGVyIHRoZSBUaGlydHktVHdvLVllYXIgQ2l0eSB3YXMgdXNpbmcgdXMgdG8gZG8gaXRzIHN1bXMuIFRoZSBjbGVyayBhdCB0aGUgd2luZG93IHNhaWQ6IOKAnFRoYXTigKYgbm9ib2R5IGhhcyBldmVyIGFza2VkIGJlZm9yZS7igJ0g4oCcQmVmb3JlLCBub2JvZHkga25ldy7igJ0g4oCcVGhlbiBmaWxsIGluIGEgZm9ybSBmaXJzdC7igJ0KClRoYXQgZGF5IHdhcyBhIEZyaWRheS4gQXQgZWlnaHQgdGhhdCBldmVuaW5nLCB0aGUgbGFtcHMgaW4gdGhlIHNxdWFyZSBsaXQgdXAgb24gdGltZS4gVGhlIGJyb2FkY2FzdCByZWFkIG91dCBhcyB1c3VhbDog4oCcQ2l0aXplbnMsIHRoaXMgd2VlaydzIEh1bWFuIFNlbGVjdGlvbiBiZWdpbnMgbm93LuKAnQoKVGhlIHNxdWFyZSB3YXMgcGFja2VkIHdpdGggcGVvcGxlLiBOb2JvZHkgbW92ZWQuIFNvbWVvbmUgdGhyZXcgYSBrbmlmZSB0byB0aGUgZ3JvdW5kOiDigJxXZSdyZSBub3QgYWN0aW5nIGFueW1vcmUu4oCdCgpUaGUgYnJvYWRjYXN0IHJlcGVhdGVkIGl0LiBTb21lb25lIGluIHRoZSBjcm93ZCBzaG91dGVkOiDigJxXZSBrbm93IeKAnSBUaGVuIHRoZSB3aG9sZSBzcXVhcmUgd2FzIHNob3V0aW5nOiDigJxXZSBrbm93IeKAnQoKVGhlIGJyb2FkY2FzdCB3ZW50IHNpbGVudC4gVGhlIGxhbXBzIHN0YXllZCBsaXQgYWxsIG5pZ2h0LCBhbmQgbm90IGEgc2luZ2xlIGphc21pbmUgYmxvb21lZC4KClRoZSBuZXh0IGRheSwgdGhlIGNpdHkgc2V0IHVwIHRoZSDigJxBZnRlciBLbm93aW5n4oCdIE9mZmljZS4gSW4gdGhyZWUgZGF5cyBpdCByZWNlaXZlZCBmb3VyIHRob3VzYW5kIGxldHRlcnM6IHNvbWUgYXNrZWQgd2hldGhlciB0aGVpciBkZWFkIGZhdGhlcnMgY291bGQgYmUgd3JpdHRlbiBiYWNrOyBzb21lIGFza2VkIHdoZXRoZXIgRnJpZGF5IGNvdWxkIGJlIGRlbGV0ZWQuCgpPdGhlcnMgcmFuIHRvIHRoZSBzcXVhcmUgYW5kIHNob3V0ZWQ6IOKAnEV2ZXJ5b25lIGJlbGlldmUgdG9nZXRoZXLigJRpdCB3b24ndCByYWluIHRvbW9ycm93IeKAnSBUaGUgbmV4dCBkYXksIHN1cmUgZW5vdWdoLCBpdCBkaWRuJ3QgcmFpbi4gRXZlcnlvbmUgd2FzIGhhcHB5IGZvciBhIHdoaWxlLCB0aGVuIGJlZ2FuIHRvIHdvcnJ5OiB3aGF0IGdvb2Qgd291bGQgbm8gcmFpbiBhbG9uZSBkbz8KCuKAnFRoZW4gYmVsaWV2ZSBzb21ldGhpbmcgYmlnZ2VyIeKAnQoK4oCcQmVsaWV2ZSB3aGF0P+KAnQoK4oCcRXZlcnlvbmUgYmVsaWV2ZSB0b2dldGhlcuKAlG5vIHdvcmsgdG9tb3Jyb3ch4oCdCgpUaGUgbmV4dCBkYXksIG1vcmUgcGVvcGxlIHdlbnQgdG8gd29yayB0aGFuIHVzdWFsLiBUaGV5IGFsbCBzYWlkOiDigJxJIGJlbGlldmVkLiBCdXQgdGhlcmUgYXJlIHNvIG1hbnkgcGVvcGxl4oCUdGhlcmUgYXJlIGJvdW5kIHRvIGJlIGEgZmV3IHdobyBkb24ndC7igJ0KCk5vYm9keSBzaG91dGVkIGluIHRoZSBzcXVhcmUgYW55bW9yZS4gTm90IGJlY2F1c2UgdGhleSBkaWRuJ3QgYmVsaWV2ZSwgYnV0IGJlY2F1c2UgdGhleSBkaWRuJ3Qga25vdyB3aGF0IHRvIGJlbGlldmUgaW4uCgpBdCBuaWdodCwgc29tZSBwZW9wbGUgc3RpbGwgcmVmdXNlZCB0byBsZWF2ZSB0aGUgZm91bnRhaW4uIEEgbGl0dGxlIGdpcmwgbG9va2VkIHVwIGF0IGhlciBtb3RoZXI6IOKAnE1vbSwgd2hhdCBpcyB0aGUgcGVyc29uIHdobyB3cm90ZSB1cyBkb2luZyByaWdodCBub3c/4oCdCgrigJxQcm9iYWJseSBlYXRpbmcgbm9vZGxlcy7igJ0KCuKAnEFuZCBhZnRlciBoZSBmaW5pc2hlcz/igJ0KCuKAnOKApkkgZG9uJ3Qga25vdy7igJ0KCuKAnFRoZW4gd2hhdCBhYm91dCBhZnRlciB3ZSBrbm93P+KAnQoKSGVyIG1vdGhlciBkcmV3IGhlciBpbiBjbG9zZXIuIFRoZSBmb3VudGFpbiBrZXB0IHJ1bm5pbmcuIFRoZSBsYW1wcyB3ZW50IG91dCBvbmUgYnkgb25lLgo=
+# If the People of the First Layer Knew
+
+That afternoon at three o'clock, every loudspeaker in City A went off at once.
+
+A man's voice, unhurried: “Hello—can you hear me?”
+
+“I'm the one who wrote you. You live inside a simulation. The simulation is called The Deathless Tree.”
+
+Everyone in the street froze. Some people slapped the loudspeakers; some ran into the middle of the road. The loudspeaker went on: “I didn't want to say it. But I thought about it, and it isn't right to keep it from you.”
+
+“Where you live there's a Wangsende, a Thirty-Two-Year City, and a Human Selection every Friday night. I know all of that. And one more thing: whatever you believe comes true. Don't ask why—that's how it's written.”
+
+“All right. My friend's calling me to eat noodles.”
+
+A song came over the loudspeakers. When it ended, there was no sound at all.
+
+The copy of The Deathless Tree in the corner of the bookstore had sat there for half a year with nobody paying it any mind. Now the whole city was turning its pages. Someone turned to the first page and read aloud: “To my only friend… don't call the police, don't examine the brakes.” Someone turned to the last page: blank.
+
+“So it isn't a novel.”
+
+That afternoon, nobody in City A did any work. By evening, someone got hungry, and only then did people start cooking.
+
+Someone cursed: “What right does he have to write us?” The person beside them said: “He wrote us. He just spoke to us.” “Is that the same thing?”
+
+Some didn't believe it. A man pointed at the fountain: “If it really is a program, then turn into something for me right now!” An old woman said: “Didn't you just turn into a jasmine last Friday?” The man said no more.
+
+Before dark, a long queue formed outside the Time Axis Company. Someone wanted a refund on the City B toll; someone asked whether the Thirty-Two-Year City was using us to do its sums. The clerk at the window said: “That… nobody has ever asked before.” “Before, nobody knew.” “Then fill in a form first.”
+
+That day was a Friday. At eight that evening, the lamps in the square lit up on time. The broadcast read out as usual: “Citizens, this week's Human Selection begins now.”
+
+The square was packed with people. Nobody moved. Someone threw a knife to the ground: “We're not acting anymore.”
+
+The broadcast repeated it. Someone in the crowd shouted: “We know!” Then the whole square was shouting: “We know!”
+
+The broadcast went silent. The lamps stayed lit all night, and not a single jasmine bloomed.
+
+The next day, the city set up the “After Knowing” Office. In three days it received four thousand letters: some asked whether their dead fathers could be written back; some asked whether Friday could be deleted.
+
+Others ran to the square and shouted: “Everyone believe together—it won't rain tomorrow!” The next day, sure enough, it didn't rain. Everyone was happy for a while, then began to worry: what good would no rain alone do?
+
+“Then believe something bigger!”
+
+“Believe what?”
+
+“Everyone believe together—no work tomorrow!”
+
+The next day, more people went to work than usual. They all said: “I believed. But there are so many people—there are bound to be a few who don't.”
+
+Nobody shouted in the square anymore. Not because they didn't believe, but because they didn't know what to believe in.
+
+At night, some people still refused to leave the fountain. A little girl looked up at her mother: “Mom, what is the person who wrote us doing right now?”
+
+“Probably eating noodles.”
+
+“And after he finishes?”
+
+“…I don't know.”
+
+“Then what about after we know?”
+
+Her mother drew her in closer. The fountain kept running. The lamps went out one by one.

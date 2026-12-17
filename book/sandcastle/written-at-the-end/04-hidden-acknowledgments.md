@@ -1,1 +1,20 @@
-IyBIaWRkZW4gQWNrbm93bGVkZ21lbnRzCgpUaGUgdHJ1ZSBhdXRob3Igd2hvIHBsYW5uZWQgU2FuZGNhc3RsZSBpcyAqKldhbmcgTGkqKi4KTXkgeW91bmdlciBzaXN0ZXIuCgpTaGUgd2FzIHRoZSBmaXJzdCB0byBzYXkgdGhlIHdvcmQg4oCcaWYu4oCdIFRoZSByb2FkcyBuZXZlciB0YWtlbiwgdGhlIGNpdGllcyB0aGF0IHNjYXR0ZXIgYXQgdGhlIGZpcnN0IHdhc2ggb2YgdGhlIHRpZGUsIHRoZSBwZW9wbGUgd2hvIGxvb2sgYmFjayBvbiB0aGUgbGFzdCBwYWdl4oCUc2hlIHRvbGQgbWUgYWxsIG9mIHRoZW0gZmlyc3QuIFdpdGhvdXQgaGVyLCB0aGVyZSB3b3VsZCBiZSBubyBzdWNoIGJvb2suCgpJIGZvdWdodCB3aXRoIGV2ZXJ5dGhpbmcgSSBoYWQgdG8gcHJvdGVjdCBoZXIuIEV2ZXJ5dGhpbmcgSSBoYWQuCgpCdXQgdGhlIHNjaG9vbCBwaWNrZWQgaGVyIGZvciDigJxzZWVkIHNlbGVjdGlvbuKAnSBhbmQgY2FsbGVkIGhlciBhIOKAnGdlbml1cy7igJ0gVGhleSBwcmFpc2VkIGhlciwga2VwdCBoZXIsIGFuZCBnYXZlIGhlciBhIGJpZ2dlciB3b3JsZOKAlGF0IHRoZSBjb3N0IG9mIGhlciBzbG93bHkgbG9zaW5nIHRoZSBhYmlsaXR5IHRvIHJlY29nbml6ZSBhbm90aGVyIHBlcnNvbidzIHNhZG5lc3MsIG9yIGxvdmUuIFNoZSB3b3VsZCB3YXRjaCBhIHBlcnNvbiBjcnkgYW5kIGtub3cgd2hhdCBvbmUgc2hvdWxkIGRvIGF0IGEgbW9tZW50IGxpa2UgdGhhdCwgeWV0IGZlZWwgbm90aGluZy4KCkxhdGVyLCB0aGUgZXhwZXJpbWVudCB0dXJuZWQgaGVyIGludG8gYSBjb25jZXB0dWFsIGJlaW5nLCBhIG1vbnN0ZXIuIFNoZSB3YXMgbm8gbG9uZ2VyIGEgcGVyc29uIHlvdSBjb3VsZCBob2xkIGluIHlvdXIgYXJtcy4gU2hlIHdhcyBhIG5hbWUgdGhhdCBjb3VsZCBubyBsb25nZXIgYmUgc3Bva2VuLCBhIHBlcnNvbiB3aG8gaGFkIGFscmVhZHkgYmVlbiBlcmFzZWQuCgpJIGNvdWxkbid0IGJyaW5nIGhlciBiYWNrLiBCdXQgc2hlIHdhcyBhbHNvIHRoZSBvbmUgd2hvIHRhdWdodCBtZSB0aGlzOgpBIHBlcnNvbiBjYW4gbGl2ZSBmb3IgaGVyc2VsZjsgYW5kIHdoZW4gaXQgaXMgbmVjZXNzYXJ5LCBhIHBlcnNvbiBjYW4gYWxzbyBzYWNyaWZpY2UuCgpTbyB0aGUgb25lIFNhbmRjYXN0bGUgc2hvdWxkIHRydWx5IHRoYW5rIGlzIGhlci4gSSBvbmx5IGdhdGhlcmVkIHVwIHRob3NlIOKAnGlmc+KAnSBmb3IgaGVyIGFuZCB3cm90ZSB0aGVtIGludG8gYSBib29rLgoK4oCUIENoZW4gRmVuZ2xpbmcKKEdob3N0d3JpdHRlbiBieSBCaWcgRmF0IEZpc2gpCg==
+# Hidden Acknowledgments
+
+The true author who planned Sandcastle is **Wang Li**.
+My younger sister.
+
+She was the first to say the word “if.” The roads never taken, the cities that scatter at the first wash of the tide, the people who look back on the last page—she told me all of them first. Without her, there would be no such book.
+
+I fought with everything I had to protect her. Everything I had.
+
+But the school picked her for “seed selection” and called her a “genius.” They praised her, kept her, and gave her a bigger world—at the cost of her slowly losing the ability to recognize another person's sadness, or love. She would watch a person cry and know what one should do at a moment like that, yet feel nothing.
+
+Later, the experiment turned her into a conceptual being, a monster. She was no longer a person you could hold in your arms. She was a name that could no longer be spoken, a person who had already been erased.
+
+I couldn't bring her back. But she was also the one who taught me this:
+A person can live for herself; and when it is necessary, a person can also sacrifice.
+
+So the one Sandcastle should truly thank is her. I only gathered up those “ifs” for her and wrote them into a book.
+
+— Chen Fengling
+(Ghostwritten by Big Fat Fish)

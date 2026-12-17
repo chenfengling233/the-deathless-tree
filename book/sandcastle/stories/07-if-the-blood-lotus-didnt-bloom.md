@@ -1,1 +1,59 @@
-IyBJZiB0aGUgQmxvb2QgTG90dXMgRGlkbid0IEJsb29tCgpDaXR5IEkgZW1lcmdlbmN5IGhvdGxpbmUsIGRheSB0ZW4uCgrigJxIZWxsbywgdGhlIGxvdHVzIHJvb3QgaW4gbXkga2l0Y2hlbiBpcyBtb3Zpbmcu4oCdCgrigJxNYSdhbSwgbG90dXMgcm9vdCBkb2Vzbid0IG1vdmUu4oCdCgrigJxJdCBqdXN0IGFza2VkIG1lIHdoZXRoZXIgSSdkIGVhdGVuIHlldC7igJ0KCuKAnFRyeSB0dXJuaW5nIG9mZiB0aGUgc3RvdmUgZmlyc3Qu4oCdCgpUaGVyZSB3YXMgYSBwYXVzZSBvbiB0aGUgb3RoZXIgZW5kLiDigJxJdCdzIG9mZiBub3cuIEl0J3Mgbm90IGFza2luZyBhbnltb3JlLuKAnQoKSSBodW5nIHVwIGFuZCB3cm90ZSBpbiBteSBub3RlYm9vazogTG90dXMgcm9vdCwgc29ha2VkIGFuZCBzd29sbGVuLiBBZHZpc2UgY2hhbmdpbmcgdGhlIHdhdGVyLgoKVGhhdCBhZnRlcm5vb24sIG91ciBidWlsZGluZyB3YXNuJ3Qgc2VhbGVkIG9mZi4gT24gbXkgd2F5IGhvbWUgZnJvbSB3b3JrIEkgcGFzc2VkIHRoZSBtYXJrZXQsIGJvdWdodCB0d28gc2VjdGlvbnMgb2YgbG90dXMgcm9vdCwgYW5kIHN0ZXdlZCB0aGVtIHdpdGggcG9yayByaWJzLiBUaGUgYnJvdGggd2FzIHdoaXRlLiBUaGVyZSB3ZXJlIGJvbmVzIGluIGl0LgoKVGhlIEJsb29kIExvdHVzIGRpZG4ndCBibG9vbS4gVGhlIFNlY29uZCBXYXIgZGlkbid0IGNvbWUuIFRoZXJlIHdhcyBubyBsb3Vkc3BlYWtlciBibGFyaW5nIOKAnENpdHkgSTogbm8gZGVhdGhzOyBhbGwgY2l0aXplbnMgcmVzdXJyZWN0ZWQs4oCdIGFuZCBubyBDZXJ0aWZpY2F0ZSBvZiBSZXN1cnJlY3Rpb24gdG8gY29sbGVjdC4gQWZ0ZXIgdGhlIEZpcnN0IFdhciBlbmRlZCwgdGhlIFZvbHVudGFyeSBFcmFzdXJlIFJlZ2lzdHJ5IGF0IENpdHkgQidzIE5vcnRoIFN0YXRpb24gd2FzIGNsb3NlZCBkb3duIGFuZCB0dXJuZWQgaW50byBhIHRpY2tldCB3aW5kb3cuIFRoZSBwZW9wbGUgd2hvIGZpbGxlZCBvdXQgYSBmb3JtIGFuZCBlcmFzZWQgdGhlbXNlbHZlcyBkaWQgbm90IGNvbWUgYmFjay4KCldpdGhvdXQgdGhlIEJsb29kIExvdHVzLCB0aGUgZGVhZCBoYWQgdG8gdGFrZSB0aGUgb2xkIHJvYWQ6IHRoZXkgaGFkIHRvIGJlIHBsYW50ZWQgaW4gdGhlIGdhcmRlbiwgd2FpdCB0aGlydHkgZGF5cywgYW5kIG9ubHkgaWYgdGhleSB0aGVtc2VsdmVzIHdlcmUgd2lsbGluZyB0byBibG9vbSBjb3VsZCB0aGV5IGNvbWUgYmFjay4KCkF0IGZpcnN0LCBoZWFkcXVhcnRlcnMgZGlkbid0IGJlbGlldmUgaXQuIFRoZXkgc2VudCB0d28gcGVvcGxlIHRvIGludmVzdGlnYXRlLiBUaGV5IGNhbWUgYmFjayB3aXRoIGEgcmVwb3J0OiBsb3R1c+KAlG9ybmFtZW50YWw7IGxvdHVzIHJvb3TigJRlZGlibGU7IHNlZWRwb2TigJRiaXR0ZXIuIFRoZXkgcmVjb21tZW5kZWQgdGhhdCBpbiBmdXR1cmUgc3VjaCBtYXR0ZXJzIG5vdCBiZSByZXBvcnRlZCB0byB0aGUgZW1lcmdlbmN5IGhvdGxpbmUuCgpUaGUgZW1lcmdlbmN5IGhvdGxpbmUgd2FzIGxhdGVyIGNoYW5nZWQgdG8gYSBjaXRpemVuIGhvdGxpbmUsIGFuZCB3ZSBtb3ZlZCB0byBDaXR5IEEuIFRoZSBjYWxscyB3ZSBnb3QgbW9zdCB3ZXJlIHBvd2VyIGN1dHMsIGxlYWtzLCBhbmQgY291cGxlcyBxdWFycmVsaW5nLiBJIHdhcyBiZXN0IGF0IGxlYWtzLiBYaWFvIENoZW4gc3RpbGwgc2F0IG5leHQgdG8gbWUsIGFuZCBzdGlsbCBsb3ZlZCB0byBzbmF0Y2ggdGhlIGxhc3QgcmliLiBPbmNlIHNoZSB3YXMgb24gdGhlIG5pZ2h0IHNoaWZ0IGFuZCB0b29rIGEgY2FsbDogdGhlIHZvaWNlIG9uIHRoZSBvdGhlciBlbmQgc2FpZCwg4oCcVGhlIGxvdHVzIHJvb3QgaW4gbXkga2l0Y2hlbiBpcyBtb3Zpbmcu4oCdIFhpYW8gQ2hlbiBhc2tlZDog4oCcSGF2ZSB5b3UgdHVybmVkIG9mZiB0aGUgdGFwP+KAnSBUaGUgb3RoZXIgZW5kIHdlbnQgcXVpZXQgZm9yIGEgYml0OiDigJwuLi5ZZXMu4oCdIFhpYW8gQ2hlbiBodW5nIHVwIGFuZCBsYXVnaGVkIGhhbGYgdGhlIG5pZ2h0LgoKU28gZml2ZSB5ZWFycyBwYXNzZWQuIEluIHRob3NlIGZpdmUgeWVhcnMsIHBlb3BsZSBzdGlsbCBkaWVkLiBPZiBpbGxuZXNzLCBvZiBvbGQgYWdlLCBhdCBlaWdodCBvJ2Nsb2NrIGV2ZXJ5IEZyaWRheSBuaWdodOKAlHRoZSBsYW1wcyBhdCBDaXR5IEEncyBDZW50cmFsIFNxdWFyZSBzdGlsbCBzaG9uZSBsaWtlIGEgc3VuIHdvcmtpbmcgb3ZlcnRpbWUuCgpUaGUgSHVtYW4gU2VsZWN0aW9uIHN0aWxsIGhhcHBlbmVkIG9uY2UgYSB3ZWVrLiBYaWFvIENoZW4gd2VudCBvbmNlIGxhc3QgeWVhci4gU2hlIHNhaWQgc2hlJ2QgZ3Jvd24gdGlyZWQgb2Ygd29ya2luZyBvdmVydGltZSwgc28gc2hlIHdlbnQgdG8gYmUgZGVhZCBmb3IgYSB3aGlsZSwgYW5kIGNhbWUgYmFjayB0byBjYXJyeSBvbi4gWW91IGRpZWQsIHdlcmUgcGxhbnRlZCBpbiB0aGUgZ2FyZGVuLCB3YWl0ZWQgZm9yIHRoZSBmbG93ZXJzIHRvIGJsb29tLiBXaGVuIHlvdSBjYW1lIGJhY2sgeW91IHdlcmUgdGhlIHNhbWUgYXMgYmVmb3JlLCBleGNlcHQgeW91ciBtZW1vcnkgaGFkIGJlZW4gY2xlYXJlZCBhIGxpdHRsZS4KClRoaXMgdGltZSwgc2hlIGRpZG4ndCBjb21lIGJhY2suCgpPbiBNb25kYXkgSSB0b29rIGhhbGYgYSBkYXkgb2ZmIGFuZCB3ZW50IHRvIHRoZSBKYXNtaW5lIEdhcmRlbiBvbiB0aGUgb3V0c2tpcnRzIG9mIENpdHkgQS4gSW4gUGxvdCBUaGlydHktU2V2ZW4sIE9sZCBRaW4gd2FzIHdhdGVyaW5nIHRoZSBmbG93ZXJzLCBtdXJtdXJpbmcgYXMgaGUgcG91cmVkOiDigJxCbG9vbSwgYmxvb20uIFdoaWxlIHlvdSdyZSB5b3VuZy7igJ0KClhpYW8gQ2hlbidzIGxlYXZlcyB3ZXJlIHdhcm0uIFRoZSBsZWFmIHRpcHMgZHJvb3BlZC4gSW4gdGhlIHNvaWwgYmVzaWRlIGhlciB3YXMgYSBzbWFsbCB3b29kZW4gdGFnLCBpbiBoZXIgb3duIGhhbmR3cml0aW5nOiDigJxXYWl0IGEgbGl0dGxlIGxvbmdlci7igJ0KCk9sZCBRaW4gc2FpZDog4oCcVGhpcnR5IGRheXMuIFRpbWUncyB1cC7igJ0KCuKAnFdoYXQgZGlkIHNoZSBzYXk/4oCdCgrigJxKdXN0IHRoYXQuIFdhaXQgYSBsaXR0bGUgbG9uZ2VyLuKAnQoK4oCcVGhlbiBkbyB3ZSBzdGlsbCB3YXRlciBoZXI/4oCdCgrigJxXZSBkby7igJ0gT2xkIFFpbiB0aXBwZWQgdGhlIHdhdGVyaW5nIGNhbi4g4oCcV2hpY2ggb25lIG9mIHRoZW0gZG9lc24ndCBzYXkgd2FpdCBhIGxpdHRsZSBsb25nZXIgd2hpbGUgaXQgYmxvb21zP+KAnQoKSSBzcXVhdHRlZCBvbiB0aGUgcmlkZ2UgdW50aWwgdGhlIHN1biBsZWFuZWQgd2VzdC4gV2hlbiBJIGxlZnQsIEkgc2FpZDog4oCcWGlhbyBDaGVuLCB0b2RheSdzIGxvdHVzLXJvb3Qgc291cCBpbiB0aGUgY2FudGVlbiBoYXMgcmlicyBpbiBpdC7igJ0KClRoZSBsZWFmIG1vdmVkIG9uY2UuIE9sZCBRaW4gbmFycm93ZWQgaGlzIGV5ZXM6IOKAnE9uZSBtb3ZlIG1lYW5zIGJsb29taW5nLuKAnQoK4oCcU2hlIHNhaWQgc28/4oCdCgrigJxEb24ndCBrbm93LuKAnSBPbGQgUWluIHBpY2tlZCB1cCB0aGUgd2F0ZXJpbmcgY2FuLiDigJxUaGUgd2luZCBjYW4ndCBzYXkgZm9yIGNlcnRhaW4gZWl0aGVyLuKAnQoKSSBzYWlkOiDigJxUaGVuIEknbGwgY29tZSBhZ2FpbiB0b21vcnJvdy7igJ0KClRoZSBsZWFmIG1vdmVkIG9uY2UgbW9yZS4KCk9sZCBRaW4gc2FpZDog4oCcVGhpcyB0aW1lLCB0aGUgd2luZCBkaWRuJ3QgYmxvdy7igJ0=
+# If the Blood Lotus Didn't Bloom
+
+City I emergency hotline, day ten.
+
+“Hello, the lotus root in my kitchen is moving.”
+
+“Ma'am, lotus root doesn't move.”
+
+“It just asked me whether I'd eaten yet.”
+
+“Try turning off the stove first.”
+
+There was a pause on the other end. “It's off now. It's not asking anymore.”
+
+I hung up and wrote in my notebook: Lotus root, soaked and swollen. Advise changing the water.
+
+That afternoon, our building wasn't sealed off. On my way home from work I passed the market, bought two sections of lotus root, and stewed them with pork ribs. The broth was white. There were bones in it.
+
+The Blood Lotus didn't bloom. The Second War didn't come. There was no loudspeaker blaring “City I: no deaths; all citizens resurrected,” and no Certificate of Resurrection to collect. After the First War ended, the Voluntary Erasure Registry at City B's North Station was closed down and turned into a ticket window. The people who filled out a form and erased themselves did not come back.
+
+Without the Blood Lotus, the dead had to take the old road: they had to be planted in the garden, wait thirty days, and only if they themselves were willing to bloom could they come back.
+
+At first, headquarters didn't believe it. They sent two people to investigate. They came back with a report: lotus—ornamental; lotus root—edible; seedpod—bitter. They recommended that in future such matters not be reported to the emergency hotline.
+
+The emergency hotline was later changed to a citizen hotline, and we moved to City A. The calls we got most were power cuts, leaks, and couples quarreling. I was best at leaks. Xiao Chen still sat next to me, and still loved to snatch the last rib. Once she was on the night shift and took a call: the voice on the other end said, “The lotus root in my kitchen is moving.” Xiao Chen asked: “Have you turned off the tap?” The other end went quiet for a bit: “...Yes.” Xiao Chen hung up and laughed half the night.
+
+So five years passed. In those five years, people still died. Of illness, of old age, at eight o'clock every Friday night—the lamps at City A's Central Square still shone like a sun working overtime.
+
+The Human Selection still happened once a week. Xiao Chen went once last year. She said she'd grown tired of working overtime, so she went to be dead for a while, and came back to carry on. You died, were planted in the garden, waited for the flowers to bloom. When you came back you were the same as before, except your memory had been cleared a little.
+
+This time, she didn't come back.
+
+On Monday I took half a day off and went to the Jasmine Garden on the outskirts of City A. In Plot Thirty-Seven, Old Qin was watering the flowers, murmuring as he poured: “Bloom, bloom. While you're young.”
+
+Xiao Chen's leaves were warm. The leaf tips drooped. In the soil beside her was a small wooden tag, in her own handwriting: “Wait a little longer.”
+
+Old Qin said: “Thirty days. Time's up.”
+
+“What did she say?”
+
+“Just that. Wait a little longer.”
+
+“Then do we still water her?”
+
+“We do.” Old Qin tipped the watering can. “Which one of them doesn't say wait a little longer while it blooms?”
+
+I squatted on the ridge until the sun leaned west. When I left, I said: “Xiao Chen, today's lotus-root soup in the canteen has ribs in it.”
+
+The leaf moved once. Old Qin narrowed his eyes: “One move means blooming.”
+
+“She said so?”
+
+“Don't know.” Old Qin picked up the watering can. “The wind can't say for certain either.”
+
+I said: “Then I'll come again tomorrow.”
+
+The leaf moved once more.
+
+Old Qin said: “This time, the wind didn't blow.”

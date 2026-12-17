@@ -1,1 +1,51 @@
-IyBDaXR5IEcKCkNpdHkgRyBoYWQgb3ZlciB0aHJlZSBodW5kcmVkIGJpb3RlY2ggY29tcGFuaWVzLCBjcm93ZGVkIG9udG8gdHdvIHN0cmVldHMuIEVhY2ggc2lnbiB3YXMgYmlnZ2VyIHRoYW4gdGhlIGxhc3Q6IHRob3NlIHRoYXQgbW9kaWZpZWQgcmljZSwgdGhvc2UgdGhhdCBtb2RpZmllZCBmaXNoLCB0aG9zZSB0aGF0IG1vZGlmaWVkIHBlb3BsZS4gSSBkZWxpdmVyZWQgcGFja2FnZXMgb24gdGhvc2UgdHdvIHN0cmVldHMgZm9yIHNpeCB5ZWFycywgYW5kIHdoYXQgSSBkZWxpdmVyZWQgbW9zdCB3YXMgaWNlIHBhY2tzLgoKQXQgdGhlIGVuZCBvZiB0aGUgc3RyZWV0IHdhcyBhIHNtYWxsIGNvbXBhbnkgd2l0aCBhIHN0b3JlZnJvbnQgb25seSBoYWxmIGEgc2hvcCB3aWRlLiBUd28gd29yZHMgb24gaXRzIHNpZ246IENvbnRyb2wuCgpUaGUgb3duZXIncyBzdXJuYW1lIHdhcyBIZS4gSGUgYWNjZXB0ZWQgcGFyY2VscyBjYXJlZnVsbHksIG9wZW5pbmcgZWFjaCBvbmUgdG8gbG9vazog4oCcSGFzIGl0IGFycml2ZWQ/4oCdCgpUaGUgYm94ZXMgaGVsZCBhbGwgc29ydHMgb2YgdGhpbmdzOiBhIHNtYWxsIGJhZyBvZiBzb2lsLCBhIGJvdHRsZSBvZiB0YXAgd2F0ZXIsIGEgY2xpcHBpbmcgb2YgZmluZ2VybmFpbHMsIGhhbGYgYW4gb2xkIHNjcmFwIG9mIGNsb3RoLiBUaGUgc2VuZGVyIGFkZHJlc3NlcyBjYW1lIGZyb20gZmFyIGFuZCB3aWRlLCBhbmQgaW4gdGhlIHNlbmRlciBjb2x1bW4gc29tZSB3cm90ZSBhIG5hbWUsIHNvbWUgd3JvdGUg4oCcbXkgbW9tLuKAnQoKT25jZSBpdCB3YXMgYSB0aW4gYm94IHdpdGggaGFsZiBhIGJveCBvZiByb2FzdGVkIHJpY2UgaW5zaWRlLiBQcmVzc2VkIGFnYWluc3QgdGhlIGJvdHRvbSB3YXMgYSBzbGlwIG9mIHBhcGVyOiDigJxVbm1vZGlmaWVkLiBNeSBncmFuZG1hIGZyaWVkIGl0LuKAnSBCb3NzIEhlIHBpbmNoZWQgb25lIGdyYWluIGFuZCBjaGV3ZWQgaXQgZm9yIGEgbG9uZyB0aW1lLiDigJxUaGF0J3MgdGhlIHRhc3RlLuKAnQoK4oCcV2hhdCB0YXN0ZT/igJ0KCuKAnFRoZSBvcmlnaW5hbCB0YXN0ZS7igJ0gSGUgcG9pbnRlZCB0byBhIHJvdyBvZiBmcmVlemVycyBiZWhpbmQgdGhlIGJ1aWxkaW5nLiDigJxXZSBkb24ndCBkbyByZXNlYXJjaCBoZXJlLiBXZSBvbmx5IGNvbGxlY3QgdGhpbmdzIHRoYXQgaGF2ZW4ndCBiZWVuIG1vZGlmaWVkLiBUaGUgcmljZSBpcyBtb2RpZmllZCwgdGhlIGZpc2ggaXMgbW9kaWZpZWQsIGFuZCBwZW9wbGUgYXJlIGJlaW5nIG1vZGlmaWVkIHRvby4gVGhlIGZhcnRoZXIgeW91IGdvLCB0aGUgbW9yZSB5b3UgbmVlZCB0byBrZWVwIG9uZSB1bm1vZGlmaWVkIGNvcHnigJRzbyB5b3Uga25vdyBob3cgZmFyIHlvdSd2ZSBnb25lLuKAnQoK4oCcQ29sbGVjdCB0aGVtIHRvIHNlbGw/4oCdCgrigJxHaXZlIHRoZW0gYXdheS4gV2hlbmV2ZXIgYSBjb21wYW55IG1ha2VzIGEgbmV3IHN0cmFpbiwgd2Ugc2VuZCB0aGVtIGEgdHViZSBvZiB0aGUgb3JpZ2luYWwsIGFzIGEgY29udHJvbC7igJ0KCkFmdGVyIHRoYXQsIEJvc3MgSGUgYXNrZWQgbWUgdG8ga2VlcCBhbiBleWUgb3V0IHRvby4gSSdkIGdyb3duIHVwIGluIENpdHkgRzsgd2hhdCBkaWQgSSBoYXZlIHRoYXQgd2FzIG9yaWdpbmFsPyBIZSBydW1tYWdlZCB0aHJvdWdoIG15IGJhZyBhbmQgcHVsbGVkIG91dCB0aGUgYmx1ZSBjbG90aCBqYWNrZXQgSSdkIHdvcm4gYXQgdGVuLiDigJxUaGlzIGhhc24ndCBiZWVuIG1vZGlmaWVkLCBoYXMgaXQ/4oCdCgrigJxBbiBvbGQgamFja2V04oCUd2hhdCdzIGl0IHdvcnRoP+KAnQoK4oCcWW91IGNhbiBmaW5kIG5ldyBvbmVzIGV2ZXJ5d2hlcmUuIFRoZXJlJ3Mgb25seSBvbmUgb2xkIG9uZSBsZWZ0LuKAnSBIZSBoZWxkIHVwIGZvdXIgZmluZ2Vycy4g4oCcRm9ydHkgeXVhbi4gRGVhbD/igJ0KCkkgc29sZCB0aGUgamFja2V0LiBBdCBob21lIEkgdHVybmVkIG91dCBldmVyeSBkcmF3ZXIgYW5kIGN1cGJvYXJkIGFuZCBkdWcgdXAgbXkgZ3JhbmRmYXRoZXIncyBwaXBlLiBNeSBtb3RoZXIgc2FpZCBoZSdkIHNtb2tlZCBhbGwgaGlzIGxpZmUsIHRoZW4gd2VudCB0byBhIGNvbXBhbnkgaW4gQ2l0eSBHIHRvIGhhdmUgaGlzIHNlbnNlIG9mIHRhc3RlIG1vZGlmaWVkOyB3aGVuIGhlIGNhbWUgYmFjaywgZXZlcnl0aGluZyBoZSBzbW9rZWQgdGFzdGVkIHRoZSBzYW1lLCBzbyB0aGUgcGlwZSBnb3QgcHV0IGF3YXkuCgrigJxZb3UgY2FuIHNlbGwgdGhpcyB0b28/4oCdCgrigJxTZWxsIGl0PyBEb24ndCBiZSByaWRpY3Vsb3VzLuKAnSBNeSBtb3RoZXIgc25hdGNoZWQgdGhlIHBpcGUgYXdheSBhbmQgaGVsZCBpdCB0byBoZXIgbm9zZS4g4oCcU3RpbGwgc21lbGxzIG9mIHNtb2tlLuKAnQoKVGhlIG5leHQgZGF5IEkgYnJvdWdodCB0aGUgcGlwZSwgbm8gY2hhcmdlLiBCb3NzIEhlIGFza2VkLCDigJxGb3Igbm90aGluZz/igJ0KCuKAnEluIGV4Y2hhbmdlIGZvciBvbmUgdHViZSBvZiBzb21ldGhpbmcu4oCdCgrigJxFeGNoYW5nZSBmb3Igd2hhdD/igJ0KCuKAnFRoZSB0dWJlIGluIHlvdXIgZnJlZXplciB0aGF0IGhhcyB0byBkbyB3aXRoIG1lLuKAnQoKSGUgcGF1c2VkLCB0aGVuIHNtaWxlZCwgYW5kIHRvb2sgYSBzbWFsbCBnbGFzcyB2aWFsIGZyb20gdGhlIHZlcnkgYmFjayBvZiB0aGUgZnJlZXplci4gVGhlIGxhYmVsIHJlYWQ6IE9yaWdpbmFsLCAwMTc0LiBCZXNpZGUgaXQgd2VyZSB0d28gbW9yZSBjaGFyYWN0ZXJzOiBqYWNrZXQuCgrigJxXaGF0J3MgdGhpcz/igJ0KCuKAnFRoZSBzd2VhdCBvZiB5b3UgYXQgdGVuLiBTY3JhcGVkIG9mZiB0aGUgamFja2V0LuKAnQoKSSBoZWxkIHRoZSB2aWFsIHVwIHRvIHRoZSBzdW4uIFRoZXJlIHdhcyBvbmx5IGEgc21hbGwgZGFyayBzdGFpbiBhdCB0aGUgYm90dG9tLgoK4oCcUmVtZW1iZXIs4oCdIEJvc3MgSGUgc2FpZCwgcHJlc3NpbmcgdGhlIHZpYWwgYmFjayBpbnRvIG15IGhhbmQsIOKAnGlmIHlvdSBldmVyIHdhbnQgdG8gY2hhbmdlLCBjb21lIHRvIG1lIGZpcnN0IGFuZCB0YWtlIGEgbG9vay7igJ0KCkkgZGlkbid0IGFuc3dlci4gSSBwdXQgdGhlIHZpYWwgaW4gbXkgcG9ja2V0LiBUaGUgamFja2V0IHdhcyBnb25lLiBUaGUgc3dlYXQgd2FzIHN0aWxsIHRoZXJlLgo=
+# City G
+
+City G had over three hundred biotech companies, crowded onto two streets. Each sign was bigger than the last: those that modified rice, those that modified fish, those that modified people. I delivered packages on those two streets for six years, and what I delivered most was ice packs.
+
+At the end of the street was a small company with a storefront only half a shop wide. Two words on its sign: Control.
+
+The owner's surname was He. He accepted parcels carefully, opening each one to look: “Has it arrived?”
+
+The boxes held all sorts of things: a small bag of soil, a bottle of tap water, a clipping of fingernails, half an old scrap of cloth. The sender addresses came from far and wide, and in the sender column some wrote a name, some wrote “my mom.”
+
+Once it was a tin box with half a box of roasted rice inside. Pressed against the bottom was a slip of paper: “Unmodified. My grandma fried it.” Boss He pinched one grain and chewed it for a long time. “That's the taste.”
+
+“What taste?”
+
+“The original taste.” He pointed to a row of freezers behind the building. “We don't do research here. We only collect things that haven't been modified. The rice is modified, the fish is modified, and people are being modified too. The farther you go, the more you need to keep one unmodified copy—so you know how far you've gone.”
+
+“Collect them to sell?”
+
+“Give them away. Whenever a company makes a new strain, we send them a tube of the original, as a control.”
+
+After that, Boss He asked me to keep an eye out too. I'd grown up in City G; what did I have that was original? He rummaged through my bag and pulled out the blue cloth jacket I'd worn at ten. “This hasn't been modified, has it?”
+
+“An old jacket—what's it worth?”
+
+“You can find new ones everywhere. There's only one old one left.” He held up four fingers. “Forty yuan. Deal?”
+
+I sold the jacket. At home I turned out every drawer and cupboard and dug up my grandfather's pipe. My mother said he'd smoked all his life, then went to a company in City G to have his sense of taste modified; when he came back, everything he smoked tasted the same, so the pipe got put away.
+
+“You can sell this too?”
+
+“Sell it? Don't be ridiculous.” My mother snatched the pipe away and held it to her nose. “Still smells of smoke.”
+
+The next day I brought the pipe, no charge. Boss He asked, “For nothing?”
+
+“In exchange for one tube of something.”
+
+“Exchange for what?”
+
+“The tube in your freezer that has to do with me.”
+
+He paused, then smiled, and took a small glass vial from the very back of the freezer. The label read: Original, 0174. Beside it were two more characters: jacket.
+
+“What's this?”
+
+“The sweat of you at ten. Scraped off the jacket.”
+
+I held the vial up to the sun. There was only a small dark stain at the bottom.
+
+“Remember,” Boss He said, pressing the vial back into my hand, “if you ever want to change, come to me first and take a look.”
+
+I didn't answer. I put the vial in my pocket. The jacket was gone. The sweat was still there.

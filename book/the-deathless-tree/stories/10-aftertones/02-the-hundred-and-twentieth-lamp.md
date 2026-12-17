@@ -1,1 +1,53 @@
-IyBUaGUgSHVuZHJlZCBhbmQgVHdlbnRpZXRoIExhbXAKClRoYXQgbmlnaHQsIHRoZSBvbmUgdXBzdGFpcnMgbG9va2VkIGRvd24gZnJvbSB0aGUgdG9wOiBvbmx5IGEgc2luZ2xlIHBvaW50IG9mIGxpZ2h0IHJlbWFpbmVkIGluIHRoZSBGcm9udCBIYWxsLiBBIGh1bmRyZWQgYW5kIG5pbmV0ZWVuIGxhbXBzIHdlcmUgZGFyazsgb25seSB0aGUgb25lIGJ5IHRoZSBjb3VudGVyIHdhcyBzdGlsbCBsaXQuIEhlIHRob3VnaHQgc29tZW9uZSBoYWQgZm9yZ290dGVuIHRvIHB1dCBpdCBvdXQsIGFuZCBjYW1lIGRvd24gdGhlIHN0YWlycy4gSGUgd2Fsa2VkIHVwIHRvIHRoZSBjb3VudGVyIGFuZCByZWFjaGVkIG91dCB0byBibG93IGl0IG91dC4KCk9sZCBTaHVhbiB3YXMgZG96aW5nIGJlc2lkZSB0aGUgbGFtcC4gV2l0aG91dCBldmVuIG9wZW5pbmcgaGlzIGV5ZXMsIGhlIHNhaWQsIOKAnERvbid0IGJsb3cgaXQgb3V0LiBJdCdzIGtlcHQgZm9yIHlvdS7igJ0KCuKAnEknbSBhbHJlYWR5IHVwLiBXaGF0IGRvIHlvdSBrZWVwIGEgbGFtcCBmb3I/4oCdCgrigJxVcCBpcyB1cC4gV2hlbiB5b3UgY29tZSBkb3duIGF0IG5pZ2h0LCBkb24ndCB5b3UgbmVlZCB0byBzZWUgdGhlIHdheT/igJ0KClRoYXQgd2FzIHRoZSBodW5kcmVkIGFuZCB0d2VudGlldGggbGFtcC4gRWFjaCBsYW1wIGluIHRoZSBGcm9udCBIYWxsIGhlbGQgb25lIHVuZmluaXNoZWQgZHJlYW07IHNvIGxvbmcgYXMgdGhlIGRyZWFtZXIgZGlkbid0IHdha2UsIHRoZSBsYW1wIHN0YXllZCBsaXQuIE9sZCBTaHVhbiBoYWQgYW4gb3JkZXIgZm9yIHR1cm5pbmcgdGhlbSBvZmY6IHN0YXJ0aW5nIGZyb20gdGhlIGRvb3IsIG9uZSBieSBvbmUsIGFuZCB3aGVuIGhlIHJlYWNoZWQgdGhlIGh1bmRyZWQgYW5kIG5pbmV0ZWVudGgsIGhpcyBoYW5kIHN0b3BwZWQuIFRoZSBvbmUgbGVmdCBvdmVyIHdhcyBzdHVmZmVkIHdpdGggdGhlIGhhbGYtZHJlYW1zIG9mIGV2ZXJ5b25lIGluIHRoZSBGcm9udCBIYWxsOiBBdW50IFpob3UgbG9va2luZyBmb3IgYSBicm9vbTsgT2xkIFhpYW5nIG1lYXN1cmluZyBhbiBlbmRsZXNzIHJvcGU7IEEtUWlhbyBjb3VudGluZyBzaG9lIHNvbGVzIGFuZCBzdG9wcGluZyBhdCB0aGUgbmludGggcGFpcjsgYSBjdXN0b21lciByZWNpdGluZyBhbiB1bnNlbnQgbGV0dGVyLCBnZXR0aW5nIHRvIHRoZSB0aGlyZCBsaW5lIGFuZCBzdGFydGluZyBvdmVyIGZyb20gdGhlIGJlZ2lubmluZy4KCk9sZCBTaHVhbiBzYWlkIHRoYXQgYXQgdGhhdCBob3VyIGhlIGhhZG4ndCB3b2tlbiB5ZXQsIGFuZCBoZSBkaWRuJ3Qgd2FudCBoaW0gd2FraW5nIHRvIGEgZGFyayByb29tLiBUaGUgb3RoZXIgbGFtcHMgY291bGRuJ3QgYmUgbGVmdCBvbuKAlGxlYXZlIG9uZSBvbiBhbmQgYWxsIHRoZSBkcmVhbWVycyB3b3VsZCB3YWtlLiBTbyBoZSBrZXB0IG9ubHkgdGhpcyBvbmUsIHN0dWZmZWQgd2l0aCBldmVyeW9uZSdzIGRyZWFtcy4KCuKAnFRoZW4gd2hhdCBoYXBwZW5zIHdoZW4gdGhlc2UgZHJlYW1zIHJ1biBvdXQ/4oCdCgrigJxPbmx5IG9uY2UgeW91J3JlIHVwIGNhbiB0aGV5IHdha2Uu4oCdCgpIZSBsZWFuZWQgY2xvc2UgdG8gdGhlIGZsYW1lIGFuZCBsaXN0ZW5lZCBmb3IgYSBsb25nIHdoaWxlLiDigJxXaHkgZG8gSSBoZWFyIHNvbWVvbmUgc25vcmluZz/igJ0KCuKAnFRoYXQncyB5b3VyIGRyZWFtLiBJdCBsYXkgZG93biBmaXJzdC7igJ0KCuKAnEkndmUgbmV2ZXIgc2xlcHQu4oCdCgrigJxUaGVuIHRyeSB0b25pZ2h0LiBTaXQgaGVyZS7igJ0KClNvIGhlIHNhdCBkb3duIGluIHRoZSBjaGFpciBieSB0aGUgY291bnRlci4gT2xkIFNodWFuIGZvbGRlZCBoaXMgcmFnIGFuZCBzYXQgZG93biB0b28uCgpJbiB0aGUgc21hbGwgaG91cnMsIHRoZSBmbGFtZSBqdW1wZWQgdHdpY2UsIGRpcHBlZCBhIGxpdHRsZSwgdGhlbiBzbG93bHkgc3RyYWlnaHRlbmVkLiBPbGQgU2h1YW4gbG9va2VkIGF0IGl0IGFuZCBzYWlkLCDigJxJdCdzIHJlY29nbml6ZWQgaXRzIG1hc3Rlci7igJ0KCuKAnE1lP+KAnQoK4oCcSXQncyBoZWxkIHlvdXIgZHJlYW0gbm93LiBGcm9tIGhlcmUgb24sIHRoaXMgbGFtcCBpcyB5b3VycyB0byBsb29rIGFmdGVyLuKAnQoK4oCcTG9vayBhZnRlciB3aGF0P+KAnQoK4oCcU2VlIHRoYXQgaXQgc3RheXMgbGl0LuKAnQoKQmVmb3JlIGRhd24sIGhlIHdva2UsIHJ1YmJpbmcgaGlzIGV5ZXMuIOKAnEkgZHJlYW1lZCBJIGNhbWUgdG8gdHVybiBvZmYgdGhlIGxhbXBzLiBJIGNvdW50ZWQgdG8gYSBodW5kcmVkIGFuZCBuaW5ldGVlbiBhbmQgY291bGRuJ3QgZmluZCB0aGUgc3dpdGNoIGFueXdoZXJlLuKAnQoKT2xkIFNodWFuIGxvb2tlZCBkb3duIGF0IHRoZSBsYW1wLiDigJxObyB3b25kZXIgaXQgZGlkbid0IGdvIG91dC7igJ0KClRoZSBuZXh0IG5pZ2h0LCB3aGVuIEkgdHVybmVkIG9mZiB0aGUgbGFtcHMgYW5kIHJlYWNoZWQgdGhlIGh1bmRyZWQgYW5kIHR3ZW50aWV0aCwgbXkgaGFuZCBwYXVzZWQuIE9sZCBTaHVhbiBzYWlkLCDigJxMZWF2ZSB0aGF0IG9uZS4gSGUgc3RpbGwgY29tZXMgZG93biBhdCBuaWdodCB0byBsb29rLuKAnQoKRnJvbSB0aGVuIG9uLCB0aGUgRnJvbnQgSGFsbCBhbHdheXMga2VwdCBvbmUgbGFtcCBsaXQgYXQgbmlnaHQuIElmIGFueW9uZSBhc2tlZCwgT2xkIFNodWFuIHdvdWxkIGFuc3dlciwg4oCcRm9yIHRoZSBvbmUgdXBzdGFpcnMu4oCdCgrigJxIZSdzIGFscmVhZHkgdXAu4oCdCgrigJxVcCBhbHJlYWR54oCUZG9lcyB0aGF0IG1lYW4gbm8gbGFtcCBjYW4gYmUga2VwdD/igJ0KClRoZSBhc2tlciB0aG91Z2h0IGFib3V0IGl0IGFuZCBoYWQgdG8gYWdyZWUuCgpBIGNoYWlyIGFwcGVhcmVkIHVuZGVyIHRoYXQgbGFtcC4gU29tZXRpbWVzIHRoZSBvbmUgdXBzdGFpcnMgY2FtZSBkb3duIGFuZCBzYXQgZm9yIGEgd2hpbGU7IHNvbWV0aW1lcyBpdCB3YXMgZW1wdHkuIEVtcHR5LCBhbmQgdGhlIGxhbXAgc3RpbGwgbGl0Lgo=
+# The Hundred and Twentieth Lamp
+
+That night, the one upstairs looked down from the top: only a single point of light remained in the Front Hall. A hundred and nineteen lamps were dark; only the one by the counter was still lit. He thought someone had forgotten to put it out, and came down the stairs. He walked up to the counter and reached out to blow it out.
+
+Old Shuan was dozing beside the lamp. Without even opening his eyes, he said, “Don't blow it out. It's kept for you.”
+
+“I'm already up. What do you keep a lamp for?”
+
+“Up is up. When you come down at night, don't you need to see the way?”
+
+That was the hundred and twentieth lamp. Each lamp in the Front Hall held one unfinished dream; so long as the dreamer didn't wake, the lamp stayed lit. Old Shuan had an order for turning them off: starting from the door, one by one, and when he reached the hundred and nineteenth, his hand stopped. The one left over was stuffed with the half-dreams of everyone in the Front Hall: Aunt Zhou looking for a broom; Old Xiang measuring an endless rope; A-Qiao counting shoe soles and stopping at the ninth pair; a customer reciting an unsent letter, getting to the third line and starting over from the beginning.
+
+Old Shuan said that at that hour he hadn't woken yet, and he didn't want him waking to a dark room. The other lamps couldn't be left on—leave one on and all the dreamers would wake. So he kept only this one, stuffed with everyone's dreams.
+
+“Then what happens when these dreams run out?”
+
+“Only once you're up can they wake.”
+
+He leaned close to the flame and listened for a long while. “Why do I hear someone snoring?”
+
+“That's your dream. It lay down first.”
+
+“I've never slept.”
+
+“Then try tonight. Sit here.”
+
+So he sat down in the chair by the counter. Old Shuan folded his rag and sat down too.
+
+In the small hours, the flame jumped twice, dipped a little, then slowly straightened. Old Shuan looked at it and said, “It's recognized its master.”
+
+“Me?”
+
+“It's held your dream now. From here on, this lamp is yours to look after.”
+
+“Look after what?”
+
+“See that it stays lit.”
+
+Before dawn, he woke, rubbing his eyes. “I dreamed I came to turn off the lamps. I counted to a hundred and nineteen and couldn't find the switch anywhere.”
+
+Old Shuan looked down at the lamp. “No wonder it didn't go out.”
+
+The next night, when I turned off the lamps and reached the hundred and twentieth, my hand paused. Old Shuan said, “Leave that one. He still comes down at night to look.”
+
+From then on, the Front Hall always kept one lamp lit at night. If anyone asked, Old Shuan would answer, “For the one upstairs.”
+
+“He's already up.”
+
+“Up already—does that mean no lamp can be kept?”
+
+The asker thought about it and had to agree.
+
+A chair appeared under that lamp. Sometimes the one upstairs came down and sat for a while; sometimes it was empty. Empty, and the lamp still lit.

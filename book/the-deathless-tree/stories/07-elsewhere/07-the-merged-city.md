@@ -1,1 +1,73 @@
-IyBUaGUgTWVyZ2VkIENpdHkKClRoZSBtZXJnZXIgbm90aWNlIGhhZCBiZWVuIHBvc3RlZCBmb3IgdGhyZWUgZGF5cy4gT24gdGhlIGZvdXJ0aCBkYXkgYSB3aGl0ZSBsaW5lIGFwcGVhcmVkIGRvd24gdGhlIG1pZGRsZSBvZiBFbG1zZWVkIFN0cmVldDogdGhlIGVhc3Qgc2lkZSBiZWxvbmdlZCB0byBDaXR5IEIsIHRoZSB3ZXN0IHRvIENpdHkgQy4KCk15IGhvdXNlIHdhcyBvbiB0aGUgZWFzdCBzaWRlLCBudW1iZXIgMTc7IHRoZSBuZXcgZG9vciBwbGF0ZSB3YXMgYmx1ZSB3aXRoIHdoaXRlIGxldHRlcmluZzogQ2l0eSBCLCAxNyBFbG1zZWVkIFN0cmVldC4gQWNyb3NzIHRoZSB3YXksIE9sZCBaaGFv4oCZcyBob3VzZSB3YXMgb24gdGhlIHdlc3Qgc2lkZSwgbnVtYmVyIDE4OyBpdHMgcGxhdGUgd2FzIHJlZCB3aXRoIHdoaXRlIGxldHRlcmluZzogQ2l0eSBDLCAxOCBFbG1zZWVkIFN0cmVldC4KCuKAnEZyb20gbm93IG9uIHRoZSB0d28gb2YgdXMgYXJlbuKAmXQgZnJvbSB0aGUgc2FtZSBjaXR5LOKAnSBzYWlkIE9sZCBaaGFvLgoK4oCcU3RpbGwgbmVpZ2hib3Vycy7igJ0KClRoZSBmaXJzdCBtb250aCwgT2xkIFpoYW8gd2VudCBvbiBjb21pbmcgb3ZlciB0byBib3Jyb3cgc295IHNhdWNlLiBUaGUgc2Vjb25kIG1vbnRoIGhlIHN0b29kIGluIHRoZSBkb29yd2F5IGxvb2tpbmcgdHJvdWJsZWQ6IOKAnERvZXNu4oCZdCBDaXR5IEIgaGF2ZSBubyBwZXJtYW5lbnQgcmVzaWRlbnRzPyBTbyBob3cgY29tZSB5b3Ugc3RpbGwgbGl2ZSBoZXJlP+KAnQoK4oCcRG9u4oCZdCB5b3UgbGl2ZSBoZXJlIHRvbz/igJ0KCuKAnE91ciBDaXR5IEMgaXMgYSByb2FkLiBSb2FkcyBkb27igJl0IGhhdmUgaG91c2UgbnVtYmVycy7igJ0gSGUgdGFwcGVkIHRoZSBncm91bmQgd2l0aCBoaXMgdG9lLiDigJxUaGV5IHNheSBteSBhZGRyZXNzIGZyb20gbm93IG9uIGhhcyB0byByZWFkOiB0aGUgdGhpcmQgdXRpbGl0eSBwb2xlIGVhc3Qgb2YgdGhlIEVsbXNlZWQgU3RyZWV0IGp1bmN0aW9uLuKAnQoK4oCcVGhlbiBob3cgZG8gbGV0dGVycyBnZXQgd3JpdHRlbj/igJ0KCuKAnFdyaXRlIOKAmGJlaGluZCB0aGUgdXRpbGl0eSBwb2xlLuKAmSBNeSBkYXVnaHRlcuKAmXMgbGV0dGVycyBmcm9tIENpdHkgRCBoYXZlIGJlZW4gc2VudCBiYWNrIHR3aWNlLuKAnQoKSSB3ZW50IHRvIENpdHkgQiB0byBjaGFuZ2UgbXkgaWRlbnRpdHkgY2FyZCwgYW5kIHRoYXQgZGlkbuKAmXQgZ28gc21vb3RobHkgZWl0aGVyLiBUaGUgd29tYW4gYXQgdGhlIHdpbmRvdyBsZWFmZWQgdGhyb3VnaCB0aGUgcmVnaXN0ZXIgZm9yIGEgbG9uZyB3aGlsZTog4oCcQ2l0eSBCIGhhcyBubyBwZXJtYW5lbnQgcmVzaWRlbnRzLiBZb3UgY2Fu4oCZdCByZWdpc3RlciBhIGhvdXNlaG9sZCBoZXJlLuKAnQoK4oCcSeKAmXZlIGxpdmVkIGhlcmUgZm9ydHkgeWVhcnMu4oCdCgrigJxGb3J0eSB5ZWFycyBzdGlsbCBjb3VudHMgYXMgcGFzc2luZyB0aHJvdWdoLiBDaXR5IEIgaXMgYSBwbGFjZSB5b3UgcGFzcyB0aHJvdWdoLuKAnQoK4oCcVGhlbiB3aGVyZSBhbSBJIGZyb20/4oCdCgrigJxGb3JtZXJseSBDaXR5IE0u4oCdCgrigJxCdXQgQ2l0eSBNIHdhcyBtZXJnZWQgaW4u4oCdCgrigJxNZXJnZWQgaW4sIGJ1dCBDaXR5IE0gaXMgZ29uZS7igJ0gU2hlIHRob3VnaHQgYSBtb21lbnQgYW5kIGFkZGVkIGEgbm90ZSBpbiB0aGUgcmVtYXJrcyBjb2x1bW46IEZvcm1lcmx5IENpdHkgTS4KCkkgd2Fsa2VkIHRvIHRoZSBjb3JuZXIgd2l0aCBteSBuZXcgY2FyZC4gT2xkIFpoYW8gd2FzIHNxdWF0dGluZyBvbiB0aGUgb3RoZXIgc2lkZSBvZiB0aGUgd2hpdGUgbGluZSwgc21va2luZy4gSGUgdG9vayBpdCBhbmQgdHVybmVkIGl0IG92ZXIgYW5kIG92ZXIuIOKAnEZvcm1lcmx5IENpdHkgTS4gV2VsbCwgdGhleSBzdGlsbCByZW1lbWJlciB5b3VyIHJvb3RzLuKAnQoK4oCcRGlkIHlvdXJzIGNvbWUgdGhyb3VnaD/igJ0KCuKAnE5vLiBDaXR5IEMgb25seSBhZG1pbmlzdGVycyByb2Fkcywgbm90IHBlb3BsZS7igJ0KCuKAnFRoZW4gaG93IGRvIHlvdSBnZXQgcmVnaXN0ZXJlZD/igJ0KCuKAnFdl4oCZbGwgc2VlLiBBbnl3YXksIHRoZSBwZXJzb27igJlzIHN0aWxsIGhlcmUu4oCdCgpPbGQgWmhhbyB3ZW50IGhvbWUgYW5kIGR1ZyBvdXQgaGlzIG9sZCBkb29yIHBsYXRlOiBDaXR5IE4sIDE4IEVsbXNlZWQgU3RyZWV0LiBJIHRvb2sgbWluZSBkb3duIHRvbzogQ2l0eSBNLCAxNyBFbG1zZWVkIFN0cmVldC4gUHV0IHNpZGUgYnkgc2lkZSwgYm90aCB3ZXJlIHNvIHJ1c3RlZCBvbmx5IGEgZmV3IGNoYXJhY3RlcnMgd2VyZSBsZWZ0LgoK4oCcTGV04oCZcyBzd2FwLOKAnSBoZSBzYWlkLgoK4oCcU3dhcD/igJ0KCuKAnFlvdSBoYW5nIG15IENpdHkgTiBvbmUsIGFuZCBJ4oCZbGwgaGFuZyB5b3VyIENpdHkgTSBvbmUuIFRoZXkgZG9u4oCZdCBjb3VudCBmb3IgYW55dGhpbmcgbm93IGFueXdheS7igJ0KCkkgd2VpZ2hlZCB0aGUgb2xkIHBsYXRlIGluIG15IGhhbmQuIEl0IHdhcyBoZWF2eSwgd2l0aCBuYWlsIGhvbGVzIHN0aWxsIGluIHRoZSBiYWNrLgoKRmlyc3QgdGhpbmcgaW4gdGhlIG1vcm5pbmcgSSBuYWlsZWQgdGhlIG5ldyBwbGF0ZSB0byB0aGUgZG9vcmZyYW1lIGFuZCBodW5nIHRoZSBvbGQgb25lIGJlbmVhdGggaXQuIEFjcm9zcyB0aGUgd2F5IHRoZSBzb3VuZCBvZiBhIGhhbW1lciBzdGFydGVkIHVwIHRvby4gT2xkIFpoYW8gaHVuZyDigJxDaXR5IE0sIDE3IEVsbXNlZWQgU3RyZWV04oCdIGJlbmVhdGgg4oCcQ2l0eSBDLCAxOCBFbG1zZWVkIFN0cmVldC7igJ0KCkxhdGVyIGEgc3RyYW5nZXIgcGFzc2VkIGJ5LCBsb29rZWQgdXAgYW5kIHJlYWQgaXQgYWxvdWQsIGFuZCBhc2tlZCBPbGQgWmhhbzog4oCcU2lyLCB3aGVyZSBhcmUgeW91IGZyb20/4oCdCgrigJxDaXR5IEMu4oCdCgrigJxXaGVyZSBpbiBDaXR5IEM/4oCdCgrigJxUaGUgRWxtc2VlZCBTdHJlZXQganVuY3Rpb24uIEJlaGluZCB0aGUgdGhpcmQgdXRpbGl0eSBwb2xlLuKAnQoK4oCcSXNu4oCZdCB0aGF0IGEgcm9hZD/igJ0KCuKAnFJpZ2h0LuKAnSBPbGQgWmhhbyBzdHViYmVkIG91dCBoaXMgY2lnYXJldHRlLiDigJxTbyBJ4oCZbSBqdXN0IHBhc3NpbmcgdGhyb3VnaC7igJ0KClRoZSBzdHJhbmdlciBsZWZ0LiBPbGQgWmhhbyBzdG9vZCB1cCwgc3RlcHBlZCBhY3Jvc3MgdGhlIHdoaXRlIGxpbmUsIGFuZCBwdXNoZWQgb3BlbiBteSBnYXRlLgoK4oCcSnVzdCBwYXNzaW5nIHRocm91Z2guIEJvcnJvdyBzb21lIHNveSBzYXVjZS7igJ0KCuKAnEhlbHAgeW91cnNlbGYu4oCdCg==
+# The Merged City
+
+The merger notice had been posted for three days. On the fourth day a white line appeared down the middle of Elmseed Street: the east side belonged to City B, the west to City C.
+
+My house was on the east side, number 17; the new door plate was blue with white lettering: City B, 17 Elmseed Street. Across the way, Old Zhao’s house was on the west side, number 18; its plate was red with white lettering: City C, 18 Elmseed Street.
+
+“From now on the two of us aren’t from the same city,” said Old Zhao.
+
+“Still neighbours.”
+
+The first month, Old Zhao went on coming over to borrow soy sauce. The second month he stood in the doorway looking troubled: “Doesn’t City B have no permanent residents? So how come you still live here?”
+
+“Don’t you live here too?”
+
+“Our City C is a road. Roads don’t have house numbers.” He tapped the ground with his toe. “They say my address from now on has to read: the third utility pole east of the Elmseed Street junction.”
+
+“Then how do letters get written?”
+
+“Write ‘behind the utility pole.’ My daughter’s letters from City D have been sent back twice.”
+
+I went to City B to change my identity card, and that didn’t go smoothly either. The woman at the window leafed through the register for a long while: “City B has no permanent residents. You can’t register a household here.”
+
+“I’ve lived here forty years.”
+
+“Forty years still counts as passing through. City B is a place you pass through.”
+
+“Then where am I from?”
+
+“Formerly City M.”
+
+“But City M was merged in.”
+
+“Merged in, but City M is gone.” She thought a moment and added a note in the remarks column: Formerly City M.
+
+I walked to the corner with my new card. Old Zhao was squatting on the other side of the white line, smoking. He took it and turned it over and over. “Formerly City M. Well, they still remember your roots.”
+
+“Did yours come through?”
+
+“No. City C only administers roads, not people.”
+
+“Then how do you get registered?”
+
+“We’ll see. Anyway, the person’s still here.”
+
+Old Zhao went home and dug out his old door plate: City N, 18 Elmseed Street. I took mine down too: City M, 17 Elmseed Street. Put side by side, both were so rusted only a few characters were left.
+
+“Let’s swap,” he said.
+
+“Swap?”
+
+“You hang my City N one, and I’ll hang your City M one. They don’t count for anything now anyway.”
+
+I weighed the old plate in my hand. It was heavy, with nail holes still in the back.
+
+First thing in the morning I nailed the new plate to the doorframe and hung the old one beneath it. Across the way the sound of a hammer started up too. Old Zhao hung “City M, 17 Elmseed Street” beneath “City C, 18 Elmseed Street.”
+
+Later a stranger passed by, looked up and read it aloud, and asked Old Zhao: “Sir, where are you from?”
+
+“City C.”
+
+“Where in City C?”
+
+“The Elmseed Street junction. Behind the third utility pole.”
+
+“Isn’t that a road?”
+
+“Right.” Old Zhao stubbed out his cigarette. “So I’m just passing through.”
+
+The stranger left. Old Zhao stood up, stepped across the white line, and pushed open my gate.
+
+“Just passing through. Borrow some soy sauce.”
+
+“Help yourself.”

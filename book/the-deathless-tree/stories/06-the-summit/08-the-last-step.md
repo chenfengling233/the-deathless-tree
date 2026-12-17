@@ -1,1 +1,60 @@
-IyBUaGUgTGFzdCBTdGVwCgpPbGQgWGlhbmcgd2Fsa2VkIHRvIHRoZSBkb29yIHRvbywgYW5kIHVudGllZCB0aGUgcmVkIGNvcmQgZnJvbSBoaXMgd2Fpc3QuCgrigJxJIHRob3VnaHQgeW91IG5ldmVyIHdlbnQgdG8gdGhlIHRvcD/igJ0K4oCcU2VlaW5nIHNvbWVvbmUgb2ZmLuKAnQrigJxTZWVpbmcgd2hvIG9mZj/igJ0K4oCcWW91LuKAnQoKSW4gdGhpcnR5IHllYXJzLCB0aGlzIHdhcyB0aGUgZmlyc3QgdGltZSB0aGUgcmVkIGNvcmQgaGFkIG5vdCBiZWVuIHRpZWQgdG8gdGhlIGxlZyBvZiB0aGUgY291bnRlci4gT2xkIFNodWFuIGZvbGxvd2VkIHRvIHRoZSB0aGlyZCBkb29yLCB0b29rIHRoZSBlbmQgb2YgdGhlIGNvcmQsIGFuZCBjbG9zZWQgaGlzIGZpc3QgYXJvdW5kIGl0LgoKVGhlIHR3byBvZiB0aGVtIHdlbnQgdGhyb3VnaCB0aGUgZG9vciBvbmUgYWZ0ZXIgdGhlIG90aGVyLiBPbGQgWGlhbmcgd2VudCBmaXJzdCwgcGF5aW5nIG91dCB0aGUgY29yZCBzdGVwIGJ5IHN0ZXA7IE9sZCBRdSBmb2xsb3dlZCBiZWhpbmQsIGNvdW50aW5nIHRoZSBzdGVwcyBvbmUgYnkgb25lLgoK4oCcTmluZSB0aG91c2FuZCBuaW5lIGh1bmRyZWQgYW5kIG5pbmV0eS1laWdodC7igJ0K4oCcTmluZSB0aG91c2FuZCBuaW5lIGh1bmRyZWQgYW5kIG5pbmV0eS1uaW5lLuKAnQoK4oCcRm9ydHktb25lIHRlYW1zIHNlZW4gb2ZmLOKAnSBPbGQgWGlhbmcgc2FpZCBzdWRkZW5seS4g4oCcTm90IG9uZSBldmVyIGNhbWUgYmFjayB0byByZXBvcnQg4oCYYXJyaXZlZC7igJnigJ0K4oCcQW5kIHRoaXMgdGltZT/igJ0K4oCcVGhpcyB0aW1lIEkgcmVwb3J0IGl0IG15c2VsZi7igJ0KCkFoZWFkIHRoZXJlIHdhcyBvbmx5IHRoZSBsYXN0IHN0ZXAuIFRoZSByZWQgY29yZCBoYWQgcmVhY2hlZCBpdHMgZW5kIHRvby4gT2xkIFhpYW5nIGxvb2tlZCBhdCB0aGUgZW5kIGluIGhpcyBoYW5kIGFuZCBsYXVnaGVkLiDigJxUaGlydHkgeWVhcnMsIGFuZCB0aGlzIGlzIHRoZSBmaXJzdCB0aW1lIEnigJl2ZSB3aXNoZWQgdGhlIGNvcmQgd2VyZSBsb25nZXIu4oCdCkhlIGNvaWxlZCB0aGUgY29yZCBlbmQgbmVhdGx5IGFuZCBzZXQgaXQgb24gdGhlIHN0ZXAuIOKAnFRoaXMgaXMgYXMgZmFyIGFzIEkgc2VlIHlvdSBvZmYu4oCdCuKAnFlvdeKAmXJlIG5vdCBzZWVpbmcgbWUgb2ZmIGFueW1vcmU/4oCdCuKAnFdl4oCZbGwgd2FsayB0aGUgcmVzdCB0b2dldGhlci7igJ0KCk9sZCBRdSB1bmRpZCBoaXMgYnVuZGxlLiBOaW5lIHBhaXJzIG9mIGluc29sZXMsIGZvbGRlZCBuZWF0IGFuZCBzcXVhcmUuIEhlIGNob3NlIG9uZSBwYWlyIGFuZCBzbGlwcGVkIHRoZW0gaW50byBoaXMgc2hvZXMsIHRoZW4gd3JhcHBlZCB0aGUgb3RoZXIgZWlnaHQgcGFpcnMgYW5kIHNldCB0aGVtIG9uIHRoZSBzdGVwLgrigJxGb3Igd2hvZXZlciBjb21lcyBhZnRlcizigJ0gaGUgc2FpZC4K4oCcV2hhdCBhcmUgeW91IHBhZGRpbmcgeW91ciBzaG9lcyB3aXRoP+KAnQrigJxNeSB3aWZlIG1hZGUgdGhlbS4gTmluZSBwYWlycywgc2F2ZWQgb3ZlciBuaW5lIHllYXJzLuKAnQrigJxEbyB0aGV5IGhlbHA/4oCdCuKAnEhhdmVu4oCZdCB0cmllZCB5ZXQu4oCdCgpUaGUgdHdvIG9mIHRoZW0gbGlmdGVkIHRoZWlyIGZlZXQgYW5kIHN0ZXBwZWQgb250byB0aGUgbGFzdCBzdGVwLgoKV2luZCBibGV3IGluIHRoZWlyIGZhY2VzLiBPbGQgUXUgbG9va2VkIGRvd246IHRoZSBsYW1wcyBvZiB0aGUgRnJvbnQgSGFsbCBnbG93ZWQgaW4gYSBzbWFsbCBjbHVzdGVyLCBhIGh1bmRyZWQgYW5kIHR3ZW50eSwgbm90IG9uZSBtaXNzaW5nLiBOaW5lIHllYXJzIG9mIHNlYXJjaGluZywgYW5kIHRoZSB0b3AgaGFkIGJlZW4gcmlnaHQgYWJvdmUgdGhlIGxpZ2h0cyBhbGwgYWxvbmcuCk9uIHRoZSBwbGF0Zm9ybSwgYW4gZW1wdHkgY2hhaXIgYW5kIGFuIG9wZW4gZG9vci4gQnkgdGhlIGRvb3Igc3Rvb2QgdGhlIHN3ZWVwaW5nIHdvbWFuLiBTaGUgZGlkbuKAmXQgcmFpc2UgaGVyIGhlYWQ6IOKAnFRha2Ugb2ZmIHlvdXIgc2hvZXMu4oCdCgpPbGQgWGlhbmcgYmVudCB0byB1bnRpZSBoaXMgbGFjZXMuIE9sZCBRdSBjcm91Y2hlZCB0b28sIHRvb2sgb2ZmIGhpcyBzaG9lcywgYW5kIHNob3dlZCB0aGUgYnJhbmQtbmV3IGluc29sZXMgaW5zaWRlLgpUaGUgd29tYW4gdHVybmVkIG92ZXIgYm90aCBwYWlycyBvZiBzb2xlcyBhbmQgbG9va2VkIGF0IHRoZW0uIOKAnFdvcm4gbmljZSBhbmQgZXZlbi7igJ0K4oCcVGhpcnR5IHllYXJzIG9mIHdhbGtpbmcs4oCdIHNhaWQgT2xkIFhpYW5nLgrigJxOaW5lIHllYXJzLOKAnSBzYWlkIE9sZCBRdS4K4oCcVGhlIGluc29sZXMgYXJlIG5ldywgdGhvdWdoLuKAnQrigJxGaXJzdCB0aW1lIEnigJl2ZSB1c2VkIHRoZW3igJR0b2RheS7igJ0KCkEgeW91bmcgbWFuIHN0ZXBwZWQgb3V0IG9mIHRoZSBkb29yLCBoaXMgY2xvdGhlcyBuZXcsIGhpcyBzaG9lbGFjZXMgc3RpbGwgdW50aWVkLiBIZSBzbWlsZWTigJRhIHNtaWxlIG5vdCB5ZXQgdXNlZCB0byBpdHNlbGYuIOKAnFRoZW4gc2l0IGZvciBhIHdoaWxlLuKAnQoKT2xkIFhpYW5nIHNhdCBkb3duIG9uIHRoZSBjaGFpciBhbmQgbGFpZCB0aGUgcmVkIGNvcmQgYWNyb3NzIGhpcyBrbmVlcy4gT2xkIFF1IHNhdCBvbiB0aGUgbGFzdCBzdGVwLCB0b29rIG91dCB0aGUgbm90ZWJvb2ssIGFuZCB0dXJuZWQgdG8gdGhlIGxhc3QgcGFnZS4K4oCcV2hhdCBhcmUgeW91IHdyaXRpbmc/4oCdCuKAnEFib3V0IHRoaXMgZmxvb3Iu4oCdCkhlIHdyb3RlOiDigJxZZWFyIHRlbi4gVGhlIHRvcC4gV2luZC4gT25lIGNoYWlyLCBib3RoIG9mIHVzIGFycml2ZWQu4oCdIFRoZW4gaGUgY2xvc2VkIHRoZSBub3RlYm9vay4KCuKAnE9uZSBmbG9vciB0byBnbz/igJ0gdGhlIHlvdW5nIG1hbiBhc2tlZCwgdHJ5aW5nIG91dCB0aGUgcGhyYXNlLgrigJxOb3QgYW55bW9yZSzigJ0gc2FpZCBPbGQgUXUuCuKAnFRoZW4gYXJlIHlvdSBnb2luZyBiYWNrIGRvd24/4oCdCuKAnERvd24s4oCdIHNhaWQgT2xkIFhpYW5nLCBnZXR0aW5nIHVwLiDigJxUaGVyZSBhcmUgc3RpbGwgcGVvcGxlIHRvIHNlZSBvZmYu4oCdCk9sZCBRdSBnb3QgdXAgdG9vLiDigJxJIGhhdmVu4oCZdCBmaW5pc2hlZCBteSBzb3VwLuKAnQoKVGhlIHlvdW5nIG1hbiBsZWFuZWQgYWdhaW5zdCB0aGUgZG9vcmZyYW1lIGFuZCBsb29rZWQgYXQgdGhlbSBmb3IgYSBsb25nIHdoaWxlLiDigJxBcmUgeW91IGNvbWluZyBhZ2FpbiB0b21vcnJvdz/igJ0KT2xkIFhpYW5nIGFuZCBPbGQgUXUgZXhjaGFuZ2VkIGEgbG9vay4K4oCcV2UgYXJlLuKAnQo=
+# The Last Step
+
+Old Xiang walked to the door too, and untied the red cord from his waist.
+
+“I thought you never went to the top?”
+“Seeing someone off.”
+“Seeing who off?”
+“You.”
+
+In thirty years, this was the first time the red cord had not been tied to the leg of the counter. Old Shuan followed to the third door, took the end of the cord, and closed his fist around it.
+
+The two of them went through the door one after the other. Old Xiang went first, paying out the cord step by step; Old Qu followed behind, counting the steps one by one.
+
+“Nine thousand nine hundred and ninety-eight.”
+“Nine thousand nine hundred and ninety-nine.”
+
+“Forty-one teams seen off,” Old Xiang said suddenly. “Not one ever came back to report ‘arrived.’”
+“And this time?”
+“This time I report it myself.”
+
+Ahead there was only the last step. The red cord had reached its end too. Old Xiang looked at the end in his hand and laughed. “Thirty years, and this is the first time I’ve wished the cord were longer.”
+He coiled the cord end neatly and set it on the step. “This is as far as I see you off.”
+“You’re not seeing me off anymore?”
+“We’ll walk the rest together.”
+
+Old Qu undid his bundle. Nine pairs of insoles, folded neat and square. He chose one pair and slipped them into his shoes, then wrapped the other eight pairs and set them on the step.
+“For whoever comes after,” he said.
+“What are you padding your shoes with?”
+“My wife made them. Nine pairs, saved over nine years.”
+“Do they help?”
+“Haven’t tried yet.”
+
+The two of them lifted their feet and stepped onto the last step.
+
+Wind blew in their faces. Old Qu looked down: the lamps of the Front Hall glowed in a small cluster, a hundred and twenty, not one missing. Nine years of searching, and the top had been right above the lights all along.
+On the platform, an empty chair and an open door. By the door stood the sweeping woman. She didn’t raise her head: “Take off your shoes.”
+
+Old Xiang bent to untie his laces. Old Qu crouched too, took off his shoes, and showed the brand-new insoles inside.
+The woman turned over both pairs of soles and looked at them. “Worn nice and even.”
+“Thirty years of walking,” said Old Xiang.
+“Nine years,” said Old Qu.
+“The insoles are new, though.”
+“First time I’ve used them—today.”
+
+A young man stepped out of the door, his clothes new, his shoelaces still untied. He smiled—a smile not yet used to itself. “Then sit for a while.”
+
+Old Xiang sat down on the chair and laid the red cord across his knees. Old Qu sat on the last step, took out the notebook, and turned to the last page.
+“What are you writing?”
+“About this floor.”
+He wrote: “Year ten. The top. Wind. One chair, both of us arrived.” Then he closed the notebook.
+
+“One floor to go?” the young man asked, trying out the phrase.
+“Not anymore,” said Old Qu.
+“Then are you going back down?”
+“Down,” said Old Xiang, getting up. “There are still people to see off.”
+Old Qu got up too. “I haven’t finished my soup.”
+
+The young man leaned against the doorframe and looked at them for a long while. “Are you coming again tomorrow?”
+Old Xiang and Old Qu exchanged a look.
+“We are.”

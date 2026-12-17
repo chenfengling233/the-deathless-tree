@@ -1,1 +1,57 @@
-IyBUaGUgTXVzZXVtIERvb3IKCkF0IHRoZSBlbmQgb2YgdGhlIHNlY29uZC1mbG9vciBjb3JyaWRvciBvZiB0aGUgREIgQWNhZGVteSBNdXNldW0sIHRoZXJlIGlzIGEgZG9vci4KClRoZSBkb29yIHdhcyBvbGQsIGVsbSB3b29kIHdpdGggYSBicmFzcyBoYW5kbGUsIGl0cyBrZXlob2xlIGNsb2dnZWQgd2l0aCBkdXN0LiBUaGUgY3VyYXRvciBzYWlkIGl0IHdhcyBhbiBvbGQgc3RvcmVyb29tIGFuZCB0b2xkIHRoZSBuaWdodCB3YXRjaG1hbiBub3QgdG8gdG91Y2ggaXQuIFRoZSBsb2Nrc21pdGggY2FtZSB0aHJlZSB0aW1lcy4gT24gdGhlIGxhc3QgdmlzaXQgaGUgc2FpZCwg4oCcVGhlcmXigJlzIG5vIGxvY2sgbWVjaGFuaXNtIGluc2lkZSwgb25seSBkdXN0LiBUYWtlIGl0IGRvd24u4oCdCgrigJxUYWtlIGl0IGRvd24gYW5kIHRoZSB3YWxsIHNob3dzLiBXaGF04oCZcyBiZWhpbmQgdGhlIHdhbGw/4oCdCgrigJxXYWxsLuKAnQoK4oCcVGhlbiB3ZSB3b27igJl0IHRha2UgaXQgZG93bi7igJ0KClNvIHRoZSBkb29yIHN0b29kIHRoZXJlLiBJdCBjb3VsZG7igJl0IGJlIG9wZW5lZCwgYW5kIG5vYm9keSBpbnNpc3RlZCBpdCBzaG91bGQgYmUuIE9uZSB5ZWFyIHRoZSBzdHVkZW50cyBoZWxkIGEg4oCcTmlnaHQgYXQgdGhlIE11c2V1beKAnSBhbmQgdm90ZWQgaXQg4oCcTGVhc3QgSW50ZXJlc3RpbmcgRXhoaWJpdC7igJ0gVGhlIGxpbmUgYXQgaXRzIGRvb3Igb25seSBnb3QgbG9uZ2Vy4oCUb25lIHB1c2ggZWFjaCwgdGhlbiBvZmYgeW91IHdlbnQuCgpPbmx5IE9sZCBMaXUgZGlkbuKAmXQgcHVzaC4KCk9sZCBMaXUgd2FzIHRoZSBuaWdodCB3YXRjaG1hbi4gSGlzIGJhZGdlIGhhZCBvbmx5IHR3byB3b3JkcyBwcmludGVkIG9uIGl0OiBOSUdIVCBTSElGVC4gRXZlcnkgbmlnaHQgYXQgdHdvLCBhZnRlciBoaXMgbGFzdCByb3VuZCwgaGUgd2VudCBiYWNrIHRvIHRoZSBkdXR5IHJvb20sIHdyb3RlIGEgbGV0dGVyLCB0aGVuIGNhcnJpZWQgaGlzIGVuYW1lbCBtdWcgdG8gdGhlIGVuZCBvZiB0aGUgc2Vjb25kIGZsb29yLiBGaXJzdCBoZSB3aXBlZCB0aGUgaGFuZGxlIHdpdGggYSByYWc7IHRoZW4gaGUgc2xpZCB0aGUgZm9sZGVkIGxldHRlciB1bmRlciB0aGUgZG9vci4gVGhlIHNpZ25hdHVyZSBuZXZlciBjaGFuZ2VkOiBOYW1lbGVzcyBMaXUuCgpTb21ldGltZXMgYSB0aGluIGxpbmUgb2YgeWVsbG93IGxpZ2h0IGxlYWtlZCBmcm9tIHVuZGVyIHRoZSBkb29yLiBIZSB3b3VsZCBzcGVhayBzb2Z0bHkgdG8gaXQ6IOKAnEdvb2QgbmlnaHQsIG1pc3Mu4oCdIEF0IHRoZSBlYXN0IGVuZCBvZiB0aGUgdGhpcmQgZmxvb3IgdGhlcmUgd2VyZSB0d28gbW9yZSByb29tcyB3aXRoIG5vIGRvb3JzOyBoZSBsb29rZWQgYWZ0ZXIgdGhvc2UgdG9vIG9uIGhpcyByb3VuZHM6IHR1Y2tlZCBhIGxldHRlciBhdCB0aGUgYmFzZSBvZiB0aGUgd2FsbCwga25vY2tlZCB0aHJlZSB0aW1lcy4gSGUgY291bGRu4oCZdCB0ZWxsIHdoZXRoZXIgdGhlIG1pc3Mgd2FzIGJlaGluZCB0aGUgZG9vciBvciBpbnNpZGUgdGhlIHdhbGwsIHNvIGhlIGRlbGl2ZXJlZCB0byBib3RoLgoKU29tZXRpbWVzIGhlIGRpZG7igJl0IHNsaWRlIHRoZSBsZXR0ZXIgaW4gYXQgYWxsLiBIZSBqdXN0IHN0b29kIGF0IHRoZSBkb29yIGFuZCByZWFkIGl0IGFsb3VkIHR3aWNlLCB2ZXJ5IHNsb3dseS4gT25jZSwgaW4gdGhlIG1pZGRsZSBvZiB0aGUgc2Vjb25kIHJlYWRpbmcsIHNvbWVvbmUgaW5zaWRlIHNpZ2hlZC4gQnkgZGF5IGhlIHByYWN0aWNlZCDigJxNaW5kIGhvdyB5b3UgZ2/igJ0gb24gdmlzaXRvcnMgYXQgdGhlIG11c2V1bS4gSGUgaGFkIHByYWN0aWNlZCBmb3IgeWVhcnMgYW5kIG5ldmVyIG9uY2Ugc2FpZCBpdCBvdXQgbG91ZC4gQnV0IOKAnEdvb2QgbW9ybmluZywgbWlzc+KAneKAlHRoYXQgaGUgaGFkIHJlaGVhcnNlZCBpbiBoaXMgaGVhcnQgbW9yZSB0aW1lcyB0aGFuIGhlIGNvdWxkIGNvdW50LgoKSSBhc2tlZCBoaW0sIOKAnFdobyBpcyB0aGUgbWlzcz/igJ0KCuKAnERvbuKAmXQga25vdy7igJ0KCuKAnFlvdSBkb27igJl0IGtub3csIGFuZCB5b3Ugc3RpbGwgd3JpdGUgZXZlcnkgZGF5P+KAnQoK4oCcU2hlIGxpdmVzIGluIHRoZXJlLOKAnSBoZSBzYWlkLiDigJxJ4oCZdmUga25vY2tlZC4gU2hlIHNhaWQg4oCYTW0u4oCZ4oCdCgrigJxIb3cgZG8geW91IGtub3cgc2hl4oCZcyBhIOKAmG1pc3PigJk/4oCdCgrigJxTaGUgY291Z2hzIGRlbGljYXRlbHku4oCdCgpXaGlsZSBoZSB3YXMgb3V0LCBJIHRyaWVkIHRoZSBkb29yIG15c2VsZi4gUHVzaGVkLCBwdWxsZWQsIHJhbW1lZCBpdCB3aXRoIG15IHNob3VsZGVyLCBwb2tlZCBhIHdpcmUgaW50byB0aGUga2V5aG9sZS4gTm90IGEgYnVkZ2UuIEkgcHJlc3NlZCBteSBlYXIgdG8gaXQgYW5kIGhlYXJkLCBmYXIgaW5zaWRlLCBtYW55IGRvb3JzIHNvdW5kaW5nIG9uZSBhZnRlciBhbm90aGVyLCBsaWtlIHNvbWVvbmUgYXQgYSBtYXJrZXQuCgpJIGFza2VkIGhpbSBhZ2Fpbiwg4oCcV2hhdCBpcyBiZWhpbmQgdGhhdCBkb29yLCByZWFsbHk/4oCdCgrigJxEb27igJl0IGtub3cs4oCdIGhlIHNhaWQuIOKAnEl0IHdvbuKAmXQgb3BlbiwgYW55d2F5LuKAnQoK4oCcSWYgaXQgd29u4oCZdCBvcGVuLCB3aGF0IGFyZSB5b3UgZ3VhcmRpbmcgaXQgZm9yP+KAnQoK4oCcSeKAmW0gZ3VhcmRpbmcgdGhlIG11c2V1bSzigJ0gaGUgc2FpZCB3aXRoIGNvbXBsZXRlIGNvbnZpY3Rpb24uIOKAnFRoaXMgZG9vciBpcyBwYXJ0IG9mIHRoZSBtdXNldW0gdG9vLuKAnQoKQWZ0ZXIgYSB3aGlsZSBJIHN0b3BwZWQgYm90aGVyaW5nIGFib3V0IGl0LiBXaGVuIHRoZSBzY2hvb2wgY29tcGlsZWQgdGhlIENvbGxlY3Rpb24gQ2F0YWxvZ3VlIGFuZCBoYWQgbWUgcmVnaXN0ZXIgdGhhdCBkb29yLCBJIHR1cm5lZCB0byB0aGUgbGFzdCBwYWdlIG9mIHRoZSByZWdpc3RlciBhbmQgZm91bmQgYSBsaW5lIGxlZnQgYnkgdGhlIHByZXZpb3VzIGtlZXBlcjoKCuKAnExlYWRzIHRvIEJhYmVsIFRvd2VyLiBXb27igJl0IG9wZW4uIExlYXZlIGl0IGFsb25lLuKAnQoKSSBhc2tlZCB0aGUgY3VyYXRvciB3aGF0IEJhYmVsIFRvd2VyIHdhcy4gSGUgc2FpZCwg4oCcRG9u4oCZdCBrbm93LiBDb3VsZCBiZSB0aGUgbmFtZSBvZiBhIHN0b3Jlcm9vbS7igJ0KCkkgdGhvdWdodCBhYm91dCBpdCBhbmQgZGVjaWRlZCB0aGUgcHJldmlvdXMga2VlcGVyIHdhcyByaWdodC4gU28gSSBhZGRlZCBhIGxpbmUgYmVuZWF0aDog4oCcUmVwb3J0ZWQgdG8gdGhlIGN1cmF0b3IuIEN1cmF0b3Igc2F5cyBpdCB3aWxsIGJlIGZpeGVkIHdoZW4gdGhlcmXigJlzIHRpbWUu4oCdCgpUaGUgcHJldmlvdXMga2VlcGVy4oCZcyBsaW5lIGhhZCBiZWVuIHdyaXR0ZW4gbmluZSB5ZWFycyBhZ28uIFRoaXMgbW9ybmluZyB0aGUgY3VyYXRvciB3YWxrZWQgcGFzdCBhbmQgc2FpZCB0aGUgc2FtZSBvbGQgdGhpbmc6IOKAnFdoZW4gdGhlcmXigJlzIHRpbWUu4oCdCgpPbGQgTGl1IHdlbnQgb24gd2lwaW5nIHRoZSBoYW5kbGUgZXZlcnkgZGF5IGFuZCB3cml0aW5nIGhpcyBsZXR0ZXJzLiBPbmNlIEkgYXNrZWQgaGltLCDigJxXaGF0IHdpbGwgeW91IGRvIGlmIGl0IHJlYWxseSBvcGVucyBvbmUgZGF5P+KAnQoKSGUgdGhvdWdodCBhYm91dCBpdCBhbmQgc2FpZCwg4oCcRmlyc3QgSeKAmWxsIGFzayB0aGUgbWlzczogaGF2ZSB5b3UgZWF0ZW4/4oCdCg==
+# The Museum Door
+
+At the end of the second-floor corridor of the DB Academy Museum, there is a door.
+
+The door was old, elm wood with a brass handle, its keyhole clogged with dust. The curator said it was an old storeroom and told the night watchman not to touch it. The locksmith came three times. On the last visit he said, “There’s no lock mechanism inside, only dust. Take it down.”
+
+“Take it down and the wall shows. What’s behind the wall?”
+
+“Wall.”
+
+“Then we won’t take it down.”
+
+So the door stood there. It couldn’t be opened, and nobody insisted it should be. One year the students held a “Night at the Museum” and voted it “Least Interesting Exhibit.” The line at its door only got longer—one push each, then off you went.
+
+Only Old Liu didn’t push.
+
+Old Liu was the night watchman. His badge had only two words printed on it: NIGHT SHIFT. Every night at two, after his last round, he went back to the duty room, wrote a letter, then carried his enamel mug to the end of the second floor. First he wiped the handle with a rag; then he slid the folded letter under the door. The signature never changed: Nameless Liu.
+
+Sometimes a thin line of yellow light leaked from under the door. He would speak softly to it: “Good night, miss.” At the east end of the third floor there were two more rooms with no doors; he looked after those too on his rounds: tucked a letter at the base of the wall, knocked three times. He couldn’t tell whether the miss was behind the door or inside the wall, so he delivered to both.
+
+Sometimes he didn’t slide the letter in at all. He just stood at the door and read it aloud twice, very slowly. Once, in the middle of the second reading, someone inside sighed. By day he practiced “Mind how you go” on visitors at the museum. He had practiced for years and never once said it out loud. But “Good morning, miss”—that he had rehearsed in his heart more times than he could count.
+
+I asked him, “Who is the miss?”
+
+“Don’t know.”
+
+“You don’t know, and you still write every day?”
+
+“She lives in there,” he said. “I’ve knocked. She said ‘Mm.’”
+
+“How do you know she’s a ‘miss’?”
+
+“She coughs delicately.”
+
+While he was out, I tried the door myself. Pushed, pulled, rammed it with my shoulder, poked a wire into the keyhole. Not a budge. I pressed my ear to it and heard, far inside, many doors sounding one after another, like someone at a market.
+
+I asked him again, “What is behind that door, really?”
+
+“Don’t know,” he said. “It won’t open, anyway.”
+
+“If it won’t open, what are you guarding it for?”
+
+“I’m guarding the museum,” he said with complete conviction. “This door is part of the museum too.”
+
+After a while I stopped bothering about it. When the school compiled the Collection Catalogue and had me register that door, I turned to the last page of the register and found a line left by the previous keeper:
+
+“Leads to Babel Tower. Won’t open. Leave it alone.”
+
+I asked the curator what Babel Tower was. He said, “Don’t know. Could be the name of a storeroom.”
+
+I thought about it and decided the previous keeper was right. So I added a line beneath: “Reported to the curator. Curator says it will be fixed when there’s time.”
+
+The previous keeper’s line had been written nine years ago. This morning the curator walked past and said the same old thing: “When there’s time.”
+
+Old Liu went on wiping the handle every day and writing his letters. Once I asked him, “What will you do if it really opens one day?”
+
+He thought about it and said, “First I’ll ask the miss: have you eaten?”

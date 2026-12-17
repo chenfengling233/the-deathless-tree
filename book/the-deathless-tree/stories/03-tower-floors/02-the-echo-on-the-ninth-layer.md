@@ -1,1 +1,51 @@
-IyBUaGUgRWNobyBvbiB0aGUgTmludGggTGF5ZXIKCkF0IHRoZSBlbmQgb2YgdGhlIE5pbnRoIExheWVyIGNvcnJpZG9yIGhhbmdzIGEgc21hbGwgd29vZGVuIHNpZ246IEVjaG8gT2ZmaWNlLiBCZWxvdyBpdCwgaW4gc21hbGxlciBsZXR0ZXJzOiBXZSBoYW5kbGUgb25seSB3b3JkcyB0aGF0IHdlcmUgc2FpZCBhbmQgbm90IGhlYXJkIGNsZWFybHkuIEZvciB3b3JkcyBsZWZ0IHVuZmluaXNoZWQsIHNlZSBMb3N0IGFuZCBGb3VuZCBvbiB0aGUgU2Vjb25kIExheWVyLgoKVGhlIG1hbiBpbiBjaGFyZ2UgaXMgc3VybmFtZWQgV2VuLiBIZSBzYXlzIGl0J3MgYSBnb29kIHN1cm5hbWU6IHRoZXJlJ3MgYW4gZWFyIGluc2lkZSB0aGUgZ2F0ZS4KClRoZSBiYWNrIHJvb20gaXMgYWxsIGRyYXdlcnMsIGVhY2ggZmFjZSBsYWJlbGVkIHdpdGggYSB5ZWFyOyBvbiB0aGUgb2xkZXN0IG9uZXMgdGhlIHBhcGVyIGhhcyBnb25lIGJyaXR0bGUuIEEgbm90aWNlIG9uIHRoZSBzZXJ2aWNlIHdpbmRvdyByZWFkczogRm9yIGEgcmUtaGVhcmluZywgcGxlYXNlIGZpcnN0IHN0YXRlIHdoaWNoIHNlbnRlbmNlIHlvdSBmYWlsZWQgdG8gaGVhciBjbGVhcmx5LgoKVW5jbGUgV2VuIHNheXMgZWNob2VzIG5vYm9keSBjb21lcyB0byBjbGFpbSBwaWxlIHVwIGluIHRoZXJlLiBMYXRlIGF0IG5pZ2h0IHRoZXkgcmluZyBvdXQgb24gdGhlaXIgb3duLCBsaWtlIGEgbGl0dGxlIHJhaW4uCgpJIGhhZCBjb21lIHVwIHRvIGRlbGl2ZXIgdGVhIGxlYXZlcyBmb3IgT2xkIFNodWFuLCBhbmQgdGhlcmUgd2FzIGEgd29tYW4gd3JpbmdpbmcgaGVyIGhhbmRzIGF0IHRoZSB3aW5kb3c6IOKAnE15IHNvbiBjb21lcyBob21lIGV2ZXJ5IGRheS4gSSBhc2sgaGltIGhvdyBoaXMgZGF5IHdhcywgYW5kIGhlIGp1c3Qgc2F5cyDigJhNbS7igJkgSSB3YW50IHRvIGNoZWNrIHdoYXQgdGhhdCDigJhNbeKAmSBvZiBoaXMgYWN0dWFsbHkgbWVhbnMu4oCdCgrigJxRdWlldCwgbm90IGhlYXJkIGNsZWFybHnigJR0aGF0J3Mgb3Vycy7igJ0gVW5jbGUgV2VuIG9wZW5lZCB0aGUgbGVkZ2VyLiDigJxOb3QgdW5kZXJzdG9vZOKAlHRoYXQncyBub3Qu4oCdCgrigJxUaGVuIGNhbGwgaXQgbm90IGhlYXJkIGNsZWFybHkuIFllc3RlcmRheSBldmVuaW5nLCBzaXggZm9ydHksIHRoZSBvbmUgYXQgdGhlIGRvb3Iu4oCdCgpVbmNsZSBXZW4gd2VudCBpbnRvIHRoZSBiYWNrIHJvb20sIHB1bGxlZCBvcGVuIGEgZHJhd2VyLCB0b29rIG91dCBhIHRoaW4gc2xpcCBhbmQgZmVkIGl0IGludG8gdGhlIGJyYXNzIGhvcm4gb24gdGhlIGRlc2suCgrigJxNbeKAlOKAnQoKT25lIHNvdW5kLCBzaG9ydCBhbmQgbXVmZmxlZC4gVGhlIHdvbWFuIHN0cmFpZ2h0ZW5lZCB1cDog4oCcVGhhdCdzIGhpbS7igJ0KCuKAnFRoZSBvcmlnaW5hbCBzb3VuZCBvbmx5IGdvZXMgdGhpcyBmYXIu4oCdCgrigJxUaGVuIHRoaXMg4oCYTW3igJkgYWN0dWFsbHnigJTigJ0KCuKAnE5vdyBsaXN0ZW4gdG8gdGhlIHNlbnRlbmNlIGJlZm9yZSBpdC4gVGhlIG9uZSB5b3UgZGlkbid0IGhlYXIgY2xlYXJseSB3aGVuIGhlIGNhbWUgaW4u4oCdCgpUaGUgaG9ybiB0dXJuZWQgb25jZSBtb3JlLiBUaGlzIHRpbWUgaXQgd2FzIHF1aWV0ZXIsIHF1aWV0IGFzIGEgc2Nob29sYmFnIGp1c3Qgc2V0IGRvd246IOKAnEknbSBob21lLuKAnQoKVGhlIHdvbWFuIHN0YXJlZC4g4oCcVGhhdCdzIGl0P+KAnQoK4oCcVGhhdCdzIGl0LiBIZSBzYXlzIGl0IGV2ZXJ5IGRheSB3aGVuIGhlIGNvbWVzIGluLuKAnQoK4oCcSG93IGlzIGl0IEkgbmV2ZXIgaGVhcmQgaXQgb25jZT/igJ0KCuKAnFlvdSB3ZXJlIGJ1c3kgd2F0Y2hpbmcgVFYuIEJ5IHRoZSB0aW1lIHlvdSB0dXJuIGFyb3VuZCBhbmQgYXNrIOKAmEhvdyB3YXMgeW91ciBkYXks4oCZIGhlJ3MgYWxyZWFkeSBzd2FsbG93ZWQgdGhhdCBzZW50ZW5jZSBiYWNrIGRvd24uIEFsbCB5b3UgZ2V0IGlzIOKAmE1tLuKAmeKAnQoKVGhlIHdvbWFuIHN0YXJ0ZWQgdG8gbGVhdmUsIHRoZW4gdHVybmVkIGJhY2suIOKAnENhbiBJIGhlYXIgdGhpcyBlY2hvIG9uZSBtb3JlIHRpbWU/4oCdCgrigJxPbmNlIHlvdSd2ZSBoZWFyZCBpdCBjbGVhcmx5LCBpdCdzIGdvbmUu4oCdIFVuY2xlIFdlbiBmb2xkZWQgdGhlIHNsaXAgYW5kIHB1dCBpdCBiYWNrIGluIHRoZSBkcmF3ZXIuIOKAnEFuIGVjaG8ncyBsaWtlIHRoYXQ6IGV2ZXJ5IHVzZSBsZWF2ZXMgb25lIGZld2VyLiBGcm9tIG5vdyBvbiwgeW91J2xsIGhhdmUgdG8gZG8gdGhlIGxpc3RlbmluZyB5b3Vyc2VsZi7igJ0KClRoYXQgZXZlbmluZyBhdCBzZXZlbiwgaGVyIHRlbGV2aXNpb24gd2FzIG9mZiBmb3IgdGhlIGZpcnN0IHRpbWUuCgpUaGUgZG9vciBzb3VuZGVkLCB0aGVuIGNsb3NlZCBzb2Z0bHkuIEEgaGFsZi1ncm93biBib3kgY2FtZSBpbiB3aXRoIGhpcyBzY2hvb2xiYWcsIGhlYWQgZG93biBhcyBoZSBjaGFuZ2VkIGhpcyBzaG9lcywgYW5kIG11bWJsZWQgc29tZXRoaW5nLgoK4oCcSSdtIGhvbWUs4oCdIGhpcyBtb3RoZXIgc2FpZC4g4oCcV2FzaCB5b3VyIGhhbmRzLiBEaW5uZXIncyByZWFkeS7igJ0KClRoZSBib3kgc3RvcHBlZCB3aGVyZSBoZSB3YXMuIOKAnE1vbSwgaG93IGRpZCB5b3UgaGVhciB0aGF0IHRvZGF5P+KAnQoK4oCcVGhlcmUncyBub3RoaW5nIHdyb25nIHdpdGggbXkgZWFycy7igJ0gU2hlIHB1c2hlZCBhIGRpc2ggdG93YXJkIGhpbS4g4oCcSXQncyBteSBtb3V0aCB0aGF0IHVzZWQgdG8gYmUgdG9vIHF1aWNrLuKAnQo=
+# The Echo on the Ninth Layer
+
+At the end of the Ninth Layer corridor hangs a small wooden sign: Echo Office. Below it, in smaller letters: We handle only words that were said and not heard clearly. For words left unfinished, see Lost and Found on the Second Layer.
+
+The man in charge is surnamed Wen. He says it's a good surname: there's an ear inside the gate.
+
+The back room is all drawers, each face labeled with a year; on the oldest ones the paper has gone brittle. A notice on the service window reads: For a re-hearing, please first state which sentence you failed to hear clearly.
+
+Uncle Wen says echoes nobody comes to claim pile up in there. Late at night they ring out on their own, like a little rain.
+
+I had come up to deliver tea leaves for Old Shuan, and there was a woman wringing her hands at the window: “My son comes home every day. I ask him how his day was, and he just says ‘Mm.’ I want to check what that ‘Mm’ of his actually means.”
+
+“Quiet, not heard clearly—that's ours.” Uncle Wen opened the ledger. “Not understood—that's not.”
+
+“Then call it not heard clearly. Yesterday evening, six forty, the one at the door.”
+
+Uncle Wen went into the back room, pulled open a drawer, took out a thin slip and fed it into the brass horn on the desk.
+
+“Mm—”
+
+One sound, short and muffled. The woman straightened up: “That's him.”
+
+“The original sound only goes this far.”
+
+“Then this ‘Mm’ actually—”
+
+“Now listen to the sentence before it. The one you didn't hear clearly when he came in.”
+
+The horn turned once more. This time it was quieter, quiet as a schoolbag just set down: “I'm home.”
+
+The woman stared. “That's it?”
+
+“That's it. He says it every day when he comes in.”
+
+“How is it I never heard it once?”
+
+“You were busy watching TV. By the time you turn around and ask ‘How was your day,’ he's already swallowed that sentence back down. All you get is ‘Mm.’”
+
+The woman started to leave, then turned back. “Can I hear this echo one more time?”
+
+“Once you've heard it clearly, it's gone.” Uncle Wen folded the slip and put it back in the drawer. “An echo's like that: every use leaves one fewer. From now on, you'll have to do the listening yourself.”
+
+That evening at seven, her television was off for the first time.
+
+The door sounded, then closed softly. A half-grown boy came in with his schoolbag, head down as he changed his shoes, and mumbled something.
+
+“I'm home,” his mother said. “Wash your hands. Dinner's ready.”
+
+The boy stopped where he was. “Mom, how did you hear that today?”
+
+“There's nothing wrong with my ears.” She pushed a dish toward him. “It's my mouth that used to be too quick.”

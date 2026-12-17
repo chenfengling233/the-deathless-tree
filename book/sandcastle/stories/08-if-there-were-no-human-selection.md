@@ -1,1 +1,61 @@
-IyBJZiBUaGVyZSBXZXJlIE5vIEh1bWFuIFNlbGVjdGlvbgoKVGhlcmUgd2FzIG5vIEZyaWRheSBzcXVhcmUsIGFuZCBubyBKYXNtaW5lIEdhcmRlbi4KClRoZSBsYW1wcyBhdCBDaXR5IEEncyBDZW50cmFsIFNxdWFyZSBsaXQgdXAgYXQgZWlnaHQgZXZlcnkgbmlnaHQuIFVuZGVyIHRoZSBsYW1wcyBwZW9wbGUgZGFuY2VkIGJhbGxyb29tIGRhbmNlcywgd2Fsa2VkIHRoZWlyIGRvZ3MsIHNvbGQgcm9hc3RlZCBzd2VldCBwb3RhdG9lcy4gQXQgdGhlIHdlc3QgZW5kIG9mIHRoZSBzcXVhcmUgYW4gb2xkIGZsb3dlciBncm93ZXIgc29sZCByb3NlIGJ1c2hlcywgdHdvIHl1YW4gYSBwb3QuCgpBbmQgc28gcGVvcGxlIGRpZG4ndCBkaWUuCgpDaGlsZHJlbiB3ZXJlIHN0aWxsIGJvcm4uIENpdHkgQSdzIHJvYWRzIHdlcmUgcmVwYWlyZWQgdGhyZWUgdGltZXMgYW5kIHdlcmUgc3RpbGwgamFtbWVkOyBwZW9wbGUgb25seSBjYW1lIGluLCBuZXZlciBvdXQuCgpUaG9zZSB3aG8ganVtcGVkIGZyb20gYnVpbGRpbmdzIGxheSB0aGVyZSBmb3IgdGhyZWUgZGF5cyBhbmQgZ290IHVwIHRvIGdvIHRvIHdvcmsgYXMgdXN1YWw7IHRob3NlIHdobyB0b29rIHBvaXNvbiBzbGVwdCBhbmQgd29rZSB1cCBodW5ncnkuIFlvdSBjb3VsZG4ndCBraWxsIGFueW9uZS4gWW91IGNvdWxkbid0IGtpbGwgeW91cnNlbGYuIFRoZSBydWxlIHdhcyBpcm9uOiBhbGwgeWVhciByb3VuZCwgbm8gc2luZ2xlIG5pZ2h0IG1hZGUgYW4gZXhjZXB0aW9uLiBQZW9wbGUgZ3JldyBvbGQsIGZlbGwgaWxsLCBodXJ0OyBwYXN0IGEgY2VydGFpbiBwb2ludCB0aGV5IHN0b3BwZWQgZ3Jvd2luZyBvbGQsIGxpa2UgYW4gb2xkIHBpZWNlIG9mIGZ1cm5pdHVyZSB0aGF0IGNhbiBzdGlsbCBiZSB1c2VkIGFmdGVyIGEgd2lwZS4KCkluIHRoZSBzdWJ1cmJzIG9mIENpdHkgQSB0aGVyZSB3YXMgYSB2ZWdldGFibGUgcGxvdC4gT2xkIFFpbiBjYW1lIGF0IHNpeCBldmVyeSBkYXkgdG8gd2F0ZXIgaXQsIG11dHRlcmluZyBhcyBoZSB3YXRlcmVkOiDigJxHcm93LCBncm93LiBXaGlsZSB5b3UncmUgeW91bmcu4oCdIEhlIHdhcyB0YWxraW5nIHRvIG11c3RhcmQgZ3JlZW5zLiBIZXJlIHRoZXJlIHdhcyBubyBmbGVzaC1hbmQtYmxvb2QgamFzbWluZSwgYW5kIG5vIHZvbHVudGFyeSBub24tcmVzdXJyZWN0aW9uIHpvbmUuIEZsb3dlcnMgd2VyZSBmbG93ZXJzOiBibG9vbSBpZiB0aGV5IHdhbnRlZCB0bzsgaWYgbm90LCB0aGV5IGRpZG4ndC4KCkNoaWxkcmVuIG9mdGVuIGFza2VkOiDigJxEbyBwZW9wbGUgZGllP+KAnQoK4oCcTm8u4oCdCgrigJxUaGVuIGRvIHRoZXkgc3RpbGwgZ2V0IHJlc3VycmVjdGVkP+KAnQoK4oCcSWYgdGhleSd2ZSBuZXZlciBkaWVkLCB3aGF0J3MgdGhlcmUgdG8gcmVzdXJyZWN0P+KAnQoKVGhlIHF1ZXVlIGF0IFdhbmdzZW5kZSBncmV3IGxvbmdlciBhbmQgbG9uZ2VyLiBQZW9wbGUgd2hvIGNvdWxkbid0IGRpZSBhbmQgY291bGRuJ3Qgc3RhbmQgaXQgYWxsIHdlbnQgdGhlcmUgdG8gcmVzdC4gSW5zaWRlIHlvdSBjb3VsZCBzdGF5IHRlbnMgb2YgdGhvdXNhbmRzIG9mIHllYXJzOyBvdXRzaWRlLCBhIGRheSBoYWRuJ3QgZXZlbiBlbmRlZCB5ZXQuCgpUaGUgVGltZSBBeGlzIENvbXBhbnkgcHV0IHVwIGEgbm90aWNlOiBUaGUgVGhpcnR5LVR3by1ZZWFyIENpdHksIGEgbmV3IHJvdW5kIG9mIHJlY3J1aXRtZW50LiBPbmUgcm91bmQgb2YgdGhpcnR5LXR3byB5ZWFycywgY2FsY3VsYXRpbmcgdG9tb3Jyb3cgZm9yIGV2ZXJ5IGxldHRlciBjaXR5LiBTb21lb25lIGFkZGVkIGEgbGluZSB1bmRlciB0aGUgbm90aWNlIGluIGJhbGxwb2ludCBwZW46IOKAnENhbiB5b3UgZGllP+KAnQoKVGhlIG5leHQgZGF5LCB0aGUgVGltZSBBeGlzIENvbXBhbnkgYWRkZWQgdGhyZWUgd29yZHM6IFlvdSBjYW4gZmluaXNoLgoKSSB3b3JrZWQgYXQgdGhlIHJlY3J1aXRtZW50IHdpbmRvdy4gVGhlIGZpcnN0IHllYXIgdGhlIHdpbmRvdyB3YXMgcXVpZXQ7IGJ5IHRoZSB0aGlyZCB5ZWFyIHRoZSBxdWV1ZSByZWFjaGVkIENpdHkgQi4gQW4gb2xkIG1hbiBhc2tlZDog4oCcQ2FuIHlvdSBkaWUgaW4gdGhlcmU/4oCdIOKAnE5vLuKAnSDigJxDYW4geW91IGdyb3cgb2xkP+KAnSDigJxZZXMuIFVudGlsIHRoZSB0aGlydHktc2Vjb25kIHllYXIu4oCdIOKAnEFuZCB3aGVuIHlvdSdyZSBvbGQgYWxsIHRoZSB3YXkgdGhyb3VnaD/igJ0g4oCcVGhlIGNsb2NrIHR1cm5zIGJhY2s7IHlvdSBzdGFydCBvdmVyLuKAnSDigJxEb2VzIHRoYXQgY291bnQgYXMgcmVzdXJyZWN0aW9uP+KAnSDigJxJdCBjb3VudHMgYXMgZmluaXNoaW5nLuKAnQoK4oCcVGhlbiB5b3Ugc3RpbGwgY2FuJ3QgZGllLuKAnQoK4oCcSWYgdGhhdCdzIGhvdyB5b3Ugd2FudCB0byBzZWUgaXQsIHlvdSdyZSBub3Qgd3Jvbmcu4oCdCgpIZSB0aG91Z2h0IGFib3V0IGl0IGFuZCBmaWxsZWQgaW4gdGhlIGZvcm0uCgpTaGVuIFl1bGFuIGNhbWUgdGhlIHllYXIgc2hlIHdhcyBmb3J0eS1vbmUuIFNoZSBoYWQgbmV2ZXIgbWFycmllZCBhbmQgbmV2ZXIgcmFpc2VkIGEgY2hpbGQuIEkgYXNrZWQgaGVyIHdoYXQgc2hlIHdhcyBhZnRlci4KCuKAnFRvIGhhdmUgYW4gZW5kLOKAnSBzaGUgc2FpZC4KCkkgcmVhZCBvdXQgdGhlIHdvcmRzIG9uIHRoZSBub3RpY2U6IOKAnFRoZSBjaXR5IGhhcyBldmVyeXRoaW5nOiBhIGpvYiwgYSByb29tLCBhIGhvbWUuIFRoaXJ0eS10d28geWVhcnMgdG8gYSByb3VuZC4gVGhlIGNsb2NrIHR1cm5zIGJhY2ssIGFuZCB5b3Ugc3RhcnQgb3Zlci4gS2VlcCB5b3VyIG1lbW9yaWVzIG9yIG5vdOKAlHlvdSBjaG9vc2Uu4oCdCgpTaGUgY2hvc2UgdG8ga2VlcCB0aGVtLgoKQXQgdGhlIGVuZCBvZiBldmVyeSByb3VuZCwgdGhlIFRpbWUgQXhpcyBDb21wYW55IGNhbWUgdG8gY29sbGVjdCB0aGUgZm9ybXMuIE9uZSBjb2x1bW4gYXNrZWQ6IFdoYXQgd2FzIHRoZSBiZXN0IGRheSBvZiB5b3VyIGxpZmU/IEhlciBmb3Jt4oCUSSBuZXZlciBzYXcgaXQuCgpMYXRlciwgSSB0b28gd2FzIHN0YW5kaW5nIGluIGxpbmUgYXQgdGhhdCB3aW5kb3cuIFRoZSBjbGVyayB3YXMgYSBmb3JtZXIgY29sbGVhZ3VlIG9mIG1pbmUuIFNoZSBkaWRuJ3QgbG9vayB1cDog4oCcT25lIHJvdW5kLCB0aGlydHktdHdvIHllYXJzLiBLZWVwIHlvdXIgbWVtb3JpZXM/4oCdCgrigJxLZWVwLuKAnQoK4oCcV2h5P+KAnQoK4oCcSWYgSSBkaWRuJ3Qga2VlcCB0aGVtLOKAnSBJIHNhaWQsIOKAnHdoYXQgd291bGQgSSBnbyBpbiBmb3I/4oCdCgpTaGUgYXNrZWQgbm8gbW9yZSBhbmQgdG9vayB0aGUgZm9ybS4KCldoZW4gdGhpcyByb3VuZCBpcyBvdmVyLCBJJ2xsIGhhdmUgdG8gZmlsbCBpbiBhIGNvbHVtbiB0b286IFdoYXQgd2FzIHRoZSBiZXN0IGRheSBvZiB5b3VyIGxpZmU/CgpJJ2xsIHRoaW5rIGFib3V0IGl0IHRoZW4uCgpUaGlzIGxpZmUgaXNuJ3QgZmluaXNoZWQgeWV0Lg==
+# If There Were No Human Selection
+
+There was no Friday square, and no Jasmine Garden.
+
+The lamps at City A's Central Square lit up at eight every night. Under the lamps people danced ballroom dances, walked their dogs, sold roasted sweet potatoes. At the west end of the square an old flower grower sold rose bushes, two yuan a pot.
+
+And so people didn't die.
+
+Children were still born. City A's roads were repaired three times and were still jammed; people only came in, never out.
+
+Those who jumped from buildings lay there for three days and got up to go to work as usual; those who took poison slept and woke up hungry. You couldn't kill anyone. You couldn't kill yourself. The rule was iron: all year round, no single night made an exception. People grew old, fell ill, hurt; past a certain point they stopped growing old, like an old piece of furniture that can still be used after a wipe.
+
+In the suburbs of City A there was a vegetable plot. Old Qin came at six every day to water it, muttering as he watered: “Grow, grow. While you're young.” He was talking to mustard greens. Here there was no flesh-and-blood jasmine, and no voluntary non-resurrection zone. Flowers were flowers: bloom if they wanted to; if not, they didn't.
+
+Children often asked: “Do people die?”
+
+“No.”
+
+“Then do they still get resurrected?”
+
+“If they've never died, what's there to resurrect?”
+
+The queue at Wangsende grew longer and longer. People who couldn't die and couldn't stand it all went there to rest. Inside you could stay tens of thousands of years; outside, a day hadn't even ended yet.
+
+The Time Axis Company put up a notice: The Thirty-Two-Year City, a new round of recruitment. One round of thirty-two years, calculating tomorrow for every letter city. Someone added a line under the notice in ballpoint pen: “Can you die?”
+
+The next day, the Time Axis Company added three words: You can finish.
+
+I worked at the recruitment window. The first year the window was quiet; by the third year the queue reached City B. An old man asked: “Can you die in there?” “No.” “Can you grow old?” “Yes. Until the thirty-second year.” “And when you're old all the way through?” “The clock turns back; you start over.” “Does that count as resurrection?” “It counts as finishing.”
+
+“Then you still can't die.”
+
+“If that's how you want to see it, you're not wrong.”
+
+He thought about it and filled in the form.
+
+Shen Yulan came the year she was forty-one. She had never married and never raised a child. I asked her what she was after.
+
+“To have an end,” she said.
+
+I read out the words on the notice: “The city has everything: a job, a room, a home. Thirty-two years to a round. The clock turns back, and you start over. Keep your memories or not—you choose.”
+
+She chose to keep them.
+
+At the end of every round, the Time Axis Company came to collect the forms. One column asked: What was the best day of your life? Her form—I never saw it.
+
+Later, I too was standing in line at that window. The clerk was a former colleague of mine. She didn't look up: “One round, thirty-two years. Keep your memories?”
+
+“Keep.”
+
+“Why?”
+
+“If I didn't keep them,” I said, “what would I go in for?”
+
+She asked no more and took the form.
+
+When this round is over, I'll have to fill in a column too: What was the best day of your life?
+
+I'll think about it then.
+
+This life isn't finished yet.

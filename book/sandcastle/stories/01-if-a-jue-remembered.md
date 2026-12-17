@@ -1,1 +1,41 @@
-IyBJZiBBLUp1ZSBSZW1lbWJlcmVkCgooQW5vdGhlciBsaW5lIMK3IE9ic2VydmF0aW9uIE5vdGVib29rIFRoaXJ0eS1GaXZlLCBtYXJnaW4pCgpZb3U6CgpDbGVhciB0aGlzIG1vcm5pbmcuIE9ic2VydmF0aW9uIE5vdGVib29rIFRoaXJ0eS1GaXZlLCBwYWdlIG9uZS4gVGhpcyB3ZWVrIHRoZSBIdW1hbiBTZWxlY3Rpb24gd2VudCBvbiBhcyB1c3VhbCwgYW5kIHRoZSBzcXVhcmUncyBsYW1wcyB3ZXJlIGxpdCBhcyB1c3VhbC4gQS1KdWUgY2FtZSBiYWNrIGJlZm9yZSB5b3UgY291bGQgb3BlbiB5b3VyIG1vdXRoLgoKSGUgY3Jvc3NlZCB0aGUgc3F1YXJlLCBjYW1lIHN0cmFpZ2h0IHVwIHRvIHlvdSwgYW5kIHNhaWQ6IFlvdSBhcmUgY2FsbGVkLi4uIHRoYXQgbmFtZS4gSGUgZ290IGl0IHJpZ2h0LiBUaGVuIGhlIHBvaW50ZWQgYXQgaGltc2VsZjogQS1KdWUuIE5vIG5lZWQgdG8gdGVhY2ggbWUuCgpZb3Ugc3Rvb2QgZ3JpcHBpbmcgdGhlIGJsdWUgdW1icmVsbGEgYW5kIGRpZG4ndCBtb3ZlIGZvciBhIGxvbmcgdGltZS4gSGUgYXNrZWQ6IFdoYXQncyB0aGUgZGF0ZSB0b2RheT8gSSBzYWlkOiBEYXkgdGhyZWUgaHVuZHJlZCBhbmQgZm9ydHktdHdvLCBjbGVhci4gSGUgZnJvd25lZDogTm8uIExhc3QgdGltZSBJIGFza2VkLCBpdCB3YXMgYSByYWlueSBkYXksIERheSB0aHJlZSBodW5kcmVkIGFuZCB0aGlydHktdHdvLgoKWW91ciB0ZWFycyBjYW1lIGF0IG9uY2UuIEkgaGVsZCBteSBwZW4gYW5kLCBmb3IgdGhlIGZpcnN0IHRpbWUsIHdpc2hlZCB0aGlzIG5vdGVib29rIHJlbWVtYmVyZWQgbW9yZS4KClRoZSBmaXJzdCB0aW1lIGhlIHJlbWVtYmVyZWQsIEkgdGhvdWdodCBpdCB3YXMgYSBjb2luY2lkZW5jZS4gVGhlIHNlY29uZCB0aW1lLCB0aGUgdGhpcmQgdGltZeKAlGhlIGV2ZW4gcmVjb2duaXplZCB0aGUgd29yZHMgaW4gdGhlIG1hcmdpbnMuIEhlIHR1cm5lZCB0byB0aGUgcGFnZSBmb3IgdGhlIGZpcnN0IHllYXIsIHBvaW50ZWQgYXQgdGhlIHR3byBuYW1lcyBzaWRlIGJ5IHNpZGUsIGFuZCBhc2tlZDogV2h5IGFyZSB0aGV5IHNtdWRnZWQgbGlrZSB0aGlzPyBJIHNhaWQ6IEV2ZXJ5IHllYXIgd2hlbiBpdCByYWlucywgSSB0dXJuIHRvIHRoaXMgcGFnZSBhbmQgbG9vay4gSGUgc2FpZDogRG9uJ3QgdHVybiB0byBpdCBhbnltb3JlLiBJIHJlbWVtYmVyLgoKVGhlIGdvb2QgdGhpbmdzIGRpZG4ndCBzdG9wIHRoZXJlLiBZb3UgdG9vayBoaW0gdG8gc2VlIHRoZSBkYXduOyBoZSByZW1lbWJlcmVkIHRoZSBlbWJhbmttZW50LCByZW1lbWJlcmVkIGZpdmUtdGhpcnR5LCByZW1lbWJlcmVkIHRoZSB0aHJlZSBvZiB1cy4gWW91IG5vIGxvbmdlciBoYWQgdG8gdGVsbCBoaW0geW91ciBuYW1lOyBpbnN0ZWFkIGhlIHJlbWluZGVkIHlvdTogRGlkIHlvdSBicmluZyB0aGUgdW1icmVsbGE/IFlvdSBzbWlsZWQ6IEkgZGlkLiBUaGVuIHlvdSBzbWlsZWQgYWdhaW4uIFlvdSBzYWlkOiBTbyB0aGlzIGlzIHdoYXQgaXQgZmVlbHMgbGlrZSB0byBiZSByZW1lbWJlcmVkLgoKVGhlbiBpdCB3YXNuJ3QgYWxsIGdvb2QgYW55bW9yZS4KCkhlIHJlbWVtYmVyZWQgaGlzIG93biBuYW1lLCBhbmQgaGUgcmVtZW1iZXJlZCBvdGhlciB0aGluZ3MgdG9vLiBIZSByZW1lbWJlcmVkIHRoZSBrbmlmZSBjb21pbmcgZnJvbSB0aGUgbGVmdDsgaGUgcmVtZW1iZXJlZCB0aGF0IHRoZSBtYW4gaW4gZ3JleSBoYWQga2lsbGVkIGhpbSBsYXN0IHdlZWsuIEhlIHJlbWVtYmVyZWQgdGhlIHBhaW4gYXQgbmlnaHQsIG5vdCBvbmUgdGltZSBtaXNzZWQuIEJlZm9yZSwgaGUgaGFkIGxpdmVkIGVhY2ggd2VlayBmcm9tIHRoZSBzdGFydDsgbm93IGhlIGNhcnJpZWQgZXZlcnkgcm91bmQgb24gaGlzIGJhY2suIEF0IG5pZ2h0IHlvdSBoZWFyZCBoaW0gdHVybiBvdmVyIGFuZCBhc2tlZCB3aGF0IHdhcyB3cm9uZy4gSGUgc2FpZDogSSBkcmVhbWVkIEkgZGllZCBhZ2Fpbi4gWW91IGFza2VkOiBXaGljaCB0aW1lPyBIZSBzYWlkOiBFdmVyeSB0aW1lLgoKSW4gdGhlIHNldmVudGggd2VlaywgaGUgc2F0IG9uIHRoZSBkb29yc3RlcCBhbmQgYXNrZWQgbWU6IE1hIFRpYW5uaXlhLCB3aHkgaXMgdGhlcmUgYSBIdW1hbiBTZWxlY3Rpb24gZXZlcnkgd2Vlaz8KCkkgc2FpZDogVGhlIG5vdGVib29rIGRvZXNuJ3QgcmVjb3JkIHRoYXQuCgpIZSBhc2tlZCBhZ2FpbjogVGhlbiBjYW4gSSBub3QgZ28/CgpJIHNhaWQ6IFRoZSBub3RlYm9vayBkb2Vzbid0IHJlY29yZCB0aGF0IGVpdGhlci4KClRoYXQgbmlnaHQgaGUgc2F0IHVudGlsIGRhd24uIFlvdSBvcGVuZWQgdGhlIGJsdWUgdW1icmVsbGEgYW5kIHRpbHRlZCBpdCB0b3dhcmQgaGltIHRvIGtlZXAgdGhlIGRldyBvZmYuIEhlIHNhaWQ6IEkgcmVtZW1iZXIgaG93IHlvdSB0YXVnaHQgbWUgbXkgbmFtZSBldmVyeSB0aW1lLiBZb3Ugc2FpZDogTW0uIEhlIHNhaWQ6IERvbid0IGNyeS4gSSdsbCBiZSBiYWNrIHRvbW9ycm93LiBZb3Ugd2VyZSB0YWtlbiBhYmFjazogVGhhdCdzIE1hIFRpYW5uaXlhJ3MgbGluZS4gSGUgc2FpZDogSSByZW1lbWJlci4gU2hlIHNhaWQgaXQgdG8geW91LgoKWW91IHNlZT8gSGUgcmVtZW1iZXJzLgoKVGhlIG5leHQgZGF5IGhlIHN0aWxsIHdlbnQgdG8gdGhlIHNxdWFyZS4gSSBhc2tlZCBoaW0gd2h5LiBIZSBzYWlkOiBJZiBJIGNhbiBjb21lIGJhY2ssIEkga25vdyB0aGUgd2F5OyBpZiBJIGNhbid0LCB5b3UnbGwgaGF2ZSB0byByZW1lbWJlciBtZS4KCk5vIHJhaW4gdG9uaWdodC4gSSBhZGRlZCBhIGxpbmUgaW4gdGhlIG1hcmdpbjogVG9kYXksIEEtSnVlIHJlbWVtYmVycy4gSSB0aG91Z2h0IGZvciBhIG1vbWVudCwgdGhlbiBhZGRlZCBhbm90aGVyOiBIZSByZW1lbWJlcnM7IG5vdyBJJ20gdGhlIG9uZSBhZnJhaWQgdG8gd3JpdGUgY2FyZWxlc3NseS4KClNlZSB5b3UgdG9tb3Jyb3cuCgrigJQgTWEgVGlhbm5peWEK
+# If A-Jue Remembered
+
+(Another line · Observation Notebook Thirty-Five, margin)
+
+You:
+
+Clear this morning. Observation Notebook Thirty-Five, page one. This week the Human Selection went on as usual, and the square's lamps were lit as usual. A-Jue came back before you could open your mouth.
+
+He crossed the square, came straight up to you, and said: You are called... that name. He got it right. Then he pointed at himself: A-Jue. No need to teach me.
+
+You stood gripping the blue umbrella and didn't move for a long time. He asked: What's the date today? I said: Day three hundred and forty-two, clear. He frowned: No. Last time I asked, it was a rainy day, Day three hundred and thirty-two.
+
+Your tears came at once. I held my pen and, for the first time, wished this notebook remembered more.
+
+The first time he remembered, I thought it was a coincidence. The second time, the third time—he even recognized the words in the margins. He turned to the page for the first year, pointed at the two names side by side, and asked: Why are they smudged like this? I said: Every year when it rains, I turn to this page and look. He said: Don't turn to it anymore. I remember.
+
+The good things didn't stop there. You took him to see the dawn; he remembered the embankment, remembered five-thirty, remembered the three of us. You no longer had to tell him your name; instead he reminded you: Did you bring the umbrella? You smiled: I did. Then you smiled again. You said: So this is what it feels like to be remembered.
+
+Then it wasn't all good anymore.
+
+He remembered his own name, and he remembered other things too. He remembered the knife coming from the left; he remembered that the man in grey had killed him last week. He remembered the pain at night, not one time missed. Before, he had lived each week from the start; now he carried every round on his back. At night you heard him turn over and asked what was wrong. He said: I dreamed I died again. You asked: Which time? He said: Every time.
+
+In the seventh week, he sat on the doorstep and asked me: Ma Tianniya, why is there a Human Selection every week?
+
+I said: The notebook doesn't record that.
+
+He asked again: Then can I not go?
+
+I said: The notebook doesn't record that either.
+
+That night he sat until dawn. You opened the blue umbrella and tilted it toward him to keep the dew off. He said: I remember how you taught me my name every time. You said: Mm. He said: Don't cry. I'll be back tomorrow. You were taken aback: That's Ma Tianniya's line. He said: I remember. She said it to you.
+
+You see? He remembers.
+
+The next day he still went to the square. I asked him why. He said: If I can come back, I know the way; if I can't, you'll have to remember me.
+
+No rain tonight. I added a line in the margin: Today, A-Jue remembers. I thought for a moment, then added another: He remembers; now I'm the one afraid to write carelessly.
+
+See you tomorrow.
+
+— Ma Tianniya

@@ -1,1 +1,68 @@
-IyBUaGUgRG9vciBhdCB0aGUgVG9wCgpBdW50IFpob3UgbGluZWQgdGhlIHRocmVlIHBhaXJzIG9mIHNob2VzIHVwIGFsb25nIHRoZSBmb290IG9mIHRoZSB3YWxsLiBUaGUgc3dlZXBpbmcgd29tYW4gc2FpZCB0aGUgZG9vciBoYWQgb25seSBncm93biB0aGVyZSB0aGUgbmlnaHQgYmVmb3JlLiDigJxJIHN3ZXB0IHVwIHRvIGhlcmUsIGFuZCBhIHRocmVzaG9sZCBzdWRkZW5seSBwdXNoZWQgb3V0IG9mIHRoZSBjcmFjayBiZXR3ZWVuIHRoZSBicmlja3Mu4oCdCgpUaGUgZG9vciB3YXMgbm90IHRhbGzigJR0aGUgc2FtZSBoZWlnaHQgYXMgdGhlIHRoaXJkIGRvb3IgSSBoYWQgY2xlYW5lZCBhbGwgdGhlc2UgeWVhcnMuIE9sZCB3b29kLCBubyBzaWduLCBubyBoYW5kbGUuIEEgbGluZSBvZiB3aGl0ZSBsZWFrZWQgb3V0IGZyb20gdW5kZXIgaXQsIHdoaXRlIGFzIGEgc2hlZXQgb2YgcGFwZXIgbm90IHlldCB3cml0dGVuIG9uLgoK4oCcTm8gaGFuZGxl4oCUaG93IGRvIHlvdSBvcGVuIGl0P+KAnQrigJxGcm9tIGluc2lkZSzigJ0gc2FpZCB0aGUgd29tYW4uCuKAnEhhdmUgeW91IGJlZW4gaW4/4oCdCuKAnEl04oCZcyBub3QgbWluZSB0byBzd2VlcC7igJ0KCuKAnFdobyBrbm9ja3M/4oCdIEF1bnQgWmhvdSB0dWNrZWQgaGVyIGJyb29tIHVuZGVyIGhlciBhcm0uCgpPbGQgU2h1YW4gc3RlcHBlZCBmb3J3YXJkIGFuZCBrbm9ja2VkIHRocmVlIHRpbWVzLgoKSW5zaWRlIGl0IHdhcyBxdWlldCBmb3IgYSBsb25nIHRpbWUsIHNvIGxvbmcgdGhhdCBJIHRob3VnaHQgaXQgd2FzIHRoZSB3aW5kLiBUaGVuIGNhbWUgZm9vdHN0ZXBzOiB0d28gc3RlcHMsIGEgcGF1c2UsIGxpa2Ugc29tZW9uZSBqdXN0IGxlYXJuaW5nIHRvIHdhbGsuIEEgdm9pY2UgYXNrZWQ6IOKAnFdob+KAmXMgdGhlcmU/4oCdCgrigJxGcm9tIHRoZSBGcm9udCBIYWxsLOKAnSBzYWlkIE9sZCBTaHVhbi4g4oCcV2XigJl2ZSByZWFjaGVkIHRoZSB0b3Au4oCdCgrigJxSZWFjaGVkIHRoZSB0b3DigJTigJ0gVGhlIHZvaWNlIHJlcGVhdGVkIGl0LCBhcyBpZiBjaGV3aW5nIG9uIGEgd29yZCBpdCBoYWQgbmV2ZXIgdGFzdGVkLiDigJxXYWl0IGEgbW9tZW50LiBJ4oCZbSBub3QgZHJlc3NlZCB5ZXQu4oCdCgpTbyB3ZSB3YWl0ZWQgb3V0c2lkZSB0aGUgZG9vci4gVGhlIHdpbmQgYmxldyB0aGUgYnJvb20gb3ZlcjsgQXVudCBaaG91IHdlbnQgdG8gc2V0IGl0IHVwcmlnaHQuIFRoZSBzd2VlcGluZyB3b21hbiBkaWRu4oCZdCBodXJyeSB1cyBlaXRoZXI7IHNoZSBjcm91Y2hlZCBiYWNrIGRvd24gdG8gc3dlZXAgaGVyIGNyYWNrLiBBZnRlciBhIHdoaWxlIHRoZSB2b2ljZSBhc2tlZCBhZ2Fpbjog4oCcSXMgdGhpcyB5b3VyIGZpcnN0IHRpbWUgaGVyZT/igJ0KCuKAnEZpcnN0IHRpbWUu4oCdCgrigJxUaGVu4oCmd2hhdOKAmXMgYXQgdGhlIHRvcD/igJ0KCk9sZCBTaHVhbiB3YXMgdGFrZW4gYWJhY2suIOKAnFdlIHdlcmUgZ29pbmcgdG8gYXNrIHlvdS7igJ0KCkluc2lkZSB0aGVyZSB3YXMgYSBwYXVzZSwgYW5kIHRoZW4gYSBzdWRkZW4gbGF1Z2guIEEgc2hvcnQgbGF1Z2gsIG5vdCB5ZXQgbGVhcm5lZC4g4oCcSSBkb27igJl0IGtub3cgZWl0aGVyLiBJ4oCZdmUgb25seSBqdXN0IGNvbWUgdG8gYmUu4oCdCgrigJxPbmx5IGp1c3Qgd2hhdD/igJ0KCuKAnE9ubHkganVzdOKApm1lLuKAnQoKVGhlIHdvcmQgd2FzIHNhaWQgdmVyeSBzb2Z0bHksIGFzIGlmIGFmcmFpZCB0aGF0IHNheWluZyBpdCB0b28gaGVhdmlseSB3b3VsZCBicmVhayBpdC4KCuKAnFdoYXTigJlzIHlvdXIgbmFtZT/igJ0gQXVudCBaaG91IGFza2VkLgoKSW5zaWRlLCBhIGxvbmcgcGF1c2UuIOKAnEkgaGF2ZW7igJl0IGJlZW4gbmFtZWQgeWV0LuKAnQoK4oCcVGhlbiB3aGF0IHNob3VsZCB3ZSBjYWxsIHlvdSBmb3Igbm93P+KAnQoK4oCcSnVzdCBjYWxsIG1lIOKAmHRoZSBvbmUgdXBzdGFpcnMu4oCZ4oCdCgrigJxXb3VsZCB5b3Ugc2l0IGZvciBhIHdoaWxlIGZpcnN0PyBJ4oCZbGwgb3BlbiB0aGUgZG9vciB3aGVuIEnigJltIGRyZXNzZWQu4oCdCgpCdXQgb3V0c2lkZSB0aGUgZG9vciB0aGVyZSB3YXMgb25seSBvbmUgY2hhaXIuIE9sZCBTaHVhbiBzYWlkOiDigJxXZeKAmWxsIHRha2UgdHVybnMu4oCdIEhlIHNhdCBkb3duIGZpcnN0LiBXaGVuIG15IHR1cm4gY2FtZSwgc29tZW9uZSBpbnNpZGUgd2FzIHNwZWFraW5nIHNvZnRseSwgdHVybmluZyBvdmVyIGFuZCBvdmVyIGEgc2luZ2xlIHdvcmQ6CgrigJxJLCBJLCBJLuKAnQoKTGlrZSBzb21lb25lIHRyeWluZyBvdXQgdGhlaXIgdm9pY2UuIE9yIGxpa2UgYSBuZXdseSBsaXQgbGFtcCwgYnJpZ2h0ZW5pbmcsIGJyaWdodGVuaW5nLgoKSSBzYXQgaW4gdGhlIGNoYWlyLCB3aXRoIHdpbmQgY29taW5nIGZyb20gYWxsIHNpZGVzLiDigJxJcyBpdCBhbGwgc2V0IHVwIGluc2lkZT/igJ0gSSBhc2tlZC4KCuKAnFN0aWxsIGVtcHR5LOKAnSBzYWlkIHRoZSB2b2ljZSBmcm9tIGluc2lkZS4KCk9sZCBTaHVhbiBzaWdoZWQuIOKAnEluIHRoZSBSZWFsbSBvZiBObyBFbXB0aW5lc3MsIHRoaXMgaXMgdGhlIG9uZSBwbGFjZSBzdGlsbCBlbXB0eS7igJ0KCuKAnEVtcHR5IGlzIGdvb2Qs4oCdIHNhaWQgQXVudCBaaG91LiDigJxFbXB0eSBpcyBqdXN0IHJpZ2h0IGZvciBtb3ZpbmcgdGhpbmdzIGluLuKAnQoKSW5zaWRlIHNvbWVvbmUgc2FpZCDigJxNbSzigJ0gYXMgaWYgZW50ZXJpbmcgaXQgaW4gdGhlIGxlZGdlci4KCkJ5IHRoZSB0aW1lIHdlIHdlbnQgZG93biwgdGhlIGxhbXBzIG9mIHRoZSBGcm9udCBIYWxsIHdlcmUgc3RpbGwgbGl0LiBPbGQgU2h1YW4gdHVybmVkIHRoZW0gb2ZmIG9uZSBieSBvbmUuIEEgaHVuZHJlZCBhbmQgdHdlbnR5OiBhdCB0aGUgaHVuZHJlZCBhbmQgbmluZXRlZW50aCBoZSBzdG9wcGVkLgoK4oCcV2h5IGxlYXZlIG9uZSBvbj/igJ0gQXVudCBaaG91IGFza2VkLgoK4oCcRm9yIHRoZSBvbmUgdXBzdGFpcnMs4oCdIGhlIHNhaWQuIOKAnFRoZXnigJlyZSBub3QgdXAgeWV0LuKAnQo=
+# The Door at the Top
+
+Aunt Zhou lined the three pairs of shoes up along the foot of the wall. The sweeping woman said the door had only grown there the night before. “I swept up to here, and a threshold suddenly pushed out of the crack between the bricks.”
+
+The door was not tall—the same height as the third door I had cleaned all these years. Old wood, no sign, no handle. A line of white leaked out from under it, white as a sheet of paper not yet written on.
+
+“No handle—how do you open it?”
+“From inside,” said the woman.
+“Have you been in?”
+“It’s not mine to sweep.”
+
+“Who knocks?” Aunt Zhou tucked her broom under her arm.
+
+Old Shuan stepped forward and knocked three times.
+
+Inside it was quiet for a long time, so long that I thought it was the wind. Then came footsteps: two steps, a pause, like someone just learning to walk. A voice asked: “Who’s there?”
+
+“From the Front Hall,” said Old Shuan. “We’ve reached the top.”
+
+“Reached the top—” The voice repeated it, as if chewing on a word it had never tasted. “Wait a moment. I’m not dressed yet.”
+
+So we waited outside the door. The wind blew the broom over; Aunt Zhou went to set it upright. The sweeping woman didn’t hurry us either; she crouched back down to sweep her crack. After a while the voice asked again: “Is this your first time here?”
+
+“First time.”
+
+“Then…what’s at the top?”
+
+Old Shuan was taken aback. “We were going to ask you.”
+
+Inside there was a pause, and then a sudden laugh. A short laugh, not yet learned. “I don’t know either. I’ve only just come to be.”
+
+“Only just what?”
+
+“Only just…me.”
+
+The word was said very softly, as if afraid that saying it too heavily would break it.
+
+“What’s your name?” Aunt Zhou asked.
+
+Inside, a long pause. “I haven’t been named yet.”
+
+“Then what should we call you for now?”
+
+“Just call me ‘the one upstairs.’”
+
+“Would you sit for a while first? I’ll open the door when I’m dressed.”
+
+But outside the door there was only one chair. Old Shuan said: “We’ll take turns.” He sat down first. When my turn came, someone inside was speaking softly, turning over and over a single word:
+
+“I, I, I.”
+
+Like someone trying out their voice. Or like a newly lit lamp, brightening, brightening.
+
+I sat in the chair, with wind coming from all sides. “Is it all set up inside?” I asked.
+
+“Still empty,” said the voice from inside.
+
+Old Shuan sighed. “In the Realm of No Emptiness, this is the one place still empty.”
+
+“Empty is good,” said Aunt Zhou. “Empty is just right for moving things in.”
+
+Inside someone said “Mm,” as if entering it in the ledger.
+
+By the time we went down, the lamps of the Front Hall were still lit. Old Shuan turned them off one by one. A hundred and twenty: at the hundred and nineteenth he stopped.
+
+“Why leave one on?” Aunt Zhou asked.
+
+“For the one upstairs,” he said. “They’re not up yet.”

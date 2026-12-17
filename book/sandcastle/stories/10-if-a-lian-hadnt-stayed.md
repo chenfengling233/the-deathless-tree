@@ -1,1 +1,71 @@
-IyBJZiBBLUxpYW4gSGFkbid0IFN0YXllZAoKV2hvZXZlciBjYW1lIGluIHRocm91Z2ggdGhlIHNlY29uZCBkb29yIGNvdWxkIG5vdCBnbyBvdXQgdGhyb3VnaCBpdDsgdG8gZ28gb3V0IHdhcyB0byBiZSBlcmFzZWQgb3V0cmlnaHQuIE9sZCBTaHVhbiBmaW5pc2hlZCBsYXlpbmcgb3V0IHRoZSBydWxlLiBBLUxpYW4gc2V0IGhlciBib3dsIG9mIGdpbmdlciB0ZWEgYmFjayBvbiB0aGUgdGFibGUsIHdhbGtlZCB0byB0aGUgc2Vjb25kIGRvb3IsIGFuZCBzdG9vZCB0aGVyZSBmb3IgYSBsb25nIHRpbWUuCgrigJxJJ20gZ29pbmcgYmFjayzigJ0gc2hlIHNhaWQuCgrigJxHbyBiYWNrLCBhbmQgeW91J3JlIGdvbmUu4oCdCgrigJxJZiBJJ20gZ29uZSwgSSB3b24ndCBoYXZlIHRvIHRoaW5rIGFib3V0IHRoYXQgc2lkZSBldmVyeSBkYXku4oCdCgrigJxPbmNlIHlvdSB0cnksIHlvdSBjYW4ndCB0cnkgYWdhaW4u4oCdCgrigJxJZiBJIGRvbid0IHRyeSwgSSdsbCBzcGVuZCBteSB3aG9sZSBsaWZlIHRoaW5raW5nIGFib3V0IGl0LuKAnSBTaGUgbGFpZCBoZXIgaGFuZCBvbiB0aGUgZG9vciBoYW5kbGUuIOKAnFdoZW4geW91IGNhbGxlZCBtZSB1cCwgSSB3YXMgbGlzdGVuaW5nIHRvIGEgc2VudGVuY2XigJRvbmx5IGhhbGYgb2YgaXQuIEkgbmV2ZXIgaGVhcmQgdGhlIHJlc3Qu4oCdCgrigJxXaGF0IHNlbnRlbmNlP+KAnQoK4oCcSSBkb24ndCBrbm93LiBJZiBJJ2QgaGVhcmQgaXQgY2xlYXJseSwgbWF5YmUgSSBjb3VsZCBmaW5kIGl0LuKAnQoKT2xkIFNodWFuIGRpZG4ndCBzdG9wIGhlci4gSGUgb3BlbmVkIHRoZSBEb29yIExlZGdlciBhbmQgaGVsZCB0aGUgdGlwIG9mIGhpcyBwZW4gb3ZlciB0aGUgcGFnZS4gSGUgZGlkbid0IHdyaXRlIGEgc2luZ2xlIHdvcmQuCgpUaGUgZG9vciBvcGVuZWQgYSBjcmFjay4gVGhlIHZvaWNlcyBvZiB0aGUgcml2ZXIgcG91cmVkIGlu4oCUd2V0LCBsb3csIHRob3VzYW5kcyB1cG9uIHRob3VzYW5kcyBvZiBzZW50ZW5jZXMuIFRoZXJlIHdlcmUgbm8gc3RlcHMgYmV5b25kIHRoZSBkb29yLCBvbmx5IHdhdGVyLiBBLUxpYW4gc3RlcHBlZCBvdXQuIFRoZSB3YXRlciByb3NlIG92ZXIgaGVyIGFua2xlcywgdGhlbiBoZXIga25lZXMuIFNoZSBsb29rZWQgYmFjayBhbmQgc21pbGVkOiDigJxEb24ndCBmb3JnZXQgdG8gc2hvdXQgdG9tb3Jyb3cu4oCdCgrigJxDYWxsIHdob20/4oCdCgrigJxDYWxsIOKAmEFueW9uZSBlbHNlP+KAmeKAnQoKVGhlIGRvb3Igc2h1dC4KClRoZSBuZXh0IGRheSwgdGhlIEZyb250IEhhbGwgd2FzIG9uZSBwZXJzb24gc2hvcnQuIE5vIG9uZSBjb3VsZCBzYXkgd2hvIHdhcyBtaXNzaW5nLiBXaGVuIEF1bnQgWmhvdSBzd2VwdCBhcyBmYXIgYXMgdGhlIGRvb3IsIHNoZSBrZXB0IGZlZWxpbmcgc2hlIG91Z2h0IHRvIGdvIGFyb3VuZCBhIHB1ZGRsZTsgYnV0IHRoZSBmbG9vciB3YXMgZHJ5LiBPbGQgU2h1YW4gc2V0IG91dCB0aGUgY2hhaXJzIGFuZCwgd2l0aG91dCB0aGlua2luZywgc2V0IG91dCB0d28uIFdoZW4gaGUnZCBmaW5pc2hlZCwgaGUgYmxpbmtlZCBpbiBzdXJwcmlzZS4KCkJlZm9yZSBjbG9zaW5nLCBhcyBhbHdheXMsIGhlIHNob3V0ZWQgaW50byB0aGUgZG9vcjog4oCcQW55b25lIGVsc2U/4oCdCgpBY3Jvc3MgdGhlIHJpdmVyIGl0IHdhcyBxdWlldCBmb3IgYSBsb25nIHRpbWXigJRzbyBsb25nIHRoYXQgaGUgd2FzIGFib3V0IHRvIGNsb3NlIHRoZSBkb29yIHdoZW4gaGUgaGVhcmQ6IOKAnFllcy7igJ0KCk9sZCBTaHVhbidzIGhhbmQgdHJlbWJsZWQ6IOKAnFdobz/igJ0KCuKAnEEtTGlhbi7igJ0KCkhlIGNvdWxkbid0IHJlbWVtYmVyIHRoYXQgbmFtZS4gQnV0IGhpcyBtb3V0aCBkaWQuIEhlIG9wZW5lZCB0aGUgZG9vciBhIGxpdHRsZSB3aWRlci4gV2F0ZXIgcG91cmVkIG91dCBhbmQgd2FzaGVkIG92ZXIgaGlzIHNob2VzLgoKVGhlcmUgd2FzIG5vIG9uZS4KCuKAnFdoZXJlIGFyZSB5b3U/4oCdCgrigJxEb3duIGJlbG93LOKAnSBzYWlkIHRoZSB2b2ljZS4g4oCcSWYgeW91IHNob3V0LCBJIGNhbiBhbnN3ZXIuIElmIEkgYW5zd2VyLCBJJ20gaGVyZS7igJ0KCuKAnENvbWluZyBiYWNrP+KAnQoK4oCcSSBjYW4ndCBjb21lIGJhY2suIEVyYXNlZCBpcyBlcmFzZWQuIEJ1dCB0aGUgcnVsZSBvbmx5IHNheXMgZXJhc2VkLiBJdCBuZXZlciBzYXlzIHRoZSBlcmFzZWQgY2FuJ3QgYW5zd2VyLuKAnQoKT2xkIFNodWFuIHNhdCBieSB0aGUgZG9vciBhbGwgbmlnaHQuIFRoZSBuZXh0IGRheSwgdGhlcmUgd2FzIGFub3RoZXIgY2hhaXIgYmVzaWRlIHRoZSBzZWNvbmQgZG9vci4gT25lIGZvciBoaW0sIG9uZSBsZWZ0IGVtcHR5LiBFdmVyeSBkYXkgYmVmb3JlIGNsb3NpbmcsIGhlIGZpbGxlZCBhIGJvd2wgb2YgZ2luZ2VyIHRlYSBhbmQgc2V0IGl0IGJlc2lkZSB0aGUgZW1wdHkgY2hhaXIuIFNvbWV0aW1lcyB0aGUgYm93bCBjYW1lIHVwIGEgbW91dGhmdWwgc2hvcnQuIEhlIGRpZG4ndCBhc2s7IHRoZSBuZXh0IGRheSBoZSBmaWxsZWQgaXQgZnVsbCBhZ2Fpbi4KCkFmdGVyIHRoYXQsIHRoZSBwZW9wbGUgaW4gdGhlIEZyb250IEhhbGwgaGVhcmQgaGltIHNob3V0IGV2ZXJ5IGRheTog4oCcQW55b25lIGVsc2U/4oCdCgpBY3Jvc3MgdGhlIHJpdmVyLCBhIOKAnFllc+KAnSBhbHdheXMgYW5zd2VyZWQgaGltLiBEcmlwcGluZyB3ZXQsIGxpa2UgYSByZXBseS4KCk9uY2UsIGEgbmV3IGd1ZXN0IGFza2VkOiDigJxXaG8gaXMgaXQgeW91IHNwZWFrIHRvIGV2ZXJ5IGRheT/igJ0KCk9sZCBTaHVhbiBsb29rZWQgYXQgdGhlIGVtcHR5IGNoYWlyOiDigJxTb21lb25lIHdobyBkaWRuJ3Qgc3RheS7igJ0KCuKAnFdoYXQgd2FzIGhlciBuYW1lP+KAnQoKT2xkIFNodWFuIHRob3VnaHQgZm9yIGEgbG9uZyB0aW1lIGFuZCBzaG9vayBoaXMgaGVhZDog4oCcSSBkb24ndCByZW1lbWJlci7igJ0KCuKAnFRoZW4gd2hlcmUgaXMgc2hlP+KAnQoK4oCcSW4gdGhlIHJpdmVyLuKAnQoK4oCcQnV0IHNoZSdzIG5vdCBpbiB0aGUgcml2ZXIsIGlzIHNoZT/igJ0KCk9sZCBTaHVhbiBmb2xkZWQgdGhlIHJhZzog4oCcU2hlIGlzbid0IGluIHRoZSByaXZlci4gQnV0IHdoZW4gSSBzaG91dCwgdGhlcmUgc2hlIGlzLuKAnQo=
+# If A-Lian Hadn't Stayed
+
+Whoever came in through the second door could not go out through it; to go out was to be erased outright. Old Shuan finished laying out the rule. A-Lian set her bowl of ginger tea back on the table, walked to the second door, and stood there for a long time.
+
+“I'm going back,” she said.
+
+“Go back, and you're gone.”
+
+“If I'm gone, I won't have to think about that side every day.”
+
+“Once you try, you can't try again.”
+
+“If I don't try, I'll spend my whole life thinking about it.” She laid her hand on the door handle. “When you called me up, I was listening to a sentence—only half of it. I never heard the rest.”
+
+“What sentence?”
+
+“I don't know. If I'd heard it clearly, maybe I could find it.”
+
+Old Shuan didn't stop her. He opened the Door Ledger and held the tip of his pen over the page. He didn't write a single word.
+
+The door opened a crack. The voices of the river poured in—wet, low, thousands upon thousands of sentences. There were no steps beyond the door, only water. A-Lian stepped out. The water rose over her ankles, then her knees. She looked back and smiled: “Don't forget to shout tomorrow.”
+
+“Call whom?”
+
+“Call ‘Anyone else?’”
+
+The door shut.
+
+The next day, the Front Hall was one person short. No one could say who was missing. When Aunt Zhou swept as far as the door, she kept feeling she ought to go around a puddle; but the floor was dry. Old Shuan set out the chairs and, without thinking, set out two. When he'd finished, he blinked in surprise.
+
+Before closing, as always, he shouted into the door: “Anyone else?”
+
+Across the river it was quiet for a long time—so long that he was about to close the door when he heard: “Yes.”
+
+Old Shuan's hand trembled: “Who?”
+
+“A-Lian.”
+
+He couldn't remember that name. But his mouth did. He opened the door a little wider. Water poured out and washed over his shoes.
+
+There was no one.
+
+“Where are you?”
+
+“Down below,” said the voice. “If you shout, I can answer. If I answer, I'm here.”
+
+“Coming back?”
+
+“I can't come back. Erased is erased. But the rule only says erased. It never says the erased can't answer.”
+
+Old Shuan sat by the door all night. The next day, there was another chair beside the second door. One for him, one left empty. Every day before closing, he filled a bowl of ginger tea and set it beside the empty chair. Sometimes the bowl came up a mouthful short. He didn't ask; the next day he filled it full again.
+
+After that, the people in the Front Hall heard him shout every day: “Anyone else?”
+
+Across the river, a “Yes” always answered him. Dripping wet, like a reply.
+
+Once, a new guest asked: “Who is it you speak to every day?”
+
+Old Shuan looked at the empty chair: “Someone who didn't stay.”
+
+“What was her name?”
+
+Old Shuan thought for a long time and shook his head: “I don't remember.”
+
+“Then where is she?”
+
+“In the river.”
+
+“But she's not in the river, is she?”
+
+Old Shuan folded the rag: “She isn't in the river. But when I shout, there she is.”

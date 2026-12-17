@@ -1,1 +1,11 @@
-IyBXYXJuaW5nIEJlZm9yZSBSZWFkaW5nCgpZb3UgYXJlIGFib3V0IHRvIGVudGVyIGFuIGFydGljbGUgdGhhdCBpcyAqKmZvcmJpZGRlbiB0byBiZSBsaW5rZWQsIGZvcmJpZGRlbiB0byBiZSBtZW50aW9uZWQqKi4KCioqQ29udGVudCB3YXJuaW5nOioqIFRoaXMgdGV4dCBjb250YWlucyBleHBsaWNpdCBkZXBpY3Rpb25zIG9mIGNvcnBzZXMsIHNldmVyZWQgbGltYnMsIGJsb29kLCBzdGl0Y2hpbmcsIGJ1cm5pbmcsIGFuZCB0aGUgZGVhdGggb3IgaW5qdXJ5IG9mIGEgY2hpbGQuIEl0IGlzIG5vdCBzZW5zYXRpb25hbGlzbS4gSXQgaXMgdGhlIG5vcm1hbCBzdGF0ZSBhbmQgdGhlIHRydXRoIG9mIHRoaXMgd29ybGQuCgotIElmIHlvdSBhcmUgdW53aWxsaW5nIHRvIGFjY2VwdCBzdWNoIGNvbnRlbnQsICoqcGxlYXNlIGRvIG5vdCBjbGljayoqLgotIElmIHlvdSBkZWNpZGUgdG8gY29udGludWUsIHlvdSBiZWFyIHRoZSBlbW90aW9uYWwgYWZ0ZXJtYXRoIG9mIHJlYWRpbmcgYXQgeW91ciBvd24gcmlzay4KLSBUaGlzIHRleHQgaXMgbm90IGluY2x1ZGVkIGluIHRoZSB0YWJsZSBvZiBjb250ZW50cywgaGFzIG5vIGNyb3NzLWxpbmtzLCBhbmQgaXMgbm90IG1lbnRpb25lZCBpbiBjb25uZWN0aW9uIHdpdGggYW55IG90aGVyIHBpZWNlLgoKW0kgaGF2ZSByZWFkIHRoZSBhYm92ZSBhbmQgc3RpbGwgd2lzaCB0byBjb250aW51ZSByZWFkaW5nXSgwMS1wbGVhc2UtdHJ5LWFnYWluLWxhdGVyLm1kKQo=
+# Warning Before Reading
+
+You are about to enter an article that is **forbidden to be linked, forbidden to be mentioned**.
+
+**Content warning:** This text contains explicit depictions of corpses, severed limbs, blood, stitching, burning, and the death or injury of a child. It is not sensationalism. It is the normal state and the truth of this world.
+
+- If you are unwilling to accept such content, **please do not click**.
+- If you decide to continue, you bear the emotional aftermath of reading at your own risk.
+- This text is not included in the table of contents, has no cross-links, and is not mentioned in connection with any other piece.
+
+[I have read the above and still wish to continue reading](01-please-try-again-later.md)

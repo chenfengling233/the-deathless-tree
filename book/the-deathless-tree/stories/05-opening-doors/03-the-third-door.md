@@ -1,1 +1,35 @@
-IyBUaGUgVGhpcmQgRG9vcgoKVGhlIHRoaXJkIGRvb3Igb24gdGhlIHdlc3Qgd2FsbCBvZiB0aGUgRnJvbnQgSGFsbDogbGlnaHQgbGVha2VkIHRocm91Z2ggaXRzIGNyYWNrLCBhbmQgaXRzIGhhbmRsZSBnbGVhbWVkIHRoZSBicmlnaHRlc3Qgb2YgYWxsLiBJIHdpcGVkIGl0IHRocmVlIHRpbWVzIGEgZGF5IGZvciB5ZWFycy4KCkF0IGZpcnN0IEkgdXNlZCBhIGNsb3RoLiBMYXRlciB3aGF0IGNhbWUgb2ZmIG9uIHRoZSBjbG90aCB3YXMgYWxsIHZlcmRpZ3Jpcywgc28gSSBzd2l0Y2hlZCB0byBjaGFtb2lzLiBPbGQgU2h1YW4gc2FpZDog4oCcWW91IHBvbGlzaCBpdCBzbyBoYXJkLCBhbmQgaXQgZG9lc24ndCBldmVuIG1ha2UgYSBzb3VuZC7igJ0gSSBzYWlkOiDigJxJZiBpdCBldmVyIHdhbnRzIHRvIG9wZW4sIGl0IG91Z2h0IHRvIGhhdmUgYSBjbGVhbiBoYW5kbGUu4oCdCgpDb3BwZXIgZHVzdCBmZWxsIGludG8gYW4gZW5hbWVsIGRpc2jigJRmaXJzdCBhIHRoaW4gbGF5ZXIsIHRoZW4gaGFsZiBhIGRpc2guIEF1bnQgWmhvdSBzYXcgaXQgYW5kIGFza2VkIHdoYXQgSSB3YXMgc2F2aW5nIGl0IGZvci4g4oCcVG8gbWFrZSBhIGtleS7igJ0g4oCcWW91IG1ha2UgYSBrZXkgb3V0IG9mIGNvcHBlciBkdXN0P+KAnSDigJxUaGVyZSdzIG5vdCBldmVuIGEgc2hhZG93IG9mIGEga2V5IHlldC4gSSdtIHNhdmluZyBpdCBmaXJzdC7igJ0gSSBwdXQgdGhlIGRpc2ggYXdheSBpbiB0aGUgY3VwYm9hcmQgYW5kIHRvbGQgbm8gb25lIGVsc2UuCgpUaGF0IGF1dHVtbiwgdGhlIGhhbmRsZSBoYWQgYmVlbiBwb2xpc2hlZCB0aGluLiBJdCBoYWQgb25jZSBiZWVuIGFzIHRoaWNrIGFzIGEgdGh1bWI7IG5vdyBpdCB3YXMgYXMgc2tpbm55IGFzIGEgY2hvcHN0aWNrLiBPbmUgZXZlbmluZyBJIHdlbnQgdG8gd2lwZSBpdCBhcyB1c3VhbC4gVGhlIG1vbWVudCBteSBoYW5kIHRvdWNoZWQgaXQsIGl0IHdlbnQg4oCcY2xhbmfigJ0gYW5kIGRyb3BwZWQgdG8gdGhlIGZsb29yLCBicmVha2luZyBpbiB0d28uIEkgcGlja2VkIHVwIHRoZSB0d28gcGllY2VzIGFuZCBzbGlwcGVkIHRoZW0gaW50byBteSBwb2NrZXQuCgpVbmRlciB0aGUgaGFuZGxlIGEgcm91bmQgY29wcGVyIHBsYXRlIHNob3dlZCwgYSBob2xlIGF0IGl0cyBjZW50ZXIuIFdlIHN0b29kIGFyb3VuZCBsb29raW5nIGF0IGl0IGZvciBhIGxvbmcgd2hpbGXigJRzbyB0aGUgaGFuZGxlIGhhZCBiZWVuIGNvdmVyaW5nIHRoZSBrZXlob2xlIGFsbCBhbG9uZy4KCkF1bnQgWmhvdSBicm91Z2h0IHRoZSBlbmFtZWwgZGlzaCBvdmVyLiBPbGQgU2h1YW4gaGVsZCBpdCB1cCB0byB0aGUgbGFtcCBhbmQgc2hvb2sgaXQ6IOKAnFRoaXMgaXMgYWxsP+KAnSDigJxUaGF0J3MgYWxsLiBBbGwgdGhlc2UgeWVhcnMgb2Ygd2lwaW5n4oCUaXQncyBhbGwgaW4gdGhlcmUu4oCdIFRoZSBjb3BwZXIgZHVzdCB3YXMgbGlnaHQgYXMgYXNoLiBUaGUgbmV4dCBkYXkgT2xkIFNodWFuIHdyYXBwZWQgdGhlIGRpc2ggaW4gYSBoYW5ka2VyY2hpZWYsIHdlbnQgZG93bnN0YWlycywgYW5kIGZvdW5kIGFuIG9sZCBtYXN0ZXIgb2YgY29wcGVyd29yay4gVGhlIG1hc3RlciBtZWx0ZWQgaXQgZG93biBvdmVyIG1vc3Qgb2YgYSBkYXkgYW5kIHBvdXJlZCBvdXQgYSBzbWFsbCBrZXksIHNob3J0ZXIgdGhhbiBteSBsaXR0bGUgZmluZ2VyLiDigJxBbGwgdGhhdCBmb3IgdGhpcyBsaXR0bGUgYml0IG9mIGNvcHBlcj/igJ0gSSBhc2tlZC4gVGhlIG1hc3RlciBzYWlkOiDigJxBIGtleSBpc24ndCBhYm91dCBzaXplLiBJdCdzIGFib3V0IGZpdC7igJ0KClRoYXQgbmlnaHQgb25seSBvbmUgbGFtcCB3YXMgbGVmdCBidXJuaW5nIGluIHRoZSBGcm9udCBIYWxsLiBPbGQgU2h1YW4gc2xpZCB0aGUga2V5IGludG8gdGhlIGtleWhvbGXigJRhIHBlcmZlY3QgZml0LiBIZSBsb29rZWQgYmFjayBhdCB1cyBvbmNlLCB0aGVuIGdhdmUgaXQgYSBnZW50bGUgdHVybi4KCuKAnENsaWNrLuKAnQoKVGhlIGRvb3Igb3BlbmVkIGEgY3JhY2suIEl0IHdhcyB0aGUgc2FtZSBmaW5lIHllbGxvdyBsaWdodCBhcyBiZWZvcmUsIGV4Y2VwdCB0aGlzIHRpbWUgaXQgd2VsbGVkIG91dCBvZiB0aGUgY3JhY2sgYW5kIHNwaWxsZWQgYWNyb3NzIHRoZSBmbG9vciwgYmxlYWNoaW5nIHRoZSBnb2xkLXRocmVhZCBjYXJwZXQgcGFsZS4KCkEtTGlhbiBsZWFuZWQgaW4gYW5kIGxvb2tlZDog4oCcU3RhaXJzIGluc2lkZS7igJ0KCuKAnFdoZXJlIGRvIHRoZXkgZ28/4oCdCgrigJxEb24ndCBrbm93LuKAnQoKT2xkIFNodWFuIGRpZG4ndCBtb3ZlLiBIZSBwdXNoZWQgdGhlIGRvb3IgYSBsaXR0bGUgd2lkZXIgYW5kIHN0b3BwZWQuCgrigJxMZXQncyBsZWF2ZSBpdCBhdCB0aGF0IGZvciBub3cs4oCdIGhlIHNhaWQuIOKAnFdlJ3ZlIHdhaXRlZCBhbGwgdGhlc2UgeWVhcnMuIE9uZSBtb3JlIG5pZ2h0IHdvbid0IGh1cnQuIFdoZW4gaXQncyBsaWdodCB0b21vcnJvdyBtb3JuaW5nLCB3ZSdsbCBoYXZlIGEgcHJvcGVyIGxvb2su4oCdCgpUaGUgZG9vciBzdGF5ZWQgbGlrZSB0aGF0LCBoYWxmIHNodXQuIEEgd2luZCBibGV3IG91dCBmcm9tIGluc2lkZTsgaXQgd2FzIHdhcm0uIEJlZm9yZSBiZWQgSSB3ZW50IGFzIHVzdWFsIHRvIHdpcGUgdGhlIGhhbmRsZSBhbmQgd2lwZWQgZW1wdHkgYWly4oCUdGhlIGhhbmRsZSB3YXMgc3RpbGwgaW4gbXkgcG9ja2V0LCBpbiB0d28gcGllY2VzLiBJIHRob3VnaHQgYWJvdXQgaXQsIHB1bGxlZCB0aGUga2V5IG91dCBvZiB0aGUga2V5aG9sZSwgdGhyZWFkZWQgYSByZWQgY29yZCB0aHJvdWdoIGl0LCBhbmQgaHVuZyBpdCBvbiBhIG5haWwgaW4gdGhlIGdhdGVob3VzZS4KCkJlZm9yZSBjbG9zaW5nIHVwLCBPbGQgU2h1YW4gY2FsbGVkIG91dCB0byB0aGUgc2Vjb25kIGRvb3IgYXMgdXN1YWw6IOKAnEFueWJvZHkgZWxzZSBpbiB0aGVyZT/igJ0gQWZ0ZXIgdGhhdCwgaGUgd2Fsa2VkIG92ZXIgdG8gdGhlIHRoaXJkIGRvb3IsIHJlYWNoZWQgb3V0IGFuZCB0b3VjaGVkIHRoZSBjcmFjaywgYW5kIGxlZnQgaXQgb3Blbi4KClRoZSBuZXh0IGRheSB0aGUga2V5IHdhcyBzdGlsbCBoYW5naW5nIG9uIHRoZSBuYWlsLiBUaGUgZG9vciB3YXMgc3RpbGwgb3Blbi4K
+# The Third Door
+
+The third door on the west wall of the Front Hall: light leaked through its crack, and its handle gleamed the brightest of all. I wiped it three times a day for years.
+
+At first I used a cloth. Later what came off on the cloth was all verdigris, so I switched to chamois. Old Shuan said: “You polish it so hard, and it doesn't even make a sound.” I said: “If it ever wants to open, it ought to have a clean handle.”
+
+Copper dust fell into an enamel dish—first a thin layer, then half a dish. Aunt Zhou saw it and asked what I was saving it for. “To make a key.” “You make a key out of copper dust?” “There's not even a shadow of a key yet. I'm saving it first.” I put the dish away in the cupboard and told no one else.
+
+That autumn, the handle had been polished thin. It had once been as thick as a thumb; now it was as skinny as a chopstick. One evening I went to wipe it as usual. The moment my hand touched it, it went “clang” and dropped to the floor, breaking in two. I picked up the two pieces and slipped them into my pocket.
+
+Under the handle a round copper plate showed, a hole at its center. We stood around looking at it for a long while—so the handle had been covering the keyhole all along.
+
+Aunt Zhou brought the enamel dish over. Old Shuan held it up to the lamp and shook it: “This is all?” “That's all. All these years of wiping—it's all in there.” The copper dust was light as ash. The next day Old Shuan wrapped the dish in a handkerchief, went downstairs, and found an old master of copperwork. The master melted it down over most of a day and poured out a small key, shorter than my little finger. “All that for this little bit of copper?” I asked. The master said: “A key isn't about size. It's about fit.”
+
+That night only one lamp was left burning in the Front Hall. Old Shuan slid the key into the keyhole—a perfect fit. He looked back at us once, then gave it a gentle turn.
+
+“Click.”
+
+The door opened a crack. It was the same fine yellow light as before, except this time it welled out of the crack and spilled across the floor, bleaching the gold-thread carpet pale.
+
+A-Lian leaned in and looked: “Stairs inside.”
+
+“Where do they go?”
+
+“Don't know.”
+
+Old Shuan didn't move. He pushed the door a little wider and stopped.
+
+“Let's leave it at that for now,” he said. “We've waited all these years. One more night won't hurt. When it's light tomorrow morning, we'll have a proper look.”
+
+The door stayed like that, half shut. A wind blew out from inside; it was warm. Before bed I went as usual to wipe the handle and wiped empty air—the handle was still in my pocket, in two pieces. I thought about it, pulled the key out of the keyhole, threaded a red cord through it, and hung it on a nail in the gatehouse.
+
+Before closing up, Old Shuan called out to the second door as usual: “Anybody else in there?” After that, he walked over to the third door, reached out and touched the crack, and left it open.
+
+The next day the key was still hanging on the nail. The door was still open.

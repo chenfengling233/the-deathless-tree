@@ -1,1 +1,45 @@
-IyBUbyB0aGUgQmVzdCBvZiBZb3UKCihGdXR1cmUgWWVhciDCtyBMZXR0ZXIgMykKCllvdToKCkNsZWFyIHRoaXMgbW9ybmluZy4gSGlnaCBjbG91ZHMsIGEgbGlnaHQgd2luZCwgdGhlIHN1biBjb21pbmcgdXAgc2xvdyBhbmQgdW5odXJyaWVkLiBPYnNlcnZhdGlvbiBsZWRnZXIgdGhpcnR5LWZvdXIsIHBhZ2Ugb25lLiBJbiB0aGUgcmFpbmZhbGwgY29sdW1uIEkgd3JvdGUg4oCcemVybyzigJ0gY3Jvc3NlZCBpdCBvdXQsIGFuZCBjaGFuZ2VkIGl0IHRvIOKAnG5vbmUu4oCdIFplcm8gaXMgYSBudW1iZXI7IG5vbmUgaXMgbm90LiBZb3Ugc2F5IEknbSBnZXR0aW5nIG1vcmUgYW5kIG1vcmUgbGlrZSBhbiBhY2NvdW50YW50LiBJIHNheSBhY2NvdW50YW50cyBrZWVwIGNvdW50IG9mIG1vbmV5OyBJIGtlZXAgY291bnQgb2YgdGhlIHNreS4KClRoZSBIdW1hbiBTZWxlY3Rpb24gd2VudCBvbiBhcyB1c3VhbCB0aGlzIHdlZWs7IHRoZSBsaWdodHMgaW4gdGhlIHNxdWFyZSBjYW1lIG9uIGFzIHVzdWFsLiBBLUp1ZSBjYW1lIGJhY2suIFlvdSBzdG9vZCBhdCB0aGUgd2VzdCBlbmQgb2YgdGhlIHNxdWFyZSBhcyB1c3VhbCwgdG9vayBoaW0gYXNpZGUsIGFuZCByZWNpdGVkLCB3b3JkIGJ5IHdvcmQ6IFlvdXIgbmFtZSBpcyBBLUp1ZS4gTXkgbmFtZSBpc+KApiBXaGVuIGhlJ2QgaGVhcmQgaXQgYWxsLCB0aGUgZmlyc3QgdGhpbmcgaGUgYXNrZWQgd2FzOiBXaGF0J3MgdGhlIGRhdGUgdG9kYXk/IFlvdSBzYWlkOiBEYXkgdGhyZWUgaHVuZHJlZCBhbmQgZm9ydHktb25lLCBjbGVhci4gSGUgbm9kZGVkIGFuZCBzYWlkOiBUaGVuIEknbGwgYnJpbmcgYW4gdW1icmVsbGEgbmV4dCB0aW1lLiBZb3Ugc3RhcmVkIGF0IGhpbSBmb3IgYSBsb25nIHdoaWxlLCB0aGVuIGxhdWdoZWQuIEkgc3Rvb2QgdG8gb25lIHNpZGUgYW5kIGFkZGVkIGhhbGYgYSBsaW5lIGluIHRoZSBtYXJnaW46IFRvZGF5LCBBLUp1ZSBzYWlkIGJyaW5nIGFuIHVtYnJlbGxhIGFnYWluLCBhbmQgeW91IGxhdWdoZWQgYWdhaW4uCgpJbiB0aGUgbW9ybmluZyB5b3Ugc2F0IG9uIHRoZSB0aHJlc2hvbGQgb2YgdGhlIG9ic2VydmF0aW9uIHN0YXRpb24gc25hcHBpbmcgYmVhbnMsIGFuZCBmaWxsZWQgaGFsZiBhIGJhc2tldC4gWW91IGFza2VkOiBNYSBUaWFubml5YSwgeW91J3ZlIGtlcHQgcmVjb3JkcyBmb3Igc28gbG9uZ+KAlGhhdmUgeW91IGV2ZXIgcmVjb3JkZWQgdGhlIOKAnGJlc3Qgd2VhdGhlcuKAnT8KCkkgc2FpZCBuby4gVGhlIG9ic2VydmF0aW9uIGxlZGdlciByZWNvcmRzIG9ubHkgc2t5LCBlYXJ0aCwgYW5kIHRpbWXigJRub3QgZ29vZCBvciBiYWQuIFRoZSBza3kgaGFzIG5vIGdvb2Qgb3IgYmFkIGVpdGhlciwgb25seSBtb3JlIG9yIGxlc3M6IHRvbyBtdWNoIHJhaW4gYW5kIHRoZSBmbG93ZXJzIGFyZSBiZWF0ZW4gZG93bjsgdG9vIGxpdHRsZSBhbmQgdGhlIGNyb3BzIGNyeSBmb3Igd2F0ZXI7IHRvbyBtYW55IGNsZWFyIGRheXMgYW5kIHRoZSBzdHJlZXQgc3dlZXBlcnMgY3Vyc2U7IHRvbyBtYW55IGdyYXkgZGF5cyBhbmQgSSBnZXQgZ2xvb215IG15c2VsZi4gSWYgeW91IHJlYWxseSBtdXN0IHNheSDigJxiZXN0LOKAnSB0aGVyZSdzIG9ubHkgb25lIGtpbmQ6IGEgc29ha2luZyByYWluIHRoZSBkYXkgYmVmb3JlLCB0aGVuIHN1biBmaXJzdCB0aGluZyB0aGUgbmV4dCBtb3JuaW5nLCB0aGUgd2luZCBtaWxkLCB0aGUgY2xvdWRzIG5vdCB5ZXQgc2NhdHRlcmVkLiBBIHllYXIgaGFzIG9ubHkgYSBmZXcgZGF5cyBsaWtlIHRoYXQuCgpZb3Ugc25hcHBlZCBhIGJlYW4gd2l0aCBhIGNyaXNwIOKAnHNuYXDigJ06IFRoZXJlIHlvdSBnbywgdGhlbi4gVGhlIGJlc3Qgd2VhdGhlciBpcyB3aGVuIHRoZSByYWluIGlzIG92ZXIgYW5kIHRoZSBzdW4gaGFzIGp1c3QgY29tZSBvdXQuCgpJIHNhaWQ6IExpa2UgeW91LgoKWW91ciBoYW5kIHNsaXBwZWQsIGFuZCBhIGJlYW4gZmVsbC4gWW91IGdsYXJlZCBhdCBtZTogV2hhdCBkbyB5b3UgbWVhbiwgbGlrZSBtZT8KCkkgc2FpZDogWW91J3JlIHRoZSBraW5kIG9mIHBlcnNvbiB3aG8gZG9lc24ndCBoaWRlIHdoZW4gdGhlIHJhaW4gaXMgaGVhdmllc3QsIGFuZCBkb2Vzbid0IGxlYXZlIHdoZW4gaXQgc3RvcHMuIEJlZm9yZSB0aGUgc3VuIGlzIGV2ZW4gb3V0LCB5b3UncmUgYWxyZWFkeSB0aWx0aW5nIHRoZSB1bWJyZWxsYSBBLUp1ZSdzIHdheS4gVGhlcmUncyBubyDigJxwZW9wbGXigJ0gY29sdW1uIGluIHRoZSBsZWRnZXIsIHlldCBJJ3ZlIHdyaXR0ZW4geW91IGluIHRoZSBtYXJnaW4gb2YgZXZlcnkgcGFnZS4gVGhlIGZpcnN0IHllYXIgSSB3cm90ZSDigJx5b3UgY3JpZWTigJ07IHRoZSB0aGlyZCB5ZWFyLCDigJx5b3UgbGF1Z2hlZC7igJ0gVGhpcyB5ZWFyJ3MgcGFnZSBpcyBzdGlsbCBibGFua+KAlEkgdGhvdWdodCBJJ2Qgd2FpdCBmb3IgeW91IHRvIGZpbGwgaXQgaW4geW91cnNlbGYuCgpZb3UgYmVudCB0byBwaWNrIHVwIHRoZSBiZWFuIGFuZCB0b29rIGEgbG9uZyB0aW1lIHRvIHNheTogV2hhdCdzIHNvIGJlc3QgYWJvdXQgbWU/IEEtSnVlIGZvcmdldHMgbWUgdGltZSBhZnRlciB0aW1lOyBJIGhhdmUgdG8gdGVhY2ggaGltIGhpcyBvd24gbmFtZSBhbGwgb3ZlciBhZ2Fpbi4KCkkgc2FpZDogR29vZCB3ZWF0aGVyIGlzIGdpdmVuIGJ5IEhlYXZlbjsgeW91ciBnb29kbmVzcyBpcyB3aGF0IHlvdSd2ZSBncm93biB5b3Vyc2VsZiwgZGF5IGJ5IGRheS4gSSBvYnNlcnZlIHRoZSB3ZWF0aGVyIGFuZCBtYWtlIG5vIGp1ZGdtZW50IG9mIGdvb2Qgb3IgYmFkOyBJIG9ic2VydmUgeW91LCBhbmQgSSd2ZSBuZXZlciBvbmNlIHNlZW4geW91IGdvIGJhZC4KCllvdSBzZXQgdGhlIGJlYW5zIGRvd24gaW4gdGhlIGJhc2tldCBhbmQgc2FpZDogVGhhdCBtb3V0aCBvZiB5b3VycyByZW1lbWJlcnMgbW9yZSB0aGFuIHRoZSBsZWRnZXIuCgpJIHNhaWQ6IEEgbW91dGggY2FuJ3Qga2VlcCBhIHRoaW5nIGZvciBtb3JlIHRoYW4gYSBmZXcgZGF5czsgYSBsZWRnZXIgY2FuIGtlZXAgaXQgZm9yIGEgbGlmZXRpbWUuCgpXaGVuIHlvdSBsZWZ0LCBJIHR1cm5lZCB0aGF0IHBhZ2UgYXJvdW5kIHRvIHNob3cgeW91LiBJbiB0aGUgbWFyZ2luIEknZCBhZGRlZCBhIGxpbmU6IFRvZGF5LCBjbGVhciwgeW91IGxhdWdoZWQgdGhyZWUgdGltZXMuCgpZb3UgYXNrZWQ6IFdoYXQga2luZCBvZiBvYnNlcnZhdGlvbiBpcyB0aGF0PwoKSSBzYWlkOiBJdCdzIG5vdCBhbiBvYnNlcnZhdGlvbi4gSXQncyBhIHByaXZhdGUgYWNjb3VudC4gVGhpcyBwYWdlIHJlY29yZHMgbm8gc2t5LCBubyBlYXJ0aCwgYW5kIG5vIHRpbWUuCgpZb3UgYXNrZWQ6IFRoZW4gd2hhdCBkb2VzIGl0IHJlY29yZD8KCkkgc2FpZDogVG8gdGhlIGJlc3Qgb2YgeW91LgoKU2VlIHlvdSB0b21vcnJvdy4KCuKAlCBNYSBUaWFubml5YQoKKE9ic2VydmF0aW9uIGxlZGdlciB0aGlydHktZm91ciwgbWFyZ2luKQo=
+# To the Best of You
+
+(Future Year · Letter 3)
+
+You:
+
+Clear this morning. High clouds, a light wind, the sun coming up slow and unhurried. Observation ledger thirty-four, page one. In the rainfall column I wrote “zero,” crossed it out, and changed it to “none.” Zero is a number; none is not. You say I'm getting more and more like an accountant. I say accountants keep count of money; I keep count of the sky.
+
+The Human Selection went on as usual this week; the lights in the square came on as usual. A-Jue came back. You stood at the west end of the square as usual, took him aside, and recited, word by word: Your name is A-Jue. My name is… When he'd heard it all, the first thing he asked was: What's the date today? You said: Day three hundred and forty-one, clear. He nodded and said: Then I'll bring an umbrella next time. You stared at him for a long while, then laughed. I stood to one side and added half a line in the margin: Today, A-Jue said bring an umbrella again, and you laughed again.
+
+In the morning you sat on the threshold of the observation station snapping beans, and filled half a basket. You asked: Ma Tianniya, you've kept records for so long—have you ever recorded the “best weather”?
+
+I said no. The observation ledger records only sky, earth, and time—not good or bad. The sky has no good or bad either, only more or less: too much rain and the flowers are beaten down; too little and the crops cry for water; too many clear days and the street sweepers curse; too many gray days and I get gloomy myself. If you really must say “best,” there's only one kind: a soaking rain the day before, then sun first thing the next morning, the wind mild, the clouds not yet scattered. A year has only a few days like that.
+
+You snapped a bean with a crisp “snap”: There you go, then. The best weather is when the rain is over and the sun has just come out.
+
+I said: Like you.
+
+Your hand slipped, and a bean fell. You glared at me: What do you mean, like me?
+
+I said: You're the kind of person who doesn't hide when the rain is heaviest, and doesn't leave when it stops. Before the sun is even out, you're already tilting the umbrella A-Jue's way. There's no “people” column in the ledger, yet I've written you in the margin of every page. The first year I wrote “you cried”; the third year, “you laughed.” This year's page is still blank—I thought I'd wait for you to fill it in yourself.
+
+You bent to pick up the bean and took a long time to say: What's so best about me? A-Jue forgets me time after time; I have to teach him his own name all over again.
+
+I said: Good weather is given by Heaven; your goodness is what you've grown yourself, day by day. I observe the weather and make no judgment of good or bad; I observe you, and I've never once seen you go bad.
+
+You set the beans down in the basket and said: That mouth of yours remembers more than the ledger.
+
+I said: A mouth can't keep a thing for more than a few days; a ledger can keep it for a lifetime.
+
+When you left, I turned that page around to show you. In the margin I'd added a line: Today, clear, you laughed three times.
+
+You asked: What kind of observation is that?
+
+I said: It's not an observation. It's a private account. This page records no sky, no earth, and no time.
+
+You asked: Then what does it record?
+
+I said: To the best of you.
+
+See you tomorrow.
+
+— Ma Tianniya
+
+(Observation ledger thirty-four, margin)

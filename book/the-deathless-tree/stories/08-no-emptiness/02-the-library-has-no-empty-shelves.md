@@ -1,1 +1,79 @@
-IyBUaGUgTGlicmFyeSBIYXMgTm8gRW1wdHkgU2hlbHZlcwoKVGhlIENvbGxlY3Rpb24gTGlicmFyeSBoYXMgbm8gZW1wdHkgc2hlbHZlcy4KCk9uIG15IGZpcnN0IGRheSBoZWxwaW5nIGF0IHRoZSBsZW5kaW5nIGRlc2ssIE9sZCBTaHVhbiBnYXZlIG1lIG15IGluc3RydWN0aW9uczog4oCcSWYgYW55b25lIGFza3MgZm9yIGFuIGVtcHR5IHNwb3QsIHRlbGwgdGhlbSB0aGVyZSBpc24ndCBvbmUu4oCdCgrigJxXaHk/4oCdCgrigJxCZWNhdXNlIHRoZXJlIHJlYWxseSBpc24ndC7igJ0gSGUgZ2VzdHVyZWQgYXQgdGhlIGZvdXIgd2FsbHMuIEJvb2tzaGVsdmVzIGNvdmVyZWQgdGhlbSBhbGwsIGNvbXBhcnRtZW50IGFmdGVyIGNvbXBhcnRtZW50LCBhbmQgZXZlcnkgY29tcGFydG1lbnQgd2FzIGEgZG9vci4gVGhlIHBvc3NpYmlsaXRpZXMgb2YgYWxsIHdvcmxkcywgb25lIGJvb2sgYmVzaWRlIGFub3RoZXIsIG9uZSBib29rIHByZXNzZWQgYWdhaW5zdCBhbm90aGVyLCBub3QgYSBzaW5nbGUgc3BhY2UgZW1wdHkuIE9uZSBkb29yLCBvbmUgYm9vazsgdGhlIGJvb2tzIHdlcmUgYWxsIGluc2lkZSB0aGUgZG9vcnMsIGFuZCBvdXRzaWRlIHdhcyB3aGVyZSBwZW9wbGUgc2F0LgoK4oCcQW5kIHdoYXQgaWYgc29tZW9uZSB3YW50cyB0byBib3Jyb3cgYSBib29rIHRoZSBsaWJyYXJ5IGRvZXNuJ3QgaGF2ZT/igJ0KCuKAnFRoZXJlJ3Mgbm8gYm9vayB0aGUgbGlicmFyeSBkb2Vzbid0IGhhdmUu4oCdCgpBbGwgdGhlIHNhbWUsIGEgZGlmZmljdWx0IGNhc2UgdHVybmVkIHVwIHRoYXQgZGF5LiBBIHdvbWFuIGluIGhlciBmb3J0aWVzIGNhbWUgaW4gYW5kIHNldCBhIHN0YWNrIG9mIG1hbnVzY3JpcHQgcGFwZXIsIHdyYXBwZWQgaW4gYmx1ZSBjbG90aCwgb24gdGhlIGNvdW50ZXIuCgrigJxJJ2QgbGlrZSB0byBkZXBvc2l0IGEgYm9vay7igJ0KCuKAnFdoYXQgYm9vaz/igJ0KCuKAnE9zbWFudGh1cyBDYWtlLuKAnSBTaGUgdW53cmFwcGVkIHRoZSBibHVlIGNsb3RoLiBUaGUgZWRnZXMgb2YgdGhlIHBhcGVyIGhhZCBjdXJsZWQuIOKAnEkgd3JvdGUgaXQgZm9yIHR3ZW50eSB5ZWFycy4gTm93aGVyZSB0byBwdWJsaXNoIGl0LCBub2JvZHkgdG8gcmVhZCBpdC4gSSBoZWFyZCB0aGlzIHBsYWNlIHRha2VzIGV2ZXJ5IGtpbmQgb2YgYm9vay7igJ0KCkkgbGlmdGVkIGEgY29ybmVyIGFuZCBsb29rZWQuIEl0IHRvbGQgdGhlIGxpZmUgb2YgYSB3b21hbiB3aG8gcmFuIGEgY2FrZSBzaG9wLiBUaGUgZmlyc3QgbGluZSB3YXM6IOKAnExpZnQgdGhlIHN0ZWFtZXIgbGlkLCBhbmQgdGhlIHdoaXRlIHN0ZWFtIGNvbWVzIHVwLuKAnQoK4oCcV2hhdCBsb3ZlbHkgaGFuZHdyaXRpbmcu4oCdCgrigJxEb24ndCBmbGF0dGVyIG1lLiBJIGp1c3Qgd2FudCBpdCB0byB0YWtlIHVwIG9uZSBzcGFjZSBvbiBhIHNoZWxmLCBldmVuIGlmIG5vYm9keSBldmVyIHJlYWRzIGl0LuKAnQoK4oCcQnV0IHRoZSBsaWJyYXJ5IGhhcyBubyBlbXB0eSBzaGVsdmVzLuKAnQoKSGVyIGZhY2UgZmVsbCBhIGxpdHRsZS4g4oCcTm90IGV2ZW4gcm9vbSBmb3Igb25lIGJvb2s/4oCdCgrigJxJdCBpc24ndCB0aGF0IGl0IHdvbid0IGZpdC4gSXQncyB0aGF0IG5vIG9uZSBoYXMgZXZlciB0aG91Z2h0IGFuIOKAmGlmIG9ubHnigJkgZm9yIGl0LiBIZXJlLCBlYWNoIHNwYWNlIGlzIGEgZG9vci4gV2l0aCB0aGF0IOKAmGlmIG9ubHnigJksIHRoZSBkb29yIGNhbiBncm93LuKAnQoK4oCcV2hhdCDigJhpZiBvbmx54oCZP+KAnQoK4oCcU29tZW9uZSBoYXMgdG8gaGF2ZSB0aG91Z2h0OiDigJhJZiBvbmx5IEkgY291bGQgcmVhZCB0aGlzIGJvb2su4oCZ4oCdCgpTaGUgbG9va2VkIGRvd24gYXQgaGVyIGJvb2ssIHRoZW4gc3VkZGVubHkgbGF1Z2hlZCwgYSBsaXR0bGUgYml0dGVybHkuIOKAnFR3ZW50eSB5ZWFycyBvZiB3cml0aW5nLCBhbmQgSSBjb3VsZG4ndCBldmVuIGVhcm4gYSBzaW5nbGUg4oCYaWYgb25seeKAmS7igJ0KCk9sZCBTaHVhbiBoYWQgY29tZSBvdmVyIGF0IHNvbWUgcG9pbnQuIEhlIHBpY2tlZCB1cCB0aGUgYm9vayBhbmQgdHVybmVkIHRvIHRoZSBmaXJzdCBwYWdlLiDigJxXaG8gd3JvdGUgaXQ/4oCdCgrigJxJIGRpZC7igJ0KCuKAnFdobyBoYXMgcmVhZCBpdD/igJ0KCuKAnE9ubHkgbWUu4oCdCgrigJxUaGF0IGNvdW50cy7igJ0gSGUgc2V0IHRoZSBib29rIGRvd24gb24gdGhlIGNvdW50ZXIuIOKAnFRoZSBmaXJzdCByZWFkZXIgY291bnRzIGZvciB0aGUgbW9zdC7igJ0KCkhhbGYgYSBzZW50ZW5jZSByb3NlIGluIG15IG1pbmQ6IOKAnElmIG9ubHkgc29tZW9uZSB3b3VsZCByZWFkIHRoaXMgYm9vayB0byB0aGUgZW5kLi4u4oCdCgpCZWhpbmQgdGhlIGNvdW50ZXIsIHRoZSB3YWxsIHNsb3dseSBidWxnZWQgb3V0IGludG8gYSBkb29yIHBhbmVsLiBUaGUgcGxhcXVlIGJvcmUgYSBzaW5nbGUgbGluZToKCuKAnElmIG9ubHkgc29tZW9uZSB3b3VsZCByZWFkIE9zbWFudGh1cyBDYWtlIHRvIHRoZSBlbmQu4oCdCgrigJxHbyBpbizigJ0gT2xkIFNodWFuIHNhaWQuCgrigJxXaGF0J3MgaW5zaWRlP+KAnQoK4oCcVGhlIHNob3AgeW91IHdyb3RlIGFib3V0LiBOb2JvZHkgaGFzIHJlYWQgdGhlIHdob2xlIHRoaW5nIHlldCwgc28geW91IGdvIGZpcnN0LuKAnQoKU2hlIHdlbnQgaW4gaHVnZ2luZyBoZXIgYm9vay4gQWZ0ZXIgYWJvdXQgdGhlIHRpbWUgaXQgdGFrZXMgdG8gZHJpbmsgYSBjdXAgb2YgdGVhLCB0aGUgZG9vciBvcGVuZWQgYW5kIHNoZSBjYW1lIG91dCBjYXJyeWluZyBhIHBsYXRlIG9mIHNsaWNlZCBvc21hbnRodXMgY2FrZSwgc3RpbGwgc3RlYW1pbmcuCgrigJxUcnkgc29tZS4gRmlyc3QgYmF0Y2ggb3V0IG9mIHRoZSBzdGVhbWVyLuKAnQoKSSB0b29rIGEgYml0ZS4g4oCcVG9vIHN3ZWV0LuKAnQoK4oCcVG9vIHN3ZWV0IGlzIGp1c3QgcmlnaHQu4oCdCgpBZnRlciBzaGUgbGVmdCwgdGhlIGRvb3IgZGlkIG5vdCBjbG9zZS4gQSBuZXcgbGluZSBvZiBzbWFsbCB3cml0aW5nIGhhZCBiZWVuIGFkZGVkIHRvIHRoZSBwbGFxdWU6IOKAnElmIG9ubHkgc29tZW9uZSBlbHNlIHdvdWxkIGNvbWUgdG8gcmVhZCBPc21hbnRodXMgQ2FrZS7igJ0KCkkgbG9va2VkIGFnYWluIGF0IHRoZSBmb3VyIHdhbGxzLiBUaGUgc2hlbHZlcyB3ZXJlIHN0aWxsIGZ1bGwsIG5vdCBhIHNpbmdsZSBzcGFjZSBlbXB0eS4KCkkgdHVybmVkIGJhY2sgdG8gT2xkIFNodWFuLiBIZSB3YXMgZHJhcGluZyBoaXMgcmFnIGJhY2sgb3ZlciBoaXMgc2hvdWxkZXIuIOKAnFRoZSBsaWJyYXJ5IGhhcyBubyBlbXB0eSBzaGVsdmVzLuKAnQoK4oCcVGhlbiB3aGF0IGlzIHRoaXMgZG9vcj/igJ0KCuKAnEl0J3MgdGhlIHNwYWNlIHRoYXQgYm9vayBzcXVlZXplZCBvdXQgZm9yIGl0c2VsZi7igJ0K
+# The Library Has No Empty Shelves
+
+The Collection Library has no empty shelves.
+
+On my first day helping at the lending desk, Old Shuan gave me my instructions: “If anyone asks for an empty spot, tell them there isn't one.”
+
+“Why?”
+
+“Because there really isn't.” He gestured at the four walls. Bookshelves covered them all, compartment after compartment, and every compartment was a door. The possibilities of all worlds, one book beside another, one book pressed against another, not a single space empty. One door, one book; the books were all inside the doors, and outside was where people sat.
+
+“And what if someone wants to borrow a book the library doesn't have?”
+
+“There's no book the library doesn't have.”
+
+All the same, a difficult case turned up that day. A woman in her forties came in and set a stack of manuscript paper, wrapped in blue cloth, on the counter.
+
+“I'd like to deposit a book.”
+
+“What book?”
+
+“Osmanthus Cake.” She unwrapped the blue cloth. The edges of the paper had curled. “I wrote it for twenty years. Nowhere to publish it, nobody to read it. I heard this place takes every kind of book.”
+
+I lifted a corner and looked. It told the life of a woman who ran a cake shop. The first line was: “Lift the steamer lid, and the white steam comes up.”
+
+“What lovely handwriting.”
+
+“Don't flatter me. I just want it to take up one space on a shelf, even if nobody ever reads it.”
+
+“But the library has no empty shelves.”
+
+Her face fell a little. “Not even room for one book?”
+
+“It isn't that it won't fit. It's that no one has ever thought an ‘if only’ for it. Here, each space is a door. With that ‘if only’, the door can grow.”
+
+“What ‘if only’?”
+
+“Someone has to have thought: ‘If only I could read this book.’”
+
+She looked down at her book, then suddenly laughed, a little bitterly. “Twenty years of writing, and I couldn't even earn a single ‘if only’.”
+
+Old Shuan had come over at some point. He picked up the book and turned to the first page. “Who wrote it?”
+
+“I did.”
+
+“Who has read it?”
+
+“Only me.”
+
+“That counts.” He set the book down on the counter. “The first reader counts for the most.”
+
+Half a sentence rose in my mind: “If only someone would read this book to the end...”
+
+Behind the counter, the wall slowly bulged out into a door panel. The plaque bore a single line:
+
+“If only someone would read Osmanthus Cake to the end.”
+
+“Go in,” Old Shuan said.
+
+“What's inside?”
+
+“The shop you wrote about. Nobody has read the whole thing yet, so you go first.”
+
+She went in hugging her book. After about the time it takes to drink a cup of tea, the door opened and she came out carrying a plate of sliced osmanthus cake, still steaming.
+
+“Try some. First batch out of the steamer.”
+
+I took a bite. “Too sweet.”
+
+“Too sweet is just right.”
+
+After she left, the door did not close. A new line of small writing had been added to the plaque: “If only someone else would come to read Osmanthus Cake.”
+
+I looked again at the four walls. The shelves were still full, not a single space empty.
+
+I turned back to Old Shuan. He was draping his rag back over his shoulder. “The library has no empty shelves.”
+
+“Then what is this door?”
+
+“It's the space that book squeezed out for itself.”

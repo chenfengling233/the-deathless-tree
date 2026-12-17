@@ -1,1 +1,26 @@
-IyBUaGUgRG9jdG9yJ3MgRGlhcnkKCihUaGUgRGVhdGhsZXNzIFRyZWUgwrcgQXBwZW5kaXggwrcgV2l0Y2ggU3RvcnkgVHdvKQoKRmlmdHkgZGF5cyBiZWZvcmUgdGhlIFdpdGNoJ3MgQmlydGhkYXksIG5vIHJhaW4sIG91dHNpZGUgUWlhb3NpYm8gVG93bi4KCkkgYW0gYSBjdXJzZWQgbWFuLiBUaGUgb25lIHdobyBjdXJzZWQgbWUgaGFzIGFsd2F5cyBiZWVuIG15c2VsZi4KTWVtb3J5IE1hZ2ljIGlzIGEgcmF0aGVyIHVudG91Y2hhYmxlIHN1YmplY3Q6IGlmIGl0cyByZXN1bHRzIGFyZSBwb29yLCBpdCBpcyBub3QgYWxsb3dlZCB0byBiZSByZWNvcmRlZCBvciB1c2VkOyBhbmQgaWYgaXRzIHJlc3VsdHMgYXJlIGdvb2QsIHRoZW4gYmVjYXVzZSBlYWNoIHVzZXIgaXMgZGlmZmVyZW50LCBpdCBicmVha3MgaXRzIGxpbmUgb3IgZGllcyBvdXQgYWx0b2dldGhlcuKApgpJIGRvIG5vdCBrbm93IGhvdyBtYW55IGdlbmVyYXRpb25zIG9mIHVzZXJzIEkgYW0uIEluIGFueSBjYXNlLCBldmVyeSB1c2VyIG9mIHRoaXMgbWFnaWMgaGFzIGhhZCB0byBkZXZlbG9wIHRoZWlyIG93biB2ZXJzaW9uIG9mIGl0IGZyb20gc2NyYXRjaC4KClRvZGF5IGlzIGEgc3RyYW5nZSBkYXkuIEEgZ2lybCBpbiBhIHB1cnBsZSBjbG9hayBoYXMsIGZvciBzb21lIHJlYXNvbiwga2VwdCBmb2xsb3dpbmcgbWUuIEkgdG9vayBhIGxvb2sgd2l0aCB0aGUgRm9yZXNlZWluZyBFeWUsIGFuZCBmb3VuZCBJIGNvdWxkIHNlZSBub25lIG9mIGhlciBmdXR1cmVz4oCmIGFzIGlmIHNoZSBoYWQgbm8gZnV0dXJlIGF0IGFsbC4KClNoZSBmb2xsb3dlZCBtZSBhbGwgZGF5LCB3YXRjaGluZyBtZSB0cmVhdCBwZW9wbGXigKYgRXZlcnkgdHJlYXRtZW50IGlzIGxpa2Ugc3dhbGxvd2luZyBhIHJvdHRlbiwgc3RpbmtpbmcgcmFnOyBhbmQgd2l0aCBwYXRpZW50cyB3aG8gaGF2ZSBzZWVuIHdhciwgSSBldmVuIGZlZWwgYXMgaWYgSSBhbSBiZWluZyBjdXQgdG8gcGllY2VzLiBJIGRvIGxlYXJuIGFsbCBvZiB0aGUgcGF0aWVudCdzIG1lbW9yaWVzLCBpdCBpcyB0cnVlLCBidXQgaW4gdGhlIGVuZCBJIGNhbiBzdGlsbCBoZWFsIHRoZW0uCgpIb3cgb2xkIGFtIEkgdGhpcyB5ZWFy4oCmPyBOZXZlciBtaW5kLiBXaXRoIHNvIG1hbnkgcGVvcGxlJ3MgbGl2ZXMgY3JhbW1lZCBpbnRvIG15IGhlYWQsIEkgbG9uZyBhZ28gZm9yZ290IGhvdyBtYW55IHllYXJzIEkgaGF2ZSBiZWVuIGFsaXZlLgoKSSB3YW50IHJlbGVhc2UuIElmIGFueW9uZSB3b3VsZCBiZSB3aWxsaW5nIHRvIHRlbGwgbWUgdG8gc3RvcCwgSSB3b3VsZCBlbmQgbXkgb3duIGxpZmUuCklmIG9ubHkgc29tZW9uZSB3b3VsZCB0ZWxsIG1lIHRvIHN0b3AsIEkgd291bGQgbm90IGhhdmUgdG8gc3VmZmVyIGxpa2UgdGhpcy4KClNoZeKApiBzaW5jZSBzaGUgaXMgaW50ZXJlc3RlZCBpbiBteSBoZWFsaW5nLCBpdCB3b3VsZCBub3QgaHVydCB0byBicmluZyBoZXIgYWxvbmcsIG9yIGxldCBoZXIgbGVhcm4gYSB0aGluZyBvciB0d287IHBlcmhhcHMgSSBtaWdodCBmaW5kIG91dCBtb3JlIGFib3V0IGhlci4gU2hlIHNlZW1zIGFibGUgdG8gdXNlIFRlbGVwb3J0YXRpb24gTWFnaWMuIE5leHQgdGltZSBJIHdpbGwgYXNrIGhlciB0byBnZXQgbWUgdGhlcmUgcXVpY2tseS4KCkkgYW0gd3JpdGluZyB0aGlzIGRpYXJ5IGF0IHRoZSB0YWJsZSBzaGUgbWFkZSB3aXRoIGVhcnRoIG1hZ2ljLCBhbmQgdGhlbiBJIHdpbGwgc2xlZXAgb24gdGhlIGdyb3VuZOKApiBQZXJoYXBzIHRoaXMgc3RyZXRjaCBvZiBzdGFycnkgc2t5IEkgc2VlIHdoZW4gSSBsb29rIHVwIGNhbiB0ZWxsIG1lIHdobyBjYW4gbWFrZSBtZSBzdG9wLgoKSSBoYXRlIGFsbCB0aGlzIHdyZXRjaGVkIGJ1c2luZXNzLCBidXQgSSBjYW5ub3QgYmVhciB0byBzZWUgc28gbWFueSBwZW9wbGUgc3VmZmVyLiBJIGhhdmUgZ3Jvd24gdXNlZCB0byBiZWluZyBkcm93bmVkIGluIHRoZWlyIGZlZWxpbmdzLgoKSSB3aWxsIHN0b3AgaGVyZSBmb3IgdG9kYXkuIFNoZSBpcyBhYm91dCB0byBibG93IG91dCB0aGUgbGFtcCBhcyB3ZWxsLiBJIGhhZCBiZXR0ZXIgcGFjayB1cCBxdWlja2x5IGFuZCBsaWUgZG93bi4K
+# The Doctor's Diary
+
+(The Deathless Tree · Appendix · Witch Story Two)
+
+Fifty days before the Witch's Birthday, no rain, outside Qiaosibo Town.
+
+I am a cursed man. The one who cursed me has always been myself.
+Memory Magic is a rather untouchable subject: if its results are poor, it is not allowed to be recorded or used; and if its results are good, then because each user is different, it breaks its line or dies out altogether…
+I do not know how many generations of users I am. In any case, every user of this magic has had to develop their own version of it from scratch.
+
+Today is a strange day. A girl in a purple cloak has, for some reason, kept following me. I took a look with the Foreseeing Eye, and found I could see none of her futures… as if she had no future at all.
+
+She followed me all day, watching me treat people… Every treatment is like swallowing a rotten, stinking rag; and with patients who have seen war, I even feel as if I am being cut to pieces. I do learn all of the patient's memories, it is true, but in the end I can still heal them.
+
+How old am I this year…? Never mind. With so many people's lives crammed into my head, I long ago forgot how many years I have been alive.
+
+I want release. If anyone would be willing to tell me to stop, I would end my own life.
+If only someone would tell me to stop, I would not have to suffer like this.
+
+She… since she is interested in my healing, it would not hurt to bring her along, or let her learn a thing or two; perhaps I might find out more about her. She seems able to use Teleportation Magic. Next time I will ask her to get me there quickly.
+
+I am writing this diary at the table she made with earth magic, and then I will sleep on the ground… Perhaps this stretch of starry sky I see when I look up can tell me who can make me stop.
+
+I hate all this wretched business, but I cannot bear to see so many people suffer. I have grown used to being drowned in their feelings.
+
+I will stop here for today. She is about to blow out the lamp as well. I had better pack up quickly and lie down.

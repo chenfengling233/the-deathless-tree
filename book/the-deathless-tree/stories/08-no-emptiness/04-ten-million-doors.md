@@ -1,1 +1,65 @@
-IyBUZW4gTWlsbGlvbiBEb29ycwoKVGhlIHRvd2VyJ3MgZG9vci1jb3VudGVyIHdhcyBzdXJuYW1lZCBKaSwgYW5kIGV2ZXJ5b25lIGNhbGxlZCBoaW0gT2xkIEppLiBIZSBkaWRuJ3QgY291bnQgb3V0IGxvdWQ7IGhlIGp1c3QgcHV0IGJlYW5zIGluIGhpcyBwb2NrZXQ6IG9uZSBkb29yIGNvdW50ZWQsIG9uZSBiZWFuIHBvY2tldGVkLgoK4oCcU2lyLCB3aGF0IGFyZSB5b3UgY291bnRpbmcgdGhlbSBmb3I/4oCdCgrigJxJZiBJIGRvbid0IGNvdW50LCBob3cgd291bGQgSSBrbm93IHRoZXJlIGFyZSB0ZW4gbWlsbGlvbj/igJ0KCuKAnE9sZCBTaHVhbiBzYXlzIGRvbid0IGNvdW50LuKAnQoK4oCcSGUncyBqdXN0IGFmcmFpZCBJJ2xsIGZpbmlzaC7igJ0KCk9sZCBKaSBoYWQgY291bnRlZCBmb3IgZm9ydHkgeWVhcnMuIEhpcyBiZWFucyBmaWxsZWQgZG96ZW5zIG9mIGphcnMsIHN0YWNrZWQgYWxsIHRoZSB3YXkgdXAgdG8gdGhlIGJlYW1zIG9mIHRoZSBnYXRlaG91c2UuIE5vdCBsb25nIGFnbywgaGUgcmVhY2hlZCBuaW5lIG1pbGxpb24gbmluZSBodW5kcmVkIGFuZCBuaW5ldHktbmluZSB0aG91c2FuZCBuaW5lIGh1bmRyZWQgYW5kIG5pbmV0eS1uaW5lLgoK4oCcVG9tb3Jyb3csIGl0J2xsIGJlIHRlbiBtaWxsaW9uLOKAnSBoZSBzYWlkLCBoaXMgaGFuZCB0cmVtYmxpbmcgYSBsaXR0bGUuCgpFYXJseSB0aGUgbmV4dCBtb3JuaW5nLCBoZSBoYWQganVzdCBzYWlkIOKAnHRlbiBtaWxsaW9u4oCdIHdoZW4gdGhlIHN0YWlyaGVhZCBjcmVha2VkIGFuZCBhbm90aGVyIGRvb3IgYXBwZWFyZWQuCgpPbGQgSmkgc3Rvb2Qgc3R1bm5lZCBmb3IgYSBsb25nIG1vbWVudC4g4oCcLi4uVGVuIG1pbGxpb24gYW5kIG9uZS7igJ0KCkhlIHN0dWZmZWQgaGlzIGJlYW5zIGludG8gaGlzIHBvY2tldCBhbmQgd2VudCB0byBmaW5kIE9sZCBTaHVhbi4g4oCcRXZlcnkgdGltZSBJIGNvdW50LCBpdCBhZGRzIG9uZS7igJ0KCuKAnEV2ZXJ5IGRvb3IgeW91IGNvdW50LCB5b3UncmUgYXNraW5nLCDigJhJcyB0aGVyZSBtb3JlP+KAmeKAnSBPbGQgU2h1YW4gd2FzIGhlYWQgZG93biwgbWVuZGluZyB0aGUgRG9vciBMZWRnZXIuIOKAnFRoYXQncyB0aGUgb25lIHRoaW5nIHRoZSB0b3dlciBjYW4ndCBzdGFuZCB0byBoZWFyLuKAnQoK4oCcVGhlbiBJIHNob3VsZCBzdG9wIGNvdW50aW5nP+KAnQoK4oCcQ291bGQgeW91IGJlYXIgdG8/4oCdCgpPbGQgSmkgc2FpZCBub3RoaW5nLiBIZSBjb3VsZG4ndCBiZWFyIGl0LiBXaXRob3V0IGNvdW50aW5nIGRvb3JzLCBob3cgd291bGQgaGUga25vdyBob3cgbWFueSBwZW9wbGUgc3RpbGwgaGFkbid0IGdpdmVuIHVwPyBIZSBoYWQgY291bnRlZCBmb3IgZm9ydHkgeWVhcnMsIGFuZCB3aGF0IGhlIGNvdW50ZWQgd2FzIHRlbiBtaWxsaW9uIHVuc3Bva2VuIGlmLW9ubHlzOiBiZWhpbmQgZWFjaCBkb29yIGxheSBhIHBlcnNvbidzIHRob3VnaHQsIGEgcGVyc29uJ3MgdW5maW5pc2hlZCByb2FkLgoKQnV0IHRoZSBkb29ycyB3ZXJlIGFkZGVkIHRvbyBmYXN0LCBhbmQgdGhlIHBsYXF1ZSByb29tIHdhcyB0aGUgZmlyc3QgdG8gZ2l2ZSBvdXQuIE1hc3RlciBTaGFvLCB3aG8gd2FzIGluIGNoYXJnZSBvZiB0aGUgcGxhcXVlcywgc2xhcHBlZCBoaXMgbGFzdCB3b29kZW4gdGFibGV0IG9udG8gdGhlIHRhYmxlLiDigJxUaGF0J3MgaXQuIE5vIHdvb2QgbGVmdCwgYW5kIHRoZSBoYW5kIHRoYXQgY2FydmVzIGlzIG5lYXJseSBnb25lIHRvby4gV2UncmUgb3V0IG9mIHBsYXF1ZXMu4oCdCgrigJxUaGVuIHdoYXQgYWJvdXQgdGhlIG5ldyBkb29ycz/igJ0KCuKAnFdlIHdvbid0IGhhbmcgYW55LuKAnQoK4oCcSWYgeW91IGRvbid0IGhhbmcgdGhlbSwgaG93IHdpbGwgYW55b25lIHRlbGwgb25lIGRvb3IgZnJvbSBhbm90aGVyP+KAnQoK4oCcQSBuZXcgZG9vciB3aXRob3V0IGEgcGxhcXVlIGJlbG9uZ3MgdG8gd2hvZXZlciBzdGFuZHMgaW4gZnJvbnQgb2YgaXQuIFdoYXRldmVyJ3MgaW4gdGhlaXIgaGVhcnQsIHRoYXQncyB0aGUgZG9vci7igJ0KCk9sZCBKaSB3YXMgaGFsZiBjb252aW5jZWQuIFRoYXQgbmlnaHQsIGNhcnJ5aW5nIGhhbGYgYSBiYWcgb2YgYmVhbnMgaG9tZSwgaGUgcGFzc2VkIHRoZSBuZXcgZG9vciBhdCB0aGUgc3RhaXJoZWFkLiBUaGUgZnJhbWUgd2FzIGJsYW5r4oCUbm90IGhhbGYgYSBjaGFyYWN0ZXIgb24gaXQuCgpIZSBzdG9wcGVkLgoK4oCcV2hhdCdzIHlvdXIgbmFtZT/igJ0gaGUgYXNrZWQuCgpUaGUgZG9vciBkaWQgbm90IGFuc3dlci4gT2xkIEppIHRob3VnaHQgZm9yIGEgbG9uZyB0aW1lLCB0b3VjaGVkIHRoZSBiZWFucyBpbiBoaXMgcG9ja2V0LCBhbmQgc2FpZDoKCuKAnElmIG9ubHkgc29tZW9uZSB3ZXJlIHN0aWxsIGF3YWtlLuKAnQoKVGhlIGRvb3Igb3BlbmVkIGEgY3JhY2ssIGFuZCB0aGVyZSB3YXMgbGlnaHQgaW5zaWRlLiBBIHRhYmxlLCB0d28gY2hhaXJzLCBhIHBvdCBvZiBob3QgdGVhIG9uIHRoZSB0YWJsZS4gU29tZW9uZSBhc2tlZCwg4oCcV2hvIGlzIGl0P+KAnQoK4oCcVGhlIGRvb3ItY291bnRlci7igJ0KCuKAnENvbWUgaW4uIFdlJ3JlIHNob3J0IGEgbmlnaHQgb3dsLuKAnQoKT2xkIEppIHdlbnQgaW4gZm9yIHRoZSBuaWdodC4gV2hlbiBoZSBjYW1lIG91dCB0aGUgbmV4dCBkYXksIHRoZXJlIHdhc24ndCBhIHNpbmdsZSBiZWFuIGxlZnQgaW4gaGlzIHBvY2tldC4KClNvbWVvbmUgYXNrZWQgaGltLCDigJxXaGF0J3MgdGhhdCBkb29yIGFjdHVhbGx5IGNhbGxlZD/igJ0KCuKAnEl0IGhhc24ndCBnb3QgYSBuYW1lIHlldCzigJ0gT2xkIEppIHNhaWQuIOKAnFdoZW4gSSB0aGluayBvZiBvbmUgc29tZWRheSwgSSdsbCBtYWtlIGl0IGEgcGxhcXVlLuKAnQoK4oCcQW5kIGZvciBub3c/4oCdCgrigJxGb3Igbm93LCBpdCdzIG1pbmUgdG8gY291bnQu4oCdCg==
+# Ten Million Doors
+
+The tower's door-counter was surnamed Ji, and everyone called him Old Ji. He didn't count out loud; he just put beans in his pocket: one door counted, one bean pocketed.
+
+“Sir, what are you counting them for?”
+
+“If I don't count, how would I know there are ten million?”
+
+“Old Shuan says don't count.”
+
+“He's just afraid I'll finish.”
+
+Old Ji had counted for forty years. His beans filled dozens of jars, stacked all the way up to the beams of the gatehouse. Not long ago, he reached nine million nine hundred and ninety-nine thousand nine hundred and ninety-nine.
+
+“Tomorrow, it'll be ten million,” he said, his hand trembling a little.
+
+Early the next morning, he had just said “ten million” when the stairhead creaked and another door appeared.
+
+Old Ji stood stunned for a long moment. “...Ten million and one.”
+
+He stuffed his beans into his pocket and went to find Old Shuan. “Every time I count, it adds one.”
+
+“Every door you count, you're asking, ‘Is there more?’” Old Shuan was head down, mending the Door Ledger. “That's the one thing the tower can't stand to hear.”
+
+“Then I should stop counting?”
+
+“Could you bear to?”
+
+Old Ji said nothing. He couldn't bear it. Without counting doors, how would he know how many people still hadn't given up? He had counted for forty years, and what he counted was ten million unspoken if-onlys: behind each door lay a person's thought, a person's unfinished road.
+
+But the doors were added too fast, and the plaque room was the first to give out. Master Shao, who was in charge of the plaques, slapped his last wooden tablet onto the table. “That's it. No wood left, and the hand that carves is nearly gone too. We're out of plaques.”
+
+“Then what about the new doors?”
+
+“We won't hang any.”
+
+“If you don't hang them, how will anyone tell one door from another?”
+
+“A new door without a plaque belongs to whoever stands in front of it. Whatever's in their heart, that's the door.”
+
+Old Ji was half convinced. That night, carrying half a bag of beans home, he passed the new door at the stairhead. The frame was blank—not half a character on it.
+
+He stopped.
+
+“What's your name?” he asked.
+
+The door did not answer. Old Ji thought for a long time, touched the beans in his pocket, and said:
+
+“If only someone were still awake.”
+
+The door opened a crack, and there was light inside. A table, two chairs, a pot of hot tea on the table. Someone asked, “Who is it?”
+
+“The door-counter.”
+
+“Come in. We're short a night owl.”
+
+Old Ji went in for the night. When he came out the next day, there wasn't a single bean left in his pocket.
+
+Someone asked him, “What's that door actually called?”
+
+“It hasn't got a name yet,” Old Ji said. “When I think of one someday, I'll make it a plaque.”
+
+“And for now?”
+
+“For now, it's mine to count.”

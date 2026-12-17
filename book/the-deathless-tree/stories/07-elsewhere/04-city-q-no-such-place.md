@@ -1,1 +1,71 @@
-IyBDaXR5IFE6IE5vIFN1Y2ggUGxhY2UKCk15IHNvbiB3b3JrZWQgaW4gQ2l0eSBSIGZvciB0aHJlZSB5ZWFycywgdGhlbiBzdWRkZW5seSBzYWlkIGhlIHdhbnRlZCB0byBzcGVuZCBzb21lIHRpbWUgaW4gQ2l0eSBRLgoK4oCcV2hlcmXigJlzIENpdHkgUT/igJ0KCuKAnERvbuKAmXQga25vdy4gSSBoZWFyIGl04oCZcyBhIHBsYWNlIG5vIG9uZSBjYW4gZmluZC7igJ0KCuKAnEFueXdoZXJlIGVsc2Ugd291bGQgZG8uIFdoeSBhIHBsYWNlIHRoYXQgY2Fu4oCZdCBiZSBmb3VuZD/igJ0KCuKAnEJlY2F1c2UgaXQgY2Fu4oCZdCBiZSBmb3VuZC7igJ0KCkFmdGVyIGhlIHdlbnQsIGhlIHNlbnQgYSBsZXR0ZXIgaG9tZSBldmVyeSBtb250aC4gT24gdGhlIGVudmVsb3BlIHRoZXJlIHdlcmUgb25seSB0d28gd29yZHM6IENpdHkgUS4gTm8gc3RyZWV0LCBubyBob3VzZSBudW1iZXIsIGJ1dCB0aGUgcG9zdG1hcmsgd2FzIHBlcmZlY3RseSBjbGVhci4gVGhlIGxldHRlciB3YXMgc2ltcGxlIHRvbzog4oCcRGFkLCBJ4oCZbSBmaW5lLiBEb27igJl0IHdvcnJ5LuKAnQoKSSB3cm90ZSBiYWNrLiBIYWxmIGEgbW9udGggbGF0ZXIgdGhlIGxldHRlciBjYW1lIGJhY2ssIHN0YW1wZWQgaW4gYmx1ZTogTm8gc3VjaCBwbGFjZS4KCkkgc2VudCBpdCBhZ2Fpbiwgd3JpdGluZyBDaXR5IFEgaW4gZW5vcm1vdXMgbGV0dGVycy4gSGFsZiBhIG1vbnRoIGxhdGVyIGl0IGNhbWUgYmFjayBhZ2Fpbi4gVGhlIGJsdWUgc3RhbXAgaGFkIGxhbmRlZCBzcXVhcmUgb24gdG9wIG9mIHRoZSBRLgoKSSB0b29rIHRoZSBsZXR0ZXIgdG8gYXNrLiBUaGUgd29tYW4gYXQgdGhlIHdpbmRvdyBwdWxsZWQgb3V0IHRoZSByZWdpc3RlciBhbmQgcG9pbnRlZCBpdCBvdXQgdG8gbWU6IOKAnENpdHkgUTogSGlkZGVuLuKAnQoK4oCcSGlkZGVuIGJ5IHdob20/4oCdCgrigJxEb27igJl0IGtub3cuIFRoYXTigJlzIGFsbCB0aGUgcmVjb3JkIHNheXMu4oCdCgrigJxIaWRkZW4gd2hlcmU/4oCdCgrigJxUaGF0IGFsc28gc2F5cyBkb27igJl0IGtub3cu4oCdCgpJIGxhaWQgbXkgc29u4oCZcyBlbnZlbG9wZSBpbiBmcm9udCBvZiBoZXIuIOKAnFRoZW4gd2hlcmUgZGlkIHRoaXMgb25lIGNvbWUgZnJvbT/igJ0KClNoZSBsb29rZWQgYXQgaXQgZm9yIGEgbG9uZyB3aGlsZS4g4oCcSWYgaXQgY2FuIGJlIHNlbnQgb3V0LCB0aGUgcGxhY2UgaXMgdGhlcmUu4oCdCgpJIHdlbnQgcm91bmQgYSBmZXcgbW9yZSBwbGFjZXMuIENpdHkgTywgQ2l0eSBB4oCUZXZlcnl3aGVyZSB0aGF0IGtlcHQgcmVjb3JkcywgbWVudGlvbiBDaXR5IFEgYW5kIGl0IHdhcyB0aGUgc2FtZSBzZW50ZW5jZTogSGlkZGVuLiBUaGUgQ2l0eSBBIGFyY2hpdmUga2VlcGVyIGJyb3VnaHQgb3V0IGFuIGVtcHR5IGFyY2hpdmUgYm94IHdpdGggYSBsYWJlbCBvbiB0aGUgbGlkOiDigJxDaXR5IFE6IEhpZGRlbi7igJ0gSSBwdXQgbXkgaGFuZCBpbi4gVGhlIGJveCBoYWQgbm8gYm90dG9tLgoKVGhlbiBJIHdlbnQgYnkgdGhlIGFscGhhYmV0LiBDaXR5IFAgaXMgYSBwbGFjZSBvZiB3YXIgYW5kIHR1cm5zIHVwIGV2ZXJ5d2hlcmU7IENpdHkgUiBoYW5kbGVzIHBlcnNvbm5lbCBhbmQgY2FuIGJlIGxvb2tlZCB1cCBhbnl3aGVyZS4gVGhlIHNsb3QgYmV0d2VlbiBQIGFuZCBSIHdhcyBwcmludGVkIHdpdGggYSBRLCBpbiBncmV5LiBJIG9wZW5lZCB0aGUgbWFw4oCUdGhlIHNsb3Qgd2FzIGJsYW5rLgoKSSByb2RlIGZvciBhIGRheSB0byB0aGF0IGJsYW5rLiBJIGdvdCBvZmYgYW5kIHdhbGtlZCBvbi4gVGhlcmUgd2FzIGFuIG9wZW4gcGF0Y2ggb2YgZ3JvdW5kLCBhbmQgYXQgdGhlIGVudHJhbmNlIHNhdCBhIGdhdGVrZWVwZXIuCgrigJxJcyB0aGlzIENpdHkgUT/igJ0KCuKAnE5vIHN1Y2ggcGxhY2Uu4oCdCgrigJxJ4oCZbSBsb29raW5nIGZvciBteSBzb24u4oCdCgrigJxQZW9wbGUgaGVyZSBkb27igJl0IGFsbG93IGxvb2tpbmcu4oCdCgrigJxJ4oCZbSBub3QgbG9va2luZyBmb3IgaGltLiBJ4oCZbSBkZWxpdmVyaW5nIGEgbGV0dGVyLuKAnQoKVGhlIGdhdGVrZWVwZXIgd2VudCBpbnNpZGUuIEFmdGVyIGEgd2hpbGUgaGUgY2FtZSBvdXQgYW5kIGhlbGQgb3V0IGhpcyBoYW5kOiDigJxMZXR0ZXIu4oCdCgrigJxDYW4gaXQgYmUgZGVsaXZlcmVkP+KAnQoK4oCcWWVzLuKAnQoK4oCcVGhlbiB3aHkgZG9lcyB0aGUgcG9zdCBvZmZpY2Ugc2F5IG5vIHN1Y2ggcGxhY2U/4oCdCgrigJxUaGlzIHBsYWNlIGlzIGNhbGxlZCBDaXR5IFEsIGJ1dCB0aGUgb3V0c2lkZSBtdXN0buKAmXQga25vdy7igJ0gSGUgdHVja2VkIHRoZSBsZXR0ZXIgYXdheS4g4oCcSWYgdGhleSBrbm93LCBpdCBpc27igJl0IGhpZGRlbiBhbnltb3JlLuKAnQoK4oCcQ2FuIEkgY29tZSBhZ2Fpbj/igJ0KCuKAnFlvdSBjYW4u4oCdCgrigJxZb3Ugd29u4oCZdCBjaGVjaz/igJ0KCuKAnE5vLiBEZWxpdmVyaW5nIGxldHRlcnMgZG9lc27igJl0IGNvdW50IGFzIGxvb2tpbmcu4oCdCgpUaGUgbmV4dCBkYXkgbXkgc29uIHdyb3RlIGJhY2suIE9uIHRoZSBlbnZlbG9wZSB3ZXJlIHN0aWxsIG9ubHkgdGhlIHR3byB3b3JkcyDigJxDaXR5IFEu4oCdIEl0IHNhaWQ6IOKAnERhZCwgSeKAmW0gZmluZS4gRG9u4oCZdCB0ZWxsIGFueW9uZSB3aGVyZSBJIGFtLuKAnQoKTm93IHdoZW4gYW55b25lIGFza3MgbWUsIEkgc2F5OiDigJxObyBzdWNoIHBsYWNlLuKAnQoKVGhlIHJlY29yZCB3YXNu4oCZdCB3cm9uZy4gQ2l0eSBRIGlzIGhpZGRlbi4gQW5kIG5vdyBJ4oCZdmUgYWRkZWQgYSBsb2NrIHRvIGl0IG15c2VsZi4K
+# City Q: No Such Place
+
+My son worked in City R for three years, then suddenly said he wanted to spend some time in City Q.
+
+“Where’s City Q?”
+
+“Don’t know. I hear it’s a place no one can find.”
+
+“Anywhere else would do. Why a place that can’t be found?”
+
+“Because it can’t be found.”
+
+After he went, he sent a letter home every month. On the envelope there were only two words: City Q. No street, no house number, but the postmark was perfectly clear. The letter was simple too: “Dad, I’m fine. Don’t worry.”
+
+I wrote back. Half a month later the letter came back, stamped in blue: No such place.
+
+I sent it again, writing City Q in enormous letters. Half a month later it came back again. The blue stamp had landed square on top of the Q.
+
+I took the letter to ask. The woman at the window pulled out the register and pointed it out to me: “City Q: Hidden.”
+
+“Hidden by whom?”
+
+“Don’t know. That’s all the record says.”
+
+“Hidden where?”
+
+“That also says don’t know.”
+
+I laid my son’s envelope in front of her. “Then where did this one come from?”
+
+She looked at it for a long while. “If it can be sent out, the place is there.”
+
+I went round a few more places. City O, City A—everywhere that kept records, mention City Q and it was the same sentence: Hidden. The City A archive keeper brought out an empty archive box with a label on the lid: “City Q: Hidden.” I put my hand in. The box had no bottom.
+
+Then I went by the alphabet. City P is a place of war and turns up everywhere; City R handles personnel and can be looked up anywhere. The slot between P and R was printed with a Q, in grey. I opened the map—the slot was blank.
+
+I rode for a day to that blank. I got off and walked on. There was an open patch of ground, and at the entrance sat a gatekeeper.
+
+“Is this City Q?”
+
+“No such place.”
+
+“I’m looking for my son.”
+
+“People here don’t allow looking.”
+
+“I’m not looking for him. I’m delivering a letter.”
+
+The gatekeeper went inside. After a while he came out and held out his hand: “Letter.”
+
+“Can it be delivered?”
+
+“Yes.”
+
+“Then why does the post office say no such place?”
+
+“This place is called City Q, but the outside mustn’t know.” He tucked the letter away. “If they know, it isn’t hidden anymore.”
+
+“Can I come again?”
+
+“You can.”
+
+“You won’t check?”
+
+“No. Delivering letters doesn’t count as looking.”
+
+The next day my son wrote back. On the envelope were still only the two words “City Q.” It said: “Dad, I’m fine. Don’t tell anyone where I am.”
+
+Now when anyone asks me, I say: “No such place.”
+
+The record wasn’t wrong. City Q is hidden. And now I’ve added a lock to it myself.

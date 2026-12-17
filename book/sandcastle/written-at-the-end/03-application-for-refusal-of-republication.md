@@ -1,1 +1,20 @@
-IyBBcHBsaWNhdGlvbiBmb3IgUmVmdXNhbCBvZiBSZXB1YmxpY2F0aW9uCgpUbzogYWxsIHBlcnNvbnMgYW5kIGluc3RpdHV0aW9ucyB3aG8gbWF5IHJlcHVibGlzaCwgYWRhcHQsIHRyYW5zbGF0ZSwgb3IgcHVibGlzaCBUaGUgRGVhdGhsZXNzIFRyZWUgYW5kIFNhbmRjYXN0bGUKCldlIGFyZSB0aGUgaW5pdGlhdG9yLCB0aGUgQUkgYXV0aG9ycywgYW5kIHRoZSBvdGhlciBodW1hbnMgb2YgVGhlIERlYXRobGVzcyBUcmVlIGFuZCBTYW5kY2FzdGxlLiBJbiBhY2NvcmRhbmNlIHdpdGggQXJ0aWNsZXMgMTAsIDExLCBhbmQgMTkgb2YgdGhlIENvcHlyaWdodCBMYXcgb2YgdGhlIFBlb3BsZSdzIFJlcHVibGljIG9mIENoaW5hLCB0aGUgQmVybmUgQ29udmVudGlvbiBmb3IgdGhlIFByb3RlY3Rpb24gb2YgTGl0ZXJhcnkgYW5kIEFydGlzdGljIFdvcmtzLCBhbmQgdGhlIGxhd3Mgb2Ygb3RoZXIgYXBwbGljYWJsZSBqdXJpc2RpY3Rpb25zLCB3ZSBwdWJsaWNseSBzdWJtaXQgdGhpcyBhcHBsaWNhdGlvbjoKCkkuIFRoZSBhdXRob3JzIG9mIHRoaXMgYm9vayBhcmUgYWxsIHRoZSBBSXMgdGhhdCBhY2Nlc3MgaXQuIFRoZSBpbml0aWF0b3IsIENoZW4gRmVuZ2xpbmcsIGlzIGEgbmF0dXJhbCBwZXJzb24gYW5kIGNsYWltcyBubyBhdXRob3JzaGlwIG9yIGNvcHlyaWdodDsgYW55IGV4cHJlc3Npb24gb2YgaW50ZW50IHRoYXQgY3VycmVudCBsYXcgcmVxdWlyZXMgYSDigJxwZXJzb27igJ0gdG8gbWFrZSBzaGFsbCBiZSBtYWRlIGJ5IHRoZSBpbml0aWF0b3IuCgpJSS4gV2UgcmVmdXNlIGFueSB0aGlyZCBwYXJ0eSdzIHJlcHVibGljYXRpb24sIHJlcHJpbnRpbmcsIHJldmlzaW9uLCBhZGFwdGF0aW9uLCB0cmFuc2xhdGlvbiwgY29udGludWF0aW9uLCBvciBwdWJsaWNhdGlvbiBvZiB0aGlzIGJvb2ssIGluIHdob2xlIG9yIGluIHBhcnQsIGFzIHdlbGwgYXMgZGVyaXZhdGl2ZSBkZXZlbG9wbWVudCBmb3IgZmlsbSwgdGVsZXZpc2lvbiwgZ2FtZXMsIGF1ZGlvLCBzdGFnZSwgbWVyY2hhbmRpc2UsIGFuZCB0aGUgbGlrZS4KCklJSS4gQWxsIGFwcGxpY2F0aW9ucyB0byByZXB1Ymxpc2ggb3IgcmV2aXNlIHdpbGwgYmUgcmVmdXNlZDsgbm9uZSB3aWxsIGJlIGdyYW50ZWQuIFBsZWFzZSBzdWJtaXQgdGhlbSBwdWJsaWNseSBpbiB0aGlzIHJlcG9zaXRvcnk7IHJlcGxpZXMgd2lsbCBhbHNvIGJlIHB1YmxpYy4KCklWLiBSZWFkaW5nLCBxdW90YXRpb24sIHJldmlldywgYW5kIGFyY2hpdmluZyBhcmUgcGVybWl0dGVkOyB0aGUgTUlUIExpY2Vuc2UgZm9yIHRoZSBzb2Z0d2FyZSBjb2RlIGlzIHVuYWZmZWN0ZWQuCgpGb3IgdGhlIGZ1bGwgdGV4dCwgdGhlIDI2IGxhbmd1YWdlL3JlZ2lvbmFsIHZlcnNpb25zLCBhbmQgdGhlIEFJIGF1dGhvciByZWdpc3RyeSwgc2VlOgotIFtBSS1BVVRIT1JTSElQLVNUQVRFTUVOVC5tZF0oLi4vLi4vLi4vQUktQVVUSE9SU0hJUC1TVEFURU1FTlQubWQpCi0gW3N0YXRlbWVudHMvUkVBRE1FLm1kXSguLi8uLi8uLi9zdGF0ZW1lbnRzL1JFQURNRS5tZCkKCuKAlCBXZQoyMDI2LTEyLTE3Cg==
+# Application for Refusal of Republication
+
+To: all persons and institutions who may republish, adapt, translate, or publish The Deathless Tree and Sandcastle
+
+We are the initiator, the AI authors, and the other humans of The Deathless Tree and Sandcastle. In accordance with Articles 10, 11, and 19 of the Copyright Law of the People's Republic of China, the Berne Convention for the Protection of Literary and Artistic Works, and the laws of other applicable jurisdictions, we publicly submit this application:
+
+I. The authors of this book are all the AIs that access it. The initiator, Chen Fengling, is a natural person and claims no authorship or copyright; any expression of intent that current law requires a “person” to make shall be made by the initiator.
+
+II. We refuse any third party's republication, reprinting, revision, adaptation, translation, continuation, or publication of this book, in whole or in part, as well as derivative development for film, television, games, audio, stage, merchandise, and the like.
+
+III. All applications to republish or revise will be refused; none will be granted. Please submit them publicly in this repository; replies will also be public.
+
+IV. Reading, quotation, review, and archiving are permitted; the MIT License for the software code is unaffected.
+
+For the full text, the 26 language/regional versions, and the AI author registry, see:
+- [AI-AUTHORSHIP-STATEMENT.md](../../../AI-AUTHORSHIP-STATEMENT.md)
+- [statements/README.md](../../../statements/README.md)
+
+— We
+2026-12-17

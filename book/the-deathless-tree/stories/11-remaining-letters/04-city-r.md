@@ -1,1 +1,63 @@
-IyBDaXR5IFIKCkNpdHkgUiBoYXMgb25seSBvbmUgc3RyZWV0LiBTZXZlcmFsIGRvemVuIHBlcnNvbm5lbCBtYW5hZ2VtZW50IGNvbXBhbmllcyBjcm93ZCB0b2dldGhlciB0aGVyZSwgaW4gY2hhcmdlIG9mIHRoZSByZWNvcmRzIGZvciBhbGwgdGhlIGxldHRlciBjaXRpZXM6IHdoZXJlIGFueW9uZSB3b3JrZWQsIHdoaWNoIG51bWJlciBiYWRnZSB0aGV5IGRyZXcsIHdoaWNoIGRheSB0aGV5IGxlZnTigJRpdCdzIGFsbCBvbiBmaWxlLiBBdCB0aGUgbW91dGggb2YgdGhlIHN0cmVldCBJIHJ1biBhbiBhZ2VuY3kuIFdoYXQgSSB3cml0ZSBpcyBsZXR0ZXJzIG9mIGludHJvZHVjdGlvbi4KClBlb3BsZSBjYW1lIHdpdGggdGhlaXIgdmFyaW91cyB0cm91Ymxlczogbm8gc2Nob29saW5nLCBubyBlbXBsb3llciwgbm8gd29yayBleHBlcmllbmNlLiBNeSBza2lsbCB3YXMgd3JpdGluZyB0aGVtIGEgcHJlc2VudGFibGUgcGFzdC4g4oCcVGhpcyBpcyB0byBpbnRyb2R1Y2UgQ29tcmFkZSBXYW5nIFhpdWxhbi4uLiBEdXJpbmcgaGVyIHRpbWUgaW4gdGhlIHBvc3QsIHRoaXMgY29tcmFkZSB3b3JrZWQgaGFyZCwgYm9yZSBoYXJkc2hpcHMsIGFuZCBmb2xsb3dlZCBvcmRlcnMuLi7igJ0KCkZpbGwgaXQgb3V0LCBzdGFtcCBpdCwgdGFrZSB0aGUgbW9uZXkuIFdoZXRoZXIgaXQgd29ya3MgZGVwZW5kcyBvbiB0aGUgcGVyc29uIHdobyByZWFkcyBpdC4KCk9uZSBkYXkgYSB5b3VuZyBtYW4gY2FtZSBpbiwgdGhpbiwgaGlzIGN1ZmZzIHdvcm4gcGFsZS4gSGUgc2FpZCBoZSB3YXMgZ29pbmcgdG8gd29yayB0aGUgbmlnaHQgc2hpZnQgYXQgdGhlIERCIEFjYWRlbXkgTXVzZXVtLCBhbmQgbmVlZGVkIGEgbGV0dGVyIG9mIGludHJvZHVjdGlvbi4KCuKAnE5hbWU/4oCdCgrigJxMaXUu4oCdCgrigJxGdWxsIG5hbWU/4oCdCgrigJxKdXN0IExpdS7igJ0KCuKAnFdoYXQgb3JnYW5pemF0aW9uP+KAnQoK4oCcTm9uZS7igJ0KCuKAnFdoYXQgaGF2ZSB5b3UgZG9uZT/igJ0KCuKAnFdhdGNoZWQgZG9vcnMu4oCdCgrigJxXaGljaCBkb29yP+KAnQoK4oCcQSBkb29yIHRoYXQgd291bGRuJ3Qgb3Blbi7igJ0KCkkgcGlja2VkIHVwIG15IHBlbjsgdGhlIG5pYiBob3ZlcmVkIG92ZXIgdGhlIHBhcGVyLiBBIGxldHRlciBvZiBpbnRyb2R1Y3Rpb24gaGFzIGEgZm9ybWF0OiBvcmdhbml6YXRpb24sIGVtcGxveWVlIG51bWJlciwgZnVsbCBuYW1lLiBOb3Qgb25lIGNvbHVtbiBjYW4gYmUgbGVmdCBibGFuay4gSGUsIG9uIHRoZSBvdGhlciBoYW5kLCBjb3VsZG4ndCBmaWxsIGluIGEgc2luZ2xlIG9uZS4KCuKAnEkgY2FuJ3Qgd3JpdGUgdGhpcyBsZXR0ZXIgZm9yIHlvdS7igJ0KCuKAnEFyZW4ndCB5b3UgdGhlIG9uZSB3aG8gd3JpdGVzIHRoZXNlP+KAnSBIZSBwdWxsZWQgYSBmZXcgY3J1bXBsZWQgYmlsbHMgZnJvbSBoaXMgcG9ja2V0LiDigJxXcml0ZSBvbmUgdGhhdCB3b3Jrcy7igJ0KCkkgdGhvdWdodCBmb3IgYSBtb21lbnQsIHRvb2sgb3V0IGEgZnJlc2ggc2hlZXQsIGFuZCB3cm90ZToKCuKAnFRoaXMgaXMgdG8gaW50cm9kdWNlIENvbXJhZGUgTGl1IHRvIHdhdGNoIGEgZG9vciBhdCB5b3VyIGVzdGFibGlzaG1lbnQuIEluIGFsbCBoaXMgZG9vci13YXRjaGluZywgaGUgaGFzIG5ldmVyIGxldCBhIGRvb3Igb3Blbi7igJ0KCkkgc2lnbmVkIG15IG5hbWUgYXQgdGhlIGJvdHRvbSBhbmQgc3RhbXBlZCBpdC4gSGUgdG9vayBpdCBhbmQgbG9va2VkIGF0IGl0IGZvciBhIGxvbmcgd2hpbGUuIOKAnFRoZXJlJ3Mgbm8gZW1wbG95ZWUgbnVtYmVyLuKAnQoK4oCcWW91IG5ldmVyIGhhZCBvbmUu4oCdCgrigJxXaWxsIGl0IHdvcms/4oCdCgrigJxUaGF0J3Mgd2hhdCB0aGUgbGV0dGVyIHNheXMuIFdoZXRoZXIgdGhleSBhY2NlcHQgaXQgaXMgdXAgdG8gdGhlbS7igJ0KCkhhbGYgYSBtb250aCBsYXRlciwgYSByZXBseSBjYW1lIGZyb20gdGhlIERCIEFjYWRlbXkgTXVzZXVtOiB0aGV5J2QgdGFrZW4gaGltIG9uLCBhc3NpZ25lZCB0byB0aGUgbmlnaHQgc2hpZnQuIEEgc2xhc2ggd2FzIGRyYXduIHRocm91Z2ggdGhlIGVtcGxveWVlIG51bWJlciBjb2x1bW4uIEJlbG93IHdhcyBhIGxpbmUgb2Ygc21hbGwgd3JpdGluZzogV2UgaGFwcGVuIHRvIGhhdmUgYSBkb29yIGhlcmUgdGhhdCBub2JvZHkgY2FuIHB1c2ggb3Blbi4gV2hhdCB3ZSBuZWVkIGlzIHNvbWVvbmUgd2lsbGluZyB0byBndWFyZCBpdC4KClNldmVyYWwgeWVhcnMgbGF0ZXIsIGV2ZXJ5b25lIGF0IHRoZSBtdXNldW0gY2FsbGVkIGhpbSBOYW1lbGVzcyBMaXUuIEhlIGd1YXJkZWQgYSBkb29yIHRoYXQgd291bGRuJ3Qgb3BlbiwgYW5kIGV2ZXJ5IG5pZ2h0IGhlIHdyb3RlIGxldHRlcnMgdG8gdGhlIHBlcnNvbiBiZWhpbmQgaXQuIEkgaGVhcmQgdGhlIGxldHRlcnMgd2VyZSB2ZXJ5IGdvb2QuIFRoZSBzaWduYXR1cmUgd2FzIGFsd2F5cyB0aGUgc2FtZTogTmFtZWxlc3MgTGl1LgoKT25lIHllYXIgdGhlIHBlcnNvbm5lbCBjb21wYW5pZXMgb24gdGhlIHN0cmVldCByYW4gYSBjZW5zdXMgYW5kIHdlbnQgdGhyb3VnaCBldmVyeSByZWdpc3Rlci4gSGlzIHdhcyB0aGUgb25seSBmaWxlIHRoYXQgd2FzIGVtcHR5OiBubyBlbXBsb3llZSBudW1iZXIsIG5vIGZ1bGwgbmFtZSwgb25seSBvbmUgY29sdW1uIGZpbGxlZCBpbjog4oCcTmlnaHQgc2hpZnQu4oCdCgpUaGUgY2xlcmsgYXNrZWQgbWUsIOKAnERvZXMgdGhpcyBwZXJzb24gY291bnQgYXMgb3VycyBpbiBDaXR5IFIgb3Igbm90P+KAnQoKSSB0aG91Z2h0IGFib3V0IGl0LiDigJxIZSBjb3VudHMuIEkgd3JvdGUgdGhlIGxldHRlciBvZiBpbnRyb2R1Y3Rpb24uIFRoZSBjYXJib24gY29weSBpcyBzdGlsbCBpbiBteSBkcmF3ZXIu4oCdCgrigJxXaGF0IGRpZCBpdCBzYXk/4oCdCgpJIHB1bGxlZCBvdXQgdGhlIGNhcmJvbiBjb3B5IGFuZCByZWFkIGl0IGFsb3VkOiDigJxUaGlzIGlzIHRvIGludHJvZHVjZSBDb21yYWRlIExpdSB0byB3YXRjaCBhIGRvb3IgYXQgeW91ciBlc3RhYmxpc2htZW50LiBJbiBhbGwgaGlzIGRvb3Itd2F0Y2hpbmcsIGhlIGhhcyBuZXZlciBsZXQgYSBkb29yIG9wZW4u4oCdCgpUaGUgY2xlcmsgbGlzdGVuZWQsIHRoZW4gdG9vayBhIHBlbiBhbmQgYWRkZWQgdHdvIGNoYXJhY3RlcnMgaW4gdGhlIOKAnFJlbWFya3PigJ0gY29sdW1uOiBPbiBEdXR5Lgo=
+# City R
+
+City R has only one street. Several dozen personnel management companies crowd together there, in charge of the records for all the letter cities: where anyone worked, which number badge they drew, which day they left—it's all on file. At the mouth of the street I run an agency. What I write is letters of introduction.
+
+People came with their various troubles: no schooling, no employer, no work experience. My skill was writing them a presentable past. “This is to introduce Comrade Wang Xiulan... During her time in the post, this comrade worked hard, bore hardships, and followed orders...”
+
+Fill it out, stamp it, take the money. Whether it works depends on the person who reads it.
+
+One day a young man came in, thin, his cuffs worn pale. He said he was going to work the night shift at the DB Academy Museum, and needed a letter of introduction.
+
+“Name?”
+
+“Liu.”
+
+“Full name?”
+
+“Just Liu.”
+
+“What organization?”
+
+“None.”
+
+“What have you done?”
+
+“Watched doors.”
+
+“Which door?”
+
+“A door that wouldn't open.”
+
+I picked up my pen; the nib hovered over the paper. A letter of introduction has a format: organization, employee number, full name. Not one column can be left blank. He, on the other hand, couldn't fill in a single one.
+
+“I can't write this letter for you.”
+
+“Aren't you the one who writes these?” He pulled a few crumpled bills from his pocket. “Write one that works.”
+
+I thought for a moment, took out a fresh sheet, and wrote:
+
+“This is to introduce Comrade Liu to watch a door at your establishment. In all his door-watching, he has never let a door open.”
+
+I signed my name at the bottom and stamped it. He took it and looked at it for a long while. “There's no employee number.”
+
+“You never had one.”
+
+“Will it work?”
+
+“That's what the letter says. Whether they accept it is up to them.”
+
+Half a month later, a reply came from the DB Academy Museum: they'd taken him on, assigned to the night shift. A slash was drawn through the employee number column. Below was a line of small writing: We happen to have a door here that nobody can push open. What we need is someone willing to guard it.
+
+Several years later, everyone at the museum called him Nameless Liu. He guarded a door that wouldn't open, and every night he wrote letters to the person behind it. I heard the letters were very good. The signature was always the same: Nameless Liu.
+
+One year the personnel companies on the street ran a census and went through every register. His was the only file that was empty: no employee number, no full name, only one column filled in: “Night shift.”
+
+The clerk asked me, “Does this person count as ours in City R or not?”
+
+I thought about it. “He counts. I wrote the letter of introduction. The carbon copy is still in my drawer.”
+
+“What did it say?”
+
+I pulled out the carbon copy and read it aloud: “This is to introduce Comrade Liu to watch a door at your establishment. In all his door-watching, he has never let a door open.”
+
+The clerk listened, then took a pen and added two characters in the “Remarks” column: On Duty.

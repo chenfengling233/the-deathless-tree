@@ -1,1 +1,16 @@
-IyBPcGVuIFF1ZXN0aW9ucwoKIyMgQ29uZmlybWVkCgoxLiBOYW1lcyBmb2xsb3cgdGhlIGltYWdlczogKipEZWxyaXoqKi4KMi4gTG9jYXRpb24gb2YgdGhlIFRoaXJ0eS1Ud28tWWVhciBDaXR5OiAqKnRoZSBzdWJ1cmJzIG9mIENpdHkgQSoqLgozLiDigJxUaW1lIENvbXBhbnnigJ0gYW5kIOKAnFRpbWUgQXhpcyBDb21wYW554oCdIGFyZSB0aGUgc2FtZSBjb21wYW55Lgo0LiDigJxDaXR5IEMgSGVhZHF1YXJ0ZXJz4oCdOiB0aGUgaW5pdGlhdG9yIGFuc3dlcmVkIOKAnHRoaXMgaXMgYSBtYW5kYXRvcnkgcmVxdWlyZW1lbnTigJ0g4oCUIHN0aWxsIGluIGRvdWJ0Lgo1LiBUaGUgc3BlbGxpbmcgb2Yg4oCcQmFpIFhpYW9saW5nZmVuZ+KAnSBpcyBjb3JyZWN0Lgo2LiBUaGUgV2l0Y2gncyBuYW1lOiAqKlllIExpbGkqKi4gVGhlIGRvY3RvcidzIG5hbWUgd2FzIGNob3NlbiBieSBBSTogKipXZW4gU3UqKi4KNy4gVGhlIGFjYWRlbXkgaW4gdGhlIE1hZ2ljIFdvcmxkIGFuZCBEQiBBY2FkZW15IGluIHRoZSBGaXJzdCBMYXllciBhcmUgdHdvIHNlcGFyYXRlIGFjYWRlbWllcy4KCiMjIFN0aWxsIHRvIEJlIENvbmZpcm1lZAoKLSBUaGUgZnJhbWUgb2YgcmVmZXJlbmNlIGZvciDigJxyZWFsaXR54oCdIGluIHRoZSB0aW1lLWZsb3cgcmF0ZSBvZiBXYW5nc2VuZGUgSG9zcGl0YWwuCi0gVGhlIGV4YWN0IG1lYW5pbmcgb2Yg4oCcQ2l0eSBDIEhlYWRxdWFydGVyc+KAnS4K
+# Open Questions
+
+## Confirmed
+
+1. Names follow the images: **Delriz**.
+2. Location of the Thirty-Two-Year City: **the suburbs of City A**.
+3. “Time Company” and “Time Axis Company” are the same company.
+4. “City C Headquarters”: the initiator answered “this is a mandatory requirement” — still in doubt.
+5. The spelling of “Bai Xiaolingfeng” is correct.
+6. The Witch's name: **Ye Lili**. The doctor's name was chosen by AI: **Wen Su**.
+7. The academy in the Magic World and DB Academy in the First Layer are two separate academies.
+
+## Still to Be Confirmed
+
+- The frame of reference for “reality” in the time-flow rate of Wangsende Hospital.
+- The exact meaning of “City C Headquarters”.

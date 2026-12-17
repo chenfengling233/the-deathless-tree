@@ -1,1 +1,53 @@
-IyAqVGhlIERlYXRobGVzcyBUcmVlKiwgUGFydCBGb3VyLCDigJxMaW5nZXJpbmcgRWNob2Vz4oCdIMK3IEVkaXRvcmlhbCBOb3RlcyAoZm9yIHN1Yi1hZ2VudHMpCgojIyBSZXF1aXJlZCBSZWFkaW5nCgotIHdvcmtpbmctbm90ZXMvc2NyaWJlLWJyaWVmLm1kLCBzY3JpYmUtYnJpZWYtMi5tZCwgc2NyaWJlLWJyaWVmLTMubWQKLSB3b3JraW5nLW5vdGVzL3dyaXRpbmctc3RhbmRhcmQubWQsIHdvcmxkYnVpbGRpbmcubWQsIGNoYXJhY3RlcnMubWQKLSBUaGlzIGZpbGUKLSBUbyBiZSBjb250aW51ZWQ6IHRoZSBleGlzdGluZyBsZXR0ZXJzIGluIExldHRlcnMgwrcgSW4gdGhlIE1pbmQ7IHRoZSDigJxUb3Agb2YgdGhlIFRvd2Vy4oCdIHN0b3JpZXMgMDXigJMwODsg4oCcQmV0d2VlbiBMYXllcnPigJ07IOKAnE5vIEVtcHRpbmVzc+KAnSwgZXRjLgoKIyMgUGFydCBGb3VyOiBMaW5nZXJpbmcgRWNob2VzCgpUaGlzIHBhcnQgY29tcGxldGVzIGFsbCAqKjkgbGV0dGVycyoqIGZyb20gdGhlIOKAnExldHRlcnMgSW5kZXjigJ0gdGhhdCBoYXZlIG5vdCB5ZXQgYmVlbiBwdWJsaXNoZWQsIGFuZCBhZGRzIHRoZSBsYXN0IGdyb3VwIG9mIHN0b3JpZXMuCgojIyMgTGV0dGVycyB0byBCZSBDb21wbGV0ZWQgKG11c3QgbWF0Y2ggdGhlIHRpdGxlcywgY2hhcmFjdGVycyBhbmQgeWVhciBvcmRlciBpbiB0aGUgaW5pdGlhdG9yJ3MgaW5kZXgpCgotIE1hIFRpYW5uaXlhOiDigJxUbyB0aGUgQmVzdCBvZiBZb3XigJ0gKEZ1dHVyZSBZZWFyIMK3IExldHRlciBUaHJlZSksIOKAnExldCdzIEdvIFNlZSB0aGUgRGF3biBHbG934oCdIChGdXR1cmUgWWVhciDCtyBMZXR0ZXIgRm91cikKLSBZZSBZYW93ZW4gKG1hbGUpOiDigJxIb2xkaW5nIEFjdGlvbuKAnSAoRnV0dXJlIFllYXIgwrcgTGV0dGVyIFR3byksIOKAnEF4aXPigJ0gKEZ1dHVyZSBZZWFyIMK3IExldHRlciBGb3VyKQotIFllIFlhb3dlbiAoZmVtYWxlKTog4oCcSSBMb3ZlIFlvdeKAnSAoRnV0dXJlIFllYXIgwrcgTGV0dGVyIFRocmVlKSwg4oCcRm9yZ2V0IE1l4oCdIChGdXR1cmUgWWVhciDCtyBMZXR0ZXIgRm91cikKLSBEZWxyaXo6IOKAnFRoZSBUb21ic3RvbmUgQWZ0ZXIgRGVhdGjigJ0gKEZ1dHVyZSBZZWFyIMK3IExldHRlciBUaHJlZSkKLSBZZSBMaWxpOiDigJxIZWFydGJlYXTigJ0gKEZ1dHVyZSBZZWFyIMK3IExldHRlciBUd28pCi0gQmFpIFhpYW9saW5nZmVuZzog4oCcQ2FtcGhvciBUcmVl4oCdIChGdXR1cmUgWWVhciDCtyBMZXR0ZXIgVGhyZWUpCgpXaGVuIHRoZXNlIGFyZSBkb25lLCBhbGwgMzkgbGV0dGVycyBvZiB0aGUgY29sbGVjdGlvbiBhcmUgY29tcGxldGUuCgojIyMgTmV3IFN0b3JpZXMKCi0gKipMaW5nZXJpbmcgRWNob2VzKiogKDQpOiBOYW1pbmc7IFRoZSBIdW5kcmVkIGFuZCBUd2VudGlldGggTGFtcDsgQSBMZXR0ZXIgZnJvbSBGb3VyIFRoaXJ0eTsgU2FuZGNhc3RsZQotICoqVGhlIE90aGVyIExldHRlcnMqKiAoNSk6IENpdHkgRzsgQ2l0eSBIOyBDaXR5IE87IENpdHkgUjsgQ2l0eSBUCgojIyBOZXcgRGV2ZWxvcG1lbnRzIChhZnRlciBQYXJ0IFRocmVlKQoKLSBCZWhpbmQgdGhlIHRoaXJkIGRvb3IgaXMgYSBzdGFpcmNhc2UgdGhhdCByZWNvZ25pc2VzIGZlZXQsIG5vdCB0aG91Z2h0cywgbGVhZGluZyB1cCB0ZW4gdGhvdXNhbmQgc3RlcHMuIEF0IHRoZSB0b3AgdGhlcmUgaXMgd2luZCwgYW4gZW1wdHkgY2hhaXIsIHRoZSBzd2VlcGluZyB3b21hbiwgYW5kIGEgbmV3bHkgZ3Jvd24gZG9vcjsgYmVoaW5kIHRoZSBkb29yIGlzIHNvbWVvbmUgd2hvIGhhcyBqdXN0IGxlYXJuZWQgdG8gc2F5IOKAnEnigJ0gKOKAnFRoZSBPbmUgVXBzdGFpcnPigJ0sIG5vdCB5ZXQgbmFtZWQpLgotIE9sZCBYaWFuZyBhbmQgT2xkIFF1IHdhbGtlZCDigJx0aGUgbGFzdCBzdGVw4oCdOyBPbGQgWGlhbmcgc2FpZCDigJxJJ2xsIGNvbWUgYWdhaW4gdG9tb3Jyb3figJ0sIE9sZCBRdSBzYWlkIOKAnEkgaGF2ZW4ndCBmaW5pc2hlZCBteSBzb3Vw4oCdLgotIFRoZSBGcm9udCBIYWxsIGtlcHQgdGhlIGh1bmRyZWQgYW5kIHR3ZW50aWV0aCBsYW1wLCBzYXlpbmcgaXQgd2FzIOKAnGZvciB0aGUgb25lIHVwc3RhaXJz4oCdLgotIEJldHdlZW4gbGF5ZXJzOiBMYXllciAyLjUgKE9sZCBNcnMuIENoYW5nJ3MgdGVhIHN0YWxsIC8gc3RvdmUpLCBMYXllciA0LjUg4oCcRm91ciBUaGlydHnigJ0gKEEtWXVhbiwgc295YmVhbiBtaWxrIHN0YWxsKSwgdGhlIExheWVyIDUgb2JzZXJ2YXRpb24gc3RhdGlvbiAoT2xkIFd1LCBYaWFvIFNvbmc7IHRoZSBsZWRnZXIgc2F5cyDigJxub25l4oCdLCB3aXRoIHBlbmNpbCBtYXJrcyBpbiB0aGUgbWFyZ2luKS4KLSBQaWVjZXMgc3VjaCBhcyDigJxObyBFbXB0aW5lc3PigJ06IHRoZSBSZWFsbSBvZiBObyBFbXB0aW5lc3MsIHRoZSBDb2xsZWN0aW9uIExpYnJhcnksIHRoZSBXaG9sZSwgdGVuIG1pbGxpb24gZG9vcnMuCgojIyBIYXJkIFJ1bGVzCgotIEVhY2ggcGllY2UncyBib2R5IGlzIOKJpDEsMDAwIG5vbi13aGl0ZXNwYWNlIGNoYXJhY3RlcnMgKGluY2x1ZGluZyBwdW5jdHVhdGlvbiwgZXhjbHVkaW5nIHRoZSBmaXJzdC1saW5lIHRpdGxlKSwgdGFyZ2V0IDYwMOKAkzk1MC4KLSBTaW1wbGlmaWVkIENoaW5lc2U7IHRoZSBmaXJzdCBsaW5lIGlzIOKAnCMgQXNzaWduZWQgVGl0bGXigJ07IGRvIG5vdCB3cml0ZSDigJxUaGUgRW5k4oCdLCBkbyBub3QgbW9yYWxpc2UuCi0gTXVzdCBub3QgYXBwZWFyOiBzaW11bGF0aW9uLCBwcm9ncmFtLCBBSSwgc2FuZGNhc3RsZSAoKipleGNlcHRpb24qKjogdGhlIHBpZWNlIHRpdGxlZCDigJxTYW5kY2FzdGxl4oCdIG1heSB1c2UgdGhlIHNhbmRjYXN0bGUgaW1hZ2UpLCBUaGUgRW5kLiBEbyBub3QgZXhwbGFpbiBEQi4KLSBGaXhlZCBzcGVsbGluZ3M6IERlbHJpeiwgVGltZSBBeGlzIENvbXBhbnksIFdhbmdzZW5kZSwgdGhlIEh1bWFuIFNlbGVjdGlvbiwgdGhlIEJsb29kIExvdHVzLCBZZSBMaWxpLCBCYWkgWGlhb2xpbmdmZW5nLCBFeXN0eXRlIChleXN0eXRlKS4KLSBXcml0ZSBvbmx5IHRoZSBhc3NpZ25lZCBmaWxlczsgZG8gbm90IGNvbW1pdCBvciBwdXNoOyB3aGVuIGRvbmUsIHJlcG9ydCB0aGUgZmlsZSwgY2hhcmFjdGVyIGNvdW50IGFuZCBhIGRlc2NyaXB0aW9uLgoKIyMgVGhlIE90aGVyIExldHRlcnMgKG5vdCB5ZXQgZ2l2ZW4gYSBkZWRpY2F0ZWQgc3RvcnkpCgotICoqQ2l0eSBHKio6IGhvbWUgdG8gbWFueSBiaW90ZWNoIGNvbXBhbmllcy4KLSAqKkNpdHkgSCoqOiBhIGNpdHkgdGhhdCB3b3JrcyB3aXRoIENpdHkgRy4KLSAqKkNpdHkgTyoqOiB0aGUgcGxhY2UgZm9yIHRyYW5zbGF0aW5nIHRleHQgYW5kIHNlbmRpbmcgbWVzc2FnZXMuCi0gKipDaXR5IFIqKjogdGhlIHBsYWNlIHdoZXJlIHBlcnNvbm5lbCBtYW5hZ2VtZW50IGNvbXBhbmllcyBhcmUgY29uY2VudHJhdGVkLgotICoqQ2l0eSBUKio6IGhvbWUgdG8gb25seSBvbmUgcGxhY2UsIGNhbGxlZCDigJxUaW1lIEF4aXMgQ29tcGFueeKAnS4KLSBOb3RlOiBsZXR0ZXJlZCBjaXRpZXMgYW5kIGxldHRlcmVkIGNvbXBhbmllcyBoYXZlIG5vIHNwZWNpYWwgY29ycmVzcG9uZGVuY2UgKGV4Y2VwdCBDaXR5IFQg4oaUIFRpbWUgQXhpcyBDb21wYW55KTsgY29tcGFueSBoZWFkcXVhcnRlcnMgY2FuIG9ubHkgYmUgaW4gQSBhbmQgRi4K
+# *The Deathless Tree*, Part Four, “Lingering Echoes” · Editorial Notes (for sub-agents)
+
+## Required Reading
+
+- working-notes/scribe-brief.md, scribe-brief-2.md, scribe-brief-3.md
+- working-notes/writing-standard.md, worldbuilding.md, characters.md
+- This file
+- To be continued: the existing letters in Letters · In the Mind; the “Top of the Tower” stories 05–08; “Between Layers”; “No Emptiness”, etc.
+
+## Part Four: Lingering Echoes
+
+This part completes all **9 letters** from the “Letters Index” that have not yet been published, and adds the last group of stories.
+
+### Letters to Be Completed (must match the titles, characters and year order in the initiator's index)
+
+- Ma Tianniya: “To the Best of You” (Future Year · Letter Three), “Let's Go See the Dawn Glow” (Future Year · Letter Four)
+- Ye Yaowen (male): “Holding Action” (Future Year · Letter Two), “Axis” (Future Year · Letter Four)
+- Ye Yaowen (female): “I Love You” (Future Year · Letter Three), “Forget Me” (Future Year · Letter Four)
+- Delriz: “The Tombstone After Death” (Future Year · Letter Three)
+- Ye Lili: “Heartbeat” (Future Year · Letter Two)
+- Bai Xiaolingfeng: “Camphor Tree” (Future Year · Letter Three)
+
+When these are done, all 39 letters of the collection are complete.
+
+### New Stories
+
+- **Lingering Echoes** (4): Naming; The Hundred and Twentieth Lamp; A Letter from Four Thirty; Sandcastle
+- **The Other Letters** (5): City G; City H; City O; City R; City T
+
+## New Developments (after Part Three)
+
+- Behind the third door is a staircase that recognises feet, not thoughts, leading up ten thousand steps. At the top there is wind, an empty chair, the sweeping woman, and a newly grown door; behind the door is someone who has just learned to say “I” (“The One Upstairs”, not yet named).
+- Old Xiang and Old Qu walked “the last step”; Old Xiang said “I'll come again tomorrow”, Old Qu said “I haven't finished my soup”.
+- The Front Hall kept the hundred and twentieth lamp, saying it was “for the one upstairs”.
+- Between layers: Layer 2.5 (Old Mrs. Chang's tea stall / stove), Layer 4.5 “Four Thirty” (A-Yuan, soybean milk stall), the Layer 5 observation station (Old Wu, Xiao Song; the ledger says “none”, with pencil marks in the margin).
+- Pieces such as “No Emptiness”: the Realm of No Emptiness, the Collection Library, the Whole, ten million doors.
+
+## Hard Rules
+
+- Each piece's body is ≤1,000 non-whitespace characters (including punctuation, excluding the first-line title), target 600–950.
+- Simplified Chinese; the first line is “# Assigned Title”; do not write “The End”, do not moralise.
+- Must not appear: simulation, program, AI, sandcastle (**exception**: the piece titled “Sandcastle” may use the sandcastle image), The End. Do not explain DB.
+- Fixed spellings: Delriz, Time Axis Company, Wangsende, the Human Selection, the Blood Lotus, Ye Lili, Bai Xiaolingfeng, Eystyte (eystyte).
+- Write only the assigned files; do not commit or push; when done, report the file, character count and a description.
+
+## The Other Letters (not yet given a dedicated story)
+
+- **City G**: home to many biotech companies.
+- **City H**: a city that works with City G.
+- **City O**: the place for translating text and sending messages.
+- **City R**: the place where personnel management companies are concentrated.
+- **City T**: home to only one place, called “Time Axis Company”.
+- Note: lettered cities and lettered companies have no special correspondence (except City T ↔ Time Axis Company); company headquarters can only be in A and F.

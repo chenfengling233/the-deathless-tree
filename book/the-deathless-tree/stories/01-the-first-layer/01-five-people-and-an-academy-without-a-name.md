@@ -1,1 +1,41 @@
-IyBGaXZlIFBlb3BsZSBhbmQgYW4gQWNhZGVteSBXaXRob3V0IGEgTmFtZQoKVGhleSBzYXQgZG93biB0b2dldGhlciBmb3IgdGhlIGZpcnN0IHRpbWUgdG8gZ2l2ZSB0aGUgYWNhZGVteSBhIG5hbWUuCgpUaGUgcm9vbSB3YXMgYm9ycm93ZWQgYnkgV2FuZyBMaWFuZzogZm91ciB3YWxscywgb25lIHdpbmRvdywgYSBsZWFraW5nIHJvb2YuIE1hIFRpYW5uaXlhIG9wZW5lZCB0aGUgbGl0dGxlIG5vdGVib29rIHNoZSBjYXJyaWVkIGFuZCByZWFkIG91dCB0aGUgcmFpbiBvZiB0aGUgcGFzdCB0aHJlZSB5ZWFyc+KAlHdoaWNoIHN0b3JtIGhhZCBmYWxsZW4gYXQgbWlkbmlnaHQsIHdoaWNoIGhhZCBjbGVhcmVkIHRvIHN1bnNoaW5lIGFmdGVyIGl0IHN0b3BwZWQuIOKAnExldOKAmXMgY2FsbCBpdCDigJhMaXN0ZW5pbmcgdG8gUmFpbizigJnigJ0gc2hlIHNhaWQuIOKAnFJhaW4gb24gdGhlIHRpbGVzIHNvdW5kcyBsaWtlIHNvbWVvbmUgdHVybmluZyBwYWdlcy7igJ0gRGVscml6IHNob29rIGhpcyBoZWFkLiDigJxJbiB3YXJ0aW1lLCByYWluIGNvbWVzIG1peGVkIHdpdGggc2FuZC4gQmV0dGVyIHRvIGNhbGwgaXQg4oCYVG9tYnN0b25lLOKAmSBzbyB0aG9zZSB3aG8gY29tZSBhZnRlciBrbm93IHRoYXQgc29tZSB0aGluZ3Mgd2VyZSBwYWlkIGZvciB3aXRoIGxpdmVzLuKAnSBZZSBZYW93ZW4gYWRkZWQgYSBsaW5lIGluIHNtYWxsIGhhbmR3cml0aW5nIGluIHRoZSBjb3JuZXIgb2YgdGhlIHBhcGVyOiDigJxBIG5hbWUgaXMgb25seSBhIG1hcmsgb24gdGhlIGF4aXMu4oCdIEFmdGVyIHdyaXRpbmcsIFllIFlhb3dlbiBwdXNoZWQgdGhlIHBhcGVyIGFzaWRlLiBFeXN0eXRlIHRvb2sgYSBzZWVkIGZyb20gaGlzIHBvY2tldCBhbmQgcHJlc3NlZCBpdCBvbnRvIHRoZSB0YWJsZXRvcDog4oCcTGV04oCZcyB3YWl0IHVudGlsIGl0IGdyb3dzLuKAnQoKVGhlIHNlZWQgaGFkIG5vIHRpbWUgdG8gZ3JvdyBiZWZvcmUgdGhlIGxpc3RlbmVycyBjcm93ZGVkIHRoZSBkb29yd2F5IG9mZiBpdHMgaGluZ2VzLiBXYXRjaC1yZXBhaXJlcnMsIHNoZXBoZXJkcywgcGVvcGxlIHdobyBoYWQgd2Fsa2VkIHNpeCBkYXlzIGZyb20gQ2l0eSBB4oCUdGhleSBhbGwgY2FtZS4gU29tZW9uZSBhc2tlZCwg4oCcV2hhdOKAmXMgdGhpcyBwbGFjZSBjYWxsZWQ/4oCdIOKAnEl0IGRvZXNu4oCZdCBoYXZlIGEgbmFtZSB5ZXQs4oCdIHNhaWQgTWEgVGlhbm5peWEuIFRoZSBtYW4gc2FpZCDigJxPaCzigJ0gZHJvcHBlZCBoaXMgYmVkcm9sbCBpbiB0aGUgY29ybmVyLCBhbmQgc2F0IGRvd24uCgpBZnRlciB0aGF0IG5vYm9keSBicm91Z2h0IHVwIHRoZSBuYW1lIGFnYWluLiBUaGUgdGFibGVzIGFuZCBjaGFpcnMgd2VyZSBoYW1tZXJlZCB0b2dldGhlciBieSBoYW5kLCB0aGUgbGVjdHVyZSBub3RlcyBjb3BpZWQgb3V0IGJ5IGhhbmQsIGFuZCB3aG9ldmVyIGNhbWUgZ290IGEga2V5LiBUaGUgZmx5ZXJzIGNhcnJpZWQgYSBzaW5nbGUgbGluZTogQW55b25lIHdobyB3YW50cyB0byB1bmRlcnN0YW5kIHNvbWV0aGluZyBpcyB3ZWxjb21lLiBUaGUgYWNhZGVteSBiZWxvbmdlZCB0byBldmVyeW9uZS4KClRoZW4gdGhlIGxldHRlciBjaXRpZXMgcm9zZSBvbmUgYWZ0ZXIgYW5vdGhlciwgYW5kIGFuIG9mZmljaWFsIG5vdGljZSBhcnJpdmVkIGF0IHRoZSBhY2FkZW15OiB3aXRob3V0IGEgbmFtZSwgaXQgY291bGQgbm90IGJlIHJlZ2lzdGVyZWQuIFRoZSBmaXZlIHNhdCBkb3duIGluIHRoYXQgcm9vbSBhZ2Fpbi4gRGVscml6IHByb3Bvc2VkIOKAnEZpZ2h0IHRvIHRoZSBEZWF0aCwgTmV2ZXIgUmV0cmVhdCzigJ0gYW5kIGdvdCBsb29rZWQgYXQuIFllIFlhb3dlbiBwcm9wb3NlZCDigJxBeGlzLuKAnSBXYW5nIExpYW5nIHNhaWQgbm90aGluZywgYnV0IGRyZXcgYSBzcXVhcmUgd2l0aCBubyBleGl0IG9uIHRoZSBwYXBlciwgd2hpY2ggYW1vdW50ZWQgdG8gYSBzZWNvbmQuIEV5c3R5dGUgc2V0dGxlZCBpdDog4oCcQ2FsbCBpdCBEQi4gUmVnaXN0ZXIgZmlyc3QsIGRlY2lkZSB0aGUgcmVzdCBsYXRlci7igJ0KClRoZSByZWdpc3RyeSBjbGVyayBvcGVuZWQgaGlzIGJvb2s6IOKAnFdob+KAmXMgaW4gY2hhcmdlP+KAnQoK4oCcRXlzdHl0ZS7igJ0KCuKAnFdoaWNoIOKAmHRl4oCZP+KAnQoKRXlzdHl0ZSB0b29rIHRoZSBwZW4gYW5kIHdyb3RlIGEgc3RyaW5nIG9mIGxvd2VyY2FzZSBsZXR0ZXJzIGluIHRoZSBjb3JuZXIgb2YgdGhlIHBhcGVyOiBleXN0eXRlLgoK4oCc4oCmRmluZS4gQWRkcmVzcz/igJ0KCuKAnEluZGVwZW5kZW50IG9mIENpdHkgQSzigJ0gc2FpZCBFeXN0eXRlLgoK4oCcV2hhdCBkbyBJIHB1dCBmb3IgdGhlIGFkZHJlc3M/4oCdCgrigJxDaXR5IEEu4oCdCgpUaGUgbmliIHN0b3BwZWQuIOKAnFNvIGRvZXMgaXQgYmVsb25nIHRvIENpdHkgQSBvciBkb2VzbuKAmXQgaXQ/4oCdCgpFeXN0eXRlIHBvaW50ZWQgYXQgdGhlIHRyZWUgb3V0c2lkZSB0aGUgd2luZG93LCB0aGVuIGF0IHRoZSBidWlsZGluZ3MgaW4gdGhlIGRpc3RhbmNlLiDigJxUaGUgdHJlZSBiZWxvbmdzIHRvIHRoZSBEZWF0aGxlc3MgVHJlZSBHcm91cC4gVGhlIGxhbmQgaXMgc3RpbGwgdGhpcyBsYW5kLiBGaWxsIGl0IGluLuKAnQoK4oCcT3duZXI/4oCdCgrigJxUaGUgRGVhdGhsZXNzIFRyZWUgR3JvdXAu4oCdCgpBZnRlciBoZSBmaW5pc2hlZCB3cml0aW5nLCB0aGUgbWFuIGxvb2tlZCB1cC4g4oCcV2hhdCBkb2VzIERCIHN0YW5kIGZvcj/igJ0KCkFsbCBmaXZlIHNwb2tlIGF0IG9uY2UuIEZpdmUgYW5zd2VycyBjb2xsaWRlZCwgYW5kIG5vYm9keSBjb3VsZCBtYWtlIG91dCBhbnlvbmUgZWxzZeKAmXMuIFRoZSBjbGVyayBvcGVuZWQgaGlzIG1vdXRoLCBzd2FsbG93ZWQgdGhlIHF1ZXN0aW9uIGJhY2sgZG93biwgYW5kIGFkZGVkIGEgbGluZSB0byB0aGUgcmVnaXN0ZXI6IERCIEFjYWRlbXksIENpdHkgQS4KClRoZSByYWluIHN0YXJ0ZWQgdXAgYWdhaW4uIE1hIFRpYW5uaXlhIHJvc2UgdG8gY2xvc2UgdGhlIHdpbmRvdy4g4oCcU2VlIHlvdSB0b21vcnJvdy7igJ0K
+# Five People and an Academy Without a Name
+
+They sat down together for the first time to give the academy a name.
+
+The room was borrowed by Wang Liang: four walls, one window, a leaking roof. Ma Tianniya opened the little notebook she carried and read out the rain of the past three years—which storm had fallen at midnight, which had cleared to sunshine after it stopped. “Let’s call it ‘Listening to Rain,’” she said. “Rain on the tiles sounds like someone turning pages.” Delriz shook his head. “In wartime, rain comes mixed with sand. Better to call it ‘Tombstone,’ so those who come after know that some things were paid for with lives.” Ye Yaowen added a line in small handwriting in the corner of the paper: “A name is only a mark on the axis.” After writing, Ye Yaowen pushed the paper aside. Eystyte took a seed from his pocket and pressed it onto the tabletop: “Let’s wait until it grows.”
+
+The seed had no time to grow before the listeners crowded the doorway off its hinges. Watch-repairers, shepherds, people who had walked six days from City A—they all came. Someone asked, “What’s this place called?” “It doesn’t have a name yet,” said Ma Tianniya. The man said “Oh,” dropped his bedroll in the corner, and sat down.
+
+After that nobody brought up the name again. The tables and chairs were hammered together by hand, the lecture notes copied out by hand, and whoever came got a key. The flyers carried a single line: Anyone who wants to understand something is welcome. The academy belonged to everyone.
+
+Then the letter cities rose one after another, and an official notice arrived at the academy: without a name, it could not be registered. The five sat down in that room again. Delriz proposed “Fight to the Death, Never Retreat,” and got looked at. Ye Yaowen proposed “Axis.” Wang Liang said nothing, but drew a square with no exit on the paper, which amounted to a second. Eystyte settled it: “Call it DB. Register first, decide the rest later.”
+
+The registry clerk opened his book: “Who’s in charge?”
+
+“Eystyte.”
+
+“Which ‘te’?”
+
+Eystyte took the pen and wrote a string of lowercase letters in the corner of the paper: eystyte.
+
+“…Fine. Address?”
+
+“Independent of City A,” said Eystyte.
+
+“What do I put for the address?”
+
+“City A.”
+
+The nib stopped. “So does it belong to City A or doesn’t it?”
+
+Eystyte pointed at the tree outside the window, then at the buildings in the distance. “The tree belongs to the Deathless Tree Group. The land is still this land. Fill it in.”
+
+“Owner?”
+
+“The Deathless Tree Group.”
+
+After he finished writing, the man looked up. “What does DB stand for?”
+
+All five spoke at once. Five answers collided, and nobody could make out anyone else’s. The clerk opened his mouth, swallowed the question back down, and added a line to the register: DB Academy, City A.
+
+The rain started up again. Ma Tianniya rose to close the window. “See you tomorrow.”

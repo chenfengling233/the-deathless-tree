@@ -1,1 +1,95 @@
-IyBUaGUgU3RhaXJzIE5ldmVyIFN0YXkgUHV0CgpUaGUgc3RhaXJzIGluIHRoZSB0b3dlciBuZXZlciBzdGF5IHB1dC4gWW91IHRoaW5rIG9mIHRoZSBGaWZ0aCBMYXllciwgYW5kIHRoZXkgbWF5IHNldCB5b3UgZG93biBvbiB0aGUgVHdlbGZ0aDsgeW91IHRoaW5rIG9mIHRoZSBUd2VsZnRoLCBhbmQgdGhleSBjYXJyeSB5b3UgYmFjayB0byB0aGUgRnJvbnQgSGFsbCwganVzdCBpbiB0aW1lIHRvIGNhdGNoIE9sZCBTaHVhbiBnb2luZyB0byBjbG9zZSB1cC4KClRoZXkgZG9uJ3QgZ28gYnkgbnVtYmVycy4gVGhleSBnbyBieSB3aGF0J3MgdHJ1bHkgaW4geW91ciBoZWFydC4gQW55b25lIGRlYWQgc2V0IG9uIGZpbmRpbmcgdGhlIFRoaXJ0ZWVudGggTGF5ZXIgd2lsbCBmYWlsIG5pbmUgdGltZXMgb3V0IG9mIHRlbi4KClRoZXJlIHdhcyBhbiBvbGQgbWFuIG5hbWVkIFpob25nIHdobyBoYWQgYmVlbiBsb29raW5nIGZvciBmb3VyIHllYXJzLiBFdmVyeSBXZWRuZXNkYXkgaGUgc3RhcnRlZCBjbGltYmluZyBmcm9tIHRoZSBGaXJzdCBMYXllciwgYW5kIGV2ZXJ5IHRpbWUgaGUgZ290IG9mZiBhdCB0aGUgd3JvbmcgcGxhY2U6IExvc3QgYW5kIEZvdW5kIG9uIHRoZSBTZWNvbmQgTGF5ZXIsIHRoZSBjYW50ZWVuIG9uIHRoZSBTZXZlbnRoLCB0aGUgRWNobyBPZmZpY2Ugb24gdGhlIE5pbnRoLiBUaGUgZmFydGhlc3QgaGUgZXZlciBnb3Qgd2FzIGluc2lkZSBhIGNhdCdzIGFmdGVybm9vbiBuYXDigJR0aGUgY2F0IGRpZG4ndCBtaW5kOyBoZSB3YXMgbW9ydGlmaWVkLgoKU29tZW9uZSBhc2tlZCBoaW06IOKAnFdoYXQncyBzbyBnb29kIGFib3V0IHRoZSBUaGlydGVlbnRoIExheWVyP+KAnQoK4oCcVGhleSBzYXkgeW91IGNhbiBzZWUgdGhlIHBlcnNvbiB5b3UgbW9zdCB3YW50IHRvIHNlZSB0aGVyZS7igJ0KCuKAnFRoZW4gd2hvIGRvIHlvdSB3YW50IHRvIHNlZT/igJ0KCuKAnEhhdmVuJ3QgZGVjaWRlZC7igJ0KClRoYXQgZGF5IGEgZ2lybCB3YXMgc3F1YXR0aW5nIGF0IHRoZSBmb290IG9mIHRoZSBzdGFpcnMsIGEgZm9sZGVkIHNsaXAgb2YgcGFwZXIgY2x1dGNoZWQgaW4gaGVyIGhhbmQuCgrigJxVbmNsZSwgaG93IGRvIEkgZ2V0IHRvIHRoZSBUaGlydGVlbnRoIExheWVyP+KAnQoK4oCcWW91J3JlIGxvb2tpbmcgZm9yIHRoZSBUaGlydGVlbnRoIExheWVyIHRvbz/igJ0KCuKAnEknbSBsb29raW5nIGZvciBteSBkYWQu4oCdIFNoZSB1bmZvbGRlZCB0aGUgc2xpcC4g4oCcSGUgbGVmdCBtZSBhIG5vdGUgc2F5aW5nIGhlJ2QgZ29uZSB0byB0aGUgVGhpcnRlZW50aCBMYXllci7igJ0KClRoZSBub3RlIHNhaWQ6IEkndmUgZ29uZSB0byB0aGUgVGhpcnRlZW50aCBMYXllci4gV2hlbiBJIGZpbmQgaXQsIEknbGwgY29tZSB0byB0aGUgRmlmdGggTGF5ZXIgdG8gc2VlIHlvdS4KCk9sZCBNYW4gWmhvbmcgc2xhcHBlZCBoaXMgdGhpZ2g6IOKAnFdlbGwsIGlmIHRoYXQgaXNuJ3QgbHVjayHigJ0KClRoZSB0d28gb2YgdGhlbSB3ZW50IHVwIHRvZ2V0aGVyLiBUaGUgZ2lybCBoYWQg4oCcVGhpcnRlZW50aCBMYXllcuKAnSBmaWxsaW5nIGhlciBoZWFkLCBhbmQgd2FzIGRlbGl2ZXJlZCB0byB0aGUgTmludGggTGF5ZXI7IE9sZCBNYW4gWmhvbmcgd2FzIG11dHRlcmluZyDigJx0aGlydGVlbuKAnSBhbmQgd2FzIGRlbGl2ZXJlZCB0byB0aGUgU2Vjb25kIExheWVyLiBBZnRlciB0aHJlZSByb3VuZHMgdGhleSBidW1wZWQgaW50byBlYWNoIG90aGVyIGFnYWluLgoKVGhlIGdpcmwgY2xhcHBlZCBoZXIgaGFuZHM6IOKAnFVuY2xlLCBJJ3ZlIGdvdCBpdC4gVGhlIHN0YWlycyBkb24ndCBnbyBieSBudW1iZXJzLCBvbmx5IGJ5IHBlb3BsZS4gRG9uJ3QgdGhpbmsgYWJvdXQgdGhlIFRoaXJ0ZWVudGggTGF5ZXLigJR0aGluayBhYm91dCBhIHBlcnNvbi7igJ0KCuKAnFdobyBzaG91bGQgSSB0aGluayBhYm91dD/igJ0KCuKAnEFueW9uZS4gVGhpbmsgb2YgdGhlIHBlcnNvbiB5b3UgbW9zdCB3YW50IHRvIHNlZS7igJ0KCk9sZCBNYW4gWmhvbmcgdGhvdWdodCBmb3IgYSBsb25nIHdoaWxlOiDigJxNeSBkYXVnaHRlciBjYW1lIGxvb2tpbmcgZm9yIG1lIHRvby4gSSBuZXZlciBsZXQgaGVyIGZpbmQgbWUu4oCdCgrigJxXaGF0IGxheWVyIGRvZXMgc2hlIGxpdmUgb24/4oCdCgrigJxUaGUgRmlmdGguIFNoZSdzIGdvdCBhIHRhaWxvcidzIHNob3AgdGhlcmUu4oCdCgrigJxUaGVuIHRoaW5rIGFib3V0IGhlci7igJ0KCuKAnEknZCBmZWVsIGVtYmFycmFzc2VkLuKAnQoKT2xkIE1hbiBaaG9uZyBydWJiZWQgaGlzIGhhbmRzIHRvZ2V0aGVyLiBUaGUgZ2lybCBjbG9zZWQgaGVyIGV5ZXMgZmlyc3QgYW5kIHNvZnRseSBzYWlkOiDigJxEYWQu4oCdCgpUaGUgc3RhaXJzIHNoaXZlcmVkIGFuZCBzdG9wcGVkLgoKQSBuYXJyb3cgbGFuZGluZyBvcGVuZWQgYmVmb3JlIHRoZW06IGEgYmVuY2gsIG5vIG5hbWVwbGF0ZS4gQSBtYW4gc2F0IG9uIGl0LCBhIGNsb3RoIGJ1bmRsZSBhdCBoaXMgZmVldCwgZG96aW5nLiBBdCB0aGUgc291bmQgb2YgZm9vdHN0ZXBzIGhlIGxvb2tlZCB1cDog4oCcWGlhbyBUYW5nP+KAnQoKVGhlIGdpcmwgZnJvemUgdG9vOiDigJxEYWQu4oCdCgrigJxLaWRkbywgaG93IGRpZCB5b3UgZ2V0IHVwIGhlcmU/4oCdCgrigJxNaXNzZWQgeW91LCBpcyBhbGwu4oCdCgrigJxEYWQsIGhhdmUgeW91IGZvdW5kIHRoZSBUaGlydGVlbnRoIExheWVyP+KAnQoK4oCcTm90IHlldC7igJ0gSGVyIGZhdGhlciBzaWdoZWQuIOKAnEV2ZXJ5IGRheSBJIHRoaW5rIGFib3V0IGl0LiBFdmVyeSBkYXkgSSBsb29rLuKAnQoK4oCcV2hhdCBkbyB5b3Ugd2FudCB0aGUgVGhpcnRlZW50aCBMYXllciBmb3I/4oCdCgrigJxUaGV5IHNheSB5b3UgY2FuIHNlZSB0aGUgcGVyc29uIHlvdSBtb3N0IHdhbnQgdG8gc2VlIHRoZXJlLuKAnQoKVGhlIGdpcmwgc2xhcHBlZCB0aGF0IHNsaXAgb2YgcGFwZXIgaW50byBoaXMgcGFsbTog4oCcVGhlbiB3aG8gYXJlIHlvdSBsb29raW5nIGF0IG5vdz/igJ0KCkhlciBmYXRoZXIgbG9va2VkIGF0IGhlci4gRm9yIGEgbG9uZyBtb21lbnQgaGUgc2FpZCBub3RoaW5nOiDigJwuLi5Zb3Uu4oCdCgrigJxUaGVuIHdoYXQgYXJlIHlvdSBzdGlsbCBsb29raW5nIGZvcj/igJ0KCuKAnElzIHRoaXMgdGhlIFRoaXJ0ZWVudGggTGF5ZXI/4oCdCgrigJxZb3UgdGVsbCBtZS7igJ0KCkhlciBmYXRoZXIgbG9va2VkIGRvd24gYXQgaGlzIGZlZXQsIHRoZW4gYXQgaGlzIGRhdWdodGVyLCBhbmQgbGF1Z2hlZDog4oCcU28gaXQgdHVybnMgb3V0IEkndmUgYmVlbiBzaXR0aW5nIGhlcmUgbG9va2luZyBmb3IgdGhyZWUgeWVhcnM/4oCdCgpBdCB0aGUgdG9wIG9mIHRoZSBzdGVwcywgT2xkIE1hbiBaaG9uZyBoYWQgc2FpZCBub3RoaW5nOyBzdWRkZW5seSBoZSBjbG9zZWQgaGlzIGV5ZXMuIFRoZSBzdGFpcnMgZGlkbid0IG1vdmUuCgrigJxVbmNsZSwgeW91IGFjdHVhbGx5IGhhdmUgdG8gdGhpbmsu4oCdCgrigJxJIGRpZCB0aGluay4gV2hhdCBpZiBteSBkYXVnaHRlciBkb2Vzbid0IHJlY29nbml6ZSBtZT/igJ0KCuKAnFNoZSBkb2Vzbid0IGtub3cgdGhlIHdheTsgdGhlIHN0YWlycyBkby4gSnVzdCB0aGluay7igJ0KCk9sZCBNYW4gWmhvbmcgY2xvc2VkIGhpcyBleWVzIGFnYWluLiBUaGlzIHRpbWUgdGhlIHN0YWlycyBtb3ZlZC4gV2hlbiBoZSBvcGVuZWQgdGhlbSwgdGhlcmUgd2FzIGEgZG9vciBiZWZvcmUgaGltOyBhYm92ZSB0aGUgbGludGVsIGEgc21hbGwgcGxhdGUgd2FzIG5haWxlZDogRmlmdGggTGF5ZXIgVGFpbG9yJ3MgU2hvcC4KCkEgbGl0dGxlIGxpZ2h0IGxlYWtlZCB0aHJvdWdoIHRoZSBkb29yIHNsaXQsIGFsb25nIHdpdGggdGhlIHRpY2stdGljayBvZiBhIHNld2luZyBtYWNoaW5lLgoKT2xkIE1hbiBaaG9uZyBzdG9vZCB0aGVyZSBhIHdoaWxlLCB0aGVuIGtub2NrZWQuCgpBIHZvaWNlIGluc2lkZSBhc2tlZDog4oCcV2hvIGlzIGl0P+KAnQoKSGUgY2xlYXJlZCBoaXMgdGhyb2F0OiDigJxJJ2QgbGlrZSB0byBoYXZlIHNvbWUgY2xvdGhlcyBtYWRlLuKAnQo=
+# The Stairs Never Stay Put
+
+The stairs in the tower never stay put. You think of the Fifth Layer, and they may set you down on the Twelfth; you think of the Twelfth, and they carry you back to the Front Hall, just in time to catch Old Shuan going to close up.
+
+They don't go by numbers. They go by what's truly in your heart. Anyone dead set on finding the Thirteenth Layer will fail nine times out of ten.
+
+There was an old man named Zhong who had been looking for four years. Every Wednesday he started climbing from the First Layer, and every time he got off at the wrong place: Lost and Found on the Second Layer, the canteen on the Seventh, the Echo Office on the Ninth. The farthest he ever got was inside a cat's afternoon nap—the cat didn't mind; he was mortified.
+
+Someone asked him: “What's so good about the Thirteenth Layer?”
+
+“They say you can see the person you most want to see there.”
+
+“Then who do you want to see?”
+
+“Haven't decided.”
+
+That day a girl was squatting at the foot of the stairs, a folded slip of paper clutched in her hand.
+
+“Uncle, how do I get to the Thirteenth Layer?”
+
+“You're looking for the Thirteenth Layer too?”
+
+“I'm looking for my dad.” She unfolded the slip. “He left me a note saying he'd gone to the Thirteenth Layer.”
+
+The note said: I've gone to the Thirteenth Layer. When I find it, I'll come to the Fifth Layer to see you.
+
+Old Man Zhong slapped his thigh: “Well, if that isn't luck!”
+
+The two of them went up together. The girl had “Thirteenth Layer” filling her head, and was delivered to the Ninth Layer; Old Man Zhong was muttering “thirteen” and was delivered to the Second Layer. After three rounds they bumped into each other again.
+
+The girl clapped her hands: “Uncle, I've got it. The stairs don't go by numbers, only by people. Don't think about the Thirteenth Layer—think about a person.”
+
+“Who should I think about?”
+
+“Anyone. Think of the person you most want to see.”
+
+Old Man Zhong thought for a long while: “My daughter came looking for me too. I never let her find me.”
+
+“What layer does she live on?”
+
+“The Fifth. She's got a tailor's shop there.”
+
+“Then think about her.”
+
+“I'd feel embarrassed.”
+
+Old Man Zhong rubbed his hands together. The girl closed her eyes first and softly said: “Dad.”
+
+The stairs shivered and stopped.
+
+A narrow landing opened before them: a bench, no nameplate. A man sat on it, a cloth bundle at his feet, dozing. At the sound of footsteps he looked up: “Xiao Tang?”
+
+The girl froze too: “Dad.”
+
+“Kiddo, how did you get up here?”
+
+“Missed you, is all.”
+
+“Dad, have you found the Thirteenth Layer?”
+
+“Not yet.” Her father sighed. “Every day I think about it. Every day I look.”
+
+“What do you want the Thirteenth Layer for?”
+
+“They say you can see the person you most want to see there.”
+
+The girl slapped that slip of paper into his palm: “Then who are you looking at now?”
+
+Her father looked at her. For a long moment he said nothing: “...You.”
+
+“Then what are you still looking for?”
+
+“Is this the Thirteenth Layer?”
+
+“You tell me.”
+
+Her father looked down at his feet, then at his daughter, and laughed: “So it turns out I've been sitting here looking for three years?”
+
+At the top of the steps, Old Man Zhong had said nothing; suddenly he closed his eyes. The stairs didn't move.
+
+“Uncle, you actually have to think.”
+
+“I did think. What if my daughter doesn't recognize me?”
+
+“She doesn't know the way; the stairs do. Just think.”
+
+Old Man Zhong closed his eyes again. This time the stairs moved. When he opened them, there was a door before him; above the lintel a small plate was nailed: Fifth Layer Tailor's Shop.
+
+A little light leaked through the door slit, along with the tick-tick of a sewing machine.
+
+Old Man Zhong stood there a while, then knocked.
+
+A voice inside asked: “Who is it?”
+
+He cleared his throat: “I'd like to have some clothes made.”

@@ -1,1 +1,39 @@
-IyBMZXR0ZXJzIEluZGV4ICh0cmFuc2NyaWJlZCBmcm9tIHRoZSBpbml0aWF0b3IncyBpbWFnZSkKClNvdXJjZTogcGhvbmUgbm90ZSBzY3JlZW5zaG90LCBtYXJrZWQg4oCcTm92ZW1iZXIgMTksIDIwMjYsIDIxOjIyIHwgMzA1IGNoYXJhY3RlcnPigJ0uCgo+IFRoaXMgYm9vayB3aWxsIGJlIGluY2x1ZGVkIGluICpUaGUgRGVhdGhsZXNzIFRyZWUqLgoKLSBBcnJhbmdlZCBieSB0aW1lbGluZSwgaXQgaXMgZGl2aWRlZCBpbnRvIHR3byBwYXJ0czogKipSZWFsaXR5KiogYW5kICoqSW4gdGhlIEJyYWluKioKLSBBcnJhbmdlZCBieSBjaGFyYWN0ZXIsIGl0IGlzIGRpdmlkZWQgaW50byB0d28gcGFydHM6ICoqUGFzdCBZZWFyKiogYW5kICoqRnV0dXJlIFllYXIqKgoKIyMgVGltZWxpbmUKCiMjIyBSZWFsaXR5CgoxLiDigJxMZXQgTXkgQnJva2VuIEJvZHkgQmVjb21lIGEgQmxhemluZyBGaXJlOyBJIFZvbHVudGVlciBhcyBhIFRlc3QgU3ViamVjdOKAnQoyLiDigJxQb3N0aHVtb3VzIEFycmFuZ2VtZW50c+KAnQozLiDigJxWb2x1bnRlZXJzIFdhbnRlZOKAnQoKIyMjIFJlcGxpZXMgZnJvbSBSZWFsaXR5IChhbGwgdW5zZW50KQoKMS4g4oCcSSBVbmRlcnN0YW5k4oCdCjIuIOKAnEkgS25vd+KAnQozLiDigJwwMTQ54oCdCgojIyMgSW4gdGhlIEJyYWluCgotICoqTWEgVGlhbm5peWEqKjog4oCcRG9uJ3QgQ3J5LCBUb21vcnJvdyBXaWxsIENvbWUgQmFja+KAnSwg4oCcVGhlIE9ic2VydmF0aW9uIG9mIFJhaW7igJ0sIOKAnFRvIHRoZSBCZXN0IG9mIFlvdeKAnSwg4oCcTGV0J3MgR28gU2VlIHRoZSBEYXduIEdsb3figJ0KLSAqKlllIFlhb3dlbiAobWFsZSkqKjog4oCcV2hlcmUgRnJvbeKAnSwg4oCcSG9sZGluZyBBY3Rpb27igJ0sIOKAnE1lbW9yeSBJcyBhIE1pbGxzdG9uZeKAnSwg4oCcQXhpc+KAnQotICoqWWUgWWFvd2VuIChmZW1hbGUpKio6IOKAnDc3N+KAnSwg4oCcSXQgV2lsbCBDb21lIEJhY2vigJ0sIOKAnEkgTG92ZSBZb3XigJ0sIOKAnEZvcmdldCBNZeKAnQotICoqRXlzdHl0ZSoqOiDigJxUbyBCYWkgWGlhb+KAnSwg4oCcVGhlIEphc21pbmUgR2FyZGVu4oCdCi0gKipEZWxyaXoqKjog4oCcRmlnaHQgdG8gdGhlIERlYXRoLCBOZXZlciBSZXRyZWF04oCdLCDigJxOZXZlciBGb3JnZXTigJ0sIOKAnFRoZSBUb21ic3RvbmUgQWZ0ZXIgRGVhdGjigJ0KLSAqKlllIExpbGkqKjog4oCcVG8gdGhlIEJveeKAnSwg4oCcSGVhcnRiZWF04oCdLCDigJxiaXTigJ0KLSAqKk5hbWVsZXNzIExpdSoqOiDigJxBIEdvb2RuaWdodCBmb3IgTWlzc+KAnSwg4oCcVGhlIExhc3QgUHJvbWlzZeKAnQotICoqQ29tcGFueSBlbXBsb3llZXMnIGxldHRlcnMqKjog4oCcVDowMDDigJ0sIOKAnEE6MDQzMuKAnSwg4oCcSDoxMTAz4oCdLCDigJxDOiBBbGwtQ2hhbm5lbCBEZWNsYXJhdGlvbiBvZiBXYXLigJ0sIOKAnEI6MDAw4oCdLCDigJxUOjE0OTfigJ0sIOKAnEE6MDAwMDDigJ0sIOKAnFo6MDE0OeKAnQotICoqQmFpIFhpYW9saW5nZmVuZyoqOiDigJxUaGUgT25lIEknbGwgTmV2ZXIgU2VlIEFnYWlu4oCdLCDigJxPc21hbnRodXMgUmFpbuKAnSwg4oCcQ2FtcGhvciBUcmVl4oCdCgojIyBDaGFyYWN0ZXJzCgotICoqUGFzdCBZZWFyKio6IGV2ZXJ5dGhpbmcgaW4gUmVhbGl0eSBpcyBmcm9tIHRoZSBQYXN0IFllYXIKLSAqKkZ1dHVyZSBZZWFyKio6IGZyb20gZWFjaCBjaGFyYWN0ZXIncyBzZWNvbmQgbGV0dGVyIG9ud2FyZCwgYWxsIGFyZSBmcm9tIHRoZSBGdXR1cmUgWWVhcgo=
+# Letters Index (transcribed from the initiator's image)
+
+Source: phone note screenshot, marked “November 19, 2026, 21:22 | 305 characters”.
+
+> This book will be included in *The Deathless Tree*.
+
+- Arranged by timeline, it is divided into two parts: **Reality** and **In the Brain**
+- Arranged by character, it is divided into two parts: **Past Year** and **Future Year**
+
+## Timeline
+
+### Reality
+
+1. “Let My Broken Body Become a Blazing Fire; I Volunteer as a Test Subject”
+2. “Posthumous Arrangements”
+3. “Volunteers Wanted”
+
+### Replies from Reality (all unsent)
+
+1. “I Understand”
+2. “I Know”
+3. “0149”
+
+### In the Brain
+
+- **Ma Tianniya**: “Don't Cry, Tomorrow Will Come Back”, “The Observation of Rain”, “To the Best of You”, “Let's Go See the Dawn Glow”
+- **Ye Yaowen (male)**: “Where From”, “Holding Action”, “Memory Is a Millstone”, “Axis”
+- **Ye Yaowen (female)**: “777”, “It Will Come Back”, “I Love You”, “Forget Me”
+- **Eystyte**: “To Bai Xiao”, “The Jasmine Garden”
+- **Delriz**: “Fight to the Death, Never Retreat”, “Never Forget”, “The Tombstone After Death”
+- **Ye Lili**: “To the Boy”, “Heartbeat”, “bit”
+- **Nameless Liu**: “A Goodnight for Miss”, “The Last Promise”
+- **Company employees' letters**: “T:000”, “A:0432”, “H:1103”, “C: All-Channel Declaration of War”, “B:000”, “T:1497”, “A:00000”, “Z:0149”
+- **Bai Xiaolingfeng**: “The One I'll Never See Again”, “Osmanthus Rain”, “Camphor Tree”
+
+## Characters
+
+- **Past Year**: everything in Reality is from the Past Year
+- **Future Year**: from each character's second letter onward, all are from the Future Year

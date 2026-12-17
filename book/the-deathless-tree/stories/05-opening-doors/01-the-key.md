@@ -1,1 +1,47 @@
-IyBUaGUgS2V5CgpBdCB0aGUgdHVybiBvZiB0aGUgdG93ZXIgc3RhaXJzLCBhIG5ldyBkb29yIGhhZCBncm93bi4gSXRzIGZyYW1lIHdhcyBhIGxpdHRsZSBjcm9va2VkLCBpdHMgbG9jayBwb2xpc2hlZCBicmlnaHQsIGFuZCBhIHNtYWxsIHdvb2RlbiBwbGF0ZSBuYWlsZWQgYWJvdmUgaXQgcmVhZDoKCuKAnElmIG9ubHkgSSBoYWQgc2FpZCB0aGF0IHNlbnRlbmNlIHRoYXQgZGF5LuKAnQoKSW4gYWxsIG15IHRpbWUgb24gZHV0eSwgdGhpcyB3YXMgdGhlIGZpcnN0IHRpbWUgSSdkIHNlZW4gYSBkb29ycGxhdGUgd2l0aCBhbiDigJxpZiBvbmx54oCdIG9uIGl0IHRoYXQgd2FzIGZvbGxvd2VkIG5vdCBieSBhbiBldmVudCBidXQgYnkgYSBzZW50ZW5jZS4KCuKAnFdoaWNoIHNlbnRlbmNlP+KAnSBJIGFza2VkIE9sZCBTaHVhbi4KCk9sZCBTaHVhbiB1bmhvb2tlZCBoaXMgcmluZyBvZiBrZXlzOiDigJxJZiBJIGtuZXcsIHdvdWxkIEkgc3RpbGwgYmUgdHJ5aW5nIHRoZW0/4oCdCgpGb3IgdGhlIGZpcnN0IG1vbnRoLCB0aGUgd2hvbGUgdG93ZXIgd2FzIGh1bnRpbmcgZm9yIGtleXMuIE9sZCBTaHVhbiB0cmllZCBoaXMgd2hvbGUgcmluZy4gQXVudCBaaG91IGVtcHRpZWQgaGVyIGJpc2N1aXQgdGluIG9mIGtleXMgb250byB0aGUgdGFibGXigJR0aGUgZnJvbnQgZ2F0ZSBrZXksIHRoZSBwaWNrbGUgamFyIGtleSwgdGhlIGtleSB0byB0aGUgY3VwYm9hcmQgYXQgaGVyIHBhcmVudHMnIGhvdXNlLCBhbmQgb25lIHRoYXQgb3BlbmVkIG5vYm9keSBrbmV3IHdoYXTigJRhbmQgdHJpZWQgdGhlbSBhbGwuIEEtTGlhbiBmaXNoZWQgYSB3ZXQgYnVuY2ggb3V0IG9mIHRoZSByaXZlciwgZHJpZWQgdGhlbSBvbiBoZXIgc2xlZXZlLCBhbmQgdHJpZWQgdGhlbSBvbmUgYnkgb25lLiBUaGUgbG9jayBkaWRuJ3QgYnVkZ2UuCgpUaGUgbG9ja3NtaXRoIGNhbWUgdGhyZWUgdGltZXMuIE9uIHRoZSBsYXN0IHZpc2l0IGhlIHNhaWQ6IOKAnFRoZSBsb2NrIGlzbid0IGJyb2tlbi4gSXQncyBqdXN0IHNoeS7igJ0KCkFmdGVyIHRoYXQsIHBlb3BsZSBzdG9wcGVkIHRyeWluZyBrZXlzIGFuZCBzdGFydGVkIHRyeWluZyB3b3Jkcy4KCuKAnE9wZW4gc2VzYW1lLuKAneKAlE5vdGhpbmcuCgrigJxJIGxvdmUgeW91LuKAneKAlFRoZSBsaWdodCBpbiB0aGUgZG9vciBzbGl0IGRpZG4ndCBldmVuIGZsaWNrZXIuCgrigJxTb3JyeS7igJ3igJRUaGF0IG9uZSBjYW1lIGZyb20gYSBtYW4gd2hvIGFwb2xvZ2l6ZWQgZm9yIGEgbGl2aW5nLCBlaWdodCBob3VzZWhvbGRzIGEgZGF5OyBoaXMgdm9pY2Ugd2FzIGFscmVhZHkgaG9hcnNlLiBIZSB0cmllZCBzZXZlcmFsIGRpYWxlY3RzLCBhbmQgaW4gdGhlIGVuZCBldmVuIHRyaWVkIHNpZ24gbGFuZ3VhZ2UuIFRoZSBkb29yIHdhcyBzdGlsbCBhIGRvb3IuCgpUaGUgdGVhY2hlciBhcnJpdmVkIGxhdGUgYW5kIHNpZ2hlZDog4oCcSXQgc2F5cyDigJhzYWlkIHRoYXQgc2VudGVuY2Uu4oCZIEl0IGRvZXNuJ3Qgc2F5IOKAmHR1cm5lZCB0aGUgbG9jay7igJkgWW91IGhhdmUgdG8ga25vdyB3aGF0IHRoZSBzZW50ZW5jZSBpcyBmaXJzdC7igJ0KCuKAnERvIHlvdSBrbm93P+KAnQoK4oCcTm8uIEJ1dCBJIHRlYWNoIGxhbmd1YWdlIGFydHPigJRJIGNhbiBndWVzcy7igJ0gSGUgY2xlYXJlZCBoaXMgdGhyb2F0IGFuZCByZWFkIGFsb3VkIGFuIGVpZ2h0LWh1bmRyZWQtd29yZCBlc3NheSB3aG9zZSBjZW50cmFsIHRoZW1lIHdhcyDigJxjb21tdW5pY2F0aW9uLuKAnSBXaGVuIGhlIGZpbmlzaGVkLCB0aGUgZG9vciBoYWQgbm90IG9wZW5lZDsgd2UgYXNrZWQgaGltIHRvIGdvIHNpdCBvdmVyIHRvIHRoZSBzaWRlLgoKQXMgdGhlIGRheXMgd2VudCBvbiwgcGVvcGxlIHN0b3BwZWQgYmVpbmcgaW4gc3VjaCBhIGh1cnJ5LiBJZiBhbnlvbmUgaGFkIHNvbWV0aGluZyB0aGV5IGNvdWxkbid0IHNheSBhbG91ZCwgdGhleSdkIHN0YW5kIGJlZm9yZSB0aGUgZG9vciBhbmQgc2F5IGl0IG9uY2UuIFRoZXJlIHdlcmUgdGhvc2UgYXBvbG9naXppbmcgdG8gdGhlaXIgZmF0aGVycywgdGhvc2Ugc2F5aW5nIGdvb2QtYnllIHRvIHRoZSBvbmUgYmVmb3JlLCB0aG9zZSB0ZWxsaW5nIHRoZWlyIHRlbi15ZWFycy1hZ28gc2VsdmVzIOKAnE5ldmVyIG1pbmQu4oCdIFRoZSB5ZWxsb3cgbGlnaHQgdW5kZXIgdGhlIGRvb3Igc2xpdCBncmV3IGEgbGl0dGxlIGJyaWdodGVyIGV2ZXJ5IGV2ZW5pbmcuIEF1bnQgWmhvdSBzYWlkIHRoZSBkb29yIHdhcyBsaXN0ZW5pbmcuCgpUaGF0IGV2ZW5pbmcgYSBib3kgY2FtZSBpbiB3aXRoIGEgc2Nob29sYmFnIG9uIGhpcyBiYWNrLiBIZSBzYWlkIGhlIGhhZCBnb3QgbG9zdCBhbmQgY291bGRuJ3QgZmluZCBoaXMgaG9tZS4gT2xkIFNodWFuIGFza2VkIHdoZXJlIGhlIGxpdmVkOyBoZSBzaG9vayBoaXMgaGVhZDog4oCcTXkgbW9tIHNheXMgaWYgeW91J3JlIGxvc3QsIHN0YW5kIGF0IGEgZG9vcndheSBhbmQgd2FpdCwgYW5kIGRvbid0IHJ1biBhcm91bmQu4oCdIEhlIGxvb2tlZCBhdCB0aGF0IGRvb3I6IOKAnElzIHRoaXMgbXkgZmFtaWx5J3MgZG9vcj/igJ0KCuKAnE5vLOKAnSBzYWlkIE9sZCBTaHVhbi4g4oCcWW91ciBmYW1pbHkncyBkb29yIGhhcyBhIGhvdXNlIG51bWJlci4gVGhpcyBvbmUgZG9lc24ndC7igJ0KClRoZSBib3kgc2FpZCDigJxPaOKAnSBhbmQgc3F1YXR0ZWQgYnkgdGhlIHRocmVzaG9sZC4gQWZ0ZXIgYSB3aGlsZSBoZSBjYWxsZWQgaW50byB0aGUgZG9vcjoKCuKAnE1vbSwgSSdtIGhvbWUu4oCdCgpUaGUgZG9vciBvcGVuZWQgYSBjcmFjay4gQSBoYW5kIHJlYWNoZWQgb3V0IGFuZCBiZWNrb25lZCB0byBoaW0uIFRoZSBib3kgdGlnaHRlbmVkIGhpcyBzY2hvb2xiYWcgc3RyYXBzIGFuZCBzbGlwcGVkIGluc2lkZS4gVGhlIGRvb3IgYmFuZ2VkIHNodXQsIGFuZCB0aGUgc21lbGwgb2Ygc2NyYW1ibGVkIGVnZ3MgZHJpZnRlZCBvdXQgdGhyb3VnaCB0aGUgY3JhY2suCgpOb25lIG9mIHVzIHNhaWQgYW55dGhpbmcuCgpPbGQgU2h1YW4gd2VudCBiYWNrIHRvIHRoZSBnYXRlaG91c2UgYW5kIGJyb3VnaHQgb3V0IHRoZSBEb29yIExlZGdlci4gSGUgdHVybmVkIHRvIHRoYXQgcGFnZSBhbmQgYWRkZWQgdHdvIHdvcmRzIGJlbmVhdGgg4oCcSWYgb25seSBJIGhhZCBzYWlkIHRoYXQgc2VudGVuY2UgdGhhdCBkYXku4oCdIEF1bnQgWmhvdSBsZWFuZWQgb3ZlciwgbG9va2VkLCBhbmQgcmVhZCB0aGVtIGFsb3VkOgoK4oCcU2FpZCBpdC7igJ0K
+# The Key
+
+At the turn of the tower stairs, a new door had grown. Its frame was a little crooked, its lock polished bright, and a small wooden plate nailed above it read:
+
+“If only I had said that sentence that day.”
+
+In all my time on duty, this was the first time I'd seen a doorplate with an “if only” on it that was followed not by an event but by a sentence.
+
+“Which sentence?” I asked Old Shuan.
+
+Old Shuan unhooked his ring of keys: “If I knew, would I still be trying them?”
+
+For the first month, the whole tower was hunting for keys. Old Shuan tried his whole ring. Aunt Zhou emptied her biscuit tin of keys onto the table—the front gate key, the pickle jar key, the key to the cupboard at her parents' house, and one that opened nobody knew what—and tried them all. A-Lian fished a wet bunch out of the river, dried them on her sleeve, and tried them one by one. The lock didn't budge.
+
+The locksmith came three times. On the last visit he said: “The lock isn't broken. It's just shy.”
+
+After that, people stopped trying keys and started trying words.
+
+“Open sesame.”—Nothing.
+
+“I love you.”—The light in the door slit didn't even flicker.
+
+“Sorry.”—That one came from a man who apologized for a living, eight households a day; his voice was already hoarse. He tried several dialects, and in the end even tried sign language. The door was still a door.
+
+The teacher arrived late and sighed: “It says ‘said that sentence.’ It doesn't say ‘turned the lock.’ You have to know what the sentence is first.”
+
+“Do you know?”
+
+“No. But I teach language arts—I can guess.” He cleared his throat and read aloud an eight-hundred-word essay whose central theme was “communication.” When he finished, the door had not opened; we asked him to go sit over to the side.
+
+As the days went on, people stopped being in such a hurry. If anyone had something they couldn't say aloud, they'd stand before the door and say it once. There were those apologizing to their fathers, those saying good-bye to the one before, those telling their ten-years-ago selves “Never mind.” The yellow light under the door slit grew a little brighter every evening. Aunt Zhou said the door was listening.
+
+That evening a boy came in with a schoolbag on his back. He said he had got lost and couldn't find his home. Old Shuan asked where he lived; he shook his head: “My mom says if you're lost, stand at a doorway and wait, and don't run around.” He looked at that door: “Is this my family's door?”
+
+“No,” said Old Shuan. “Your family's door has a house number. This one doesn't.”
+
+The boy said “Oh” and squatted by the threshold. After a while he called into the door:
+
+“Mom, I'm home.”
+
+The door opened a crack. A hand reached out and beckoned to him. The boy tightened his schoolbag straps and slipped inside. The door banged shut, and the smell of scrambled eggs drifted out through the crack.
+
+None of us said anything.
+
+Old Shuan went back to the gatehouse and brought out the Door Ledger. He turned to that page and added two words beneath “If only I had said that sentence that day.” Aunt Zhou leaned over, looked, and read them aloud:
+
+“Said it.”

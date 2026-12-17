@@ -1,1 +1,51 @@
-IyBMYXllciAyLjUKCkVhcmx5IHRoZSBuZXh0IG1vcm5pbmcsIG15IG1vdGhlciBwb3VuZGVkIGhlciBwaWxsb3cuIOKAnERpZG4ndCBzbGVlcCBhZ2Fpbi4gVGhlIG1vbWVudCBJIGNsb3NlIG15IGV5ZXMgSSBzdGFydCBmYWxsaW5nLCBhbmQgaGFsZndheSBkb3duIEkgZ2V0IHN0dWNrLuKAnQoKU2hlIGhhZG4ndCBzbGVwdCBpbiBhbG1vc3QgdHdvIG1vbnRocy4gVGhlIGRvY3RvciBwcmVzY3JpYmVkIG1lZGljaW5lOyBpdCBkaWRuJ3QgaGVscC4gSW4gdGhlIGVuZCBoZSB0b3JlIG9mZiBhIHNsaXAgb2YgcGFwZXIgZm9yIG1lOiDigJxHbyB0byBMYXllciAyLjUuIEZpbmQgdGhlIG9uZSBuYW1lZCBDaGFuZy7igJ0gT24gdGhlIGJhY2sgaGUgaGFkIGRyYXduIGEgc3RhaXIgbGFuZGluZy4KCkxheWVyIDIuNSBoYWQgbm8gcGxhcXVlLiBJdCB3YXMganVzdCBhbiBleHRyYSBzdHJldGNoIGF0IHRoZSB0dXJuIG9mIHRoZSBzdGFpcnMuIFdoYXRldmVyIGlzIG9uIGEgcGVyc29uJ3MgbWluZCBoYXMgdG8gcGFzcyB0aHJvdWdoIGhlcmUgb24gaXRzIHdheSBkb3duIHRvIHRoZSByaXZlcmJlZC4gVGhpcyBsYXllciB3YXMgbmVpdGhlciBoaWdoIG5vciBsb3csIGp1c3QgYmlnIGVub3VnaCBmb3IgYSBsb25nIGJlbmNoLCBhIGhvbmV5Y29tYiBjb2FsIHN0b3ZlLCBhbmQgYW4gZW5hbWVsIGtldHRsZSBvbiB0aGUgc3RvdmUuIE5vIHN0ZWFtIGNhbWUgZnJvbSB0aGUgc3BvdXQsIG9ubHkgYSB3aXNwIG9mIHdoaXRlIHNtb2tlLCBhcyBpZiBzb21lb25lIHdlcmUgc2lnaGluZy4KClRoZSBzdG92ZSB3YXMgdGVuZGVkIGJ5IE9sZCBNcnMuIENoYW5nLgoK4oCcU2l0LuKAnSBTaGUgaGFuZGVkIG1lIGEgYm93bCBvZiB3YXRlci4gTm90IGhvdCwgbm90IGNvbGQuIOKAnFBlb3BsZSB3aG8gY29tZSBoZXJlIG9ubHkgZXZlciBtYW5hZ2UgaGFsZiBhIGJvd2wu4oCdCgpTb21lb25lIGVsc2Ugd2FzIHNpdHRpbmcgb24gdGhlIGJlbmNoOiBteSBtb3RoZXIuIFNoZSBoYWQgYXJyaXZlZCBmaXJzdCBzb21laG93LCBhbmQgbm93IHNoZSB3YXMgaG9sZGluZyBhIGJvd2wsIHN0YXJpbmcgYXQgYSBzbWFsbCB3aW5kb3cgaW4gdGhlIHdhbGwuIEJlaGluZCBpdCB3YXMgcGl0Y2ggYmxhY2suCgrigJxNeSBtb3RoZXIgY2FuJ3Qgc2xlZXAu4oCdCgrigJxJdCdzIG5vdCB0aGF0IHNoZSBjYW4ndCBzbGVlcC7igJ0gT2xkIE1ycy4gQ2hhbmcgYWRkZWQgYSBwaWVjZSBvZiBjb2FsIHRvIHRoZSBzdG92ZS4g4oCcSXQncyB0aGF0IHNoZSBzYWlkIGhhbGYgYSBzZW50ZW5jZSBhbmQgY2FuJ3Qgc3dhbGxvdyB0aGUgcmVzdC7igJ0KCuKAnFdoYXQgc2VudGVuY2U/4oCdCgrigJxZb3UnbGwgaGF2ZSB0byBhc2sgaGVyLuKAnQoKTXkgbW90aGVyIGRpZG4ndCBsb29rIGF0IG1lLiBTaGUgc3Bva2UgdG8gdGhlIGxpdHRsZSB3aW5kb3cuIOKAnFRoZSBuaWdodCBiZWZvcmUgeW91ciBmYXRoZXIgbGVmdCwgaGUgdG9sZCBtZSB0aGVyZSB3YXMgc29tZXRoaW5nIGluIHRoZSBjdXBib2FyZC4gSSBzYWlkIEknZCBsb29rIHRoZSBuZXh0IGRheS4gVGhlIG5leHQgZGF5IGhlIHdhcyBnb25lLuKAnSBTaGUgcGF1c2VkLiDigJxBZnRlcndhcmQgSSBvcGVuZWQgdGhhdCBjdXBib2FyZCBldmVyeSBkYXkuIFRoZXJlIHdhcyBub3RoaW5nLiBTbyBJIHRob3VnaHQsIGRpZCBJIGhlYXIgaGltIHdyb25nPyBTaG91bGQgSSBoYXZlIG9wZW5lZCBpdCB0aGF0IHZlcnkgbmlnaHQ/4oCdCgpXaXRoIGV2ZXJ5IHNlbnRlbmNlIHNoZSBzcG9rZSwgdGhlIHN0YWlycyBzYW5rIGEgbGl0dGxlLiBJIHJlYWNoZWQgb3V0LCBidXQgT2xkIE1ycy4gQ2hhbmcgYmxvY2tlZCBtZSB3aXRoIHRoZSBmaXJlIHRvbmdzLiDigJxEb24ndCBwdWxsLiBTaGUgaGFzIHRvIGdvIG9uIGhlciBvd24u4oCdCgpJIHNhdCBkb3duIGJlc2lkZSBoZXIuIFRoZSB3aGl0ZSBzbW9rZSBmcm9tIHRoZSBrZXR0bGUgY3VybGVkIHVwd2FyZCBpbiBhIHRoaW4gbGluZSBhbmQgZGlzc29sdmVkIGluIG1pZGFpci4KCuKAnE1vbSwgdGVsbCBtZSB0aGF0IGhhbGYgc2VudGVuY2Ugb2YgeW91cnM/4oCdCgpTaGUgb3BlbmVkIGhlciBtb3V0aC4gQSBsb25nIHdoaWxlIHBhc3NlZC4g4oCcSS4uLiBJIHdhcyBhZnJhaWQgdGhlcmUnZCBiZSBub3RoaW5nIGluIHRoZSBjdXBib2FyZC4gVGhlbiBJIHdvdWxkbid0IGV2ZW4gaGF2ZSBoaXMgbGFzdCB3b3JkcyBsZWZ0LuKAnQoKV2hlbiBzaGUgZmluaXNoZWQsIHNoZSBzYXQgc3R1bm5lZC4gVGhlIHdhdGVyIGluIGhlciBib3dsIHJpcHBsZWQgb25jZS4gRnJvbSB0aGUgbGl0dGxlIHdpbmRvdyBjYW1lIHRoZSBzb3VuZCBvZiB3YXRlciwgZmFyIGF3YXksIGxpa2UgYSByaXZlciB0dXJuaW5nIG92ZXIgaW4gaXRzIHNsZWVwLgoKT2xkIE1ycy4gQ2hhbmcgcm9zZSBhbmQgcmVmaWxsZWQgaGVyIGJvd2wgaGFsZndheS4g4oCcRHJpbmsgaXQgYWxsLCB0aGVuIGdvIGRvd24u4oCdCgpNeSBtb3RoZXIgbG93ZXJlZCBoZXIgaGVhZCBhbmQgZHJhbmsgaXQgYWxsLCBvbmUgc21hbGwgc2lwIGF0IGEgdGltZS4gVGhpcyB0aW1lIHRoZSB3YXRlciB3YXMgaG90LCBzbyBob3Qgc2hlIGtlcHQgZ2FzcGluZywgYW5kIGFzIHNoZSBnYXNwZWQsIHNoZSBiZWdhbiB0byBzbWlsZS4gU2hlIGxlYW5lZCBiYWNrIGFuZCBiZWZvcmUgbG9uZyB3YXMgc25vcmluZyBzb2Z0bHkuCgpUaGUgc3RhaXJzIGJvcmUgaGVyIHNsb3dseSBkb3dud2FyZCwgc3RlYWRpbHksIGFzIGlmIGFmcmFpZCBvZiBqb2x0aW5nIGhlciBhd2FrZS4KCkkgYXNrZWQgT2xkIE1ycy4gQ2hhbmcsIOKAnFdoYXQgYWJvdXQgaGVyIGhhbGYgc2VudGVuY2U/4oCdCgrigJxJdCB3ZW50IHdpdGggdGhlIHdhdGVyLuKAnQoK4oCcV2FzIHRoZXJlIHJlYWxseSBzb21ldGhpbmcgaW4gdGhlIGN1cGJvYXJkP+KAnQoKT2xkIE1ycy4gQ2hhbmcgc3RhY2tlZCB0aGUgYm93bHMgb25lIGJ5IG9uZS4g4oCcVGhlcmUgd2FzLiBIaXMgbGFzdCBoYWxmIHNlbnRlbmNlIHdhcyB3aXRoIG1lIGFsbCBhbG9uZy4gSXQgb25seSBhZ3JlZWQgdG8gZ28gYWZ0ZXIgc2hlIGZpbmlzaGVkIHNheWluZyBpdCBqdXN0IG5vdy7igJ0KCkFzIEkgd2VudCBkb3duIHRoZSBzdGFpcnMsIEkgbG9va2VkIGJhY2sgb25jZS4gVGhlIHN0b3ZlIGZpcmUgb24gTGF5ZXIgMi41IHN0aWxsIGdsb3dlZCwgYW5kIE9sZCBNcnMuIENoYW5nIGxpZnRlZCB0aGUga2V0dGxlIGxpZCBhbmQgcHV0IGl0IGJhY2ssIGFzIHRob3VnaCB3YWl0aW5nIGZvciBzb21lb25lIHRvIGZpbmlzaCBzcGVha2luZy4KCkJlaGluZCBtZSwgc2hlIG11cm11cmVkLCDigJxOZXh0LuKAnQo=
+# Layer 2.5
+
+Early the next morning, my mother pounded her pillow. “Didn't sleep again. The moment I close my eyes I start falling, and halfway down I get stuck.”
+
+She hadn't slept in almost two months. The doctor prescribed medicine; it didn't help. In the end he tore off a slip of paper for me: “Go to Layer 2.5. Find the one named Chang.” On the back he had drawn a stair landing.
+
+Layer 2.5 had no plaque. It was just an extra stretch at the turn of the stairs. Whatever is on a person's mind has to pass through here on its way down to the riverbed. This layer was neither high nor low, just big enough for a long bench, a honeycomb coal stove, and an enamel kettle on the stove. No steam came from the spout, only a wisp of white smoke, as if someone were sighing.
+
+The stove was tended by Old Mrs. Chang.
+
+“Sit.” She handed me a bowl of water. Not hot, not cold. “People who come here only ever manage half a bowl.”
+
+Someone else was sitting on the bench: my mother. She had arrived first somehow, and now she was holding a bowl, staring at a small window in the wall. Behind it was pitch black.
+
+“My mother can't sleep.”
+
+“It's not that she can't sleep.” Old Mrs. Chang added a piece of coal to the stove. “It's that she said half a sentence and can't swallow the rest.”
+
+“What sentence?”
+
+“You'll have to ask her.”
+
+My mother didn't look at me. She spoke to the little window. “The night before your father left, he told me there was something in the cupboard. I said I'd look the next day. The next day he was gone.” She paused. “Afterward I opened that cupboard every day. There was nothing. So I thought, did I hear him wrong? Should I have opened it that very night?”
+
+With every sentence she spoke, the stairs sank a little. I reached out, but Old Mrs. Chang blocked me with the fire tongs. “Don't pull. She has to go on her own.”
+
+I sat down beside her. The white smoke from the kettle curled upward in a thin line and dissolved in midair.
+
+“Mom, tell me that half sentence of yours?”
+
+She opened her mouth. A long while passed. “I... I was afraid there'd be nothing in the cupboard. Then I wouldn't even have his last words left.”
+
+When she finished, she sat stunned. The water in her bowl rippled once. From the little window came the sound of water, far away, like a river turning over in its sleep.
+
+Old Mrs. Chang rose and refilled her bowl halfway. “Drink it all, then go down.”
+
+My mother lowered her head and drank it all, one small sip at a time. This time the water was hot, so hot she kept gasping, and as she gasped, she began to smile. She leaned back and before long was snoring softly.
+
+The stairs bore her slowly downward, steadily, as if afraid of jolting her awake.
+
+I asked Old Mrs. Chang, “What about her half sentence?”
+
+“It went with the water.”
+
+“Was there really something in the cupboard?”
+
+Old Mrs. Chang stacked the bowls one by one. “There was. His last half sentence was with me all along. It only agreed to go after she finished saying it just now.”
+
+As I went down the stairs, I looked back once. The stove fire on Layer 2.5 still glowed, and Old Mrs. Chang lifted the kettle lid and put it back, as though waiting for someone to finish speaking.
+
+Behind me, she murmured, “Next.”

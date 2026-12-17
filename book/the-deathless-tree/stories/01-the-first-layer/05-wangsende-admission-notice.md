@@ -1,1 +1,41 @@
-IyBXYW5nc2VuZGUgQWRtaXNzaW9uIE5vdGljZQoKV2FuZ3NlbmRlIFBzeWNoaWF0cmljIEhvc3BpdGFsIMK3IEFkbWlzc2lvbiBOb3RpY2UKKEluIGNvb3BlcmF0aW9uIHdpdGggVCBDb21wYW55IMK3IEZvciBXYXJkIDc3NyBvbmx5KQoKSS4gVGhpcyBob3NwaXRhbCBoYXMgYmVlbiByZW5vdmF0ZWQgYnkgVCBDb21wYW55OiB0aGUgY29ycmlkb3JzIGFyZSBsb25nZXIgdGhhbiB0aGUgb3V0c2lkZSwgYW5kIHRoZXJlIGFyZSBtb3JlIHdhcmRzIHRoYW4gY29ycmlkb3JzLiBQbGVhc2UgZG8gbm90IGNvdW50IHRoZSByb29tcy4gSWYgeW91IHJlYWNoIHJvb20gNzc3IGFuZCB0aGVyZSBpcyBzdGlsbCBubyBlbmQsIHRoYXQgaXMgbm9ybWFsLiBJZiBhZnRlciA3NzcgeW91IGZpbmQgeW91cnNlbGYgYmFjayBhdCAwMDEsIHRoYXQgaXMgYWxzbyBub3JtYWwuIFBsZWFzZSBrZWVwIGNvdW50aW5nLgoKSUkuIFRpbWUgaGVyZSBydW5zIGluIHRoZSBvcHBvc2l0ZSBkaXJlY3Rpb24gdG8gdGhlIG91dHNpZGUuIFlvdSBtYXkgc3BlbmQgdGVuIHRob3VzYW5kIHllYXJzIGluc2lkZSB3aGlsZSBhYm91dCBoYWxmIGEgZGF5IHBhc3NlcyBvdXRzaWRlLiBPdXIgY2xvY2tzIHJ1biBhdCBub3JtYWwgc3BlZWQ7IG9uZSBzZWNvbmQgaXMgb25lIHNlY29uZC4gSWYgeW91IGZpbmQgdGhhdCBzbG93LCB0aGF0IGlzIHlvdXIgb3duIGFmZmFpci4gVmlzaXRpbmcgaG91cnMgYXJlIG5pbmUgdG8gbmluZS1vaC1vbmUgZXZlcnkgbW9ybmluZy4gUGxlYXNlIGJlZ2luIHF1ZXVlaW5nIGFuIGhvdXIgaW4gYWR2YW5jZS4gSWYgeW91IGhhdmUgd2FpdGVkIGEgbG9uZyB0aW1lIGFuZCBzdGlsbCBoYXZlIG5vdCBiZWVuIHNlZW4sIGRvIG5vdCB3b3JyeTogeW91ciBmYW1pbHkgaXMgc2ltcGx5IHN0aWxsIGxvb2tpbmcgZm9yIGEgcGFya2luZyBzcGFjZS4KCklJSS4gU3VpY2lkZSBpcyBzdHJpY3RseSBmb3JiaWRkZW4gaW4gdGhpcyBob3NwaXRhbC4gSWYgeW91IHRydWx5IGNhbm5vdCBob2xkIG9uLCBwbGVhc2UgcHJlc3MgdGhlIGNhbGwgYmVsbCBieSB5b3VyIGJlZC4gQSBudXJzZSB3aWxsIGNvbWUgYW5kIGNoZWNrIHRoZSB0aW1lIHdpdGggeW91LiBVc3VhbGx5LCBvbmNlIHRoZSB0aW1lIGlzIGNoZWNrZWQsIHlvdSB3aWxsIGRpc2NvdmVyIHRoYXQgb25seSB0aHJlZSBkYXlzIGhhdmUgcGFzc2VkLgoKSVYuIEJ5IHRoZSBydWxlcywga2lsbGluZyBpcyBzdHJpY3RseSBmb3JiaWRkZW4gZXhjZXB0IGR1cmluZyB0aGUgSHVtYW4gU2VsZWN0aW9uLiBJZiB5b3UgaGF2ZSBhIGRpc2FncmVlbWVudCB3aXRoIGEgZmVsbG93IHBhdGllbnQsIHBsZWFzZSB3cml0ZSBpdCBkb3duIG9uIHBhcGVyIGFuZCBwdXQgaXQgaW4gdGhlIHN1Z2dlc3Rpb24gYm94LiBUaGUgc3VnZ2VzdGlvbiBib3ggaXMgZW1wdGllZCBvbmNlIGV2ZXJ5IEZyaWRheeKAlGJ5IHRoZSBob3NwaXRhbOKAmXMgcmVja29uaW5nLgoKVi4gSWYgeW91IG1lZXQgc29tZW9uZSBpbiB0aGUgY29ycmlkb3Igd2hvIGlzIGV4YWN0bHkgbGlrZSB5b3UsIHBsZWFzZSBlYWNoIGdpdmUgd2F5LiBUaGF0IGlzIHllc3RlcmRheeKAmXMgeW91LiBUaGV5IGFyZSB1c3VhbGx5IHBvbGl0ZXIgdGhhbiB5b3UuCgpWSS4gVGhyZWUgbWVhbHMgYSBkYXkuIEJyZWFrZmFzdCBtYXkgbGFzdCB1cCB0byBmb3J0eSB5ZWFycy4gUGxlYXNlIGVhdCBpdCB3aGlsZSBpdCBpcyBob3QuCgpWSUkuIERpc2NoYXJnZSByZXF1aXJlcyB0aGUgc2lnbmF0dXJlIG9mIHlvdXIgYXR0ZW5kaW5nIHBoeXNpY2lhbi4gT24geW91ciB3YXkgb3V0LCBwbGVhc2UgY29sbGVjdCB0aGUgdGltZXBpZWNlIHlvdSBsZWZ0IGluIHN0b3JhZ2UuIElmIHlvdSBmaW5kIHRoYXQgaXQgaXMgbm90IHlldCBkYXJrIG91dHNpZGUsIGRvIG5vdCBiZSBzdXJwcmlzZWQuIFRoZSBndWFyZCB3aWxsIG9ubHkgYXNrIHlvdSBvbmUgcXVlc3Rpb246IOKAnERpZCB5b3Ugc2xlZXAgd2VsbD/igJ0KClZJSUkuIFRoaXMgbm90aWNlIHRha2VzIGVmZmVjdCB3aGVuIHlvdSBvcGVuIGl0IGFuZCBleHBpcmVzIHdoZW4geW91IGNsb3NlIGl0LiBJZiB5b3UgcmVhZCBpdCBvdmVyIGFuZCBvdmVyLCB5b3Ugd2lsbCBiZSBkZWVtZWQgdG8gaGF2ZSB2b2x1bnRhcmlseSBleHRlbmRlZCB5b3VyIHN0YXkuCgooTnVyc2Vz4oCZIEhhbmRvdmVyIExvZyDCtyBFeGNlcnB0KQoKV2FyZCA3NzcgcGF0aWVudCBhc2tlZCB0aGUgZGF0ZSB0b2RheSBmb3IgdGhlIDQsMzMybmQgdGltZS4gQW5zd2VyZWQ6IFdlZG5lc2RheS4gUGF0aWVudCBleHByZXNzZWQgc2F0aXNmYWN0aW9uLgpBbHNvOiBCZWQgMTIgY29tcGxhaW5lZCBhZ2FpbiB0aGF0IHRoZSBjb3JyaWRvciBpcyB0b28gbG9uZy4gUmVwbHk6IHRoZSBjb3JyaWRvciBoYXMgbm90IGdyb3duIGxvbmdlcjsgaGUgaXMgd2Fsa2luZyB0b28gc2xvd2x5LgoKKFBhdGllbnTigJlzIE5vdGVzKQoKSSB3YXMgYWRtaXR0ZWQgb24gYSBXZWRuZXNkYXkuIEl0IGlzIFdlZG5lc2RheSBub3cgdG9vLgoKT24gdGhlIGZpcnN0IGRheSBJIGhhZCBhIGZpZ2h0IHdpdGggdGhlIGhlYWQgbnVyc2UgYmVjYXVzZSBzaGUgd291bGRu4oCZdCB0ZWxsIG1lIHdoYXQgZGF5IGl0IHdhcy4gT24gdGhlIHNlY29uZCBkYXkgd2UgZm91Z2h0IGFnYWluIGJlY2F1c2UgSSBmb3VuZCBvdXQgc2hlIHdhcyByaWdodC4gT24gdGhlIHRoaXJkIGRheSBJIHN0b3BwZWQgZmlnaHRpbmcuIEkgd2Fsa2VkIHRoZSBjb3JyaWRvciBiYWNrIGFuZCBmb3J0aCBmb3VyIHRob3VzYW5kIHRpbWVzIGFuZCBnYXZlIGV2ZXJ5IGRvb3IgYSBuYW1lLiBCeSB0aGUgc2V2ZW4tdGhvdXNhbmR0aCB0aW1lLCB0aGUgZG9vcnMgaGFkIHN0YXJ0ZWQgYW5zd2VyaW5nIG1lLgoKWWVzdGVyZGF5IGEgbmV3IHBhdGllbnQgYXJyaXZlZC4gVGhlIG1vbWVudCBoZSBzdGVwcGVkIGluIGhlIHNob3V0ZWQsIOKAnFdoYXTigJlzIHRha2luZyB0aGlzIGRhbW4gZGlubmVyIHNvIGxvbmc/4oCdIFRoZSBudXJzZSByYW4gcGFzdCBhbmQgY2FsbGVkIGJhY2sgb3ZlciBoZXIgc2hvdWxkZXIsIOKAnFNvb24hIEp1c3Qgd2FpdCBhbm90aGVyIGhhbGYgeWVhciHigJ0KCkkgbG9va2VkIG91dCB0aGUgd2luZG93LiBUaGUgc3VuIGhhZCBub3QgZ29uZSBkb3duIHlldC4KClRvZGF5IHRoZSBkb2N0b3IgY2FtZSByb3VuZCBhbmQgc2FpZCBJIGNvdWxkIGJlIGRpc2NoYXJnZWQuIEkgYXNrZWQsIOKAnEhvdyBsb25nIGhhdmUgSSBiZWVuIGhlcmU/4oCdIEhlIHNhaWQsIOKAnExlc3MgdGhhbiBhIGRheS4gR29vZCByZWNvdmVyeS7igJ0KCkkgY29sbGVjdGVkIG15IHdhdGNoIGFuZCB3YWxrZWQgb3V0IHRoZSBtYWluIGdhdGUuIFRoZSBicmVha2Zhc3Qgc3RhbGxzIHdlcmUganVzdCBzZXR0aW5nIHVwLiBUaGUgc295IG1pbGsgbGFkeSBhc2tlZCwg4oCcSG93IGNvbWUgeW914oCZcmUgdXAgc28gZWFybHkgdG9kYXk/4oCdCgpJIHNhaWQsIOKAnEkgaGFkIGEgbG9uZyBzbGVlcC7igJ0K
+# Wangsende Admission Notice
+
+Wangsende Psychiatric Hospital · Admission Notice
+(In cooperation with T Company · For Ward 777 only)
+
+I. This hospital has been renovated by T Company: the corridors are longer than the outside, and there are more wards than corridors. Please do not count the rooms. If you reach room 777 and there is still no end, that is normal. If after 777 you find yourself back at 001, that is also normal. Please keep counting.
+
+II. Time here runs in the opposite direction to the outside. You may spend ten thousand years inside while about half a day passes outside. Our clocks run at normal speed; one second is one second. If you find that slow, that is your own affair. Visiting hours are nine to nine-oh-one every morning. Please begin queueing an hour in advance. If you have waited a long time and still have not been seen, do not worry: your family is simply still looking for a parking space.
+
+III. Suicide is strictly forbidden in this hospital. If you truly cannot hold on, please press the call bell by your bed. A nurse will come and check the time with you. Usually, once the time is checked, you will discover that only three days have passed.
+
+IV. By the rules, killing is strictly forbidden except during the Human Selection. If you have a disagreement with a fellow patient, please write it down on paper and put it in the suggestion box. The suggestion box is emptied once every Friday—by the hospital’s reckoning.
+
+V. If you meet someone in the corridor who is exactly like you, please each give way. That is yesterday’s you. They are usually politer than you.
+
+VI. Three meals a day. Breakfast may last up to forty years. Please eat it while it is hot.
+
+VII. Discharge requires the signature of your attending physician. On your way out, please collect the timepiece you left in storage. If you find that it is not yet dark outside, do not be surprised. The guard will only ask you one question: “Did you sleep well?”
+
+VIII. This notice takes effect when you open it and expires when you close it. If you read it over and over, you will be deemed to have voluntarily extended your stay.
+
+(Nurses’ Handover Log · Excerpt)
+
+Ward 777 patient asked the date today for the 4,332nd time. Answered: Wednesday. Patient expressed satisfaction.
+Also: Bed 12 complained again that the corridor is too long. Reply: the corridor has not grown longer; he is walking too slowly.
+
+(Patient’s Notes)
+
+I was admitted on a Wednesday. It is Wednesday now too.
+
+On the first day I had a fight with the head nurse because she wouldn’t tell me what day it was. On the second day we fought again because I found out she was right. On the third day I stopped fighting. I walked the corridor back and forth four thousand times and gave every door a name. By the seven-thousandth time, the doors had started answering me.
+
+Yesterday a new patient arrived. The moment he stepped in he shouted, “What’s taking this damn dinner so long?” The nurse ran past and called back over her shoulder, “Soon! Just wait another half year!”
+
+I looked out the window. The sun had not gone down yet.
+
+Today the doctor came round and said I could be discharged. I asked, “How long have I been here?” He said, “Less than a day. Good recovery.”
+
+I collected my watch and walked out the main gate. The breakfast stalls were just setting up. The soy milk lady asked, “How come you’re up so early today?”
+
+I said, “I had a long sleep.”

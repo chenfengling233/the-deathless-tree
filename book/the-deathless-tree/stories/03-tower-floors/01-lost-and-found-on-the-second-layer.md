@@ -1,1 +1,57 @@
-IyBMb3N0IGFuZCBGb3VuZCBvbiB0aGUgU2Vjb25kIExheWVyCgpBYm92ZSB0aGUgRnJvbnQgSGFsbCBpcyB0aGUgU2Vjb25kIExheWVyLiBUaGUgc3RhaXJzIGRvbid0IG9mdGVuIGdvIHRoZXJlLCBzbyB0aGUgc2Vjb25kIGZsb29yIGlzIGFsbCB0aGUgcXVpZXRlci4gQW4gb2xkIHdvb2RlbiBzaWduIGhhbmdzIG9uIHRoZSBkb29yOiBMb3N0IGFuZCBGb3VuZC4KCkFueXRoaW5nIGRyb3BwZWQgYXQgYSBkb29yd2F5LCB0aGUgd2luZCBjYXJyaWVzIGhlcmUuIFRoZSBrZWVwZXIgaXMgVW5jbGUgWXXigJRZdSBhcyBpbiDigJxsZWZ0IG92ZXIu4oCdIEhlIHNheXMgaXQncyBhIGdvb2QgbmFtZTogaGUgY29sbGVjdHMgd2hhdCBvdGhlcnMgaGF2ZSBsZWZ0IGJlaGluZC4KCkJlaGluZCB0aGUgY291bnRlciB0aGUgc2hlbHZlcyBydW4gb3V0IG9mIHNpZ2h0OiBzZXZlbiB0aG91c2FuZCB0d28gaHVuZHJlZCB1bWJyZWxsYXMsIHRocmVlIGh1bmRyZWQgbGVmdCBlYXJyaW5ncywgZm91ciBjYWJpbmV0cyBvZiB1bmZpbmlzaGVkIHNlbnRlbmNlcywgdHdvIGRyYXdlcnMgb2YgbmFtZXMgdGhhdCBzdG9wcGVkIGhhbGZ3YXksIGFuZCBhIHdob2xlIHJvdyBvZiDigJx0aHJlZSB0byBmb3VyIGluIHRoZSBhZnRlcm5vb24u4oCdCgpXaGVuIEkgaGFkIHNwYXJlIHRpbWUgSSdkIGdvIHVwIGFuZCBkdXN0IGZvciBoaW0uIFdoZW4gSSByZWFjaGVkIHRoZSByb3cgb2YgaG91cnMsIHRoZSBkdXN0IHdhcyBnb2xk4oCUaXQgcm9zZSBhbmQgZHJpZnRlZCBsaWtlIGFmdGVybm9vbnMgdGhhdCBoYWRuJ3QgZmluaXNoZWQgZGlzcGVyc2luZy4KCuKAnFBlb3BsZSBsb3NlIGhvdXJzLCB0b28/4oCdCgrigJxQbGVudHks4oCdIHNhaWQgVW5jbGUgWXUuIOKAnFRob3NlIHdobyBsb3NlIGFuIGFmdGVybm9vbiBtb3N0bHkgc2xlcHQgdGhyb3VnaCBpdC4gVGhvc2Ugd2hvIGxvc2UgYW4gZXZlbmluZyBtb3N0bHkgY2FuJ3QgYmVhciB0byBzbGVlcC7igJ0KCuKAnEFuZCBpZiBub2JvZHkgY29tZXMgdG8gY2xhaW0gdGhlbT/igJ0KCuKAnFRoZXkgd2FpdC4gVW50aWwgc29tZW9uZSByZW1lbWJlcnMgdGhlbS7igJ0KCk9uZSBkYXkgYSBtYW4gY2FtZSBpbiwgaGlzIHN0YWZmIGJhZGdlIHN0aWxsIGNsaXBwZWQgdG8gaGlzIHN1aXQsIGFuZCBzdG9vZCBhdCB0aGUgY291bnRlciBmb3IgYSBsb25nIHdoaWxlOiDigJxJIGxvc3QgYW4gYWZ0ZXJub29uLuKAnQoK4oCcV2hpY2ggZGF5P+KAnQoK4oCcVGhlIGZvdXJ0ZWVudGggb2YgbGFzdCBtb250aC4gVGhyZWUgdG8gZml2ZS4gSSBwcm9taXNlZCB0byB0YWtlIG15IGRhdWdodGVyIGtpdGUtZmx5aW5nLuKAnQoKVW5jbGUgWXUgbGVhZmVkIHRocm91Z2ggdGhlIGxlZGdlci4g4oCcVGhlIGZvdXJ0ZWVudGgsIHRocmVlIHRvIGZpdmUuLi4gdHdvIG9mIHRoZW0uIE9uZSBpcyBzaWduZWQg4oCYU2xlcHQgVGhyb3VnaCBJdC7igJkgT25lIGlzIHNpZ25lZCDigJhZZWxsb3cgUmFpbmNvYXQu4oCZ4oCdCgrigJxZZWxsb3cgUmFpbmNvYXQu4oCdCgrigJxZb3UgY2FuJ3QgY2xhaW0gdGhhdCBvbmUu4oCdCgrigJxJJ20gaGVyIGZhdGhlci7igJ0KCuKAnE5vdCBldmVuIGZhdGhlcnMuIFRoaXMgb2ZmaWNlIHJlY29nbml6ZXMgb25seSB0aGUgb25lIHdobyBsb3N0IGl0LuKAnQoKVW5jbGUgWXUgbGlmdGVkIGEgdmVyeSBsaWdodCBjYXJkYm9hcmQgYm94IGRvd24gZnJvbSB0aGUgc2hlbGYgYW5kIG9wZW5lZCB0aGUgbGlkIGEgY3JhY2suIFRoZSBtYW4gbGVhbmVkIGluLCBsb29rZWQsIGFuZCBzYWlkIG5vdGhpbmcuIFRoZXJlIHdhcyBub3RoaW5nIGVsc2UgaW5zaWRl4oCUb25seSBhIGxpdHRsZSBzdG9vbCwgYSBwYWlyIG9mIHNtYWxsIHJhaW4gYm9vdHMsIGFuZCB0aGUgcmFpbiBvdXRzaWRlIHRoZSBkb29yIHRoYXQgd291bGQgbm90IHN0b3AgZmFsbGluZy4KCuKAnEhvdyBsb25nIGRpZCBzaGUgc2l0IGF0IHRoZSBkb29yP+KAnQoK4oCcRnJvbSB0aHJlZSBvJ2Nsb2NrIHRpbGwgZGFyayzigJ0gc2FpZCBVbmNsZSBZdS4g4oCcU2hlIHdvdWxkbid0IGV2ZW4gdGFrZSB0aGUgcmFpbmNvYXQgb2ZmLiBBc2tlZCB3aG8gc2hlIHdhcyB3YWl0aW5nIGZvciwgc2hlIHNhaWQ6IOKAmE15IGRhZCBzYWlkIGhlJ2QgZ28gZXZlbiBpZiBpdCByYWluZWQu4oCZ4oCdCgpUaGUgbWFuIHRvb2sgb2ZmIGhpcyBiYWRnZSBhbmQgY2xvc2VkIGhpcyBmaXN0IGFyb3VuZCBpdC4KCuKAnFRoYXQg4oCYU2xlcHQgVGhyb3VnaCBJdOKAmSBvbmUs4oCdIFVuY2xlIFl1IGplcmtlZCBoaXMgY2hpbiB0b3dhcmQgdGhlIGNvcm5lciwg4oCceW91IHNpZ24gZm9yIGl0IGFuZCBpdCdzIHlvdXJzLiBTbGVwdCBsaWtlIGEgbG9nLiBTbm9yZWQsIHRvby7igJ0KClRoZSBtYW4gZGlkbid0IHNpZ24uIEhlIHR1cm5lZCBhbmQgd2VudCBkb3duc3RhaXJzLiBVbmNsZSBZdSBjYWxsZWQgYWZ0ZXIgaGltOiDigJxHbyBob21lIGFuZCBsZWF2ZSB0aGUgZG9vciBvcGVuLiBUaGluZ3MgbGlrZSB0aGlzIGtub3cgdGhlIHdheS7igJ0KCuKAnFNoZSdzIG9ubHkgZWlnaHQs4oCdIHRoZSBtYW4gc2FpZCwgc3RvcHBpbmcuIOKAnFdoZW4gc2hlJ3MgZ3Jvd27igJR3aWxsIHNoZSBzdGlsbCB3YW50IGl0P+KAnQoK4oCcVGhhdCdzIHdoeSBpdCBnb2VzIG9uIHRoZSBib3R0b20gc2hlbGYu4oCdIFVuY2xlIFl1IHNldCB0aGUgYm94IHN0cmFpZ2h0LCBsYWJlbCBmYWNpbmcgb3V0LiDigJxUaGUgZGF5IHNoZSBjb21lcyB1cHN0YWlycywgc2hlJ2xsIHNwb3QgaXQgYXQgYSBnbGFuY2Uu4oCdCgpUaGF0IG5pZ2h0IHdoZW4gSSB0dXJuZWQgb2ZmIHRoZSBsaWdodHMsIEkgaGVhcmQgYSBydXN0bGluZyBvbiB0aGUgc2Vjb25kIGZsb29yLiBJIHdlbnQgdXAgdG8gbG9vay4gVGhlIGxpZCBvZiB0aGUgYm94IGhhZCBiZWVuIHB1c2hlZCBvcGVuIGEgY3JhY2s7IGl0IHdhcyBlbXB0eSwgb25seSBhIGxpdHRsZSBkYW1wbmVzcyBsZWZ0IGluc2lkZS4KCkVhcmx5IG5leHQgbW9ybmluZywgVW5jbGUgWXUgd2FzIHR1cm5pbmcgdGhlIHBhZ2VzIG9mIHRoZSBsZWRnZXIuIOKAnFNvbWVvbmUgY2FtZSB0byBjbGFpbSBpdCBsYXN0IG5pZ2h0LuKAnQoK4oCcV2hvP+KAnQoK4oCcRGlkbid0IGFzay4gQXNrZWQgaGVyIHRvIHNpZ27igJRzaGUgZHJldyBhIGxpdHRsZSByYWluIGJvb3Qu4oCdCg==
+# Lost and Found on the Second Layer
+
+Above the Front Hall is the Second Layer. The stairs don't often go there, so the second floor is all the quieter. An old wooden sign hangs on the door: Lost and Found.
+
+Anything dropped at a doorway, the wind carries here. The keeper is Uncle Yu—Yu as in “left over.” He says it's a good name: he collects what others have left behind.
+
+Behind the counter the shelves run out of sight: seven thousand two hundred umbrellas, three hundred left earrings, four cabinets of unfinished sentences, two drawers of names that stopped halfway, and a whole row of “three to four in the afternoon.”
+
+When I had spare time I'd go up and dust for him. When I reached the row of hours, the dust was gold—it rose and drifted like afternoons that hadn't finished dispersing.
+
+“People lose hours, too?”
+
+“Plenty,” said Uncle Yu. “Those who lose an afternoon mostly slept through it. Those who lose an evening mostly can't bear to sleep.”
+
+“And if nobody comes to claim them?”
+
+“They wait. Until someone remembers them.”
+
+One day a man came in, his staff badge still clipped to his suit, and stood at the counter for a long while: “I lost an afternoon.”
+
+“Which day?”
+
+“The fourteenth of last month. Three to five. I promised to take my daughter kite-flying.”
+
+Uncle Yu leafed through the ledger. “The fourteenth, three to five... two of them. One is signed ‘Slept Through It.’ One is signed ‘Yellow Raincoat.’”
+
+“Yellow Raincoat.”
+
+“You can't claim that one.”
+
+“I'm her father.”
+
+“Not even fathers. This office recognizes only the one who lost it.”
+
+Uncle Yu lifted a very light cardboard box down from the shelf and opened the lid a crack. The man leaned in, looked, and said nothing. There was nothing else inside—only a little stool, a pair of small rain boots, and the rain outside the door that would not stop falling.
+
+“How long did she sit at the door?”
+
+“From three o'clock till dark,” said Uncle Yu. “She wouldn't even take the raincoat off. Asked who she was waiting for, she said: ‘My dad said he'd go even if it rained.’”
+
+The man took off his badge and closed his fist around it.
+
+“That ‘Slept Through It’ one,” Uncle Yu jerked his chin toward the corner, “you sign for it and it's yours. Slept like a log. Snored, too.”
+
+The man didn't sign. He turned and went downstairs. Uncle Yu called after him: “Go home and leave the door open. Things like this know the way.”
+
+“She's only eight,” the man said, stopping. “When she's grown—will she still want it?”
+
+“That's why it goes on the bottom shelf.” Uncle Yu set the box straight, label facing out. “The day she comes upstairs, she'll spot it at a glance.”
+
+That night when I turned off the lights, I heard a rustling on the second floor. I went up to look. The lid of the box had been pushed open a crack; it was empty, only a little dampness left inside.
+
+Early next morning, Uncle Yu was turning the pages of the ledger. “Someone came to claim it last night.”
+
+“Who?”
+
+“Didn't ask. Asked her to sign—she drew a little rain boot.”

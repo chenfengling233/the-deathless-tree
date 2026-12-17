@@ -1,1 +1,34 @@
-IyBUaGUgTWFnaWMgV29ybGQKCihUaGUgRGVhdGhsZXNzIFRyZWUgwrcgQXBwZW5kaXgpCgpUaGUgTWFnaWMgV29ybGQgaXMgYSBzZXBhcmF0ZSBpbnN0YWxsbWVudCwgaW5kZXBlbmRlbnQgb2YgKlRoZSBEZWF0aGxlc3MgVHJlZSogYW5kICpTYW5kY2FzdGxlKiwgYW5kIHNlcnZlcyBhcyBhbiBhcHBlbmRpeCB0byAqVGhlIERlYXRobGVzcyBUcmVlKi4gSXRzIGhpc3RvcnkgaXMgZml4ZWQgYW5kIG9uZS1kaXJlY3Rpb25hbDsgdGhhdCBpcyB3aHkgcGVvcGxlIGZyb20gdGhlIE1hZ2ljIFdvcmxkIGFwcGVhciBpbiAqU2FuZGNhc3RsZSosIGJ1dCB0aGVyZSBhcmUgbm8gTWFnaWMgV29ybGQgc3RvcmllcyBpbiBpdC4KCiMjIFRoZSBCYXNpYyBGcmFtZXdvcmsKCi0gVGhlIHBlb3BsZSBoZXJlIGxpdmUgaW4gYSB3b3JsZCBhdCBhIG1lZGlldmFsIGxldmVsIG9mIHRlY2hub2xvZ3kuCi0gQSB3b3JsZCBsaW5rZWQgYnkgYSBncmVhdCBkb29yIGF0IHRoZSB2ZXJ5IGJvdHRvbSBvZiBCYWJlbCBUb3dlci4KLSBOb3QgdGhhdCB0aGV5IGRpZCBub3Qgd2lzaCB0byBkZXZlbG9wIHRlY2hub2xvZ3nigJRtYWdpYyBzaW1wbHkgdG9vayBpdHMgcGxhY2UuCi0gVGhlIEZpcnN0IFdpdGNoIGNvbXBvc2VkIGFsbCBtYWdpYywgYW5kIHRoZSBUd2VsdmUgQmVsaWV2ZXJzIHNwcmVhZCBpdHMgbXlzdGVyaWVzLgotIFRoZSBGaXJzdCBXaXRjaCBpcyBhZ2VsZXNzIGFuZCBkZWF0aGxlc3MsIHlldCBubyBvbmUga25vd3MgaG93IG1hbnkgb2YgdGhlIFR3ZWx2ZSBCZWxpZXZlcnMgYXJlIHN0aWxsIGFsaXZlLgotIEFuIGV0ZXJuYWwgd29ybGQgdGhhdCBjYW4gaG9sZCBldmVyeW9uZSBmcm9tIHRoZSBGaXJzdCBMYXllciwgYnV0IHdoZXJlIG5vIG9uZSBjYW4gc3RheSBmb3IgbG9uZy4gTW9zdCBvdXRzaWRlcnMgd2hvIGVudGVyIGNhbiByZW1haW4gb25seSB0d2VsdmUgbW9udGhzLCBsaWtlIGEgZGl2ZXIgd2hvIGNhbm5vdCBzdGF5IHRvbyBsb25nIGluIGRlZXAgd2F0ZXIuCgpUaGUgRmlyc3QgV2l0Y2gncyBuYW1lIGlzICoqWWUgTGlsaSoqLgoKIyMgU3RvcmllcwoKLSBbVGhlIE1hZ2ljLVdyaXRlcl0oMDEtdGhlLW1hZ2ljLXdyaXRlci5tZCkKLSBbVGhlIERvY3RvcidzIERpYXJ5XSgwMi10aGUtZG9jdG9ycy1kaWFyeS5tZCkKLSBbVGhlIEFwb3N0bGVdKDAzLXRoZS1hcG9zdGxlLm1kKQotIFtUaGUgRG9jdG9yXSgwNC10aGUtZG9jdG9yLm1kKQoKIyMgQ2hyb25pY2xlIGFuZCBTdHJ1Y3R1cmUKCi0gW0Nocm9uaWNsZSBvZiB0aGUgTWFnaWMgV29ybGRdKDA1LWNocm9uaWNsZS1vZi10aGUtbWFnaWMtd29ybGQubWQpCi0gW1RoZSBTdHJ1Y3R1cmUgb2YgTWFnaWMgU2NpZW5jZV0oMDYtdGhlLXN0cnVjdHVyZS1vZi1tYWdpYy1zY2llbmNlLm1kKQoKQW5kIHdpdGggdGhhdCwgKlRoZSBEZWF0aGxlc3MgVHJlZSogwrcgQXBwZW5kaXggwrcgVGhlIE1hZ2ljIFdvcmxkIGlzIGNvbXBsZXRlLgoKLS0tCgpFZGl0b3IncyBub3RlOiBUaGUg4oCcQWNhZGVteeKAnSBpbiB0aGUgTWFnaWMgV29ybGQgYW5kIERCIEFjYWRlbXkgb24gdGhlIEZpcnN0IExheWVyIGFyZSB0d28gc2VwYXJhdGUgYWNhZGVtaWVzLiBUaGUgd2l0Y2ggc3RvcmllcyB3ZXJlIGNvbXBpbGVkIGZyb20gdGhlIGluaXRpYXRvcidzIG9yaWdpbmFsIG1hbnVzY3JpcHQgYW5kIGFyZSBrZXB0IGFzIHRoZXkgd2VyZSB3cml0dGVuLgo=
+# The Magic World
+
+(The Deathless Tree · Appendix)
+
+The Magic World is a separate installment, independent of *The Deathless Tree* and *Sandcastle*, and serves as an appendix to *The Deathless Tree*. Its history is fixed and one-directional; that is why people from the Magic World appear in *Sandcastle*, but there are no Magic World stories in it.
+
+## The Basic Framework
+
+- The people here live in a world at a medieval level of technology.
+- A world linked by a great door at the very bottom of Babel Tower.
+- Not that they did not wish to develop technology—magic simply took its place.
+- The First Witch composed all magic, and the Twelve Believers spread its mysteries.
+- The First Witch is ageless and deathless, yet no one knows how many of the Twelve Believers are still alive.
+- An eternal world that can hold everyone from the First Layer, but where no one can stay for long. Most outsiders who enter can remain only twelve months, like a diver who cannot stay too long in deep water.
+
+The First Witch's name is **Ye Lili**.
+
+## Stories
+
+- [The Magic-Writer](01-the-magic-writer.md)
+- [The Doctor's Diary](02-the-doctors-diary.md)
+- [The Apostle](03-the-apostle.md)
+- [The Doctor](04-the-doctor.md)
+
+## Chronicle and Structure
+
+- [Chronicle of the Magic World](05-chronicle-of-the-magic-world.md)
+- [The Structure of Magic Science](06-the-structure-of-magic-science.md)
+
+And with that, *The Deathless Tree* · Appendix · The Magic World is complete.
+
+---
+
+Editor's note: The “Academy” in the Magic World and DB Academy on the First Layer are two separate academies. The witch stories were compiled from the initiator's original manuscript and are kept as they were written.

@@ -1,1 +1,61 @@
-IyBUaGUgRG9vci1UZXN0ZXIKCk9uIHRoZSBTZWNvbmQgTGF5ZXIgaW5zaWRlIHRoZSB0b3dlciwgYXQgdGhlIHR1cm4gb2YgdGhlIHN0YWlycywgc3RhbmRzIGFuIG9sZCB0YWJsZS4gQmVoaW5kIGl0IHNpdHMgYSB3b21hbiwgYSBmZXcgYml0cyBvZiBncmFzcyBjbGluZ2luZyB0byB0aGUgY3VmZnMgb2YgaGVyIGdyYXkgY29hdCwgYSB0aW4gYm94IGJlZm9yZSBoZXIgYW5kIGEgd29vZGVuIHNpZ246CgrigJxEb29yLXRlc3RpbmcuIFRocmVlIGNvaW5zIGEgdGltZS4gSWYgaXQncyB3cm9uZywgbm8gY2hhcmdlLuKAnQoKSSB3cm90ZSB0aGUgc2lnbiBmb3IgaGVyLiDigJxFdmVyIGJlZW4gcmlnaHQ/4oCdIEkgYXNrZWQuCgrigJxUaHJlZSBvciBmb3VyIHRpbWVzIGluIHRlbizigJ0gc2hlIHNhaWQuIOKAnFRoZSBvdGhlciBzaXggb3Igc2V2ZW4gYXJlIGFsc28gY292ZXJlZCBieSDigJhwb3NzaWJseS7igJkgU28gSSd2ZSBuZXZlciBoYWQgdG8gcmVmdW5kIGEgY29pbi7igJ0KCkhlciBuYW1lIHdhcyBaaHUgV3VwaW5nLCBhbmQgc2hlIGhhZCBjb21lIGZyb20gdGhlIG90aGVyIHNpZGUgb2YgdGhlIGZpcnN0IGRvb3IuIERvb3ItdGVzdGluZyB3YXMgbm8gZ3JlYXQgYnJhbmNoIG9mIGxlYXJuaW5nIGluIHRoZSBNYWdpYyBXb3JsZDogYmVmb3JlIHNldHRpbmcgb3V0IG9uIGEgam91cm5leSwgcGVvcGxlIGxpa2VkIHRvIHRlc3Qgd2hldGhlciB0aGVyZSB3YXMgYSByaXZlciBiZWhpbmQgdGhlIGRvb3Igb3IgYSBiZWFyLiBaaHUgV3VwaW5nIGxlYXJuZWQgdGhlIHRyYWRlLCBjYW1lIGludG8gdGhlIHRvd2VyIHdpdGggYSBib3ggb2YgZG9vci1zbGl0IGdyYXNzIG9uIGhlciBiYWNrLCB0b29rIG9uZSBsb29rLCBzYXcgbW9yZSBkb29ycyBoZXJlIHRoYW4gaW4gYWxsIHRoZSBNYWdpYyBXb3JsZCBwdXQgdG9nZXRoZXIsIGFuZCBzYXQgZG93bi4KCuKAnEhvdyBkb2VzIGl0IHdvcms/4oCdCgrigJxBIHBpbmNoIG9mIGRvb3Itc2xpdCBncmFzcywgYSBzdGljayBvZiBhc2tpbmcgaW5jZW5zZS7igJ0gU2hlIHBpbmNoZWQgdXAgYSBsaXR0bGUgZ3JheS1ncmVlbiBmdXp6IGFuZCBzY2F0dGVyZWQgaXQgYWxvbmcgdGhlIHRocmVzaG9sZC4g4oCcVGhlIGdyYXNzIGdyb3dzIGluIGFsb25nIHRoZSBkb29yIHNsaXQuIEV2ZXJ5IGZsb3dlciB0aGF0IG9wZW5zIGlzIG9uZSBwb3NzaWJpbGl0eS4gVGhlIG9uZXMgdGhhdCBibG9vbSB5b3Ugc21lbGw7IHRoZSBvbmVzIHRoYXQgZG9uJ3QsIHlvdSBsaXN0ZW4gdG8u4oCdCgrigJxJcyB3aGF0IHlvdSB0ZXN0IGFsd2F5cyByaWdodD/igJ0KCuKAnERvb3ItdGVzdGluZyBjYW4gb25seSB0ZXN0IOKAmHBvc3NpYmx5LuKAmeKAnSBTaGUgbGl0IHRoZSBpbmNlbnNlLiDigJxUaGVyZSdzIG5ldmVyIGFueSDigJhjZXJ0YWlubHnigJkgYmVoaW5kIGEgZG9vciBpbiB0aGUgZmlyc3QgcGxhY2Uu4oCdCgpKdXN0IHRoZW4gYSBtYW4gY2FtZSB1cCBjbHV0Y2hpbmcgYW4gb2xkIGx1bmNoIHRpbi4gSGUgc2V0IHRocmVlIGNvaW5zIG9uIHRoZSB0YWJsZSBhbmQgcG9pbnRlZCB0byBhIHNtYWxsIG5ldyBkb29yIHRoYXQgaGFkIGdyb3duIG91dCB1bmRlciB0aGUgc3RhaXJzOiDigJxUaGUgZGF5IGJlZm9yZSB5ZXN0ZXJkYXkgd2UgaGFkIGEgZmV3IHdvcmRzLCBhbmQgbXkgd2lmZSB0b29rIGhlciBiYWcgYW5kIHdlbnQgaW4gdGhyb3VnaCB0aGlzIGRvb3IuIFdoZXJlIGRvZXMgaXQgZ28/4oCdCgpaaHUgV3VwaW5nIHBpY2tlZCB1cCBzb21lIGdyYXNzIGFuZCBsaXQgdGhlIGluY2Vuc2UuIFdoZW4gdGhlIHN0aWNrIHdhcyBuZWFybHkgYnVybnQgZG93biwgdGhyZWUgdGhpbiB0ZW5kcmlscyBwdXNoZWQgb3V0IG9mIHRoZSBkb29yIHNsaXQ6IHR3byBpbiBmbG93ZXIsIG9uZSBzdGlsbCBzaHV0IGFuZCBob2xkaW5nIHVwIG9ubHkgYSBidWQuCgrigJxUaGUgd2hpdGUgb25lOiBzbWVsbHMgbGlrZSBhIGdyYWluLWRyeWluZyB5YXJkLiBUaGUgc3VuJ3MganVzdCByaWdodC7igJ0KCuKAnFRoZSB5ZWxsb3cgb25lOiBzbWVsbHMgbGlrZSBzdGV3ZWQgbWVhdC4gVGhlIHBvdCBoYXNuJ3QgYmVlbiBzYWx0ZWQgeWV0LuKAnQoK4oCcVGhpcyBvbmUgdGhhdCBoYXNuJ3Qgb3BlbmVk4oCUbGV0IG1lIGxpc3Rlbi7igJ0gU2hlIHB1dCBoZXIgZWFyIHRvIGl0LiDigJxQb3NzaWJseSwgc29tZW9uZSBpcyBqdXN0IHNldHRpbmcgYSBib3dsIG9mIG5vb2RsZXMgb24gdGhlIHRhYmxlIGFuZCB0dXJuaW5nIHRvIHRlbGwgeW91IHRvIHdhc2ggeW91ciBoYW5kcy7igJ0KClRoZSBtYW4gc3F1YXR0ZWQgZG93biBhbmQgc3RheWVkIHNpbGVudCBmb3IgYSB3aGlsZTog4oCcSXMgc2hlIGluIHRoZXJlP+KAnQoK4oCcUG9zc2libHkuIFBvc3NpYmx5IG5vdC7igJ0KCuKAnEdpdmUgbWUgYSBzdHJhaWdodCBhbnN3ZXIu4oCdCgrigJxJIGNhbid0LuKAnSBaaHUgV3VwaW5nIHB1c2hlZCB0aGUgdGhyZWUgY29pbnMgYmFjay4g4oCcSWYgeW91IHdhbnQgYSBzdHJhaWdodCBhbnN3ZXIsIHRoZXJlJ3MgdGhlIGZvdXJ0aCBkb29yIGluIHRoZSBGcm9udCBIYWxsOyB0aGF0IG9uZSBsb29rcyBpbnRvIHdoYXQgaGFzIGFscmVhZHkgaGFwcGVuZWQuIEhlcmUsIEkgc2VsbCBvbmx5IHdoYXQgaGFzbid0IGhhcHBlbmVkIHlldC7igJ0KClRoZSBtYW4gbGVmdCB0aGUgbHVuY2ggdGluIG9uIHRoZSB0aHJlc2hvbGQgYW5kIHdhbGtlZCBvZmYuIFpodSBXdXBpbmcgZGlkbid0IGNhbGwgaGltIGJhY2suIFRoZSB0aW4gbGF5IG9wZW47IGl0IHdhcyBlbXB0eS4KClRoZSBuZXh0IGRheSBoZSBjYW1lIGFnYWluIGFuZCBzZXQgdGhyZWUgY29pbnMgb24gdGhlIHRhYmxlOiDigJxUZXN0IGl0IGFnYWluLuKAnQoK4oCcVGVzdGVkIGl0IHllc3RlcmRheS7igJ0KCuKAnFllc3RlcmRheSBJIGRpZG4ndCBnZXQgYSBzdHJhaWdodCBhbnN3ZXIu4oCdCgrigJxBc2sgYXMgbWFueSB0aW1lcyBhcyB5b3UgbGlrZSwgaXQncyDigJhwb3NzaWJseeKAmSBldmVyeSB0aW1lLuKAnSBaaHUgV3VwaW5nIHB1c2hlZCB0aGUgY29pbnMgYmFjay4g4oCcR28gaG9tZS4gSWYgc2hlIGNvbWVzIGJhY2ssIHlvdSdsbCBoYXZlIHNhdmVkIHlvdXJzZWxmIHRocmVlIGNvaW5zLuKAnQoKVGhlIG1hbiBzdG9vZCBmb3IgYSBtb21lbnQsIHBpY2tlZCB1cCBoaXMgbHVuY2ggdGluLCBhbmQgbGVmdC4gQXQgdGhlIHN0YWlyaGVhZCBoZSB0dXJuZWQgYW5kIGFza2VkOiDigJxBbmQgaWYgSSBjb21lIGFnYWluIHRvbW9ycm93P+KAnQoK4oCcUG9zc2libHkgc3RpbGwgb3Blbi7igJ0KCuKAnFlvdSBzZWUs4oCdIFpodSBXdXBpbmcgc2FpZCB0byBtZSwgYmxvd2luZyBvbiB0aGUgaW5jZW5zZSBhc2gsIOKAnHdoYXQgaGUncyBidXlpbmcgaXNuJ3QgYSBzdHJhaWdodCBhbnN3ZXIuIEhlJ3MgYnV5aW5nIOKAmHBvc3NpYmx5LuKAmeKAnQoKSSB0dXJuZWQgdGhlIHdvb2RlbiBzaWduIG92ZXIuIFRoZXJlIHdhcyBhbm90aGVyIGxpbmUgb2Ygc21hbGwgcHJpbnQgb24gdGhlIGJhY2s6CgrigJxEb24ndCBwdXNoIHRoZSBkb29yLiBEb24ndCBjaG9vc2UgZm9yIHBlb3BsZS4gRG9uJ3Qgc2F5IOKAmGNlcnRhaW5seS7igJkgRG9uJ3QgdGVzdCB5b3VyIG93biBkb29yLuKAnQoK4oCcQW5kIGlmIGEgY3VzdG9tZXIgaW5zaXN0cyBvbiDigJhjZXJ0YWlubHnigJk/4oCdCgrigJxSZWZ1bmQuIEFsbCB0aHJlZSBjb2lucy7igJ0K
+# The Door-Tester
+
+On the Second Layer inside the tower, at the turn of the stairs, stands an old table. Behind it sits a woman, a few bits of grass clinging to the cuffs of her gray coat, a tin box before her and a wooden sign:
+
+“Door-testing. Three coins a time. If it's wrong, no charge.”
+
+I wrote the sign for her. “Ever been right?” I asked.
+
+“Three or four times in ten,” she said. “The other six or seven are also covered by ‘possibly.’ So I've never had to refund a coin.”
+
+Her name was Zhu Wuping, and she had come from the other side of the first door. Door-testing was no great branch of learning in the Magic World: before setting out on a journey, people liked to test whether there was a river behind the door or a bear. Zhu Wuping learned the trade, came into the tower with a box of door-slit grass on her back, took one look, saw more doors here than in all the Magic World put together, and sat down.
+
+“How does it work?”
+
+“A pinch of door-slit grass, a stick of asking incense.” She pinched up a little gray-green fuzz and scattered it along the threshold. “The grass grows in along the door slit. Every flower that opens is one possibility. The ones that bloom you smell; the ones that don't, you listen to.”
+
+“Is what you test always right?”
+
+“Door-testing can only test ‘possibly.’” She lit the incense. “There's never any ‘certainly’ behind a door in the first place.”
+
+Just then a man came up clutching an old lunch tin. He set three coins on the table and pointed to a small new door that had grown out under the stairs: “The day before yesterday we had a few words, and my wife took her bag and went in through this door. Where does it go?”
+
+Zhu Wuping picked up some grass and lit the incense. When the stick was nearly burnt down, three thin tendrils pushed out of the door slit: two in flower, one still shut and holding up only a bud.
+
+“The white one: smells like a grain-drying yard. The sun's just right.”
+
+“The yellow one: smells like stewed meat. The pot hasn't been salted yet.”
+
+“This one that hasn't opened—let me listen.” She put her ear to it. “Possibly, someone is just setting a bowl of noodles on the table and turning to tell you to wash your hands.”
+
+The man squatted down and stayed silent for a while: “Is she in there?”
+
+“Possibly. Possibly not.”
+
+“Give me a straight answer.”
+
+“I can't.” Zhu Wuping pushed the three coins back. “If you want a straight answer, there's the fourth door in the Front Hall; that one looks into what has already happened. Here, I sell only what hasn't happened yet.”
+
+The man left the lunch tin on the threshold and walked off. Zhu Wuping didn't call him back. The tin lay open; it was empty.
+
+The next day he came again and set three coins on the table: “Test it again.”
+
+“Tested it yesterday.”
+
+“Yesterday I didn't get a straight answer.”
+
+“Ask as many times as you like, it's ‘possibly’ every time.” Zhu Wuping pushed the coins back. “Go home. If she comes back, you'll have saved yourself three coins.”
+
+The man stood for a moment, picked up his lunch tin, and left. At the stairhead he turned and asked: “And if I come again tomorrow?”
+
+“Possibly still open.”
+
+“You see,” Zhu Wuping said to me, blowing on the incense ash, “what he's buying isn't a straight answer. He's buying ‘possibly.’”
+
+I turned the wooden sign over. There was another line of small print on the back:
+
+“Don't push the door. Don't choose for people. Don't say ‘certainly.’ Don't test your own door.”
+
+“And if a customer insists on ‘certainly’?”
+
+“Refund. All three coins.”

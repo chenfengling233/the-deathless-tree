@@ -1,1 +1,45 @@
-IyBJZiBYaWFvbWFuIEhhZCBOZXZlciBCZWVuIElsbAoKVGhlIFRoaXJ0eS1Ud28tWWVhciBDaXR5LCBzZWNvbmQgcm91bmQuIEluIHRoZSB3aW50ZXIgd2hlbiBYaWFvbWFuIHdhcyB0d2VsdmUsIHNoZSBkaWQgbm90IGZhbGwgaWxsLgoKU2hlbiBZdWxhbiBkaWRuJ3QgYmVsaWV2ZSBpdC4gU2hlIGZlbHQgaGVyIGRhdWdodGVyJ3MgZm9yZWhlYWQ6IG5vdCBob3QuIFNoZSB0b2xkIGhlciB0byBjb3VnaCB0d2ljZTogbm8gY291Z2ggY2FtZS4gVGhlIG1lZGljaW5lIHBvdCwgdGhlIHF1aWx0LCB0aGUgdGlja2V0IHRvIENpdHkgR+KAlHNoZSBoYWQgZXZlcnl0aGluZyByZWFkeSwga2VwdCBpdCByZWFkeSBhbGwgdGhlIHdheSB0byBzcHJpbmcsIGFuZCBuZXZlciB1c2VkIGEgc2luZ2xlIHRoaW5nLiBYaWFvbWFuIGNhbWUgaW4gdGhyb3VnaCB0aGUgc25vdywgaGVyIGZhY2UgcmVkIHdpdGggY29sZDogTW9tLCBJJ20gbm90IHNpY2sgYWdhaW4uCgpUaGUgZG9jdG9yIHN0b3BwZWQgYnkgYW5kIGFza2VkOiBObyBtZWRpY2luZSB0aGlzIHllYXI/IFNoZSBzYWlkOiBOb3Qgc2ljay4gVGhlIGRvY3RvciBzYWlkOiBUaGF0J3MgZ29vZCB0byBoZWFyLgoKWGlhb21hbiBncmV3IHRvIHRoaXJ0ZWVuLCB0byBmb3VydGVlbiwgdG8gdGFsbGVyIHRoYW4gaGVyIG1vdGhlci4gU2hlIGZpbmlzaGVkIHNjaG9vbCwgYW5kIGxhdGVyIG1hcnJpZWQuIEF0IHRoZSB3ZWRkaW5nLCBYaWFvbWFuIGh1Z2dlZCBoZXIgYW5kIHNhaWQ6IE1vbSwgSSdtIGdvaW5nLgoKSW4gdGhpcyByb3VuZCwgc2hlIGdvdCB0aHJvdWdoIHRoaXJ0eSB5ZWFycyB3aXRob3V0IGV2ZXIgY2FsbGluZyB0aGUgZG9jdG9yLiBJdCB3YXMgc28gZ29vZCBpdCBkaWRuJ3Qgc2VlbSByZWFsLgoKVGhlIG5leHQgbW9ybmluZywgdGhlIGNhbGVuZGFyIHR1cm5lZCBiYWNrIHRvIHRoZSBmaXJzdCBkYXkgb2YgdGhlIGZpcnN0IHllYXIuIFNoZSBzaHVmZmxlZCBpbnRvIGhlciBzbGlwcGVycyBhbmQgd2Fsa2VkIHRvIHRoZSBtb3V0aCBvZiB0aGUgbGFuZS4gT2xkIENoZW4gd2FzIGNyb3VjaGVkIHRoZXJlIHNjcnViYmluZyBoaXMgYmljeWNsZS4gSGUgbG9va2VkIHVwIGFuZCBhc2tlZDogTWEnYW0sIHdobyBhcmUgeW91IGxvb2tpbmcgZm9yPyBTaGUgc2FpZDogWW91LgoKVGhpcyB0aW1lLCBzaGUgZGlkbid0IGdvIHRvIHRoZSBUaW1lIEF4aXMgQ29tcGFueSdzIG9mZmljZSwgYW5kIHNoZSBkaWRuJ3QgYXNrIGFib3V0IFdhbmdzZW5kZS4gTm8gaWxsbmVzcyBtZWFudCBubyBkZWF0aDsgbm8gZGVhdGggbWVhbnQgbm90aGluZyB0byBmb3JjZSBoZXIgdG8gZm9yZ2V0LgoKT24gdGhlIHRoaXJkIHJvdW5kLCBzaGUgaGFkIFhpYW9tYW4gbGVhcm4gcGFpbnRpbmcuIE9uIHRoZSBmb3VydGgsIG1lZGljaW5lLiBPbiB0aGUgZmlmdGgsIFhpYW9tYW4gbGVhcm5lZCBub3RoaW5nIGF0IGFsbCBhbmQgb25seSB3YW50ZWQgdG8gb3BlbiBhIGxpdHRsZSBzaG9wIGF0IHRoZSBtb3V0aCBvZiB0aGUgbGFuZS4gSW4gRGVjZW1iZXIgb2YgZXZlcnkgcm91bmQsIHNoZSBnb3QgdGhlIG1lZGljaW5lIHBvdCwgdGhlIHF1aWx0LCBhbmQgdGhlIHRpY2tldCB0byBDaXR5IEcgcmVhZHk7IGV2ZXJ5IHRpbWUsIHRoZXkgd2VudCB1bnVzZWQuIFNoZSBsZXQgb3V0IGEgYnJlYXRoLCB0aGVuIGRyZXcgaXQgYmFjayBpbjogdGhlIGlsbG5lc3MgaGFkbid0IGNvbWUsIGJ1dCB0aGUgdGhpcnR5LXNlY29uZCB5ZWFyIHN0aWxsIGNhbWUuIEluIHRoZSBzcHJpbmcgb2YgdGhlIHRoaXJ0eS1zZWNvbmQgeWVhciwgWGlhb21hbiBzdGlsbCBtYXJyaWVkLCBhbmQgc3RpbGwgc2FpZDogTW9tLCBJJ20gZ29pbmcuCgpTaGUgcmFpc2VkIHNldmVuIFhpYW9tYW5zIHdobyBuZXZlciBmZWxsIGlsbC4gT25lIGNvdWxkIHBhaW50LCBvbmUgY291bGQgbWVuZCB3YXRjaGVzLCBvbmUgY291bGQgdGFsayBiYWNrLiBFYWNoIHJvdW5kLCBPbGQgQ2hlbiBnb3QgdG8ga25vdyBoZXIgYWxsIG92ZXIgYWdhaW4gYW5kIGFza2VkOiBNYSdhbSwgd2hvIGFyZSB5b3UgbG9va2luZyBmb3I/IE9ubHkgc2hlIHJlbWVtYmVyZWQgYWxsIHNldmVuIGRhdWdodGVycy4KClBlb3BsZSBhc2tlZCBoZXI6IERvbid0IHlvdSBnZXQgdGlyZWQgb2YgYSBsaWZlIGxpa2UgdGhpcz8gU2hlIHNhaWQ6IEkgZG8uIEJ1dCB0aGUgbW9tZW50IHRoZSBjbG9jayB0dXJuZWQgYmFjaywgWGlhb21hbiB3YXMgYm9ybiBhZ2FpbiBpbiB0aGUgc3ByaW5nIG9mIHRoZSBzZWNvbmQgeWVhciwgd3JpbmtsZWQsIGNyeWluZyBoYXJkZXIgdGhhbiB0aGUgZmlyc3QgdGltZS4gT25jZSBzaGUgaGVsZCBoZXIsIHNoZSBmb3Jnb3QgZXZlcnl0aGluZy4KCk90aGVycyBhc2tlZCBoZXI6IFdoeSBkb24ndCB5b3UgbGVhdmU/IFNoZSBzYWlkOiBMZWF2ZSBmb3Igd2hhdD8gVGhlcmUncyBubyBYaWFvbWFuIG91dHNpZGUuCgpBdCB0aGUgZm9ybSBjb2xsZWN0aW9uIGZvciB0aGUgc2V2ZW50aCByb3VuZCwgdGhlIGZvcm0gY29sbGVjdG9yIGFza2VkOiBXaGF0IHdhcyB0aGUgYmVzdCBkYXkgb2YgeW91ciBsaWZlPwoKSW4gdGhlIGVhcmxpZXIgcm91bmRzIHNoZSBoYWQgYWx3YXlzIHdyaXR0ZW4g4oCcVGhlIGRheSBYaWFvbWFuIHdhcyBib3JuLuKAnSBUaGlzIHRpbWUsIHNoZSB0aG91Z2h0IGZvciBhIG1vbWVudCBhbmQgd3JvdGU6IFRoZSB3aW50ZXIgc29sc3RpY2Ugd2hlbiBYaWFvbWFuIHdhcyB0d2VsdmUuCgpUaGUgY29sbGVjdG9yIGxvb2tlZCBhdCBpdDogVGhlcmUncyBhIHdpbnRlciBzb2xzdGljZSBldmVyeSB5ZWFyLgoKU2hlIHNhaWQ6IFRoYXQgeWVhciBYaWFvbWFuIGRpZG4ndCBjb3VnaC4KClRoZSBjb2xsZWN0b3IgYXNrZWQgbm90aGluZyBtb3JlLCBwdXQgdGhlIGZvcm0gaW4gdGhlIGNhbnZhcyBiYWcsIGFuZCBsZWZ0LgoKVGhlIGNsb2NrIHR1cm5lZCBiYWNrIHRvIHRoZSBmaXJzdCBkYXkgb2YgdGhlIGZpcnN0IHllYXIgYWdhaW4uIFNoZSBzdG9vZCBhdCB0aGUgbW91dGggb2YgdGhlIGxhbmUgYWxsIG1vcm5pbmcuIE9sZCBDaGVuIHdhcyBjcm91Y2hlZCB0aGVyZSBzY3J1YmJpbmcgaGlzIGJpY3ljbGUgYW5kIGRpZG4ndCBsb29rIHVwLgoKVGhpcyB0aW1lLCBzaGUgZGlkbid0IGdvIHRvIFdhbmdzZW5kZS4gU2hlIHdlbnQgc3RyYWlnaHQgdG8gdGhlIFRpbWUgQXhpcyBDb21wYW55IGFuZCBzYWlkOiBJJ2xsIHNpZ24gZm9yIGFub3RoZXIgcm91bmQuCgpUaGUgY2xlcmsgcHVsbGVkIG91dCB0aGUgb2xkIGNvbnRyYWN0OiBYaWFvbWFuIHdhc24ndCBpbGwgbGFzdCByb3VuZCwgd2FzIHNoZT8KClNoZSBzYWlkOiBOb3QgaWxsLgoKVGhlIGNsZXJrIGFza2VkOiBBbmQgeW91IHN0aWxsIHdhbnQgdG8gcmVuZXc/CgpTaGUgc2FpZDogSSBkby4gRXZlbiBpZiBzaGUgaXNuJ3QgaWxsLCBJJ2xsIHJlbmV3Lgo=
+# If Xiaoman Had Never Been Ill
+
+The Thirty-Two-Year City, second round. In the winter when Xiaoman was twelve, she did not fall ill.
+
+Shen Yulan didn't believe it. She felt her daughter's forehead: not hot. She told her to cough twice: no cough came. The medicine pot, the quilt, the ticket to City G—she had everything ready, kept it ready all the way to spring, and never used a single thing. Xiaoman came in through the snow, her face red with cold: Mom, I'm not sick again.
+
+The doctor stopped by and asked: No medicine this year? She said: Not sick. The doctor said: That's good to hear.
+
+Xiaoman grew to thirteen, to fourteen, to taller than her mother. She finished school, and later married. At the wedding, Xiaoman hugged her and said: Mom, I'm going.
+
+In this round, she got through thirty years without ever calling the doctor. It was so good it didn't seem real.
+
+The next morning, the calendar turned back to the first day of the first year. She shuffled into her slippers and walked to the mouth of the lane. Old Chen was crouched there scrubbing his bicycle. He looked up and asked: Ma'am, who are you looking for? She said: You.
+
+This time, she didn't go to the Time Axis Company's office, and she didn't ask about Wangsende. No illness meant no death; no death meant nothing to force her to forget.
+
+On the third round, she had Xiaoman learn painting. On the fourth, medicine. On the fifth, Xiaoman learned nothing at all and only wanted to open a little shop at the mouth of the lane. In December of every round, she got the medicine pot, the quilt, and the ticket to City G ready; every time, they went unused. She let out a breath, then drew it back in: the illness hadn't come, but the thirty-second year still came. In the spring of the thirty-second year, Xiaoman still married, and still said: Mom, I'm going.
+
+She raised seven Xiaomans who never fell ill. One could paint, one could mend watches, one could talk back. Each round, Old Chen got to know her all over again and asked: Ma'am, who are you looking for? Only she remembered all seven daughters.
+
+People asked her: Don't you get tired of a life like this? She said: I do. But the moment the clock turned back, Xiaoman was born again in the spring of the second year, wrinkled, crying harder than the first time. Once she held her, she forgot everything.
+
+Others asked her: Why don't you leave? She said: Leave for what? There's no Xiaoman outside.
+
+At the form collection for the seventh round, the form collector asked: What was the best day of your life?
+
+In the earlier rounds she had always written “The day Xiaoman was born.” This time, she thought for a moment and wrote: The winter solstice when Xiaoman was twelve.
+
+The collector looked at it: There's a winter solstice every year.
+
+She said: That year Xiaoman didn't cough.
+
+The collector asked nothing more, put the form in the canvas bag, and left.
+
+The clock turned back to the first day of the first year again. She stood at the mouth of the lane all morning. Old Chen was crouched there scrubbing his bicycle and didn't look up.
+
+This time, she didn't go to Wangsende. She went straight to the Time Axis Company and said: I'll sign for another round.
+
+The clerk pulled out the old contract: Xiaoman wasn't ill last round, was she?
+
+She said: Not ill.
+
+The clerk asked: And you still want to renew?
+
+She said: I do. Even if she isn't ill, I'll renew.

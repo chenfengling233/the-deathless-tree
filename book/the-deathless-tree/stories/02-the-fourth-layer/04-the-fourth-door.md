@@ -1,1 +1,37 @@
-IyBUaGUgRm91cnRoIERvb3IKCk9uIHRoZSB3ZXN0IHdhbGwgb2YgdGhlIEZyb250IEhhbGwsIHRocmVlIGRvb3JzIGhhZCBzdG9vZCBzaWRlIGJ5IHNpZGUgZm9yIG1hbnkgeWVhcnMuIFRoZSBmaXJzdCBsZWQgdG8gdGhlIE1hZ2ljIFdvcmxkLCB0aGUgc2Vjb25kIHRvIHRoZSByaXZlciBiZWxvdywgYW5kIHRoZSB0aGlyZCBubyBvbmUgY291bGQgb3Blbi4KClRoZW4gb25lIG1vcmUgYXBwZWFyZWQgYmVzaWRlIHRoZW0uCgpJdCBzdGFydGVkIHdpdGggYW4gYXJndW1lbnQuIFR3byBndWVzdHMgcXVhcnJlbGVkIGZyb20gbW9ybmluZyB0aWxsIG5pZ2h0IG92ZXIgd2hpY2ggY2FtZSBmaXJzdCwgdGhlIGNoaWNrZW4gb3IgdGhlIGVnZy4gT2xkIFNodWFuIHRyaWVkIHRvIHNtb290aCBpdCBvdmVyOiDigJxUaGUgdG93ZXIgaGFzIGV2ZXJ5dGhpbmc6IHdvcmxkcyB3aGVyZSB0aGUgY2hpY2tlbiBjYW1lIGZpcnN0LCB3b3JsZHMgd2hlcmUgdGhlIGVnZyBjYW1lIGZpcnN0LuKAnSBJbiBvbmUgdm9pY2UgdGhleSBzYWlkLCDigJxXZeKAmXJlIGFza2luZyB3aGljaCBvbmUgaXMgcmVhbCHigJ0gT2xkIFNodWFuIGhhZCBubyBhbnN3ZXIuIFRoZSB0b3dlciBoZWxkIGV2ZXJ5IOKAnGNvdWxkIGhhdmUgYmVlbizigJ0gYnV0IG5vdCBvbmUgcGFnZSBzYWlkIOKAnHdoaWNoIG9uZSBpcyByZWFsLuKAnQoKVGhlIG5leHQgZGF5IE9sZCBTaHVhbiBwb3N0ZWQgYSBqb2Igbm90aWNlIGluIHRoZSBGcm9udCBIYWxsOiBXYW50ZWTigJR0byBidWlsZCBhIGRvb3IgbGVhZGluZyB0byB0aGUgcGxhY2Ugd2hlcmUgYWxsIGtub3dsZWRnZSBpcyBzdG9yZWQuCgpQbGVudHkgY2FtZTogY2FycGVudGVycywgc3RvbmVtYXNvbnMsIGEgZ2lybCBmcm9tIHRoZSBNYWdpYyBXb3JsZCB3aG8gaW5zaXN0ZWQgb24gcGFpbnRpbmcgZmlyZS1wcmV2ZW50aW9uIHJ1bmVzIG9uIHRoZSBkb29yZnJhbWUsIGFuZCBhIGZldyB3aG8gY291bGQgb25seSBjYXJyeSB0aGluZ3MuIEF1bnQgWmhvdeKAlHRoZSBvbmUgd2hvIGhhZCBjb21lIGluIHdpdGggdGhlIHdvdmVuIHBsYXN0aWMgc2Fjaywgbm93IHN3ZWVwaW5nIHRoZSBGcm9udCBIYWxs4oCUd2FzIGluIGNoYXJnZSBvZiBib2lsaW5nIHdhdGVyIGZvciBldmVyeW9uZS4gVGhleSBidWlsdCBmb3IgdGhyZWUgc3ByaW5ncywgYW5kIHRoZSBkb29yIHN0b29kLiBJdHMgcGFuZWwgd2FzIG1hZGUgZnJvbSBhIGRpc21hbnRsZWQgb2xkIGJvb2tjYXNlLiBUaGUgcGxhcXVlIHJlYWQgVEhFIFBMQUNFIFdIRVJFIEFMTCBLTk9XTEVER0UgSVMgU1RPUkVELiBUaGVyZSB3ZXJlIHNvIG1hbnkgd29yZHMgdGhhdCBvbmx5IGFmdGVyIGNhcnZpbmcgZGlkIHRoZXkgbm90aWNlIHRoZXnigJlkIG1pc3NlZCBvdXQgdGhlIHdvcmQgV0hFUkUsIHNvIHRoZXkgcGF0Y2hlZCBpdCBpbiB3aXRoIGEgc21hbGwga25pZmUuCgpJIHdlbnQgYWxvbmcgb25jZSB3aXRoIHRoZSB0ZWEuIEJlaGluZCB0aGUgZG9vciB0aGVyZSB3ZXJlIG5vIHdpbmRvd3MgYW5kIG5vIHdpbmQ7IHJvdyB1cG9uIHJvdyBvZiBkcmF3ZXJzLCBzdGFja2VkIGZyb20geW91ciBmZWV0IHRvIGEgcGxhY2UgYmV5b25kIHNlZWluZy4gRWFjaCBkcmF3ZXIgaGFkIGEgbGl0dGxlIGxhYmVsLCBub3Qgd2l0aCBhIGJvb2sgdGl0bGUgYnV0IHdpdGg6IHdobywgb24gd2hhdCBkYXksIGxlYXJuZWQgd2hhdC4gSSBwdWxsZWQgb25lIG9wZW46IGluc2lkZSB3YXMgYSBzaW5nbGUgc2xpcCBvZiBwYXBlci4g4oCcV2hvIHdyaXRlcyB0aGVtP+KAnSBJIGFza2VkLiDigJxObyBvbmUs4oCdIHNhaWQgT2xkIFNodWFuLiDigJxXaGVuIHNvbWVib2R5IGxlYXJucyBzb21ldGhpbmcsIGl0IHJlY29yZHMgYSBsaW5lIGJ5IGl0c2VsZi7igJ0KCk9uIG9wZW5pbmcgZGF5LCB0aGUgcXVldWUgcmVhY2hlZCB0aGUgRnJvbnQgSGFsbCBlbnRyYW5jZS4gT2xkIFNodWFuIGxldCBBdW50IFpob3UgZ28gZmlyc3QuIFNoZSB3YXMgaW5zaWRlIGZvciBtb3N0IG9mIHRoZSBkYXkgYW5kIGNhbWUgb3V0IGhvbGRpbmcgYSBzbGlwIG9mIHBhcGVyLgoK4oCcRm91bmQgaXQ/4oCdIGFza2VkIE9sZCBTaHVhbi4KCuKAnEZvdW5kIGl0LuKAnQoK4oCcT24gaGlzIGxhc3QgZGF54oCUZGlkIGhlIGdldCB0byBlYXQ/4oCdCgrigJxDb2xkIHBvcnJpZGdlLOKAnSBzYWlkIEF1bnQgWmhvdS4g4oCcQW5kIHRocmVlIHRoaW5ncyBoZSBrZXB0IGZyb20gbWUuIFRoZSBmaXJzdDogaGlzIHNlY3JldCBzYXZpbmdzIHdlcmUgaGlkZGVuIHVuZGVyIHRoZSBwaWNrbGluZyBqYXIu4oCdCgrigJxXb27igJl0IHRoYXQgYmUgYSBmaWdodD/igJ0KCuKAnE5vIG9uZSBsZWZ0IHRvIGZpZ2h0IHdpdGgu4oCdIFNoZSBmb2xkZWQgdGhlIHNsaXAgYW5kIHR1Y2tlZCBpdCBpbnRvIHRoZSBwb2NrZXQgYWdhaW5zdCBoZXIgY2hlc3QuIOKAnEFuZCBvbmUgbW9yZSB0aGluZy4gSSBhc2tlZCBoaW0gYWxsIG15IGxpZmUgYW5kIGhlIG5ldmVyIGFuc3dlcmVkLiBUdXJucyBvdXQgaGUgZGlkIGFuc3dlcuKAlGhlIGFuc3dlcmVkIGl0IGluIGhpcyBvd24gaGVhcnQu4oCdCgpPbGQgU2h1YW4gZGlkbuKAmXQgYXNrIGFueXRoaW5nIG1vcmUuCgpBLUxpYW4gd2VudCBpbiB0byBsb29rIG9uY2UgdG9vLiBTaGUgYXNrZWQsIOKAnElzIHRoZXJlIGFueSBvdGhlciB3YXkgYmFjayB0byB0aGUgcml2ZXI/4oCdIFRoZSBzbGlwIGhhZCBvbmx5IGZvdXIgd29yZHM6IE5vIHN1Y2ggZW50cnkuIFNoZSBmb2xkZWQgaXQgaW50byBhIGxpdHRsZSBib2F0IGFuZCBzZXQgaXQgYWZsb2F0IGluIHRoZSBmb3VudGFpbi4KClRoYXQgZXZlbmluZywgdGhlIGxpbmUgb2YgcXVlc3Rpb25lcnMgc3RyZXRjaGVkIGxpa2UgYSBkcmFnb246IHBlb3BsZSBhc2tpbmcgYWZ0ZXIgYSBmYW1pbHkgc2VjcmV0IHJlY2lwZSwgcGVvcGxlIGFza2luZyBhYm91dCBhIGxvc3QgY2F0LCBwZW9wbGUgYXNraW5nIHdoZXRoZXIgdGhleSBjb3VudGVkIGFzIGdvb2QgcGVvcGxlLgoKQmVzaWRlIHRoZSBmb3VydGggZG9vciwgT2xkIFNodWFuIHNldCB1cCBhIG5ldyBzaWduOgoK4oCcQWxsIGtub3dsZWRnZSBpcyBzdG9yZWQgaGVyZS4gUGxlYXNlIGJyaW5nIHlvdXIgb3duIHF1ZXN0aW9ucy7igJ0K
+# The Fourth Door
+
+On the west wall of the Front Hall, three doors had stood side by side for many years. The first led to the Magic World, the second to the river below, and the third no one could open.
+
+Then one more appeared beside them.
+
+It started with an argument. Two guests quarreled from morning till night over which came first, the chicken or the egg. Old Shuan tried to smooth it over: “The tower has everything: worlds where the chicken came first, worlds where the egg came first.” In one voice they said, “We’re asking which one is real!” Old Shuan had no answer. The tower held every “could have been,” but not one page said “which one is real.”
+
+The next day Old Shuan posted a job notice in the Front Hall: Wanted—to build a door leading to the place where all knowledge is stored.
+
+Plenty came: carpenters, stonemasons, a girl from the Magic World who insisted on painting fire-prevention runes on the doorframe, and a few who could only carry things. Aunt Zhou—the one who had come in with the woven plastic sack, now sweeping the Front Hall—was in charge of boiling water for everyone. They built for three springs, and the door stood. Its panel was made from a dismantled old bookcase. The plaque read THE PLACE WHERE ALL KNOWLEDGE IS STORED. There were so many words that only after carving did they notice they’d missed out the word WHERE, so they patched it in with a small knife.
+
+I went along once with the tea. Behind the door there were no windows and no wind; row upon row of drawers, stacked from your feet to a place beyond seeing. Each drawer had a little label, not with a book title but with: who, on what day, learned what. I pulled one open: inside was a single slip of paper. “Who writes them?” I asked. “No one,” said Old Shuan. “When somebody learns something, it records a line by itself.”
+
+On opening day, the queue reached the Front Hall entrance. Old Shuan let Aunt Zhou go first. She was inside for most of the day and came out holding a slip of paper.
+
+“Found it?” asked Old Shuan.
+
+“Found it.”
+
+“On his last day—did he get to eat?”
+
+“Cold porridge,” said Aunt Zhou. “And three things he kept from me. The first: his secret savings were hidden under the pickling jar.”
+
+“Won’t that be a fight?”
+
+“No one left to fight with.” She folded the slip and tucked it into the pocket against her chest. “And one more thing. I asked him all my life and he never answered. Turns out he did answer—he answered it in his own heart.”
+
+Old Shuan didn’t ask anything more.
+
+A-Lian went in to look once too. She asked, “Is there any other way back to the river?” The slip had only four words: No such entry. She folded it into a little boat and set it afloat in the fountain.
+
+That evening, the line of questioners stretched like a dragon: people asking after a family secret recipe, people asking about a lost cat, people asking whether they counted as good people.
+
+Beside the fourth door, Old Shuan set up a new sign:
+
+“All knowledge is stored here. Please bring your own questions.”

@@ -1,1 +1,45 @@
-IyBOYW1pbmcKCkF1bnQgWmhvdSBjdXQgdGhlIHJlZCBwYXBlci4gT2xkIFNodWFuIGhhZCBtZSB3cml0ZSBhIGxpbmUgYXQgdGhlIHZlcnkgdG9wOiBhIG5hbWUgZm9yIHRoZSBvbmUgdXBzdGFpcnMuIE9uZSBuYW1lIGVhY2g7IGR1cGxpY2F0ZXMgZG9uJ3QgY291bnQuCgpCeSB0aGUgZW5kIG9mIGhhbGYgYSBkYXksIGEgcm93IG9mIHRoZW0gaHVuZyBiZWxvdy4KT2xkIFNodWFuIHdyb3RlIOKAnERvb3LigJ06IOKAnFRoZXJlJ3MgYSBwZXJzb24gaW4gYSBkb29yLiBDYWxsIGhpbSBEb29yLCBhbmQgaGUgb3BlbnMgYXQgdGhlIHNob3V0LuKAnQpBLUxpYW4gd3JvdGUg4oCcUmlwcGxlLOKAnSBhbmQgYmx1c2hlZCByaWdodCBhZnRlcjog4oCcSXQncyB0aGUgc2FtZSB3b3JkIGFzIGluIG15IG5hbWUuIElmIHRoYXQncyBub3QgYWxsb3dlZCwgY3Jvc3MgaXQgb3V0LuKAnQpBdW50IFpob3Ugd3JvdGUg4oCcQ2xlYW7igJ06IOKAnFRoZSBjcmFja3MgYmV0d2VlbiB0aGUgYnJpY2tzIGF0IHRoZSB0b3DigJRJJ3ZlIHN3ZXB0IHRoZW0gdGhlIGNsZWFuZXN0LuKAnQpPbGQgWGlhbmcgd3JvdGUg4oCcSGVyZS7igJ0KT2xkIFF1IHdyb3RlIOKAnFRvcC7igJ0gSGUgaGFkIHNlYXJjaGVkIGZvciBuaW5lIHllYXJzLgpBdW50IFpoYW5nIHNxdWVlemVkIGluIGZyb20gdGhlIHNvdXAgc3RhbGwgYW5kIHdyb3RlIOKAnEhvdOKAnTog4oCcVGhlIGZpcnN0IHRpbWUgSSBzYXcgaGltLCBpdCB3YXMgbGlrZSBzb21ldGhpbmcgZnJlc2ggb3V0IG9mIHRoZSBzdGVhbWVyLuKAnQpBLVFpYW8gZGlkbid0IHRha2UgYSBwZW4uIFNoZSBzZXQgYSBwYWlyIG9mIHRoaW4tc29sZWQgY2xvdGggc2hvZXMgb24gdGhlIHRhYmxlLCBzb2xlcyB1cCwgYW5kIHdyb3RlIHR3byB3b3JkczogU2hvZXMgT2ZmLgpPbGQgQ3VpIHRoZSBzaG9lIG1lbmRlciB3YXMgbm90IHRvIGJlIG91dGRvbmU6IOKAnFRoZW4gSSdsbCB3cml0ZSDigJhJbnNvbGUu4oCZIE9ubHkgd2l0aCBzb21ldGhpbmcgdW5kZXIgeW91ciBmZWV0IGNhbiB5b3Ugd2FsayBmYXIu4oCdCkEgY3VzdG9tZXIgd3JvdGUg4oCcT25lIEh1bmRyZWQgYW5kIFR3ZW50eS7igJ0gV2hlbiBhc2tlZCB3aGF0IGhlIG1lYW50LCBoZSBzYWlkLCDigJxUaGF0IGJ1c2luZXNzIGFib3V0IHRoZSBsYW1wIHlvdSBrZWVwIGxpdCBpbiB0aGUgRnJvbnQgSGFsbOKAlHdvcmQncyBnb3QgYXJvdW5kLuKAnQoKVG93YXJkIGV2ZW5pbmcsIHRoZSBvbmUgdXBzdGFpcnMgY2FtZSBkb3duLiBOZXcgY2xvdGhlcywgc2hvZWxhY2VzIHN0aWxsIG5vdCB0aWVkIHByb3Blcmx5LiBIZSBsb29rZWQgdGhyb3VnaCB0aGUgd2hvbGUgcm93IGZyb20gYmVnaW5uaW5nIHRvIGVuZCwgYW5kIHdoZW4gaGUgc2F3IHRoZSDigJxJbnNvbGXigJ0gb25lLCBoZSBsYXVnaGVkIHVudGlsIGhlIGhhZCB0byBiZW5kIGRvdWJsZS4g4oCcV2h5IGlzIGl0IGFsbCB0aGluZ3M/4oCdCuKAnEEgbmFtZSdzIGEgdGhpbmcsIGlzbid0IGl0P+KAnSBPbGQgU2h1YW4gc2FpZC4K4oCcV2hvIG5hbWVkIGFsbCBvZiB5b3U/4oCdCk9sZCBTaHVhbiBwb2ludGVkIGF0IHRoZSBkb29yLiDigJxGcm9tIGxhdGNoaW5nIHRoZSBkb29yLiBPdXQgSSBjYW1lLuKAnQpBdW50IFpob3U6IOKAnFN3ZXB0IG91dC7igJ0KQS1MaWFuOiDigJxCcm91Z2h0IGluIGZyb20gdGhlIHJpdmVyLuKAnQpPbGQgWGlhbmc6IOKAnEZyb20gc2VlaW5nIHNvbWVvbmUgb2ZmLuKAnQpPbGQgUXU6IOKAnFNlYXJjaGVkIG91dC7igJ0KSSBzYWlkOiDigJxNeSBtb3RoZXIgZ2F2ZSBtZSBtaW5lLuKAnQoK4oCcVGhlbiBJIG5lZWQgYSBuYW1lIHRvby4gV2hlbiBzb21lb25lIGNhbGxzIGl0LCBJJ2xsIGtub3cgdGhleSBtZWFuIG1lLuKAnQoKSGUgaGFkIE9sZCBTaHVhbiBjYWxsIHRoZW0gb3V0IG9uZSBieSBvbmUuIE9sZCBTaHVhbiBjbGVhcmVkIGhpcyB0aHJvYXQ6IOKAnERvb3Ih4oCdIE5vIG9uZSBhbnN3ZXJlZC4gQS1MaWFuIHNuaWNrZXJlZCBmcm9tIHRoZSBzaWRlLgrigJxSaXBwbGUh4oCdIEEtTGlhbiBhbnN3ZXJlZCBmaXJzdC4K4oCcSG90IeKAnSBBdW50IFpoYW5nIHBva2VkIGhlciBoZWFkIG91dCBmcm9tIHRoZSBiYWNrLgrigJxIZXJlIeKAnSBPbGQgWGlhbmcgc25hcHBlZCB1cHJpZ2h0LiDigJxIZXJlLuKAnQpBZnRlciBhIHJvdW5kIG9mIGNhbGxpbmcsIHRoZSB3aG9sZSBGcm9udCBIYWxsIGhhZCBhbnN3ZXJlZC4gT2xkIFNodWFuIHJhbiBvdXQgb2YgbmFtZXMuIEFjcm9zcyBoYWxmIHRoZSBoYWxsIGhlIHNob3V0ZWQsIOKAnFRoZSBvbmUgdXBzdGFpcnPigJTigJ0K4oCcWWVzLuKAnSBIZSB0dXJuZWQgYXJvdW5kLgoKVGhlIEZyb250IEhhbGwgd2VudCBxdWlldCBmb3IgYSBtb21lbnQuCk9sZCBTaHVhbiBoYW5kZWQgaGltIHRoZSBwZW4uIOKAnFRoZW4gYWRkIG9uZSB5b3Vyc2VsZi7igJ0KSGUgc3Rvb3BlZCBhbmQgd3JvdGUgYXQgdGhlIHZlcnkgYm90dG9tIG9mIHRoZSByZWQgcGFwZXI6IHRoZSBvbmUgdXBzdGFpcnMuIFRoZSB3cml0aW5nIHdhcyBjcm9va2VkLCB0aGUgbGFzdCBzdHJva2UgZHJhZ2dlZCBvdXQgbG9uZy4K4oCcVGhhdCdzIG5vdCBuYW1pbmcgYW55dGhpbmcu4oCdCuKAnFdoeSBub3Q/4oCdIEhlIHB1dCBkb3duIHRoZSBwZW4uIOKAnFdoZW4gc29tZW9uZSBjYWxscyB0aGlzLCBJIGRvbid0IGhhdmUgdG8gZ3Vlc3Mu4oCdCk9sZCBTaHVhbiBzdGFyZWQgYXQgdGhvc2Ugd29yZHMgZm9yIGEgbG9uZyB0aW1lLCB0aGVuIHBlZWxlZCB0aGUgcmVkIHBhcGVyIG9mZiwgZm9sZGVkIGl0LCBhbmQgdHVja2VkIGl0IGludG8gdGhlIERvb3IgTGVkZ2VyLiDigJxBbGwgcmlnaHQuIEZyb20gdG9kYXkgb24sIGl0J3MgeW91cnMu4oCdCgpBdCB0aGUgZG9vciBoZSBsb29rZWQgYmFjay4g4oCcQW5kIGlmIHNvbWVvbmUgY2FsbHMgbWUgc29tZXRoaW5nIGVsc2U/4oCdCuKAnEFuc3dlciB0byBpdCBhbnl3YXku4oCdCuKAnFdvdWxkbid0IEkgYmUgbG9zaW5nIG91dD/igJ0K4oCcTm8uIFdoZW4gZW5vdWdoIHBlb3BsZSBhbnN3ZXIgdG8gaXQsIGl0J3MgeW91cnMu4oCdCg==
+# Naming
+
+Aunt Zhou cut the red paper. Old Shuan had me write a line at the very top: a name for the one upstairs. One name each; duplicates don't count.
+
+By the end of half a day, a row of them hung below.
+Old Shuan wrote “Door”: “There's a person in a door. Call him Door, and he opens at the shout.”
+A-Lian wrote “Ripple,” and blushed right after: “It's the same word as in my name. If that's not allowed, cross it out.”
+Aunt Zhou wrote “Clean”: “The cracks between the bricks at the top—I've swept them the cleanest.”
+Old Xiang wrote “Here.”
+Old Qu wrote “Top.” He had searched for nine years.
+Aunt Zhang squeezed in from the soup stall and wrote “Hot”: “The first time I saw him, it was like something fresh out of the steamer.”
+A-Qiao didn't take a pen. She set a pair of thin-soled cloth shoes on the table, soles up, and wrote two words: Shoes Off.
+Old Cui the shoe mender was not to be outdone: “Then I'll write ‘Insole.’ Only with something under your feet can you walk far.”
+A customer wrote “One Hundred and Twenty.” When asked what he meant, he said, “That business about the lamp you keep lit in the Front Hall—word's got around.”
+
+Toward evening, the one upstairs came down. New clothes, shoelaces still not tied properly. He looked through the whole row from beginning to end, and when he saw the “Insole” one, he laughed until he had to bend double. “Why is it all things?”
+“A name's a thing, isn't it?” Old Shuan said.
+“Who named all of you?”
+Old Shuan pointed at the door. “From latching the door. Out I came.”
+Aunt Zhou: “Swept out.”
+A-Lian: “Brought in from the river.”
+Old Xiang: “From seeing someone off.”
+Old Qu: “Searched out.”
+I said: “My mother gave me mine.”
+
+“Then I need a name too. When someone calls it, I'll know they mean me.”
+
+He had Old Shuan call them out one by one. Old Shuan cleared his throat: “Door!” No one answered. A-Lian snickered from the side.
+“Ripple!” A-Lian answered first.
+“Hot!” Aunt Zhang poked her head out from the back.
+“Here!” Old Xiang snapped upright. “Here.”
+After a round of calling, the whole Front Hall had answered. Old Shuan ran out of names. Across half the hall he shouted, “The one upstairs—”
+“Yes.” He turned around.
+
+The Front Hall went quiet for a moment.
+Old Shuan handed him the pen. “Then add one yourself.”
+He stooped and wrote at the very bottom of the red paper: the one upstairs. The writing was crooked, the last stroke dragged out long.
+“That's not naming anything.”
+“Why not?” He put down the pen. “When someone calls this, I don't have to guess.”
+Old Shuan stared at those words for a long time, then peeled the red paper off, folded it, and tucked it into the Door Ledger. “All right. From today on, it's yours.”
+
+At the door he looked back. “And if someone calls me something else?”
+“Answer to it anyway.”
+“Wouldn't I be losing out?”
+“No. When enough people answer to it, it's yours.”

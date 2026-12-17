@@ -1,1 +1,61 @@
-IyBUaGUgVW5vYnNlcnZhYmxlIE5ldyBXb3JsZAoKVGhlIG9ic2VydmF0aW9uIHN0YXRpb24gb24gdGhlIEZpZnRoIExheWVyIGhhZCBvbmx5IGEgZGVzaywgYSBjaGFpciwgYW5kIGEgbGVkZ2VyLgoKV2hlbiBPbGQgV3UgaGFuZGVkIG1lIHRoZSBrZXksIHNoZSBzYWlkLCDigJxYaWFvIFNvbmcsIHRoZSBGaWZ0aCBMYXllciBpcyB1bm9ic2VydmFibGUuIFRoZSBwZW9wbGUgdXBzdGFpcnMgY2FsbCBpdCB0aGUgTmV3IFdvcmxkLiBZb3UganVzdCBrZWVwIHdhdGNoaW5nLuKAnQoK4oCcSWYgaXQncyB1bm9ic2VydmFibGUsIHdoYXQncyB0aGVyZSB0byB3YXRjaD/igJ0KCuKAnFdhdGNoIGxvbmcgZW5vdWdoIGFuZCB5b3UnbGwga25vdy7igJ0KCuKAnFdoYXQncyBuZXcgYWJvdXQgaXQ/4oCdCgrigJxOb2JvZHkncyBldmVyIHNlZW4gaXQuIElzbid0IHRoYXQgbmV3IGVub3VnaD/igJ0KCkkgb3BlbmVkIHRoZSBsZWRnZXIuIFRoZSBpbmsgb24gdGhlIGZpcnN0IHBhZ2UgaGFkIHllbGxvd2VkOiBzb21lIHllYXIsIHNvbWUgbW9udGgsIHNvbWUgZGF5LiBPdmVyY2FzdC4gT2JzZXJ2YXRpb246IG5vbmUuIEkgZmxpcHBlZCB0aHJvdWdoLiBUaGUgd2hvbGUgYm9vayBmb2xsb3dlZCB0aGF0IGZvcm1hdCwgdGhlIHdvcmQgZm9yIOKAnG5vbmXigJ0gd3JpdHRlbiBtb3JlIGZsdWVudGx5IGVhY2ggdGltZS4KCuKAnEp1c3Qgd3JpdGUg4oCYbm9uZeKAmT/igJ0KCuKAnEl0IGRvZXNuJ3QgZ2l2ZSBtZSBhbnl0aGluZyBlbHNlLuKAnQoKT2xkIFd1IHRpbHRlZCBoZXIgY2hpbiB0b3dhcmQgdGhlIHdpbmRvdy4gT3V0c2lkZSB3YXMgYSBzdHJldGNoIG9mIHdoaXRlIGdyb3VuZCwgbm90IGEgYmxhZGUgb2YgZ3Jhc3Mgb24gaXQuIFVwc3RhaXJzIGhhZCBzdXBwbGllZCBhIHRlbGVzY29wZSwgYSBjYW1lcmEsIGFuZCBhIHRlbi1tZXRlciB0YXBlIG1lYXN1cmUuIEkgdHJpZWQgdGhlbSBhbGw6IHRocm91Z2ggdGhlIGxlbnMgaXQgd2FzIHBpdGNoIGJsYWNrOyB0aGUgZGV2ZWxvcGVkIGZpbG0gd2FzIGJsYWNrIHRvbzsgdGhlIHRhcGUgbWVhc3VyZSwgcHVsbGVkIG91dCBhbmQgcmVlbGVkIGJhY2sgaW4sIHdhcyB0d28gaW5jaGVzIHNob3J0ZXIuIEkgbWVhc3VyZWQgdGhyZWUgdGltZXM7IGV2ZXJ5IHRpbWUgaXQgY2FtZSBiYWNrIHNob3J0LgoK4oCcRGlkIHlvdSB0cnkgZHJhd2luZyBpdD/igJ0KCuKAnEkgZGlkLiBCeSB0aGUgdGhpcmQgc2hlZXQgdGhlIHBhcGVyIHdhcyBzdGlsbCBibGFuay4gSSB0dXJuZWQgaXQgb3ZlciwgYW5kIG9uIHRoZSBiYWNrIHdhcyBhIGxpbmUgaW4gcGVuY2lsOiBTdG9wIGRyYXdpbmcuIFRha2UgYSByZXN0LuKAnQoK4oCcV2hvIHdyb3RlIGl0P+KAnQoK4oCcTm8gaWRlYS4gTm90IG1lLuKAnQoK4oCcV2hvc2UgaGFuZHdyaXRpbmcgZG9lcyBpdCBsb29rIGxpa2U/4oCdCgrigJxNaW5lLiBCdXQgSSBuZXZlciB3cm90ZSBpdC7igJ0KCk9ubHkgdGhlbiBkaWQgSSBub3RpY2UgdGhlIHNtYWxsIGxpbmVzIG9mIHdyaXRpbmcgaW4gdGhlIG1hcmdpbnMgb2YgdGhlIGxlZGdlciwgdG9vLiBPbmUgc2FpZCDigJxJdCdzIHR1cm5pbmcgY29sZGVyIHRvbW9ycm934oCUcHV0IG9uIG1vcmUgY2xvdGhlc+KAnTsgYW5vdGhlciBzYWlkIOKAnFlvdXIgZGF1Z2h0ZXIgaXNuJ3QgY29taW5nIGhvbWUgdG9kYXnigJ07IGFub3RoZXIgc2FpZCDigJxTdG9wIGNyeWluZyzigJ0gd2l0aCBhbiB1Z2x5IGxpdHRsZSBmaXNoIGRyYXduIGJlc2lkZSBpdC4gT2xkIFd1IHNhaWQgYWxsIG9mIHRoZXNlIHdlcmUgd3JpdHRlbiBieSBpdC4gU2hlIGhhZCBrZXB0IHdhdGNoIG9uZSBuaWdodDogdGhlIGxlZGdlciB0dXJuZWQgaXRzIG93biBwYWdlcywgYW5kIGEgcGVuY2lsIGhvdmVyZWQgaW4gbWlkYWlyLCB3cml0aW5nIHN0cm9rZSBieSBzdHJva2UuIFNoZSByZWFjaGVkIG91dCB0byBncmFiIGl0IGFuZCBjYXVnaHQgb25seSBhIGhhbmRmdWwgb2YgY29sZCB3aW5kLgoK4oCcV2hlcmUgaXMgaXQ/4oCdCgrigJxPdmVyIHRoZXJlLuKAnQoK4oCcV2hhdCBkb2VzIGl0IGxvb2sgbGlrZT/igJ0KCuKAnE5ldmVyIHNlZW4gaXQu4oCdIE9sZCBXdSB0b29rIG9mZiBoZXIgcmVhZGluZyBnbGFzc2VzLiDigJxUaGlydHkgeWVhcnMgSSBoYXZlbid0IHNlZW4gaXQsIGJ1dCBpdCdzIHNlZW4gbWUu4oCdCgpFdmVyeSBmZXcgZGF5cywgc29tZW9uZSB3b3VsZCBjb21lIHVwIHRvIGFzazogd2hhdCBpcyB0aGUgRmlmdGggTGF5ZXIgcmVhbGx5IGxpa2U/IE9sZCBXdSB3b3VsZCBzYXksIOKAnElmIEkgY291bGQgZGVzY3JpYmUgaXQsIGl0IHdvdWxkbid0IGJlIG5ldyBhbnltb3JlLuKAnQoKQXQgdGhlIGVuZCBvZiB0aGUgbW9udGgsIHNvbWVvbmUgY2FtZSBmcm9tIHVwc3RhaXJzIHRvIGNvbGxlY3QgdGhlIG9ic2VydmF0aW9uIHJlcG9ydHMuIEkgY29waWVkIG91dCB0aHJlZSBwYWdlcyBvZiDigJxub25lLuKAnSBUaGUgdmlzaXRvciBmbGlwcGVkIHRocm91Z2ggdGhlbS4g4oCcVGhhdCdzIGl0P+KAnQoK4oCcVGhhdCdzIGl0LuKAnQoK4oCcT2JzZXJ2ZSBhZ2Fpbi7igJ0KCldoZW4gT2xkIFd1IGxlZnQsIHNoZSBsb29rZWQgYmFjayBhbmQgcG9pbnRlZCBhdCB0aGUgbGVkZ2VyLiDigJxSZW1lbWJlcjogd3JpdGluZyDigJhub25l4oCZIGlzIGZpbmUuIEp1c3QgZG9uJ3QgbGVhdmUgaXQgYmxhbmsu4oCdCgpFYXJseSB0aGUgbmV4dCBtb3JuaW5nLCBJIHdyb3RlIGluIHRoZSBsZWRnZXI6IENsZWFyLiBPYnNlcnZhdGlvbjogbm9uZS4gVGhlbiBJIHdlbnQgdG8gbWFrZSB0ZWEuIFdoZW4gSSBjYW1lIGJhY2ssIGEgcGVuY2lsIG1hcmsgaGFkIGFwcGVhcmVkIHVuZGVyIHRoZSBsaW5lLCBjcm9va2VkIGFuZCB3b2JibHk6CgrigJxOZXdjb21lciwgaGF2ZSB5b3UgZWF0ZW4gYnJlYWtmYXN0P+KAnQoKSSBzdG9vZCB0aGVyZSBob2xkaW5nIG15IHRlYSBmb3IgYSBsb25nIHdoaWxlLiBUaGVuIEkgcGlja2VkIHVwIG15IHBlbiBhbmQgd3JvdGUgYSByZXBseSB1bmRlcm5lYXRoOgoK4oCcWWVzLiBCYW96aS4gRmVubmVsIGZpbGxpbmcu4oCdCg==
+# The Unobservable New World
+
+The observation station on the Fifth Layer had only a desk, a chair, and a ledger.
+
+When Old Wu handed me the key, she said, “Xiao Song, the Fifth Layer is unobservable. The people upstairs call it the New World. You just keep watching.”
+
+“If it's unobservable, what's there to watch?”
+
+“Watch long enough and you'll know.”
+
+“What's new about it?”
+
+“Nobody's ever seen it. Isn't that new enough?”
+
+I opened the ledger. The ink on the first page had yellowed: some year, some month, some day. Overcast. Observation: none. I flipped through. The whole book followed that format, the word for “none” written more fluently each time.
+
+“Just write ‘none’?”
+
+“It doesn't give me anything else.”
+
+Old Wu tilted her chin toward the window. Outside was a stretch of white ground, not a blade of grass on it. Upstairs had supplied a telescope, a camera, and a ten-meter tape measure. I tried them all: through the lens it was pitch black; the developed film was black too; the tape measure, pulled out and reeled back in, was two inches shorter. I measured three times; every time it came back short.
+
+“Did you try drawing it?”
+
+“I did. By the third sheet the paper was still blank. I turned it over, and on the back was a line in pencil: Stop drawing. Take a rest.”
+
+“Who wrote it?”
+
+“No idea. Not me.”
+
+“Whose handwriting does it look like?”
+
+“Mine. But I never wrote it.”
+
+Only then did I notice the small lines of writing in the margins of the ledger, too. One said “It's turning colder tomorrow—put on more clothes”; another said “Your daughter isn't coming home today”; another said “Stop crying,” with an ugly little fish drawn beside it. Old Wu said all of these were written by it. She had kept watch one night: the ledger turned its own pages, and a pencil hovered in midair, writing stroke by stroke. She reached out to grab it and caught only a handful of cold wind.
+
+“Where is it?”
+
+“Over there.”
+
+“What does it look like?”
+
+“Never seen it.” Old Wu took off her reading glasses. “Thirty years I haven't seen it, but it's seen me.”
+
+Every few days, someone would come up to ask: what is the Fifth Layer really like? Old Wu would say, “If I could describe it, it wouldn't be new anymore.”
+
+At the end of the month, someone came from upstairs to collect the observation reports. I copied out three pages of “none.” The visitor flipped through them. “That's it?”
+
+“That's it.”
+
+“Observe again.”
+
+When Old Wu left, she looked back and pointed at the ledger. “Remember: writing ‘none’ is fine. Just don't leave it blank.”
+
+Early the next morning, I wrote in the ledger: Clear. Observation: none. Then I went to make tea. When I came back, a pencil mark had appeared under the line, crooked and wobbly:
+
+“Newcomer, have you eaten breakfast?”
+
+I stood there holding my tea for a long while. Then I picked up my pen and wrote a reply underneath:
+
+“Yes. Baozi. Fennel filling.”

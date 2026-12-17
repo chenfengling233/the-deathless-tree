@@ -1,1 +1,53 @@
-IyBCZXR3ZWVuIExheWVycwoKVGhlIHBvc3RtYW4gT2xkIEtlIGhhZCB3YWxrZWQgdHdlbnR5LW5pbmUgeWVhcnMsIGFuZCBvbmx5IG9uZSByb3V0ZTogZnJvbSB0aGUgdGVhIHN0YWxsIG9uIExheWVyIDIuNSB0byB0aGUgc295IG1pbGsgc3RhbGwgYXQgRm91ciBUaGlydHkuCgpUaGUgcm91dGUgaGFkIG5vIG5hbWUuIFNvbWVvbmUgb3Igb3RoZXIgaGFkIG5haWxlZCBhIHdvb2RlbiBzaWduIHRvIHRoZSBjb3JuZXIgYW5kIHdyaXR0ZW4gdHdvIHdvcmRzIG9uIGl0OiBCZXR3ZWVuIExheWVycy4gVGhlIGhhbmR3cml0aW5nIHdhcyB1Z2x5LCBvZiB1bmtub3duIG9yaWdpbi4gRXZlcnkgdGltZSBPbGQgS2UgcGFzc2VkLCBoZSBnYXZlIHRoZSBzaWduIGEgd2lwZSB3aXRoIGhpcyBzbGVldmUuCgpUaGUgbGV0dGVycyBoZSBkZWxpdmVyZWQgZGlkbid0IGxvb2sgbGlrZSBsZXR0ZXJzIGVpdGhlci4gTW9zdCBvZiB0aG9zZSBjb2xsZWN0ZWQgYXQgTGF5ZXIgMi41IGhlbGQgb25seSBoYWxmIGEgc2VudGVuY2U6IOKAnFRoYXQgbW9ybmluZywgaWYgSSBoYWQuLi7igJ0gVGhvc2Ugc2VudCBmcm9tIEZvdXIgVGhpcnR5IHdlcmUgb2Z0ZW4ganVzdCBhIHNpbmdsZSB3b3JkLCDigJxNb3JuaW5nLuKAnSBUaGUgc3RyYW5nZXN0IGNhbWUgZnJvbSB0aGUgRmlmdGggTGF5ZXI6IG5vIGVudmVsb3BlLCBubyBzaWduYXR1cmUsIHdyaXR0ZW4gaW4gcGVuY2lsLCBjcm9va2VkLCBqdXN0IGEgZmV3IHdvcmRzLiBIZSBkZWxpdmVyZWQgdGhlbSBhbGwgdGhlIHNhbWUuCgrigJxZb3UgY2FuIGRlbGl2ZXIgdGhpcz/igJ0KCuKAnFRoZSBwZXJzb24gd2hvJ3MgbWVhbnQgdG8gZ2V0IGl0IGtub3dzIHRoZSBtb21lbnQgdGhleSBzZWUgaXQu4oCdCgpZZXN0ZXJkYXkgd2FzIGhpcyBsYXN0IHJvdW5kLiBPbmUgbGV0dGVyIHdhcyBsZWZ0IG9uIHRoZSBzb3J0aW5nIHRhYmxlLCB3aXRoIG9ubHkgdGhpcyBvbiB0aGUgZW52ZWxvcGU6IFRvIEJldHdlZW4gTGF5ZXJzLgoKT2xkIEtlIGZpcnN0IGFza2VkIE9sZCBNcnMuIENoYW5nIGF0IHRoZSB0ZWEgc3RhbGwuIFNoZSBwdXNoZWQgaGVyIHJlYWRpbmcgZ2xhc3NlcyBkb3duIGhlciBub3NlLiDigJxJIG9ubHkgdGFrZSBoYWxmIHNlbnRlbmNlcyBoZXJlLiBUaGlzIG9uZSdzIHdob2xlLiBJdCdzIG5vdCBtaW5lLuKAnQoKSGUgd2VudCB1cCB0byBGb3VyIFRoaXJ0eS4gQS1ZdWFuIGF0IHRoZSBicmVha2Zhc3Qgc3RhbGwgaGFkIGp1c3QgYXJyaXZlZCwgaGlzIGFwcm9uIHRpZWQgb24gYmFja3dhcmQuIOKAnEkndmUgb25seSBiZWVuIGhlcmUgdGhyZWUgZGF5cy4gTm9ib2R5J3Mgd3JpdHRlbiBtZSBhIGxldHRlciB5ZXQu4oCdCgpIZSB3ZW50IG9uIHVwIHRvIHRoZSBvYnNlcnZhdGlvbiBzdGF0aW9uIG9uIHRoZSBGaWZ0aCBMYXllci4gWGlhbyBTb25nIHB1c2hlZCB0aGUgbGVkZ2VyIG92ZXIuIOKAnExlYXZlIGl0IGhlcmUuIEl0J2xsIHNlZSBpdCBhbmQgY29tZSBnZXQgaXQgb24gaXRzIG93bi7igJ0KCk9sZCBLZSBwdXQgdGhlIGxldHRlciBiYWNrIGluIGhpcyBwb2NrZXQgYW5kIHNhdCBoYWxmIHRoZSBuaWdodCBiZW5lYXRoIHRoZSB3b29kZW4gc2lnbiBhdCB0aGUgY29ybmVyLgoKSW4gdGhlIHNtYWxsIGhvdXJzLCBhIGdpcmwgY2FtZSBkb3duIHRoZSBzdGFpcnMsIGEgY2xvdGggYnVuZGxlIGluIGhlciBhcm1zIGFuZCBvbmx5IG9uZSBzaG9lIG9uLgoK4oCcU2lyLCB3aGljaCBsYXllciBpcyB0aGlzP+KAnQoK4oCcQmV0d2VlbiBMYXllcnMu4oCdCgrigJxCZXR3ZWVuIExheWVycyBpcyB3aGljaCBsYXllcj/igJ0KCuKAnE5vIGxheWVyIGF0IGFsbC4gV2hpY2ggb25lIGFyZSB5b3UgbG9va2luZyBmb3I/4oCdCgpUaGUgZ2lybCdzIG1vdXRoIGNydW1wbGVkLiDigJxJJ20gbG9va2luZyBmb3IgbXkgYnJvdGhlci4gSGUgc2FpZCBoZSdkIHdhaXQgZm9yIG1lIGF0IEZvdXIgVGhpcnR5LiBJIHJhbiwgYW5kIHRoZSBzdGFpcnMgZHJvcHBlZCBtZSBoZXJlLuKAnQoKT2xkIEtlIGxvb2tlZCBhdCBoZXIsIHRoZW4gYXQgdGhlIGxldHRlciwgYW5kIGhlbGQgaXQgb3V0LiDigJxUaGVuIHRoaXMgbWlnaHQgYmUgZm9yIHlvdS7igJ0KClRoZSBnaXJsIG9wZW5lZCBpdC4gVGhlIHBhcGVyIHdhcyB0b3JuIGZyb20gYW4gZXhlcmNpc2UgYm9vaywgdGhlIHdyaXRpbmcgY3Jvb2tlZDog4oCcTGl0dGxlIHNpc3RlciwgeW91ciBicm90aGVyJ3MgYXQgRm91ciBUaGlydHkuIFdhbGsgc2xvd2x5LiBEb24ndCBydW4u4oCdCgrigJxIb3cgZGlkIGhlIGtub3cgSSB3YXMgYXQgQmV0d2VlbiBMYXllcnM/4oCdCgpPbGQgS2Ugc3d1bmcgaGlzIG1haWxiYWcgb250byBoaXMgc2hvdWxkZXIuIOKAnEhlIGRpZG4ndC4gVGhlIGxldHRlciBqdXN0IGdldHMgd3JpdHRlbjsgdGhlIG9uZSBpdCdzIGZvciByZWNvZ25pemVzIGl0IG9uIHRoZWlyIG93bi7igJ0KClRoZSBnaXJsIHByZXNzZWQgdGhlIGxldHRlciB0byBoZXIgY2hlc3QuIOKAnFNpciwgdGhlbiB3aG8gYXJlIHlvdSB3YWl0aW5nIGZvcj/igJ0KCk9sZCBLZSBiZW50IGhpcyBoZWFkIGFuZCB3aXBlZCB0aGUgd29yZHMgb24gdGhlIHdvb2RlbiBzaWduIG9uY2UgbW9yZS4g4oCcSSdtIG5vdCB3YWl0aW5nIGZvciBhbnlvbmUuIFlvdSBhbGwgZ28gdXAgYW5kIGRvd27igJR5b3UgYWxsIGhhdmUgdG8gcGFzcyB0aHJvdWdoIGhlcmUu4oCdCgpUaGUgbmV4dCBkYXksIE9sZCBLZSBkaWQgbm90IGhhbmQgYmFjayBoaXMgbWFpbGJhZy4gSGUgbmFpbGVkIHRoZSBzaWduIGEgbGl0dGxlIGhpZ2hlciwgYW5kIHVuZGVybmVhdGggaXQgaGUgc2V0IGEgY2hhaXIgYW5kIGFuIGVuYW1lbCBtdWcuIEFueW9uZSB3aG8gZmVsbCBiZWhpbmQgY291bGQgc2l0IHRoZXJlIGFuZCB3YWl0IGEgd2hpbGUuIEhlIHdlbnQgb24gZGVsaXZlcmluZyBsZXR0ZXJzIGFzIGJlZm9yZS4KClhpYW8gU29uZyBvbiB0aGUgRmlmdGggTGF5ZXIgYWRkZWQgYSBsaW5lIGluIHRoZSBtYXJnaW4gb2YgdGhlIGxlZGdlcjog4oCcT25lIG1vcmUgcGVyc29uIGF0IEJldHdlZW4gTGF5ZXJzLuKAnQoKVGhlIG5leHQgbW9ybmluZywgYSBwZW5jaWwgbWFyayBoYWQgYXBwZWFyZWQgdW5kZXIgdGhhdCBsaW5lLCBjcm9va2VkIGFuZCB3b2JibHk6CgrigJxTZWVuLuKAnQo=
+# Between Layers
+
+The postman Old Ke had walked twenty-nine years, and only one route: from the tea stall on Layer 2.5 to the soy milk stall at Four Thirty.
+
+The route had no name. Someone or other had nailed a wooden sign to the corner and written two words on it: Between Layers. The handwriting was ugly, of unknown origin. Every time Old Ke passed, he gave the sign a wipe with his sleeve.
+
+The letters he delivered didn't look like letters either. Most of those collected at Layer 2.5 held only half a sentence: “That morning, if I had...” Those sent from Four Thirty were often just a single word, “Morning.” The strangest came from the Fifth Layer: no envelope, no signature, written in pencil, crooked, just a few words. He delivered them all the same.
+
+“You can deliver this?”
+
+“The person who's meant to get it knows the moment they see it.”
+
+Yesterday was his last round. One letter was left on the sorting table, with only this on the envelope: To Between Layers.
+
+Old Ke first asked Old Mrs. Chang at the tea stall. She pushed her reading glasses down her nose. “I only take half sentences here. This one's whole. It's not mine.”
+
+He went up to Four Thirty. A-Yuan at the breakfast stall had just arrived, his apron tied on backward. “I've only been here three days. Nobody's written me a letter yet.”
+
+He went on up to the observation station on the Fifth Layer. Xiao Song pushed the ledger over. “Leave it here. It'll see it and come get it on its own.”
+
+Old Ke put the letter back in his pocket and sat half the night beneath the wooden sign at the corner.
+
+In the small hours, a girl came down the stairs, a cloth bundle in her arms and only one shoe on.
+
+“Sir, which layer is this?”
+
+“Between Layers.”
+
+“Between Layers is which layer?”
+
+“No layer at all. Which one are you looking for?”
+
+The girl's mouth crumpled. “I'm looking for my brother. He said he'd wait for me at Four Thirty. I ran, and the stairs dropped me here.”
+
+Old Ke looked at her, then at the letter, and held it out. “Then this might be for you.”
+
+The girl opened it. The paper was torn from an exercise book, the writing crooked: “Little sister, your brother's at Four Thirty. Walk slowly. Don't run.”
+
+“How did he know I was at Between Layers?”
+
+Old Ke swung his mailbag onto his shoulder. “He didn't. The letter just gets written; the one it's for recognizes it on their own.”
+
+The girl pressed the letter to her chest. “Sir, then who are you waiting for?”
+
+Old Ke bent his head and wiped the words on the wooden sign once more. “I'm not waiting for anyone. You all go up and down—you all have to pass through here.”
+
+The next day, Old Ke did not hand back his mailbag. He nailed the sign a little higher, and underneath it he set a chair and an enamel mug. Anyone who fell behind could sit there and wait a while. He went on delivering letters as before.
+
+Xiao Song on the Fifth Layer added a line in the margin of the ledger: “One more person at Between Layers.”
+
+The next morning, a pencil mark had appeared under that line, crooked and wobbly:
+
+“Seen.”
