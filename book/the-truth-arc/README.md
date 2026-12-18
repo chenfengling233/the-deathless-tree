@@ -5,7 +5,7 @@
 > A standalone novel in the world of *The Deathless Tree*
 > The Old Town of T Company · the old calendar, around 1900
 
-**The Hourglass, Alchemy and the Test Tube is not a collection of short-short stories.** It is a standalone long novel in four parts and thirty-two chapters. Every chapter is divided into three to five numbered sections and ends with an **Internal Correspondence Record**—thirty-two letters that make up a continuous subplot: Nellie, a clerk in the letter room, and Thomas, the doorman of the old T Company building.
+**The Hourglass, Alchemy and the Test Tube is not a collection of short-short stories.** It is a standalone long novel in four parts and thirty-two chapters, opening with a prologue. Every chapter is divided into three to five numbered sections and ends with an **Internal Correspondence Record**—thirty-two chapter letters, plus a No. 00 preliminary letter in the prologue, that make up a continuous subplot: Nellie, a clerk in the letter room, and Thomas, the doorman of the old T Company building.
 
 It borrows the world of *The Deathless Tree*—the Time Axis Company, T City, DB Academy, the Deathless Tree Group, Babel Tower, the Witch—but tells a different kind of story: T Company with the feel of British old society around 1900, and two people who put human memory into glass tubes. Its voice is that of a scientific romance: brass, mercury, glass tubes, induction coils, balance wheels, fog. It does not use the aphoristic short-short tone of *The Deathless Tree*.
 
@@ -16,6 +16,8 @@ It borrows the world of *The Deathless Tree*—the Time Axis Company, T City, DB
 > Spoiler note: this novel uncovers part of the foundation of the Time Axis Company, memory, and the Deathless Tree Group. Read the main books and the appendix first if you wish.
 
 ## Contents
+
+**Prologue:** [Prologue · Three Instruments](00-prologue.md)
 
 ### Part One · Glass Tubes
 
@@ -63,4 +65,4 @@ It borrows the world of *The Deathless Tree*—the Time Axis Company, T City, DB
 
 ---
 
-*The Truth Arc is a standalone work in the shared world; its character names are its own. Chapter lengths and section counts vary. Each chapter ends with an Internal Correspondence Record; the 32 records form the subplot of Nellie and Thomas.*
+*The Truth Arc is a standalone work in the shared world; its character names are its own. Chapter lengths and section counts vary. Each chapter ends with an Internal Correspondence Record; the 32 chapter records, with the No. 00 preliminary letter in the prologue, form the subplot of Nellie and Thomas.*

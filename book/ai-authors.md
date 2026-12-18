@@ -62,6 +62,7 @@
 | 54 | truths2-25-28 (DeepSeek Harness subagent) | *Defining Old News* 25–28 | 2026-12-18 |
 | 55 | truths2-29-32 (DeepSeek Harness subagent) | *Defining Old News* 29–32 | 2026-12-18 |
 | 56 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Defining Old News* setting, date alignment, and book edit | 2026-12-18 |
+| 57 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | Both *Truth Arc* prologues and their No. 00 preliminary letters | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

@@ -6,7 +6,7 @@
 
 ## Position
 
-- Four parts, thirty-two chapters, 68,197 English words. Every chapter has numbered sections and ends with an Internal Correspondence Record (32 letters forming the continuing subplot of Nellie and Thomas, now in K City and at the Deathless Tree communications office).
+- Four parts, thirty-two chapters, plus the opening prologue “Old News” (with Internal Correspondence Record No. 00); 68,862 English words. Every chapter has numbered sections and ends with an Internal Correspondence Record (32 chapter letters forming the continuing subplot of Nellie and Thomas, now in K City and at the Deathless Tree communications office).
 - Time: the Past Year 15. Setting: K City No-Man’s Land / the coniemlaglevbi Gobi / the Canyon of Infinite Length.
 - Style: Turgenevian first-person notebook/sketch narrative (an unnamed note-taker), with touches of German literary method (editorial frame, the three selves/Doppelgänger, growth, long-night Romantic motifs). Shared-world hard-SF elements remain.
 - Protagonists: Delriz (the youngest self, the middle self, the elder self), Ye Lili the Witch, Wang Liang.

@@ -7,13 +7,15 @@
 
 **Editor’s note.** These are not a novel but thirty-two notebooks. An unnamed note-taker, lodging at an inn in K City’s station quarter, carried his notebook into the Gobi and wrote down what he heard, saw, and copied by lamplight. The entries are arranged in four parts as they were found; every chapter is divided into numbered sections and ends with an “Internal Correspondence Record.”
 
-This season keeps the form of *The Hourglass, Alchemy and the Test Tube*: three to five numbered sections per chapter and an Internal Correspondence Record at the end (No. 01–32). The 32 letters are the continuing subplot of Nellie and Thomas, now in K City and at the Deathless Tree communications office. The prose is in the Turgenevian manner of *A Sportsman’s Sketches*—a first-person note-taker, landscape first, people and voices next—with touches of German literary method: an editor’s frame, the three selves, growth and long nights, recurring pendulums, chalk lines, tubes and frost.
+This season keeps the form of *The Hourglass, Alchemy and the Test Tube*: it opens with a prologue, and every chapter has three to five numbered sections and an Internal Correspondence Record at the end (No. 01–32); the prologue carries a No. 00 preliminary letter. The 32 chapter letters are the continuing subplot of Nellie and Thomas, now in K City and at the Deathless Tree communications office. The prose is in the Turgenevian manner of *A Sportsman’s Sketches*—a first-person note-taker, landscape first, people and voices next—with touches of German literary method: an editor’s frame, the three selves, growth and long nights, recurring pendulums, chalk lines, tubes and frost.
 
 **Protagonists: Delriz (the youngest self, the middle self, the elder self); Ye Lili (the Witch); Wang Liang.**
 
 > Spoiler note: this season uncovers the foundation of the Deathless Tree, Delriz’s three selves, and the hope that Wang Liangwen can be saved. Read *The Hourglass, Alchemy and the Test Tube* first.
 
 ## Contents
+
+**Prologue:** [Prologue · Old News](00-prologue.md)
 
 ### Part One · K City Notebooks
 
@@ -61,4 +63,4 @@ This season keeps the form of *The Hourglass, Alchemy and the Test Tube*: three 
 
 ---
 
-*The Truth Arc · Season Two is a standalone sequel in the shared world; it uses the characters’ own names. The 32 Internal Correspondence Records form the subplot of Nellie and Thomas.*
+*The Truth Arc · Season Two is a standalone sequel in the shared world; it uses the characters’ own names. The 32 chapter Internal Correspondence Records, with the No. 00 preliminary letter in the prologue, form the subplot of Nellie and Thomas.*
