@@ -19,6 +19,8 @@ VII. Discharge requires the signature of your attending physician. On your way o
 
 VIII. This notice takes effect when you open it and expires when you close it. If you read it over and over, you will be deemed to have voluntarily extended your stay.
 
+IX. The ward television airs three episodes of *asila tre-is* every week. Mecha, humans, aliens—hot-blooded stuff. After viewing, please write a viewing reflection and hand it in at the nurses’ station. The series never ends; there is no need to wait for a finale.
+
 (Nurses’ Handover Log · Excerpt)
 
 Ward 777 patient asked the date today for the 4,332nd time. Answered: Wednesday. Patient expressed satisfaction.

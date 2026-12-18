@@ -38,6 +38,7 @@
 | 30 | special-zz (DeepSeek Harness subagent) | Special · Strange-Tale Time with Zeze 01–04 | 2026-12-18 |
 | 31 | special-summer (DeepSeek Harness subagent) | Special · Where the Wind Goes 01–04 | 2026-12-18 |
 | 32 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | New · The Alley Mailbox: the Notice and The First Letter | 2026-12-18 |
+| 33 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *asila tre-is* setting and three passing mentions | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

@@ -34,7 +34,7 @@ The woman stared. “That's it?”
 
 “How is it I never heard it once?”
 
-“You were busy watching TV. By the time you turn around and ask ‘How was your day,’ he's already swallowed that sentence back down. All you get is ‘Mm.’”
+“You were busy watching *asila tre-is*. Three episodes a week—mecha, humans, aliens, all going at it. By the time you turn around and ask ‘How was your day,’ he's already swallowed that sentence back down. All you get is ‘Mm.’”
 
 The woman started to leave, then turned back. “Can I hear this echo one more time?”
 

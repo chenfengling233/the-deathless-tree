@@ -87,3 +87,8 @@
 - The ongoing Special began: 12 pieces in three series (Service's Little Shop, Strange-Tale Time with Zeze, Where the Wind Goes).
 - The whole book was switched to code names: character names use a letter plus two digits; only the five founders, Service, Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi (homophones), and real-world signatures keep their names. The code table is in this archive.
 - New setting: **The Alley Mailbox**. Two gods keep a mailbox in City A and one at DB Academy; a posted letter makes the wish come true and changes a whole life. Their names are Wang Ci and Wang Zhi—homophones of the game’s Wang Ci and Wang Zhi—and they can also be found in Babel Tower. Added: “A Notice to Those Who Post” and “The First Letter”.
+
+## 2026-12-18 · *asila tre-is* (奥斯力托斯)
+
+- New children’s anime in this world: mecha, humans, aliens; hot-blooded; three episodes a week, never ending.
+- No dedicated piece: it is only mentioned in passing in three places—C: All-Channel Declaration of War (the employee’s child follows it weekly and has to write a viewing reflection), The Echo on the Ninth Layer (the mother’s TV), and the Wangsende Admission Notice (ward TV schedule).

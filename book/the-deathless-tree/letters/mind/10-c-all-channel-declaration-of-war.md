@@ -40,7 +40,7 @@ I said: all-channel. How can we not wait?
 
 ...
 
-A few of them were less cooperative along the way. 0701, the children's channel, changed “declaration of war” to “spring cleaning.” 0666 read the weather forecast to the end of the script, then added: clear tomorrow, with war in isolated areas. 0999 was broadcasting a wedding; the groom heard the script and said, “I do.” 0815 was a hospital's queue screen; after the script it called the next number as usual: please send A047 to Consulting Room 3.
+A few of them were less cooperative along the way. 0701, the children's channel, changed “declaration of war” to “spring cleaning.” That's the channel my kid follows every week—*asila tre-is*: mecha, humans, aliens, hot-blooded as anything, three episodes a week, never ending. Every week he has to write a viewing reflection for school. 0666 read the weather forecast to the end of the script, then added: clear tomorrow, with war in isolated areas. 0999 was broadcasting a wedding; the groom heard the script and said, “I do.” 0815 was a hospital's queue screen; after the script it called the next number as usual: please send A047 to Consulting Room 3.
 
 1208 is an empty channel—nothing but static. I read the whole thing one last time to the static. Who was I reading to? All channels, after all.
 
