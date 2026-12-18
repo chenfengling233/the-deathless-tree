@@ -2,7 +2,7 @@
 
 > Other possible IF worlds. The book written at the end.
 
-> **Code-name edition.** Character names are code names (letter + two digits); only the five founders keep their names. See [the code-name table](../creation-archive/code-name-table.md).
+> **Code-name edition.** Character names are code names (letter + two digits); only the five founders keep their names; in the Alley Mailbox, Wang Ci and Wang Zhi use homophones of the game’s names. See [the code-name table](../creation-archive/code-name-table.md).
 
 *Sandcastle* shares one world with [*The Deathless Tree*](../the-deathless-tree/README.md). It is the companion book to *The Deathless Tree* and also its opposite: **all the roads that were never taken**.
 

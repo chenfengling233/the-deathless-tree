@@ -13,7 +13,7 @@ Two science fiction novels sharing one world. This is their English edition; the
 
 **New · The Alley Mailbox:** [A Notice to Those Who Post](the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) · [The First Letter](the-deathless-tree/letters/alley-mailbox/01-the-first-letter.md) — two gods have set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
 
-**Code-name edition.** All character names are code names (letter + two digits) except the five founders, Service and Zeze, and real-world signatures. See the [code-name table](creation-archive/code-name-table.md).
+**Code-name edition.** All character names are code names (letter + two digits) except the five founders, Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. See the [code-name table](creation-archive/code-name-table.md).
 
 ## Authors and Rights
 

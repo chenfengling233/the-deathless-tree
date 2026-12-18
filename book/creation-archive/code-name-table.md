@@ -2,12 +2,13 @@
 
 (established 2026-12-18)
 
-From 2026-12-18, character names in the English edition of *The Deathless Tree* and *Sandcastle* are code names: an English capital letter plus two digits (e.g. L-01, A-03).
+From 2026-12-18, character names in the English edition of *The Deathless Tree* and *Sandcastle* are code names (an English capital letter plus two digits, e.g. L-01, A-03), except the names kept below.
 
 ## Names kept
 
 - The five founders: **Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen** (male and female, the same name).
 - Special: **Service, Zeze**.
+- The Alley Mailbox pair: **Wang Ci, Wang Zhi**—homophones of the game’s Wang Ci and Wang Zhi.
 - Real-world names are kept: Chen Fengling, Big Fat Fish, Wang Li, and the names in the Acknowledgements.
 - Unnamed roles and titles are kept: the scientist, the friend, the boy, Miss, the apostle; “the Witch”, “the First Witch”, etc. In the Special the Witch appears as M-00.
 - Employee numbers and application numbers were already codes and are unchanged: T:000, C: All-Channel, A:00000, Z:0149, 0148, A:0432, H:1103, B:000, T:1497, 0149.
@@ -82,7 +83,7 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 
 (Original names remain in the creation archive for reference; the books and their contents use the code names.)
 
-## Alley Mailbox codes (added 2026-12-18)
+## Alley Mailbox names (homophones, not codes)
 
-- W-20 — the younger sister, from *WILL: A Wonderful World* (Wang Ci / Ci)
-- W-21 — the elder brother, from *WILL: A Wonderful World* (Wang Zhi / Gou Dan / Yi Zhi)
+- Wang Ci — the younger sister; a homophone of the game’s Wang Ci (王辞 / Ci)
+- Wang Zhi — the elder brother; a homophone of the game’s Wang Zhi (王豸 / Gou Dan / Yi Zhi)

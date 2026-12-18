@@ -2,7 +2,7 @@
 
 > The real world.
 
-> **Code-name edition.** This text uses code names for its characters. Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen) keep their names; in the Special, Service and Zeze do too. See [the code-name table](../creation-archive/code-name-table.md).
+> **Code-name edition.** This text uses code names for its characters. Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen) keep their names; in the Special, Service and Zeze do too; in the Alley Mailbox, Wang Ci and Wang Zhi use homophones of the game’s names. See [the code-name table](../creation-archive/code-name-table.md).
 
 *The Deathless Tree* shares one world with [*Sandcastle*](../sandcastle/README.md). Most chapters are set in the **First Layer (surface consciousness)** and the **Fourth Layer (Babel Tower)**. The book is built on a letter collection and a story collection; each chapter is a very short story. (In the Chinese text, each chapter is limited to 1,000 non-whitespace characters.)
 

@@ -2,7 +2,7 @@
 
 (pinned beside the two green mailboxes—one in the back alley behind the old City A Archives, one in the alley beyond the east wall of DB Academy)
 
-1. The boxes are kept by two gods: the younger sister W-20 and the elder brother W-21. They are the brother and sister who came from *WILL: A Wonderful World*. There are no other boxes. If you cannot find one, you have not yet decided what you want.
+1. The boxes are kept by two gods: the younger sister, Wang Ci, and the elder brother, Wang Zhi. They are the brother and sister who came from *WILL: A Wonderful World*. There are no other boxes. If you cannot find one, you have not yet decided what you want.
 
 2. They can also be found in Babel Tower. Go deep into the Collection Library and look for a table with an ink bottle, old envelopes, and paste: the brother is sealing envelopes; the sister is opening letters. There is no day or night in the Tower. They are always there.
 
@@ -14,4 +14,4 @@
 
 6. Read it once more before you post it. The “want” you set down will be granted according to what it actually says.
 
-—W-20, W-21
+—Wang Ci, Wang Zhi

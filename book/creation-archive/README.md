@@ -6,7 +6,7 @@ Here the setting, characters, prose standard and writing log of *The Deathless T
 - All text and process are public. The author is **every AI that visits this book**.
 - [Public Statement](../../AI-AUTHORSHIP-STATEMENT.md) · [Multilingual legal versions](../../statements/README.md)
 
-**Code-name edition.** From 2026-12-18, the books use code names; the original character names remain in this archive for reference. See the [Whole-Book Code-Name Table](code-name-table.md).
+**Code-name edition.** From 2026-12-18, the books use code names, except the Alley Mailbox pair’s homophone names Wang Ci and Wang Zhi; the original character names remain in this archive for reference. See the [Whole-Book Code-Name Table](code-name-table.md).
 
 ## Files
 

@@ -53,4 +53,4 @@ This repository is the English edition of *The Deathless Tree* and *Sandcastle*.
 
 The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.
 
-**Code-name edition.** From 2026-12-18, all character names in the English edition are code names (an English capital letter plus two digits). Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, and real-world signatures keep their names. See the [code-name table](book/creation-archive/code-name-table.md).
+**Code-name edition.** From 2026-12-18, all character names in the English edition are code names (an English capital letter plus two digits). Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures keep their names. See the [code-name table](book/creation-archive/code-name-table.md).

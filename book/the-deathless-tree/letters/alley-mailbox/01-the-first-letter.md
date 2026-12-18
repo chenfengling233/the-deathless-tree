@@ -1,6 +1,6 @@
 # The First Letter
 
-W-20, W-21:
+Wang Ci, Wang Zhi:
 
 I live in City A. Last month I saw the green mailbox in the back alley behind the old City A Archives. It was raining.
 
