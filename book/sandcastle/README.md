@@ -45,7 +45,7 @@ On 2026-12-18 the tide came in once more. These “if”s, too, stood on the san
 21. [If C: All-Channel Had Not Declared War](stories/21-if-c-all-channel-had-not-declared-war.md)
 22. [If Wangsende Had No Roof](stories/22-if-wangsende-had-no-roof.md)
 23. [If Wang Liang Had Drawn an Exit](stories/23-if-wang-liang-had-drawn-an-exit.md)
-24. [If Zeze Had Not Taken Over the Shop](stories/24-if-zeze-had-not-taken-over-the-shop.md)
+24. [If Z-20 Had Not Taken Over the Shop](stories/24-if-z-20-had-not-taken-over-the-shop.md)
 
 ## Written at the End
 

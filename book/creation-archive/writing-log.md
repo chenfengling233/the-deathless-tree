@@ -118,7 +118,7 @@
 
 ## 2026-12-18 · *Sandcastle* — Second Tide (17–24)
 
-- Eight new “If” stories added: If A-02 Put On the Shoes; If J-02 Had Not Counted to Ten Million; If L-02 Had Opened That Door; If X-01’s Red Rope Had Been Long Enough; If C: All-Channel Had Not Declared War; If Wangsende Had No Roof; If Wang Liang Had Drawn an Exit; If Zeze Had Not Taken Over the Shop.
+- Eight new “If” stories added: If A-02 Put On the Shoes; If J-02 Had Not Counted to Ten Million; If L-02 Had Opened That Door; If X-01’s Red Rope Had Been Long Enough; If C: All-Channel Had Not Declared War; If Wangsende Had No Roof; If Wang Liang Had Drawn an Exit; If Z-20 Had Not Taken Over the Shop.
 - *Sandcastle* now has 24 “If” stories (16 in the first tide, 8 in the Second Tide) plus 3 “Written at the End” pieces and the hidden acknowledgments. English total: 15,439 words.
 - Written by sand-tide-17-18, sand-tide-19-20, sand-tide-21-22, sand-tide-23-24; translated by en-sand-tide-17-20 and en-sand-tide-21-24.
 

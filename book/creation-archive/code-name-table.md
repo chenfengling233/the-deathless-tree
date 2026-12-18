@@ -88,3 +88,8 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 
 - Wang Ci — the younger sister; a homophone of the game’s Wang Ci (王辞 / Ci)
 - Wang Zhi — the elder brother; a homophone of the game’s Wang Zhi (王豸 / Gou Dan / Yi Zhi)
+
+## Sandcastle Second Tide additions
+
+- **S-08**: Service (in *Sandcastle*’s Second Tide only; the Special keeps “Service”).
+- **Z-20**: Zeze (in *Sandcastle*’s Second Tide only; the Special keeps “Zeze”).
