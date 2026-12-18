@@ -93,8 +93,14 @@
 - New children’s anime in this world: mecha, humans, aliens; hot-blooded; three episodes a week, never ending.
 - No dedicated piece: it is only mentioned in passing in three places—C: All-Channel Declaration of War (the employee’s child follows it weekly and has to write a viewing reflection), The Echo on the Ninth Layer (the mother’s TV), and the Wangsende Admission Notice (ward TV schedule).
 
-## 2026-12-18 · *The Truth Arc*
+## 2026-12-18 · *The Truth Arc* (12-chapter first draft)
 
 - A standalone medium-length novel in the shared world: four parts, twelve chapters, about 31,700 English words; set in T Company around 1900, in old-British social texture and a Jules Verne–style scientific romance. Protagonists Wang Liangwen and Li use their own names, not code names.
 - Told the Memory Tube project, memory coins with Ye Lili the Witch, Li’s sacrifice and the First Tube, Wang Liangwen’s rise, and the exposure of his identities as Delriz’s teacher and a founder of the Deathless Tree Group, ending in his own extraction.
 - Drafted by truth-i to truth-iv; translated by en-truth-i to en-truth-iv.
+
+## 2026-12-18 · *The Truth Arc* (32-chapter final)
+
+- Expanded and restructured from the 12-chapter first draft into **four parts, thirty-two chapters**. Each chapter is divided into 3–5 numbered sections and ends with an **Internal Correspondence Record**.
+- The 32 records (No. 01–32) form a continuous subplot about Nellie (Letter Room clerk, later Coin-Exchange Window No. 3) and Thomas (porter): from office notes to marriage, a child, and leaving T Company.
+- 72,921 English words (whitespace-delimited); drafted by truth32-i to truth32-viii, translated by en-truth32-i to en-truth32-viii. The old 12-chapter files were removed.

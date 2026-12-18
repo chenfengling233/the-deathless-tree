@@ -6,7 +6,7 @@
 
 1. [The Deathless Tree](book/the-deathless-tree/README.md) — 101 pieces in four parts (39 letters and 62 stories): *Where From*, *Behind the Door*, *No Emptiness*, *Lingering Echoes*; then its [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md).
 2. [The Deathless Tree · Special](book/the-deathless-tree/special/README.md) — an ongoing serial: 12 pieces so far; no ending.
-3. [The Truth Arc](book/the-truth-arc/README.md) — a standalone novel in the same world: four parts, twelve chapters; Wang Liangwen and Li in the old town of T Company.
+3. [The Truth Arc](book/the-truth-arc/README.md) — a standalone novel in the same world: four parts, thirty-two chapters; every chapter has numbered sections and ends with an Internal Correspondence Record; Wang Liangwen and Li in the old town of T Company.
 4. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
 5. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
@@ -30,7 +30,7 @@ The other possible IF worlds: the possibilities that once existed during the sim
 
 ### The Truth Arc
 
-A standalone medium-length novel in the same world: four parts, twelve chapters. T Company around 1900, in old-British social texture and a Jules Verne–style scientific romance; the story of Wang Liangwen and Li. It uses its characters’ own names, not code names.
+A standalone long novel in the same world: four parts, thirty-two chapters. T Company around 1900, in old-British social texture and a Jules Verne–style scientific romance; the story of Wang Liangwen and Li. It uses its characters’ own names, not code names.
 
 → [Contents](book/the-truth-arc/README.md)
 

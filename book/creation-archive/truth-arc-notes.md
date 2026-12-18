@@ -4,8 +4,8 @@
 
 ## Position
 
-- A standalone medium-length novel, four parts, twelve chapters, about 31,700 English words.
-- Set in T Company / T City around 1900 on the old calendar; old-British social texture and a Jules Verne–style scientific romance.
+- A standalone long novel, four parts, thirty-two chapters; 72,921 English words. Every chapter has numbered sections and ends with an Internal Correspondence Record (32 letters forming the subplot of Nellie and Thomas).
+- Set in T Company / T City around 1900 on the old calendar; old-British social texture and a Jules Verne–style scientific romance. The 12-chapter first version was expanded and replaced by the 32-chapter edition on 2026-12-18.
 - Protagonists: **Wang Liangwen** and **Li**. Uses personal names, not the code names of *The Deathless Tree* and *Sandcastle*.
 
 ## Fixed facts
