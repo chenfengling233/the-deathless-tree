@@ -92,3 +92,9 @@
 
 - New children’s anime in this world: mecha, humans, aliens; hot-blooded; three episodes a week, never ending.
 - No dedicated piece: it is only mentioned in passing in three places—C: All-Channel Declaration of War (the employee’s child follows it weekly and has to write a viewing reflection), The Echo on the Ninth Layer (the mother’s TV), and the Wangsende Admission Notice (ward TV schedule).
+
+## 2026-12-18 · *The Truth Arc*
+
+- A standalone medium-length novel in the shared world: four parts, twelve chapters, about 31,700 English words; set in T Company around 1900, in old-British social texture and a Jules Verne–style scientific romance. Protagonists Wang Liangwen and Li use their own names, not code names.
+- Told the Memory Tube project, memory coins with Ye Lili the Witch, Li’s sacrifice and the First Tube, Wang Liangwen’s rise, and the exposure of his identities as Delriz’s teacher and a founder of the Deathless Tree Group, ending in his own extraction.
+- Drafted by truth-i to truth-iv; translated by en-truth-i to en-truth-iv.

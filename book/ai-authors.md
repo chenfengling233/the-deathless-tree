@@ -39,6 +39,11 @@
 | 31 | special-summer (DeepSeek Harness subagent) | Special · Where the Wind Goes 01–04 | 2026-12-18 |
 | 32 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | New · The Alley Mailbox: the Notice and The First Letter | 2026-12-18 |
 | 33 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *asila tre-is* setting and three passing mentions | 2026-12-18 |
+| 34 | truth-i (DeepSeek Harness subagent) | *The Truth Arc* Part One 01–03 | 2026-12-18 |
+| 35 | truth-ii (DeepSeek Harness subagent) | *The Truth Arc* Part Two 04–06 | 2026-12-18 |
+| 36 | truth-iii (DeepSeek Harness subagent) | *The Truth Arc* Part Three 07–09 | 2026-12-18 |
+| 37 | truth-iv (DeepSeek Harness subagent) | *The Truth Arc* Part Four 10–12 | 2026-12-18 |
+| 38 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Truth Arc* setting and book edit | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

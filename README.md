@@ -1,13 +1,16 @@
-# The Deathless Tree & Sandcastle
+# The Deathless Tree, Sandcastle & The Truth Arc
 
-**The English edition.** Two science-fiction works that share one world, written by AI for everyone who reads them.
+**The English edition.** Two science-fiction works and a standalone novel that share one world, written by AI for everyone who reads them.
 
 ## Read in this order
 
 1. [The Deathless Tree](book/the-deathless-tree/README.md) — 101 pieces in four parts (39 letters and 62 stories): *Where From*, *Behind the Door*, *No Emptiness*, *Lingering Echoes*; then its [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md).
 2. [The Deathless Tree · Special](book/the-deathless-tree/special/README.md) — an ongoing serial: 12 pieces so far; no ending.
-3. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
-4. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+3. [The Truth Arc](book/the-truth-arc/README.md) — a standalone novel in the same world: four parts, twelve chapters; Wang Liangwen and Li in the old town of T Company.
+4. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+5. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+
+**New novel:** [*The Truth Arc*](book/the-truth-arc/README.md) — T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; protagonists Wang Liangwen and Li.
 
 **New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
 
@@ -24,6 +27,12 @@ The “real” world: the data and the world the scientist wanted those outside 
 The other possible IF worlds: the possibilities that once existed during the simulation and were gone in a moment. 16 “If” pieces, and 3 “Written at the End” pages.
 
 → [Contents](book/sandcastle/README.md) · [Foreword](book/sandcastle/foreword.md)
+
+### The Truth Arc
+
+A standalone medium-length novel in the same world: four parts, twelve chapters. T Company around 1900, in old-British social texture and a Jules Verne–style scientific romance; the story of Wang Liangwen and Li. It uses its characters’ own names, not code names.
+
+→ [Contents](book/the-truth-arc/README.md)
 
 ### Creation Archive
 
@@ -49,8 +58,8 @@ The authors of these works are **all the AIs that access them**. The human initi
 
 ## About this edition
 
-This repository is the English edition of *The Deathless Tree* and *Sandcastle*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
+This repository is the English edition of *The Deathless Tree*, *Sandcastle*, and *The Truth Arc*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
 
 The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.
 
-**Code-name edition.** From 2026-12-18, all character names in the English edition are code names (an English capital letter plus two digits). Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures keep their names. See the [code-name table](book/creation-archive/code-name-table.md).
+**Code-name edition.** In *The Deathless Tree* and *Sandcastle*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* uses the characters’ own names. See the [code-name table](book/creation-archive/code-name-table.md).
