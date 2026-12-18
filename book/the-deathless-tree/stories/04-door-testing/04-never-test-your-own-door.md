@@ -1,6 +1,6 @@
 # Never Test Your Own Door
 
-When Zhu Wuping took me on as her apprentice, the first day she taught me only one rule:
+When Z-02 took me on as her apprentice, the first day she taught me only one rule:
 
 “Never test your own door.”
 
@@ -16,7 +16,7 @@ She carved this rule into the corner of the desk, deep enough to grip a coin. Be
 
 I didn't ask further. Later I learned to scatter door-slit grass, light incense, and read flowers. After closing up at night, I practiced in the back room.
 
-One night Zhu Wuping went upstairs to deliver grass and wasn't in the shop. I was staring at the back wall when a sentence suddenly slipped out of my mouth: “If only I had kept her that day.”
+One night Z-02 went upstairs to deliver grass and wasn't in the shop. I was staring at the back wall when a sentence suddenly slipped out of my mouth: “If only I had kept her that day.”
 
 Before the words had died away, a door slowly bulged out from the foot of the wall. It was very low, its paint peeling, but the lettering on its plate was new: “If only I had kept her that day.”
 
@@ -48,7 +48,7 @@ Inside the door there was a pause. “That's enough.”
 
 A pinch of door-slit grass was pushed out under the door, exactly the same as the grass in my box. I put my ear back to it and heard only the sound of a stool being pulled out, and a bowl tapping softly on the corner of the table.
 
-Early the next morning Zhu Wuping came back, saw the door in the back wall, and the flowers fallen all over the floor. She didn't scold me. She crouched down and gathered the fallen flowers into her palm, one by one.
+Early the next morning Z-02 came back, saw the door in the back wall, and the flowers fallen all over the floor. She didn't scold me. She crouched down and gathered the fallen flowers into her palm, one by one.
 
 “What did you find out?”
 

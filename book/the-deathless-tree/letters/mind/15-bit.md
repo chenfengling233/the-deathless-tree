@@ -30,4 +30,4 @@ Last time I went back, I taught bit to the Twelve Believers. They learned fast e
 
 Next time I come, I'll bring a new spell. Once it's spoken, your family's pumpkin will grow only one bit more. Don't you turn your nose up at it. One bit, and another bit, and another bit—look, aren't we nearly at infinity already?
 
-— Ye Lili
+— M-00

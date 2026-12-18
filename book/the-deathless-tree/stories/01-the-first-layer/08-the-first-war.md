@@ -13,7 +13,7 @@ III. Family members are asked not to search for me.
 The third clause was a printing error. After erasure, what family would there be? But when people got to that field, they still wrote a name.
 
 “Name?”
-“Zhou Xiaoman.”
+“Z-08.”
 “Age?”
 “Nineteen.”
 “Reason for erasure?”

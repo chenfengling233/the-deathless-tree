@@ -23,3 +23,4 @@ Here the setting, characters, prose standard and writing log of *The Deathless T
 - [Editorial Notes · Part Four](editorial-brief-4.md)
 - [Editorial Notes · Sandcastle](editorial-brief-sandcastle.md)
 - [Writing Log](writing-log.md)
+- [Whole-Book Code-Name Table](code-name-table.md)

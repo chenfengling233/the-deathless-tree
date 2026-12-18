@@ -1,24 +1,24 @@
 # If the Realm of No Emptiness Had an Empty Room
 
-Sister Xu came again, still carrying that same empty bucket. She had spent half her life cleaning a small inn; the guests left, the sheets were changed, the windows opened, and the room was still full—cigarette smoke, footprints, a dent in the pillow, a long strand of hair in the carpet seam.
+X-03 came again, still carrying that same empty bucket. She had spent half her life cleaning a small inn; the guests left, the sheets were changed, the windows opened, and the room was still full—cigarette smoke, footprints, a dent in the pillow, a long strand of hair in the carpet seam.
 
 “I'm not looking for ‘if only’ anymore,” she said. “I'm just looking for an empty room where no ‘if only’ has ever grown.”
 
-Old Shuan slung his rag over his shoulder: “There are no empty rooms in the Realm of No Emptiness.”
+L-01 slung his rag over his shoulder: “There are no empty rooms in the Realm of No Emptiness.”
 
 “Then I'll find one myself.”
 
 She walked along the wall of the Front Hall, checking the nameplate on each door. At the far end of the west wall she saw a low door. Its panel was old and blackened, and it had no nameplate.
 
-“Old Shuan, what's this one?”
+“L-01, what's this one?”
 
-Old Shuan came over and looked for a long while: “Never seen it. It's not in the Door Ledger.”
+L-01 came over and looked for a long while: “Never seen it. It's not in the Door Ledger.”
 
 “Then can it open?”
 
 “A door that's never been recorded—hard to say.”
 
-Sister Xu set her bucket outside the threshold and pushed. The door opened.
+X-03 set her bucket outside the threshold and pushed. The door opened.
 
 Inside: white walls, white floor, no lamp. She stepped in as if entering someone else's house. The door shut behind her.
 
@@ -32,13 +32,13 @@ So she simply sat down against the wall. No one called her, no room to check out
 
 When she woke, the room was still white. She suddenly laughed: “So a truly empty room is one that's still empty even with me counted in.”
 
-She opened the door and came out. Old Shuan went in for a look too. When he came out, he didn't say a word for a long while.
+She opened the door and came out. L-01 went in for a look too. When he came out, he didn't say a word for a long while.
 
 “What?”
 
 “…Really empty. Not even an ‘if only.’”
 
-“Is it empty?” he asked Sister Xu.
+“Is it empty?” he asked X-03.
 
 “Empty.”
 
@@ -50,13 +50,13 @@ She opened the door and came out. Old Shuan went in for a look too. When he came
 
 “Don't. Record it, and it's one more ‘if only.’”
 
-Old Shuan opened the Door Ledger. That page was blank. He looked at it for a long time, then shut the ledger: “Then we won't record it.”
+L-01 opened the Door Ledger. That page was blank. He looked at it for a long time, then shut the ledger: “Then we won't record it.”
 
-From that day on, Sister Xu came by every few days to sit for a while. If the door was there, she went in; if it wasn't, the wall was flat, and she didn't ask—she just picked up her empty bucket and went back.
+From that day on, X-03 came by every few days to sit for a while. If the door was there, she went in; if it wasn't, the wall was flat, and she didn't ask—she just picked up her empty bucket and went back.
 
-Someone asked Old Shuan: “Is there really an empty room in the Realm of No Emptiness?”
+Someone asked L-01: “Is there really an empty room in the Realm of No Emptiness?”
 
-Old Shuan said: “No.”
+L-01 said: “No.”
 
 After the visitor left, he bent to wipe a door handle. Halfway through, he added in a low voice:
 

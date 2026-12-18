@@ -2,9 +2,11 @@
 
 > Other possible IF worlds. The book written at the end.
 
+> **Code-name edition.** Character names are code names (letter + two digits); only the five founders keep their names. See [the code-name table](../creation-archive/code-name-table.md).
+
 *Sandcastle* shares one world with [*The Deathless Tree*](../the-deathless-tree/README.md). It is the companion book to *The Deathless Tree* and also its opposite: **all the roads that were never taken**.
 
-Collected here are the possibilities that once existed during the simulation, fleeting as they were. Each piece is a deflection of one choice in *The Deathless Tree*—if A-Jue remembered, if Xiaoman were not sick, if that car accident had never happened… They did not grow into “The Deathless Tree”; they existed for only an instant—like a sandcastle, scattered the moment the tide came in.
+Collected here are the possibilities that once existed during the simulation, fleeting as they were. Each piece is a deflection of one choice in *The Deathless Tree*—if J-01 remembered, if X-02 were not sick, if that car accident had never happened… They did not grow into “The Deathless Tree”; they existed for only an instant—like a sandcastle, scattered the moment the tide came in.
 
 - The people of the Magic World appear in *Sandcastle*, but *Sandcastle* does not tell standalone Magic World stories (the Magic World is an appendix to *The Deathless Tree*; its history is fixed and one-way).
 - The last three pages, “Written at the End,” are about “us”: the initiator, the AIs, other humans. That scientist is the author himself, as he is now—and he is still alive.
@@ -15,21 +17,21 @@ Collected here are the possibilities that once existed during the simulation, fl
 
 ## Stories · If
 
-1. [If A-Jue Remembered](stories/01-if-a-jue-remembered.md)
-2. [If Xiaoman Had Never Been Ill](stories/02-if-xiaoman-had-never-been-ill.md)
-3. [If Bai Xiaolingfeng Went to the South Slope](stories/03-if-bai-xiaolingfeng-went-to-the-south-slope.md)
-4. [If Old Ge Didn't Fill In the Form](stories/04-if-old-ge-didnt-fill-in-the-form.md)
+1. [If J-01 Remembered](stories/01-if-a-jue-remembered.md)
+2. [If X-02 Had Never Been Ill](stories/02-if-xiaoman-had-never-been-ill.md)
+3. [If B-01 Went to the South Slope](stories/03-if-bai-xiaolingfeng-went-to-the-south-slope.md)
+4. [If G-01 Didn't Fill In the Form](stories/04-if-old-ge-didnt-fill-in-the-form.md)
 5. [If the Third Door Had Opened on the First Day](stories/05-if-the-third-door-had-opened-on-the-first-day.md)
 6. [If City E Were Still There](stories/06-if-city-e-were-still-there.md)
 7. [If the Blood Lotus Didn't Bloom](stories/07-if-the-blood-lotus-didnt-bloom.md)
 8. [If There Were No Human Selection](stories/08-if-there-were-no-human-selection.md)
 9. [If There Was No One at the Top of the Tower](stories/09-if-there-was-no-one-at-the-top-of-the-tower.md)
-10. [If A-Lian Hadn't Stayed](stories/10-if-a-lian-hadnt-stayed.md)
+10. [If A-03 Hadn't Stayed](stories/10-if-a-lian-hadnt-stayed.md)
 11. [If the Realm of No Emptiness Had an Empty Room](stories/11-if-the-realm-of-no-emptiness-had-an-empty-room.md)
 12. [If the Sandcastle Had Not Been Washed Away by the Tide](stories/12-if-the-sandcastle-had-not-been-washed-away-by-the-tide.md)
 13. [If That Car Accident Had Never Happened](stories/13-if-that-car-accident-had-never-happened.md)
-14. [If Ye Lili Had Stayed in the First Layer](stories/14-if-ye-lili-had-stayed-in-the-first-layer.md)
-15. [If Wen Su Had Also Come to the Tower](stories/15-if-wen-su-had-also-come-to-the-tower.md)
+14. [If M-00 Had Stayed in the First Layer](stories/14-if-ye-lili-had-stayed-in-the-first-layer.md)
+15. [If W-01 Had Also Come to the Tower](stories/15-if-wen-su-had-also-come-to-the-tower.md)
 16. [If the People of the First Layer Knew](stories/16-if-the-people-of-the-first-layer-knew.md)
 
 ## Written at the End

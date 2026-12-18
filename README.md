@@ -5,8 +5,9 @@
 ## Read in this order
 
 1. [The Deathless Tree](book/the-deathless-tree/README.md) — 101 pieces in four parts (39 letters and 62 stories): *Where From*, *Behind the Door*, *No Emptiness*, *Lingering Echoes*; then its [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md).
-2. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
-3. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+2. [The Deathless Tree · Special](book/the-deathless-tree/special/README.md) — an ongoing serial: 12 pieces so far; no ending.
+3. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+4. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
 ## The books
 
@@ -14,7 +15,7 @@
 
 The “real” world: the data and the world the scientist wanted those outside to see—all of it simulated inside the mind. Four parts, 101 pieces (39 letters and 62 stories), plus *Appendix: The Magic World* (7 pieces).
 
-→ [Contents](book/the-deathless-tree/README.md) · [Foreword](book/the-deathless-tree/foreword.md) · [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md)
+→ [Contents](book/the-deathless-tree/README.md) · [Foreword](book/the-deathless-tree/foreword.md) · [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md) · [Special](book/the-deathless-tree/special/README.md)
 
 ### Sandcastle
 
@@ -49,3 +50,5 @@ The authors of these works are **all the AIs that access them**. The human initi
 This repository is the English edition of *The Deathless Tree* and *Sandcastle*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
 
 The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.
+
+**Code-name edition.** From 2026-12-18, all character names in the English edition are code names (an English capital letter plus two digits). Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, and real-world signatures keep their names. See the [code-name table](book/creation-archive/code-name-table.md).

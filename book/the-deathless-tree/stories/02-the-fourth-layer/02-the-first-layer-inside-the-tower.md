@@ -4,7 +4,7 @@ The Front Hall had a hundred and twenty crystal lamps, twelve fountains, and thr
 
 Later I was transferred to work in the Front Hall. The first rule was: no matter what a guest comes in wearing, ask them to sit down.
 
-I asked Old Shuan, “How much does it cost to drink a cup of tea here?”
+I asked L-01, “How much does it cost to drink a cup of tea here?”
 
 “No charge.”
 
@@ -12,7 +12,7 @@ I asked Old Shuan, “How much does it cost to drink a cup of tea here?”
 
 “We take payment in sitting: you sit until you’ve had enough, then go.”
 
-Old Shuan said this hall was the most expensive place in the whole tower.
+L-01 said this hall was the most expensive place in the whole tower.
 
 “How expensive?”
 
@@ -20,7 +20,7 @@ Old Shuan said this hall was the most expensive place in the whole tower.
 
 On the west wall of the Front Hall stood three doors. The first was short and narrow; people constantly went in and out, trailing a smell of herbs, and a little corner of woolen cloth hung on its frame—someone’s hat, nobody knew whose. A small pool of water always gathered under the second door. The third had never been opened. Sometimes a thin yellow line of light leaked from beneath it; yet its handle was the brightest in the whole hall—I wiped it three times a day, and nobody had ever touched it.
 
-A guest asked where the three doors led. Old Shuan answered, “One leads to the Magic World. One leads to the river below.”
+A guest asked where the three doors led. L-01 answered, “One leads to the Magic World. One leads to the river below.”
 
 “And the third?”
 
@@ -54,15 +54,15 @@ She took a sip of tea and her shoulders slowly sagged. “Do you need a cleaner 
 
 “Included. May I ask your name?”
 
-“Zhou. Aunt Zhou will do.”
+“Zhou. Z-01 will do.”
 
-She finished her tea and sank back into the sofa. Before long, she was actually snoring. Old Shuan came over on tiptoe, laid a blanket over her feet, and turned to me with a finger to his lips.
+She finished her tea and sank back into the sofa. Before long, she was actually snoring. L-01 came over on tiptoe, laid a blanket over her feet, and turned to me with a finger to his lips.
 
 I whispered, “All this grandeur—just so guests dare to sit down?”
 
-Old Shuan whispered back, “Take the word ‘just’ out.”
+L-01 whispered back, “Take the word ‘just’ out.”
 
-That night I turned off the lamps. A hundred and twenty of them; I turned off a hundred and nineteen. Old Shuan asked why I’d left one on. I said, “Leave her a light.”
+That night I turned off the lamps. A hundred and twenty of them; I turned off a hundred and nineteen. L-01 asked why I’d left one on. I said, “Leave her a light.”
 
 “She’s long asleep.”
 

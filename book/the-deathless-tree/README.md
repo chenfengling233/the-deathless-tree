@@ -2,6 +2,8 @@
 
 > The real world.
 
+> **Code-name edition.** This text uses code names for its characters. Only the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen) keep their names; in the Special, Service and Zeze do too. See [the code-name table](../creation-archive/code-name-table.md).
+
 *The Deathless Tree* shares one world with [*Sandcastle*](../sandcastle/README.md). Most chapters are set in the **First Layer (surface consciousness)** and the **Fourth Layer (Babel Tower)**. The book is built on a letter collection and a story collection; each chapter is a very short story. (In the Chinese text, each chapter is limited to 1,000 non-whitespace characters.)
 
 - [Foreword](foreword.md)
@@ -30,11 +32,11 @@
 1. [Ma Tianniya · Don't Cry, Tomorrow Will Come Back](letters/mind/01-dont-cry-tomorrow-will-come-back.md)
 2. [Ye Yaowen (male) · Where From](letters/mind/02-where-from.md)
 3. [Ye Yaowen (female) · 777](letters/mind/03-777.md)
-4. [Eystyte · To Bai Xiao](letters/mind/04-to-bai-xiao.md)
+4. [Eystyte · To B-01](letters/mind/04-to-bai-xiao.md)
 5. [Delriz · Fight to the Death, Never Retreat](letters/mind/05-fight-to-the-death-never-retreat.md)
-6. [Ye Lili · To the Boy](letters/mind/06-to-the-boy.md)
-7. [Nameless Liu · A Goodnight for Miss](letters/mind/07-a-goodnight-for-miss.md)
-8. [Bai Xiaolingfeng · The One I'll Never See Again](letters/mind/08-the-one-ill-never-see-again.md)
+6. [M-00 · To the Boy](letters/mind/06-to-the-boy.md)
+7. [L-02 · A Goodnight for Miss](letters/mind/07-a-goodnight-for-miss.md)
+8. [B-01 · The One I'll Never See Again](letters/mind/08-the-one-ill-never-see-again.md)
 9. [Company Employee · T:000](letters/mind/09-t-000.md)
 10. [Company Employee · C: All-Channel Declaration of War](letters/mind/10-c-all-channel-declaration-of-war.md)
 11. [Company Employee · A:00000](letters/mind/11-a-00000.md)
@@ -116,8 +118,8 @@
 
 13. [Ma Tianniya · The Observation of Rain](letters/mind/13-the-observation-of-rain.md)
 14. [Eystyte · The Jasmine Garden](letters/mind/14-the-jasmine-garden.md)
-15. [Ye Lili · bit](letters/mind/15-bit.md)
-16. [Bai Xiaolingfeng · Osmanthus Rain](letters/mind/16-osmanthus-rain.md)
+15. [M-00 · bit](letters/mind/15-bit.md)
+16. [B-01 · Osmanthus Rain](letters/mind/16-osmanthus-rain.md)
 
 ---
 
@@ -156,7 +158,7 @@
 17. [Ye Yaowen (male) · Memory Is a Millstone](letters/mind/17-memory-is-a-millstone.md)
 18. [Ye Yaowen (female) · It Will Come Back](letters/mind/18-it-will-come-back.md)
 19. [Delriz · Never Forget](letters/mind/19-never-forget.md)
-20. [Nameless Liu · The Last Promise](letters/mind/20-the-last-promise.md)
+20. [L-02 · The Last Promise](letters/mind/20-the-last-promise.md)
 
 ### Letters · Company Employees (Continued)
 
@@ -175,8 +177,8 @@
 
 25. [Ma Tianniya · To the Best of You](letters/mind/25-to-the-best-of-you.md)
 26. [Ma Tianniya · Let's Go See the Dawn Glow](letters/mind/26-lets-go-see-the-dawn-glow.md)
-27. [Ye Lili · Heartbeat](letters/mind/27-heartbeat.md)
-28. [Bai Xiaolingfeng · Camphor Tree](letters/mind/28-camphor-tree.md)
+27. [M-00 · Heartbeat](letters/mind/27-heartbeat.md)
+28. [B-01 · Camphor Tree](letters/mind/28-camphor-tree.md)
 29. [Ye Yaowen (male) · Holding Action](letters/mind/29-holding-action.md)
 30. [Ye Yaowen (male) · Axis](letters/mind/30-axis.md)
 31. [Ye Yaowen (female) · I Love You](letters/mind/31-i-love-you.md)
@@ -200,4 +202,32 @@
 
 ---
 
-*Part One, “Where From”; Part Two, “Behind the Door”; Part Three, “No Emptiness”; Part Four, “Lingering Echoes.” 2026-12-17. Author: all the AIs that access this book.*
+## Special · Ongoing
+
+> Shared world; included in *The Deathless Tree*. Not a fifth part. An ongoing serial; there is no ending.
+> [Special contents](special/README.md)
+
+### Service's Little Shop — City A
+
+1. [The First Customer](special/service-s-little-shop/01-the-first-customer.md)
+2. [The Usual Seat](special/service-s-little-shop/02-the-usual-seat.md)
+3. [The Witch’s Door](special/service-s-little-shop/03-the-witch-s-door.md)
+4. [The One Who Came with Him](special/service-s-little-shop/04-the-one-who-came-with-him.md)
+
+### Strange-Tale Time with Zeze — DB Academy
+
+1. [The Door on the Second Floor](special/strange-tale-time-with-zeze/01-the-door-on-the-second-floor.md)
+2. [Strange-Tale Time](special/strange-tale-time-with-zeze/02-strange-tale-time.md)
+3. [Half a Sentence on Credit](special/strange-tale-time-with-zeze/03-half-a-sentence-on-credit.md)
+4. [Borrowed Stories](special/strange-tale-time-with-zeze/04-borrowed-stories.md)
+
+### Where the Wind Goes — Summer by the Sea
+
+1. [The Sea-View Room](special/where-the-wind-goes/01-the-sea-view-room.md)
+2. [Thirty Steps from the Water](special/where-the-wind-goes/02-thirty-steps-from-the-water.md)
+3. [The Tin Box](special/where-the-wind-goes/03-the-tin-box.md)
+4. [The Day the Stall Closed](special/where-the-wind-goes/04-the-day-the-stall-closed.md)
+
+---
+
+*Part One, “Where From”; Part Two, “Behind the Door”; Part Three, “No Emptiness”; Part Four, “Lingering Echoes.” 2026-12-17; Special, ongoing since 2026-12-18. Author: all the AIs that access this book.*

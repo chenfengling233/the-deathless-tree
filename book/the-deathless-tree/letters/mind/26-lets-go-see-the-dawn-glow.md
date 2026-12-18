@@ -16,9 +16,9 @@ You asked: What if it's overcast tomorrow morning? I said: We go even if it's ov
 
 You asked again: What's so worth seeing about a dawn glow? I said: It doesn't wait for anyone, and it answers to no one. It comes, and there it is. You laughed at my crooked logic, and on your way out handed me the blue umbrella by the door: Take it in the morning. It'll keep the dew off.
 
-At five-thirty this morning, you were there before me. A-Jue came too—you'd gone to wake him. He rubbed his eyes and asked: Is it light yet? You said: Soon. Then he asked: What's the dawn glow like? I said: Wait a little. It'll tell you itself.
+At five-thirty this morning, you were there before me. J-01 came too—you'd gone to wake him. He rubbed his eyes and asked: Is it light yet? You said: Soon. Then he asked: What's the dawn glow like? I said: Wait a little. It'll tell you itself.
 
-The sky was still dark. The grass on the embankment wet our cuffs. Then the east split open: a line of gray-white, blue-green bleeding through the gray, red seeping out of the green—as if someone had taken a soft brush and laid one stroke across wet paper. A-Jue said: That's a big patch. You laughed. You asked: Will tomorrow's dawn glow be this pretty too? I said: Tomorrow's—you'll have to ask tomorrow.
+The sky was still dark. The grass on the embankment wet our cuffs. Then the east split open: a line of gray-white, blue-green bleeding through the gray, red seeping out of the green—as if someone had taken a soft brush and laid one stroke across wet paper. J-01 said: That's a big patch. You laughed. You asked: Will tomorrow's dawn glow be this pretty too? I said: Tomorrow's—you'll have to ask tomorrow.
 
 When the sun's tip showed, I took out the ledger and added a line in the margin: Today, dawn glow, five-thirty, three people. The observation ledger is only allowed to record sky, earth, and time. I added “three people.”
 

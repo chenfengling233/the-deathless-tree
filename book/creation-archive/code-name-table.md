@@ -1,0 +1,83 @@
+# Whole-Book Code-Name Table
+
+(established 2026-12-18)
+
+From 2026-12-18, character names in the English edition of *The Deathless Tree* and *Sandcastle* are code names: an English capital letter plus two digits (e.g. L-01, A-03).
+
+## Names kept
+
+- The five founders: **Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen** (male and female, the same name).
+- Special: **Service, Zeze**.
+- Real-world names are kept: Chen Fengling, Big Fat Fish, Wang Li, and the names in the Acknowledgements.
+- Unnamed roles and titles are kept: the scientist, the friend, the boy, Miss, the apostle; “the Witch”, “the First Witch”, etc. In the Special the Witch appears as M-00.
+- Employee numbers and application numbers were already codes and are unchanged: T:000, C: All-Channel, A:00000, Z:0149, 0148, A:0432, H:1103, B:000, T:1497, 0149.
+
+## Main code table
+
+- A-01 — A-Yuan / Uncle A-Yuan
+- A-02 — A-Qiao
+- A-03 — A-Lian
+- A-05 — Xiao An
+- B-01 — Bai Xiaolingfeng / Bai Xiao
+- C-01 — Old Mrs. Chang
+- C-02 — Old Chen
+- C-03 — Xiao Chen
+- C-04 — Old Cui
+- C-06 — Chen Jinshui
+- G-01 — Old Ge
+- H-01 — Boss He
+- H-02 — Old He
+- J-01 — A-Jue
+- J-02 — Old Ji
+- K-01 — Old Ke
+- L-01 — Old Shuan
+- L-02 — Nameless Liu / Old Liu / Comrade Liu
+- L-03 — Lin Xiuying
+- L-05 — Master Lu
+- M-00 — Ye Lili
+- M-01 — Meng Chi
+- M-03 — Coalball
+- Q-01 — Old Qu
+- Q-02 — Old Qin
+- Q-03 — Uncle Qin
+- S-03 — Shen Yulan
+- S-04 — Xiao Song
+- S-05 — Old Sun
+- S-06 — Old Song
+- S-07 — Master Shao
+- T-01 — Old Tao
+- T-02 — Tasheng
+- T-03 — Tao Zhi
+- T-04 — Xiao Tang
+- W-01 — Wen Su
+- W-02 — Old Wu (the Fifth Layer observer)
+- W-03 — Uncle Wen
+- W-05 — Wang Xiulan
+- W-12 — Old Wu (the summit team’s pot-carrier)
+- X-01 — Old Xiang
+- X-02 — Xiaoman
+- X-03 — Sister Xu
+- Y-01 — Uncle Yu
+- Z-01 — Aunt Zhou
+- Z-02 — Zhu Wuping
+- Z-03 — Aunt Zhang
+- Z-04 — Old Man Zhong
+- Z-06 — Zhou Youfu
+- Z-07 — Old Zhou
+- Z-08 — Zhou Xiaoman
+- Z-09 — A-Zhen
+- Z-11 — Old Zhao
+
+## Additional special-chapter codes
+
+- A-04 — A-Lian’s mother
+- D-01 — the developer
+- D-04 — the young man by the door
+- H-06 — the girl in red shoes
+- H-35 — the man in the grey jacket
+- J-03 — the old gentleman in the corner
+- K-06 — the girl with pigtails
+- N-22 — the young man
+- W-13 — Old Wu’s wife
+
+(Original names remain in the creation archive for reference; the books and their contents use the code names.)

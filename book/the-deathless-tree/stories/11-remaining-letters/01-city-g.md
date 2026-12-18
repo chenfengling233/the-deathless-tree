@@ -8,7 +8,7 @@ The owner's surname was He. He accepted parcels carefully, opening each one to l
 
 The boxes held all sorts of things: a small bag of soil, a bottle of tap water, a clipping of fingernails, half an old scrap of cloth. The sender addresses came from far and wide, and in the sender column some wrote a name, some wrote “my mom.”
 
-Once it was a tin box with half a box of roasted rice inside. Pressed against the bottom was a slip of paper: “Unmodified. My grandma fried it.” Boss He pinched one grain and chewed it for a long time. “That's the taste.”
+Once it was a tin box with half a box of roasted rice inside. Pressed against the bottom was a slip of paper: “Unmodified. My grandma fried it.” H-01 pinched one grain and chewed it for a long time. “That's the taste.”
 
 “What taste?”
 
@@ -18,7 +18,7 @@ Once it was a tin box with half a box of roasted rice inside. Pressed against th
 
 “Give them away. Whenever a company makes a new strain, we send them a tube of the original, as a control.”
 
-After that, Boss He asked me to keep an eye out too. I'd grown up in City G; what did I have that was original? He rummaged through my bag and pulled out the blue cloth jacket I'd worn at ten. “This hasn't been modified, has it?”
+After that, H-01 asked me to keep an eye out too. I'd grown up in City G; what did I have that was original? He rummaged through my bag and pulled out the blue cloth jacket I'd worn at ten. “This hasn't been modified, has it?”
 
 “An old jacket—what's it worth?”
 
@@ -30,7 +30,7 @@ I sold the jacket. At home I turned out every drawer and cupboard and dug up my 
 
 “Sell it? Don't be ridiculous.” My mother snatched the pipe away and held it to her nose. “Still smells of smoke.”
 
-The next day I brought the pipe, no charge. Boss He asked, “For nothing?”
+The next day I brought the pipe, no charge. H-01 asked, “For nothing?”
 
 “In exchange for one tube of something.”
 
@@ -46,6 +46,6 @@ He paused, then smiled, and took a small glass vial from the very back of the fr
 
 I held the vial up to the sun. There was only a small dark stain at the bottom.
 
-“Remember,” Boss He said, pressing the vial back into my hand, “if you ever want to change, come to me first and take a look.”
+“Remember,” H-01 said, pressing the vial back into my hand, “if you ever want to change, come to me first and take a look.”
 
 I didn't answer. I put the vial in my pocket. The jacket was gone. The sweat was still there.

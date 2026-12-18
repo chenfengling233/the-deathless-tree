@@ -12,7 +12,7 @@ I said: I do have one. It's just that it's probably too old, and beats too slowl
 
 I've lived so long. I've counted stars, counted raindrops, counted the twelve moons—but never once counted my own heartbeat. On my first night back home, I lay on a bed conjured out of earth magic and thought about it some more. Long ago, I knew someone whose heartbeat I had heard.
 
-His name was Wen Su. He was a doctor, specializing in ailments of the heart. The brokenhearted, the hunted, those so hollow inside they could no longer speak—he treated them all. Every time he cured someone, he moved that person's pain onto himself and bore it hundreds of times over. He never slept a whole night; he said that the moment he closed his eyes, he heard all those curses. He told me: If only someone would tell me to stop, I'd be free.
+His name was W-01. He was a doctor, specializing in ailments of the heart. The brokenhearted, the hunted, those so hollow inside they could no longer speak—he treated them all. Every time he cured someone, he moved that person's pain onto himself and bore it hundreds of times over. He never slept a whole night; he said that the moment he closed his eyes, he heard all those curses. He told me: If only someone would tell me to stop, I'd be free.
 
 I told him to stop. But the very next morning, he borrowed a knife from me and held it to his own heart.
 
@@ -26,4 +26,4 @@ Boy, you people here are good at naming things. You call falling for someone “
 
 So next time we meet, lend me your ear and let me listen once more. You keep beating, and I'll keep counting. If you're still there at a hundred, I'll be at ease.
 
-— Ye Lili
+— M-00

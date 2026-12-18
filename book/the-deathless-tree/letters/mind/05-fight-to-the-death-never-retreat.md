@@ -6,7 +6,7 @@ To all of you still lying in the trenches:
 
 Last night's roll call: one hundred and ten men, not one missing. In our company, that is not good news.
 
-One hundred and ten faces. I counted three times, not one short—even Xiao An, whose body a shell tore half away yesterday, was there, squatting in the corner gnawing on field rations. When he saw me he even lifted a hand in greeting. I asked him: aren't you gone? He said: maybe. I can't remember.
+One hundred and ten faces. I counted three times, not one short—even A-05, whose body a shell tore half away yesterday, was there, squatting in the corner gnawing on field rations. When he saw me he even lifted a hand in greeting. I asked him: aren't you gone? He said: maybe. I can't remember.
 
 They say this is the First War. If the first one is already this long, I dare not think about the ones to come.
 
@@ -24,11 +24,11 @@ He said “oh,” and then: I'll get some sleep first.
 
 The only way out is filling in a form. The quartermaster has a stack of “voluntary erasure applications”—handed out more regularly than rations. Three lines to fill in, a thumbprint, and the man is gone. Not dead: wiped out of the roll and out of everyone's head at once.
 
-Six left this morning. As Old Ge was going he grinned at me: Captain, I'm asking for a long leave. I said: approved. He asked: how long? I thought a moment and said: forever. He said: that's good.
+Six left this morning. As G-01 was going he grinned at me: Captain, I'm asking for a long leave. I said: approved. He asked: how long? I thought a moment and said: forever. He said: that's good.
 
-At noon roll call I came to Old Ge's name and no one answered. Even I could hardly remember what he looked like.
+At noon roll call I came to G-01's name and no one answered. Even I could hardly remember what he looked like.
 
-I had a gravestone cut for myself and set it up behind the barracks. Bluestone, a palm's breadth thick, carried back on my back from a half-collapsed ancestral hall. No name on it—only four words: fight to the death, never retreat. The old carpenter who cut it asked whether to leave the date blank. I said leave it blank. We'll fill it in when the time comes.
+I had a gravestone cut for myself and set it up behind the barracks. Bluestone, a palm's breadth thick, carried back on my back from a half-collapsed ancestral hall. No name on it—only four words: fight to the death, never retreat. M-02 who cut it asked whether to leave the date blank. I said leave it blank. We'll fill it in when the time comes.
 
 Someone asked me: Captain, why don't you fill in a form?
 

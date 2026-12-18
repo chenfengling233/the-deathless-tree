@@ -2,19 +2,19 @@
 
 (Future Year · Letter Two)
 
-Bai Xiao:
+B-01:
 
 You said you never wanted to see me again. I took note of it. From that day on, for one year and forty days, I have not set foot in your courtyard.
 
 The South Slope is separated from below your window by only a low wall. I was up on the slope pruning; every so often I'd look up and see the camphor tree below your window. I didn't come over. You said you wouldn't see me; I had to leave some wall between us.
 
-In your letter you wrote: if the soil has such a good memory, why doesn't it remember the people back too? I copied that sentence into the garden ledger. Old Qin saw it and asked who had said it. I said, someone with a very good memory. He said, then we should invite her to come and see the garden. I didn't answer.
+In your letter you wrote: if the soil has such a good memory, why doesn't it remember the people back too? I copied that sentence into the garden ledger. Q-02 saw it and asked who had said it. I said, someone with a very good memory. He said, then we should invite her to come and see the garden. I didn't answer.
 
-The sign for the South Slope is still propped in the shed, its lettering to the wall. The nails are kept in an old tea tin—not one missing. The name you chose, “Don't Come”—I once wrote it on the board to see how it looked, then wiped it off. “Bai Xiaolingfeng, Don't Come” is six characters too long; carved, it would read like a curse. You said not to hang it up yet, so I didn't hang it. The sign has stayed blank ever since.
+The sign for the South Slope is still propped in the shed, its lettering to the wall. The nails are kept in an old tea tin—not one missing. The name you chose, “Don't Come”—I once wrote it on the board to see how it looked, then wiped it off. “B-01, Don't Come” is six characters too long; carved, it would read like a curse. You said not to hang it up yet, so I didn't hang it. The sign has stayed blank ever since.
 
-Last month I went to the jasmine garden on the western outskirts. Old Qin was still crouched on the ridge between the beds, cutting away spent blossoms. He asked why I had come late this year. I said I had stood a little longer than usual on the way. The flowers bloomed early this year; by nightfall, row after row had gone white. The bed in the northeast corner that never blooms is still there: “Don't water me” is written on some of the leaves, and Old Qin waters it all the same. The garden rule is mine: a flower blooms if it wants to and doesn't if it doesn't. But gardeners have their own stubbornness.
+Last month I went to the jasmine garden on the western outskirts. Q-02 was still crouched on the ridge between the beds, cutting away spent blossoms. He asked why I had come late this year. I said I had stood a little longer than usual on the way. The flowers bloomed early this year; by nightfall, row after row had gone white. The bed in the northeast corner that never blooms is still there: “Don't water me” is written on some of the leaves, and Q-02 waters it all the same. The garden rule is mine: a flower blooms if it wants to and doesn't if it doesn't. But gardeners have their own stubbornness.
 
-On the stone at the garden gate, the words “Planted by Eystyte” are still there, half their paint gone. Every time I see them I think the lettering was cut too large. Old Qin says the letters are big so the flowers can find their way home.
+On the stone at the garden gate, the words “Planted by Eystyte” are still there, half their paint gone. Every time I see them I think the lettering was cut too large. Q-02 says the letters are big so the flowers can find their way home.
 
 You asked whether what sprouts is still the same plant. I can't answer that. I've spent half a lifetime handling plants, and all I know is that the root comes from the old soil. If it's willing to bloom, I'll still call it the same plant.
 

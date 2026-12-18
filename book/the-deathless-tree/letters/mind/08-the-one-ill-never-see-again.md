@@ -4,13 +4,13 @@
 
 Eystyte:
 
-I got the letter. Those five characters on the envelope—“To Bai Xiaolingfeng”—you wrote them so long, as if you were afraid I'd run away. “Bai Xiao”: you're the only person in the whole town who calls me that. Before I opened the letter, I wiped my hands on my apron twice.
+I got the letter. Those five characters on the envelope—“To B-01”—you wrote them so long, as if you were afraid I'd run away. “B-01”: you're the only person in the whole town who calls me that. Before I opened the letter, I wiped my hands on my apron twice.
 
 Keep the shears. Sharpen them as much as you like; there aren't that many branches here for me to cut. You're using them as an excuse—well, I don't take excuses. When I'm in a good mood one of these days, I'll come and get them. When I'm not, keep them to cut your garden's jasmine.
 
 I asked you whether jasmine flowers remember people. You wrote back: flowers don't remember; the soil does. I stood in front of the stove with your letter in my hand for a long while, thinking: what kind of answer is that? If the soil has such a good memory, why doesn't it remember the people back too? You also said the gardener cuts the spent blooms at the root and burns them—if you don't burn them, they won't grow straight next year. The osmanthus in my yard falls and is never burned, and next year it still blooms all over.
 
-And the South Slope. One row of camphor, one row of osmanthus, and a narrow path left in the middle for the jasmine. Very thoughtful of you. The sign's name is up to me? Fine. I've thought of one: “Don't Come.” If you think that's too short, then “Bai Xiaolingfeng Doesn't Come.” Hang it up—it will look very grand.
+And the South Slope. One row of camphor, one row of osmanthus, and a narrow path left in the middle for the jasmine. Very thoughtful of you. The sign's name is up to me? Fine. I've thought of one: “Don't Come.” If you think that's too short, then “B-01 Doesn't Come.” Hang it up—it will look very grand.
 
 I once praised that crooked camphor—said a crooked tree has its own way of living—and you remembered it clearly enough. Remembering clearly does no good. I won't come and take up the light on your South Slope; I'll stay crooked in my own yard. You moved that tree into the light, and now it's taller than me. Don't get too pleased with yourself: when it was growing crooked, it never asked you for light.
 
@@ -24,6 +24,6 @@ Don't wait for me about that sign on the South Slope. Hang it if you want; leave
 
 Never see you again.
 
-—Bai Xiaolingfeng
+—B-01
 
 P.S. That sign on the South Slope—don't hang it yet.

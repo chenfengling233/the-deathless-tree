@@ -8,7 +8,7 @@ I wrote the sign for her. “Ever been right?” I asked.
 
 “Three or four times in ten,” she said. “The other six or seven are also covered by ‘possibly.’ So I've never had to refund a coin.”
 
-Her name was Zhu Wuping, and she had come from the other side of the first door. Door-testing was no great branch of learning in the Magic World: before setting out on a journey, people liked to test whether there was a river behind the door or a bear. Zhu Wuping learned the trade, came into the tower with a box of door-slit grass on her back, took one look, saw more doors here than in all the Magic World put together, and sat down.
+Her name was Z-02, and she had come from the other side of the first door. Door-testing was no great branch of learning in the Magic World: before setting out on a journey, people liked to test whether there was a river behind the door or a bear. Z-02 learned the trade, came into the tower with a box of door-slit grass on her back, took one look, saw more doors here than in all the Magic World put together, and sat down.
 
 “How does it work?”
 
@@ -20,7 +20,7 @@ Her name was Zhu Wuping, and she had come from the other side of the first door.
 
 Just then a man came up clutching an old lunch tin. He set three coins on the table and pointed to a small new door that had grown out under the stairs: “The day before yesterday we had a few words, and my wife took her bag and went in through this door. Where does it go?”
 
-Zhu Wuping picked up some grass and lit the incense. When the stick was nearly burnt down, three thin tendrils pushed out of the door slit: two in flower, one still shut and holding up only a bud.
+Z-02 picked up some grass and lit the incense. When the stick was nearly burnt down, three thin tendrils pushed out of the door slit: two in flower, one still shut and holding up only a bud.
 
 “The white one: smells like a grain-drying yard. The sun's just right.”
 
@@ -34,9 +34,9 @@ The man squatted down and stayed silent for a while: “Is she in there?”
 
 “Give me a straight answer.”
 
-“I can't.” Zhu Wuping pushed the three coins back. “If you want a straight answer, there's the fourth door in the Front Hall; that one looks into what has already happened. Here, I sell only what hasn't happened yet.”
+“I can't.” Z-02 pushed the three coins back. “If you want a straight answer, there's the fourth door in the Front Hall; that one looks into what has already happened. Here, I sell only what hasn't happened yet.”
 
-The man left the lunch tin on the threshold and walked off. Zhu Wuping didn't call him back. The tin lay open; it was empty.
+The man left the lunch tin on the threshold and walked off. Z-02 didn't call him back. The tin lay open; it was empty.
 
 The next day he came again and set three coins on the table: “Test it again.”
 
@@ -44,13 +44,13 @@ The next day he came again and set three coins on the table: “Test it again.�
 
 “Yesterday I didn't get a straight answer.”
 
-“Ask as many times as you like, it's ‘possibly’ every time.” Zhu Wuping pushed the coins back. “Go home. If she comes back, you'll have saved yourself three coins.”
+“Ask as many times as you like, it's ‘possibly’ every time.” Z-02 pushed the coins back. “Go home. If she comes back, you'll have saved yourself three coins.”
 
 The man stood for a moment, picked up his lunch tin, and left. At the stairhead he turned and asked: “And if I come again tomorrow?”
 
 “Possibly still open.”
 
-“You see,” Zhu Wuping said to me, blowing on the incense ash, “what he's buying isn't a straight answer. He's buying ‘possibly.’”
+“You see,” Z-02 said to me, blowing on the incense ash, “what he's buying isn't a straight answer. He's buying ‘possibly.’”
 
 I turned the wooden sign over. There was another line of small print on the back:
 

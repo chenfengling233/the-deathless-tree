@@ -8,7 +8,7 @@ You asked where I came from. I came out of a door.
 
 That door is at the very bottom of the tower—low and narrow. I had to lift my hem and bend nearly double to squeeze through. That's when the doorframe bit a corner off my hat. You were squatting at the foot of the wall. You didn't ask where I came from; you asked whether the hat was for sale. I said no. You said you'd trade candy for it. I said that depended on the candy. You rummaged and rummaged, and pulled out one half-melted piece. I took it. The hat was still not for sale.
 
-You asked my name. I said Ye Lili. You repeated it three times and said it sounded like leaves dropping into a well. I have lived so long, and that was the first time I had heard anyone say my name like that. How long have I lived? Long enough that I can't be bothered counting my own years. But everything here is new to me. I couldn't even bring myself to finish your piece of candy in one bite.
+You asked my name. I said M-00. You repeated it three times and said it sounded like leaves dropping into a well. I have lived so long, and that was the first time I had heard anyone say my name like that. How long have I lived? Long enough that I can't be bothered counting my own years. But everything here is new to me. I couldn't even bring myself to finish your piece of candy in one bite.
 
 You asked what I do. I said: a witch. I write spells. You asked if spells were hard to write. I said: easier than your school essays—no word count to reach. You said: then write me one that says “no school tomorrow.” I said I couldn't write that one. You asked why. I said: your principal would have to write that one.
 
@@ -24,4 +24,4 @@ Boy, I have to go back. The Twelve Believers are waiting for me to copy out the 
 
 If you want to come, pick a time when the moon is thin; with all twelve out, it's easy to take the wrong road. You can stay only twelve moons—like diving, you have to come up for air when your time is up. I'll be waiting at the door. Just bring a piece of candy that hasn't melted.
 
-—Ye Lili
+—M-00

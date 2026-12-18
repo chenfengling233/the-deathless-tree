@@ -28,6 +28,6 @@ On the fourth day, the buds came. Both of them.
 
 I counted twice.
 
-— Bai Xiaolingfeng
+— B-01
 
 P.S. The shovel's just under the window. Don't bring it next time. Just come yourself.

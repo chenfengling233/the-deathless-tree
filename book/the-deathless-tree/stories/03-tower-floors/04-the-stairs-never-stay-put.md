@@ -1,6 +1,6 @@
 # The Stairs Never Stay Put
 
-The stairs in the tower never stay put. You think of the Fifth Layer, and they may set you down on the Twelfth; you think of the Twelfth, and they carry you back to the Front Hall, just in time to catch Old Shuan going to close up.
+The stairs in the tower never stay put. You think of the Fifth Layer, and they may set you down on the Twelfth; you think of the Twelfth, and they carry you back to the Front Hall, just in time to catch L-01 going to close up.
 
 They don't go by numbers. They go by what's truly in your heart. Anyone dead set on finding the Thirteenth Layer will fail nine times out of ten.
 
@@ -24,9 +24,9 @@ That day a girl was squatting at the foot of the stairs, a folded slip of paper 
 
 The note said: I've gone to the Thirteenth Layer. When I find it, I'll come to the Fifth Layer to see you.
 
-Old Man Zhong slapped his thigh: “Well, if that isn't luck!”
+Z-04 slapped his thigh: “Well, if that isn't luck!”
 
-The two of them went up together. The girl had “Thirteenth Layer” filling her head, and was delivered to the Ninth Layer; Old Man Zhong was muttering “thirteen” and was delivered to the Second Layer. After three rounds they bumped into each other again.
+The two of them went up together. The girl had “Thirteenth Layer” filling her head, and was delivered to the Ninth Layer; Z-04 was muttering “thirteen” and was delivered to the Second Layer. After three rounds they bumped into each other again.
 
 The girl clapped her hands: “Uncle, I've got it. The stairs don't go by numbers, only by people. Don't think about the Thirteenth Layer—think about a person.”
 
@@ -34,7 +34,7 @@ The girl clapped her hands: “Uncle, I've got it. The stairs don't go by number
 
 “Anyone. Think of the person you most want to see.”
 
-Old Man Zhong thought for a long while: “My daughter came looking for me too. I never let her find me.”
+Z-04 thought for a long while: “My daughter came looking for me too. I never let her find me.”
 
 “What layer does she live on?”
 
@@ -44,11 +44,11 @@ Old Man Zhong thought for a long while: “My daughter came looking for me too. 
 
 “I'd feel embarrassed.”
 
-Old Man Zhong rubbed his hands together. The girl closed her eyes first and softly said: “Dad.”
+Z-04 rubbed his hands together. The girl closed her eyes first and softly said: “Dad.”
 
 The stairs shivered and stopped.
 
-A narrow landing opened before them: a bench, no nameplate. A man sat on it, a cloth bundle at his feet, dozing. At the sound of footsteps he looked up: “Xiao Tang?”
+A narrow landing opened before them: a bench, no nameplate. A man sat on it, a cloth bundle at his feet, dozing. At the sound of footsteps he looked up: “T-04?”
 
 The girl froze too: “Dad.”
 
@@ -76,7 +76,7 @@ Her father looked at her. For a long moment he said nothing: “...You.”
 
 Her father looked down at his feet, then at his daughter, and laughed: “So it turns out I've been sitting here looking for three years?”
 
-At the top of the steps, Old Man Zhong had said nothing; suddenly he closed his eyes. The stairs didn't move.
+At the top of the steps, Z-04 had said nothing; suddenly he closed his eyes. The stairs didn't move.
 
 “Uncle, you actually have to think.”
 
@@ -84,11 +84,11 @@ At the top of the steps, Old Man Zhong had said nothing; suddenly he closed his 
 
 “She doesn't know the way; the stairs do. Just think.”
 
-Old Man Zhong closed his eyes again. This time the stairs moved. When he opened them, there was a door before him; above the lintel a small plate was nailed: Fifth Layer Tailor's Shop.
+Z-04 closed his eyes again. This time the stairs moved. When he opened them, there was a door before him; above the lintel a small plate was nailed: Fifth Layer Tailor's Shop.
 
 A little light leaked through the door slit, along with the tick-tick of a sewing machine.
 
-Old Man Zhong stood there a while, then knocked.
+Z-04 stood there a while, then knocked.
 
 A voice inside asked: “Who is it?”
 

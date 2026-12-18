@@ -6,15 +6,15 @@ The man in charge is surnamed Wen. He says it's a good surname: there's an ear i
 
 The back room is all drawers, each face labeled with a year; on the oldest ones the paper has gone brittle. A notice on the service window reads: For a re-hearing, please first state which sentence you failed to hear clearly.
 
-Uncle Wen says echoes nobody comes to claim pile up in there. Late at night they ring out on their own, like a little rain.
+W-03 says echoes nobody comes to claim pile up in there. Late at night they ring out on their own, like a little rain.
 
-I had come up to deliver tea leaves for Old Shuan, and there was a woman wringing her hands at the window: “My son comes home every day. I ask him how his day was, and he just says ‘Mm.’ I want to check what that ‘Mm’ of his actually means.”
+I had come up to deliver tea leaves for L-01, and there was a woman wringing her hands at the window: “My son comes home every day. I ask him how his day was, and he just says ‘Mm.’ I want to check what that ‘Mm’ of his actually means.”
 
-“Quiet, not heard clearly—that's ours.” Uncle Wen opened the ledger. “Not understood—that's not.”
+“Quiet, not heard clearly—that's ours.” W-03 opened the ledger. “Not understood—that's not.”
 
 “Then call it not heard clearly. Yesterday evening, six forty, the one at the door.”
 
-Uncle Wen went into the back room, pulled open a drawer, took out a thin slip and fed it into the brass horn on the desk.
+W-03 went into the back room, pulled open a drawer, took out a thin slip and fed it into the brass horn on the desk.
 
 “Mm—”
 
@@ -38,7 +38,7 @@ The woman stared. “That's it?”
 
 The woman started to leave, then turned back. “Can I hear this echo one more time?”
 
-“Once you've heard it clearly, it's gone.” Uncle Wen folded the slip and put it back in the drawer. “An echo's like that: every use leaves one fewer. From now on, you'll have to do the listening yourself.”
+“Once you've heard it clearly, it's gone.” W-03 folded the slip and put it back in the drawer. “An echo's like that: every use leaves one fewer. From now on, you'll have to do the listening yourself.”
 
 That evening at seven, her television was off for the first time.
 

@@ -16,23 +16,23 @@ I shook my leaves.
 
 I shook harder. Not from emotion—I was remembering how he used to flick his ash into the tea I’d brewed.
 
-Old Qin crouched down. “Then what is it you’re missing? Fertilizer? Water? Or is the light not to your liking?”
+Q-02 crouched down. “Then what is it you’re missing? Fertilizer? Water? Or is the light not to your liking?”
 
 I tilted my leaves toward the northeast corner. There was a plot of flowers nobody watered, thin and small, that never bloomed in any season. The wooden sign said VOLUNTARY NON-RESURRECTION PLOT. Bloom and you’re human again; don’t bloom and you stay a flower. Most flowers were in a hurry to bloom. Only that plot was full of ones who had made up their minds not to go back.
 
-“Can’t do that,” said Old Qin. “Your mother’s still waiting for you at the gate.”
+“Can’t do that,” said Q-02. “Your mother’s still waiting for you at the gate.”
 
 “Didn’t I bloom last time too?”
 
 “Last time you bloomed for three days, then ran off to the square by yourself. When you came back, I was the one who planted you again.”
 
-That was true. So this time I’d written a message on my leaves in advance: DON’T WATER ME. Old Qin saw it and watered me all the same.
+That was true. So this time I’d written a message on my leaves in advance: DON’T WATER ME. Q-02 saw it and watered me all the same.
 
-At the garden gate stood a stone stele engraved: PLANTED BY THE HAND OF EYSTYTE. I asked Old Qin which plant that was, and he said, “They all look the same. Who remembers?” Mr. Eystyte had left a saying, though, which Old Qin used as a rule: Flowers bloom if they want to bloom, and don’t if they don’t. Below the rule was a line of small print: If the person has not submitted a Declaration of Non-Resurrection, the gardener is obliged to persuade them for thirty full days. Every autumn, Mr. Eystyte came by, squatted on the field ridge for half a day, and left after cutting a few branches.
+At the garden gate stood a stone stele engraved: PLANTED BY THE HAND OF EYSTYTE. I asked Q-02 which plant that was, and he said, “They all look the same. Who remembers?” Mr. Eystyte had left a saying, though, which Q-02 used as a rule: Flowers bloom if they want to bloom, and don’t if they don’t. Below the rule was a line of small print: If the person has not submitted a Declaration of Non-Resurrection, the gardener is obliged to persuade them for thirty full days. Every autumn, Mr. Eystyte came by, squatted on the field ridge for half a day, and left after cutting a few branches.
 
-“Today’s the thirtieth day.” Old Qin came over with a small trowel. “Give me a straight answer.”
+“Today’s the thirtieth day.” Q-02 came over with a small trowel. “Give me a straight answer.”
 
-I shook my leaves three times. That was our agreed code: once for “bloom,” twice for “wait a little longer,” three times for “no.” Every time, Old Qin pretended to read it as “wait a little longer.” Today he couldn’t keep it up.
+I shook my leaves three times. That was our agreed code: once for “bloom,” twice for “wait a little longer,” three times for “no.” Every time, Q-02 pretended to read it as “wait a little longer.” Today he couldn’t keep it up.
 
 He sighed, dug me up with one stroke of the trowel, moved me into a clay pot marked DORMANT, and carried me to the northeast corner.
 

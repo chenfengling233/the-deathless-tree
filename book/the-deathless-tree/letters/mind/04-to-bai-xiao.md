@@ -1,8 +1,8 @@
-# To Bai Xiao
+# To B-01
 
 (Past Year · Letter 1)
 
-Bai Xiao:
+B-01:
 
 I received the pruning shears you sent. A small piece broke off the edge; I ground it smooth. I'm not returning them yet—I'll keep them as an excuse to make you come and fetch them yourself.
 
@@ -24,6 +24,6 @@ The Academy's and the Group's documents piled up on my desk today. After I'd sig
 
 The nursery on the South Slope came together this year. One row of camphor, one row of osmanthus, and a narrow path left in the middle for the jasmine—they bloom at night and they are fragrant; it's a little way from your window, so they won't disturb you. The nursery sign isn't up yet. When you come, the name is yours to decide.
 
-On the envelope I wrote “To Bai Xiaolingfeng.” Don't grumble that it's long—only the full name keeps some stranger from answering to it.
+On the envelope I wrote “To B-01.” Don't grumble that it's long—only the full name keeps some stranger from answering to it.
 
 —Eystyte (eystyte)

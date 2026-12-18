@@ -22,7 +22,7 @@ I carried them back to the barracks and held each sheet up to the lamp. The ink 
 
 Following the impressions, I carved the names into the stone. I carved by day and I carved by night. That same night, the barracks was full.
 
-One hundred and ten men, not one missing. Xiao An was crouched in the corner chewing dry rations; Old Ge grinned at me: “Commander, I asked for leave.”
+One hundred and ten men, not one missing. A-05 was crouched in the corner chewing dry rations; G-01 grinned at me: “Commander, I asked for leave.”
 
 “Approved. How long for—did you forget?”
 

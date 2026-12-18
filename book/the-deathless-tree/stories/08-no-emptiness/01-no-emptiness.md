@@ -1,8 +1,8 @@
 # No Emptiness
 
-Sister Xu arrived carrying an empty bucket.
+X-03 arrived carrying an empty bucket.
 
-“Staying the night?” Old Shuan asked.
+“Staying the night?” L-01 asked.
 
 “No. I'm looking for an empty room.”
 
@@ -20,15 +20,15 @@ Sister Xu arrived carrying an empty bucket.
 
 “Can't spare one.”
 
-Sister Xu said she had spent half her life cleaning at a small inn. The guests left, the sheets were changed, the windows opened, and still the room was full: cigarette smoke, footprints, a dent in the pillow, a single long hair in the carpet seam. “I've cleaned out rooms for half my life, and I've never once cleared one that was truly empty.”
+X-03 said she had spent half her life cleaning at a small inn. The guests left, the sheets were changed, the windows opened, and still the room was full: cigarette smoke, footprints, a dent in the pillow, a single long hair in the carpet seam. “I've cleaned out rooms for half my life, and I've never once cleared one that was truly empty.”
 
 “So that's why you came here?”
 
 “I heard this place has everything. I thought, if it has everything, surely one empty room must be left over.”
 
-Old Shuan draped his rag over his shoulder. “That name isn't for nothing. Where everything is, there's no emptiness. What you've thought of and what you haven't—it all takes up room.”
+L-01 draped his rag over his shoulder. “That name isn't for nothing. Where everything is, there's no emptiness. What you've thought of and what you haven't—it all takes up room.”
 
-“I don't believe it.” Sister Xu pointed at the wall. “What's behind that door?”
+“I don't believe it.” X-03 pointed at the wall. “What's behind that door?”
 
 “The sentence ‘If only I hadn't quit that job.’ Behind it is that person's whole life without having quit.”
 
@@ -40,9 +40,9 @@ Old Shuan draped his rag over his shoulder. “That name isn't for nothing. Wher
 
 “That's what there's most of in the tower.”
 
-Sister Xu set her bucket down on the floor. “Then I want a room no one has ever lived in. I'll just stand in it for a moment.”
+X-03 set her bucket down on the floor. “Then I want a room no one has ever lived in. I'll just stand in it for a moment.”
 
-Old Shuan said no more. He opened the Door Ledger and wrote a line in small characters on the last page:
+L-01 said no more. He opened the Door Ledger and wrote a line in small characters on the last page:
 
 “If only someone wanted an empty room.”
 
@@ -70,9 +70,9 @@ She picked up her bucket and left; the bucket was still empty. I went over to lo
 
 “If only she'd stayed in there a little longer.”
 
-I turned back to Old Shuan. “Isn't that still an empty room? How is it not empty?”
+I turned back to L-01. “Isn't that still an empty room? How is it not empty?”
 
-Old Shuan folded his rag. “Once you go in, it isn't empty anymore.”
+L-01 folded his rag. “Once you go in, it isn't empty anymore.”
 
 “Then the Realm of No Emptiness—was it ever actually empty?”
 

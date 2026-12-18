@@ -10,7 +10,7 @@ Children were still born. City A's roads were repaired three times and were stil
 
 Those who jumped from buildings lay there for three days and got up to go to work as usual; those who took poison slept and woke up hungry. You couldn't kill anyone. You couldn't kill yourself. The rule was iron: all year round, no single night made an exception. People grew old, fell ill, hurt; past a certain point they stopped growing old, like an old piece of furniture that can still be used after a wipe.
 
-In the suburbs of City A there was a vegetable plot. Old Qin came at six every day to water it, muttering as he watered: “Grow, grow. While you're young.” He was talking to mustard greens. Here there was no flesh-and-blood jasmine, and no voluntary non-resurrection zone. Flowers were flowers: bloom if they wanted to; if not, they didn't.
+In the suburbs of City A there was a vegetable plot. Q-02 came at six every day to water it, muttering as he watered: “Grow, grow. While you're young.” He was talking to mustard greens. Here there was no flesh-and-blood jasmine, and no voluntary non-resurrection zone. Flowers were flowers: bloom if they wanted to; if not, they didn't.
 
 Children often asked: “Do people die?”
 
@@ -34,7 +34,7 @@ I worked at the recruitment window. The first year the window was quiet; by the 
 
 He thought about it and filled in the form.
 
-Shen Yulan came the year she was forty-one. She had never married and never raised a child. I asked her what she was after.
+S-03 came the year she was forty-one. She had never married and never raised a child. I asked her what she was after.
 
 “To have an end,” she said.
 

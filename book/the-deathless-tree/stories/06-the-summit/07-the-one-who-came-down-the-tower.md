@@ -4,7 +4,7 @@ The next afternoon a woman came into the Front Hall. She wore thin-soled cloth s
 
 Yesterday’s news had already spread through the Front Hall: behind the third door were stairs, at the end of the stairs was a door, and behind the door was someone who hadn’t got up yet.
 
-“Miss, sit down first,” said Old Shuan.
+“Miss, sit down first,” said L-01.
 
 “No, thank you. I’ve come down with a message.”
 
@@ -12,7 +12,7 @@ Yesterday’s news had already spread through the Front Hall: behind the third d
 
 “The top.”
 
-The Front Hall went still. A-Lian was topping up the fountain; her ladle stopped in midair.
+The Front Hall went still. A-03 was topping up the fountain; her ladle stopped in midair.
 
 “There’s a door at the top,” she said. “Some of you from the Front Hall have been up. I’m the one who sweeps up there. This morning the one inside the door got up, and sent me down to invite the people of the Front Hall up for a visit.”
 
@@ -28,19 +28,19 @@ The Front Hall went still. A-Lian was topping up the fountain; her ladle stopped
 
 “He said, take turns sitting.”
 
-Aunt Zhou leaned in to look at her shoes. “Thin soles too?”
+Z-01 leaned in to look at her shoes. “Thin soles too?”
 
 “Anyone who climbs up ends up with shoes like these.”
 
-A-Qiao walked over from the kitchen doorway and stared at her for a long time. “It’s you. You told me to take off my shoes.”
+A-02 walked over from the kitchen doorway and stared at her for a long time. “It’s you. You told me to take off my shoes.”
 
-The woman looked down at A-Qiao’s bare feet. “Oh. Where are your shoes?”
+The woman looked down at A-02’s bare feet. “Oh. Where are your shoes?”
 
 “Still on the counter.”
 
 “Last time you sat a little while and then left,” the woman said. “I thought you’d come back.”
 
-“I did come back to look,” said A-Qiao. “The stairs on the east side were gone.”
+“I did come back to look,” said A-02. “The stairs on the east side were gone.”
 
 “Stairs don’t stay in one place,” said the woman.
 
@@ -56,7 +56,7 @@ No one in the Front Hall spoke. After a while a guest muttered: “All those yea
 
 “No one.”
 
-Old Xiang had been crouching by the counter, not raising his head all this while. Now he asked: “What about the people I sent up?”
+X-01 had been crouching by the counter, not raising his head all this while. Now he asked: “What about the people I sent up?”
 
 “There’s only one chair at the top,” the woman said. “I haven’t seen anyone else.”
 
@@ -64,33 +64,33 @@ Old Xiang had been crouching by the counter, not raising his head all this while
 
 “Only one, barefoot.”
 
-Old Xiang wound the red cord twice around his hand and asked no more.
+X-01 wound the red cord twice around his hand and asked no more.
 
-Then Old Shuan spoke: “Did he say anything else?”
+Then L-01 spoke: “Did he say anything else?”
 
 The woman thought. “He said you left a lamp on for him here last night.”
 
-Old Shuan didn’t answer; he only folded his rag.
+L-01 didn’t answer; he only folded his rag.
 
-“I believe her,” said A-Lian. “She knows A-Qiao.”
+“I believe her,” said A-03. “She knows A-02.”
 
 “Knowing her—what kind of proof is that?” said the guest. “Who knows if they didn’t cook it up together.”
 
-“Cook it up with her?” A-Qiao gave a cold laugh. “All these days, has any of you believed me?”
+“Cook it up with her?” A-02 gave a cold laugh. “All these days, has any of you believed me?”
 
-“I believe you,” said Old Shuan.
+“I believe you,” said L-01.
 
 “What makes you believe her?”
 
-“She came down from up there, and she’s still carrying a broom.” Old Shuan slung his rag over his shoulder. “Liars don’t carry these.”
+“She came down from up there, and she’s still carrying a broom.” L-01 slung his rag over his shoulder. “Liars don’t carry these.”
 
 “Then what are we waiting for? Who’s going up?”
 
 For a moment no one answered. The guest from before drew his neck in. “Not me. What if I can’t get back down?”
 
-“Then don’t go,” said Old Shuan. “There’s only one chair.”
+“Then don’t go,” said L-01. “There’s only one chair.”
 
-Old Qu squeezed through the crowd with half a bowl of soup and set the bowl on the counter. “Me.”
+Q-01 squeezed through the crowd with half a bowl of soup and set the bowl on the counter. “Me.”
 
 “You know the way?”
 

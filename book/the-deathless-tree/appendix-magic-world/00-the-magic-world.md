@@ -13,7 +13,7 @@ The Magic World is a separate installment, independent of *The Deathless Tree* a
 - The First Witch is ageless and deathless, yet no one knows how many of the Twelve Believers are still alive.
 - An eternal world that can hold everyone from the First Layer, but where no one can stay for long. Most outsiders who enter can remain only twelve months, like a diver who cannot stay too long in deep water.
 
-The First Witch's name is **Ye Lili**.
+The First Witch's name is **M-00**.
 
 ## Stories
 

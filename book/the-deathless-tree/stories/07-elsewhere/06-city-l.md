@@ -56,7 +56,7 @@ He handed me a shovel. We picked a flatter spot and dug until the sun began to s
 
 “The plate’s still here.”
 
-The coffin went down and we filled the earth back in. He took a wooden marker from his bag and nailed it in front of the grave. On it was written: City L, 11 Elm Street — The Grave of Zhou Youfu.
+The coffin went down and we filled the earth back in. He took a wooden marker from his bag and nailed it in front of the grave. On it was written: City L, 11 Elm Street — The Grave of Z-06.
 
 I looked at it. “People don’t allow that address to be written, do they?”
 

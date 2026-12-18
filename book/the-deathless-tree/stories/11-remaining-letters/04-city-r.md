@@ -2,7 +2,7 @@
 
 City R has only one street. Several dozen personnel management companies crowd together there, in charge of the records for all the letter cities: where anyone worked, which number badge they drew, which day they left—it's all on file. At the mouth of the street I run an agency. What I write is letters of introduction.
 
-People came with their various troubles: no schooling, no employer, no work experience. My skill was writing them a presentable past. “This is to introduce Comrade Wang Xiulan... During her time in the post, this comrade worked hard, bore hardships, and followed orders...”
+People came with their various troubles: no schooling, no employer, no work experience. My skill was writing them a presentable past. “This is to introduce Comrade W-05... During her time in the post, this comrade worked hard, bore hardships, and followed orders...”
 
 Fill it out, stamp it, take the money. Whether it works depends on the person who reads it.
 
@@ -10,11 +10,11 @@ One day a young man came in, thin, his cuffs worn pale. He said he was going to 
 
 “Name?”
 
-“Liu.”
+“L-02.”
 
 “Full name?”
 
-“Just Liu.”
+“Just L-02.”
 
 “What organization?”
 
@@ -36,7 +36,7 @@ I picked up my pen; the nib hovered over the paper. A letter of introduction has
 
 I thought for a moment, took out a fresh sheet, and wrote:
 
-“This is to introduce Comrade Liu to watch a door at your establishment. In all his door-watching, he has never let a door open.”
+“This is to introduce L-02 to watch a door at your establishment. In all his door-watching, he has never let a door open.”
 
 I signed my name at the bottom and stamped it. He took it and looked at it for a long while. “There's no employee number.”
 
@@ -48,7 +48,7 @@ I signed my name at the bottom and stamped it. He took it and looked at it for a
 
 Half a month later, a reply came from the DB Academy Museum: they'd taken him on, assigned to the night shift. A slash was drawn through the employee number column. Below was a line of small writing: We happen to have a door here that nobody can push open. What we need is someone willing to guard it.
 
-Several years later, everyone at the museum called him Nameless Liu. He guarded a door that wouldn't open, and every night he wrote letters to the person behind it. I heard the letters were very good. The signature was always the same: Nameless Liu.
+Several years later, everyone at the museum called him L-02. He guarded a door that wouldn't open, and every night he wrote letters to the person behind it. I heard the letters were very good. The signature was always the same: L-02.
 
 One year the personnel companies on the street ran a census and went through every register. His was the only file that was empty: no employee number, no full name, only one column filled in: “Night shift.”
 
@@ -58,6 +58,6 @@ I thought about it. “He counts. I wrote the letter of introduction. The carbon
 
 “What did it say?”
 
-I pulled out the carbon copy and read it aloud: “This is to introduce Comrade Liu to watch a door at your establishment. In all his door-watching, he has never let a door open.”
+I pulled out the carbon copy and read it aloud: “This is to introduce L-02 to watch a door at your establishment. In all his door-watching, he has never let a door open.”
 
 The clerk listened, then took a pen and added two characters in the “Remarks” column: On Duty.

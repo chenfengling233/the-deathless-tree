@@ -24,7 +24,7 @@ On the third day, the command center sent word: stop shooting; scald them with b
 
 On the fourth day, there wasn’t enough boiling water either.
 
-The last thing I heard was my colleague Xiao Chen shouting: “Shut the window! It’s watching us—”
+The last thing I heard was my colleague C-03 shouting: “Shut the window! It’s watching us—”
 
 What happened after that, I don’t remember.
 

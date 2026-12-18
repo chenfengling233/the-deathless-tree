@@ -12,9 +12,9 @@ The door was old, elm wood with a brass handle, its keyhole clogged with dust. T
 
 So the door stood there. It couldn’t be opened, and nobody insisted it should be. One year the students held a “Night at the Museum” and voted it “Least Interesting Exhibit.” The line at its door only got longer—one push each, then off you went.
 
-Only Old Liu didn’t push.
+Only L-02 didn’t push.
 
-Old Liu was the night watchman. His badge had only two words printed on it: NIGHT SHIFT. Every night at two, after his last round, he went back to the duty room, wrote a letter, then carried his enamel mug to the end of the second floor. First he wiped the handle with a rag; then he slid the folded letter under the door. The signature never changed: Nameless Liu.
+L-02 was the night watchman. His badge had only two words printed on it: NIGHT SHIFT. Every night at two, after his last round, he went back to the duty room, wrote a letter, then carried his enamel mug to the end of the second floor. First he wiped the handle with a rag; then he slid the folded letter under the door. The signature never changed: L-02.
 
 Sometimes a thin line of yellow light leaked from under the door. He would speak softly to it: “Good night, miss.” At the east end of the third floor there were two more rooms with no doors; he looked after those too on his rounds: tucked a letter at the base of the wall, knocked three times. He couldn’t tell whether the miss was behind the door or inside the wall, so he delivered to both.
 
@@ -52,6 +52,6 @@ I thought about it and decided the previous keeper was right. So I added a line 
 
 The previous keeper’s line had been written nine years ago. This morning the curator walked past and said the same old thing: “When there’s time.”
 
-Old Liu went on wiping the handle every day and writing his letters. Once I asked him, “What will you do if it really opens one day?”
+L-02 went on wiping the handle every day and writing his letters. Once I asked him, “What will you do if it really opens one day?”
 
 He thought about it and said, “First I’ll ask the miss: have you eaten?”

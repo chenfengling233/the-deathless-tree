@@ -4,7 +4,7 @@
 
 To all of you who went to sleep one step before me:
 
-The day before yesterday I went to the stone shop outside the North Gate. The old carpenter had long since stopped carving; it was his apprentice who held the mallet now. The apprentice dug out the old ledger and found my page: bluestone, palm-thick, carved with “Fight to the Death, Never Retreat,” the date left blank. He asked: Have you come to fill in the date this time?
+The day before yesterday I went to the stone shop outside the North Gate. M-02 had long since stopped carving; it was his apprentice who held the mallet now. The apprentice dug out the old ledger and found my page: bluestone, palm-thick, carved with “Fight to the Death, Never Retreat,” the date left blank. He asked: Have you come to fill in the date this time?
 
 I said: I'm here for a new one this time. One word on the stone will be enough.
 

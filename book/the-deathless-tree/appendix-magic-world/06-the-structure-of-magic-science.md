@@ -8,11 +8,11 @@
 
 Magic science asks only three things: what sentences can rewrite the world; how much must be paid for one rewriting; and how far a spell, once written down, can travel.
 
-All magic in this world comes from **the Source Text** written by the First Witch, Ye Lili. Each of the Twelve Believers held one discipline, and so the Twelve Disciplines were founded; all later copies descend from the Source Text. Where the Source Text is kept, the Academy does not disclose.
+All magic in this world comes from **the Source Text** written by the First Witch, M-00. Each of the Twelve Believers held one discipline, and so the Twelve Disciplines were founded; all later copies descend from the Source Text. Where the Source Text is kept, the Academy does not disclose.
 
 ## II. The Three Laws
 
-**The Law of Payment: every rewriting must be paid for.** What is gained must be lost; what is changed must be repaid. You may owe, but you may not fail to repay. Wen Su, healing hearts and bearing a hundredfold another's pain, is the most famous example of the Law of Payment.
+**The Law of Payment: every rewriting must be paid for.** What is gained must be lost; what is changed must be repaid. You may owe, but you may not fail to repay. W-01, healing hearts and bearing a hundredfold another's pain, is the most famous example of the Law of Payment.
 
 **The Law of Reading: a spell must be read and understood before it takes effect.** A spell written down with no one to read it fades; a single wrong stroke in the copying may, at the least, make it fail, and at the worst, burn down half a mountain. So to hand on the art is not merely a virtue; it is a part of magic itself.
 
@@ -33,12 +33,12 @@ Writing a spell requires a **magic circle**, a **medium**, and **magic power**. 
 | --- | --- | --- |
 | Element | Wind, earth, water, fire | Wind Magic, Earth Magic, calling water, hearth-fire |
 | Growth | Plant growth, seed breeding, grafting | growth spells, casting a spell on a pumpkin, tending a garden |
-| Heart-Healing | Curing ailments of the heart | Wen Su's heart-healing art (bearing another's pain) |
+| Heart-Healing | Curing ailments of the heart | W-01's heart-healing art (bearing another's pain) |
 | Memory | Taking, keeping, and altering memories | Memory Magic; the hardest discipline to hand on |
-| Retrospection | Seeing what happened in the past | Retrospection Magic; Wen Su was the first; the heart cannot be pried into |
+| Retrospection | Seeing what happened in the past | Retrospection Magic; W-01 was the first; the heart cannot be pried into |
 | Time | Slowing time, halting it for a breath | Time Magic; its cost is immense; what has happened cannot be changed |
 | Foresight | Seeing future possibilities | the Foreseeing Eye |
-| Teleportation | From here to there | Ye Lili's Teleportation Magic |
+| Teleportation | From here to there | M-00's Teleportation Magic |
 | Body | Floating, puppetry, prosthetics | the Apostle's Floating Magic and Puppet Magic |
 | Soul | Putting consciousness into writing, into the subconscious | the Apostle's Soul Magic and textbook |
 | Hearth and Vessel | Stove-fire, pots and cauldrons, repairs, household utensils | pressure-cooker magic, roof-mending, lamp sigils |

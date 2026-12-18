@@ -4,7 +4,7 @@
 
 Miss:
 
-Good evening. I'm the night watchman at the museum. My surname is Liu. I've been minding this museum's front gate for eleven years. The name field is blank. The employee number field is blank too. My badge has only the word “Night Shift” printed on it. My colleagues all call me Nameless Liu. You can just call me Old Liu.
+Good evening. I'm the night watchman at the museum. My surname is L-02. I've been minding this museum's front gate for eleven years. The name field is blank. The employee number field is blank too. My badge has only the word “Night Shift” printed on it. My colleagues all call me L-02. You can just call me L-02.
 
 The museum is noisy in the daytime—visitors after visitors, the guides' little flags making my eyes swim. When someone asks the way, I always point very fast and then look down. I've practiced “mind how you go” any number of times, but never said it once. At night it's better: the lights are on, the doors are locked, and the corridor is left with only the sound of my shoes, and you.
 
@@ -20,4 +20,4 @@ The radiator in the duty room is broken. I boiled a kettle of hot water and left
 
 Good night.
 
-—Nameless Liu
+—L-02

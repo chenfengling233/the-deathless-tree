@@ -18,22 +18,22 @@ The Academy takes the day the First Witch first came into this world as **the fi
 
 ## The First Age · The Witch Descends (Witch's Calendar, Year One)
 
-- In the spring of Year One of the Witch's Calendar, the low door at the very bottom of Babel Tower opened. A woman in a battered magic hat stooped in through it; the doorframe bit a piece out of the corner of her hat. She said her name was **Ye Lili**, and that she was a traveling **magic-writer**.
+- In the spring of Year One of the Witch's Calendar, the low door at the very bottom of Babel Tower opened. A woman in a battered magic hat stooped in through it; the doorframe bit a piece out of the corner of her hat. She said her name was **M-00**, and that she was a traveling **magic-writer**.
 - Seeing the barrenness of the place, she began to “write”: first grass, then trees, then fruits that could be eaten and little beasts that could run; then rain, wind, and fire to light the night roads. She gave the little ones light, told them stories, and watched the meteor showers.
 - Some years later she came to a human village, taught a few of its people magic and letters, left behind a book of magic, and went on her way. For the first time, this world had magic.
 - The twelve moons are said to have been assigned their shifts by her. One of them threw a tantrum and refused to come out; the sky went dark for three days, and every village had to light its lamps.
 
-## The Second Age · Wen Su and the First Tear (Witch's Calendar, Years Three to Seven)
+## The Second Age · W-01 and the First Tear (Witch's Calendar, Years Three to Seven)
 
-- In Year Three of the Witch's Calendar, outside Qiaosibo Town, Ye Lili met the doctor **Wen Su**. He treated “ailments of the heart”: the brokenhearted, the hunted, those so empty inside they could not speak—he treated them all.
-- Wen Su's heart-healing art moved a patient's pain onto himself, to be borne hundreds of times over. He could not sleep at night. Some also say he was the first in this world who could use **Retrospection Magic**; he had, besides, a **Foreseeing Eye** that could see the futures of others but not Ye Lili's.
-- In Year Seven of the Witch's Calendar, fifty days before the Witch's Birthday, no rain, outside Qiaosibo Town. Wen Su asked Ye Lili for a knife, to cut out his own heart. Ye Lili did not give it to him: she used his magic, and then she used Time Magic. That piercing pain in the heart—she tasted it for the first time; she shed the first tear of her life.
-- That same month, a village outside Qiaosibo Town was found to be practicing cannibalism. Ye Lili and Wen Su sealed off the village, dealt with everyone in it by the pressure-cooker art of the Hearth and Vessel Discipline, and hung the bodies on crosses and gallows. From then on the common folk began to call her “the Witch.”
+- In Year Three of the Witch's Calendar, outside Qiaosibo Town, M-00 met the doctor **W-01**. He treated “ailments of the heart”: the brokenhearted, the hunted, those so empty inside they could not speak—he treated them all.
+- W-01's heart-healing art moved a patient's pain onto himself, to be borne hundreds of times over. He could not sleep at night. Some also say he was the first in this world who could use **Retrospection Magic**; he had, besides, a **Foreseeing Eye** that could see the futures of others but not M-00's.
+- In Year Seven of the Witch's Calendar, fifty days before the Witch's Birthday, no rain, outside Qiaosibo Town. W-01 asked M-00 for a knife, to cut out his own heart. M-00 did not give it to him: she used his magic, and then she used Time Magic. That piercing pain in the heart—she tasted it for the first time; she shed the first tear of her life.
+- That same month, a village outside Qiaosibo Town was found to be practicing cannibalism. M-00 and W-01 sealed off the village, dealt with everyone in it by the pressure-cooker art of the Hearth and Vessel Discipline, and hung the bodies on crosses and gallows. From then on the common folk began to call her “the Witch.”
 - The Academy keeps a “First Tear Bottle.” The drop inside it has not dried to this day.
 
 ## The Third Age · The Twelve Believers and the Twelve Disciplines (Witch's Calendar, Years Twelve to Twenty)
 
-- In Year Twelve of the Witch's Calendar, Ye Lili divided all the magic she had written into the **Twelve Disciplines**, copied it out in twelve copies, and gave them to twelve people, sending them out to spread it each by their own road. These twelve are called **the Twelve Believers**, and also **the Twelve Apostles**.
+- In Year Twelve of the Witch's Calendar, M-00 divided all the magic she had written into the **Twelve Disciplines**, copied it out in twelve copies, and gave them to twelve people, sending them out to spread it each by their own road. These twelve are called **the Twelve Believers**, and also **the Twelve Apostles**.
 - Each of the Twelve Believers kept one discipline, wandering the four directions, teaching people letters, the recognition of spells, and the reckoning of payment. They did not know one another's span of years; nor, to this day, do the common folk know how many of the twelve are still alive.
 - The names of the Twelve Disciplines were later fixed as: Element, Growth, Heart-Healing, Memory, Retrospection, Time, Foresight, Teleportation, Body, Soul, Hearth and Vessel, and Door.
 - Every year on the first day, the Academy holds the festival of **the Witch's Birthday**.

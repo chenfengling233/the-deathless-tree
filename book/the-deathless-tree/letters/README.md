@@ -5,7 +5,7 @@ Part One of *The Deathless Tree* collects the letter collection and the story co
 - **By timeline**: divided into two parts, “Reality” and “In the Mind”;
 - **By character**: divided into two parts, “Past Year” and “Future Year.” Everything in Reality belongs to the Past Year; from each character's second letter onward, all belong to the Future Year.
 
-Part One collects: 3 letters from Reality + 3 replies from Reality + 12 letters from In the Mind (each character's first “Past Year” letter). Part Two adds 4 “Future Year” letters (Ma Tianniya, “The Observation of Rain”; Eystyte, “The Jasmine Garden”; Ye Lili, “bit”; Bai Xiaolingfeng, “Osmanthus Rain”). Part Three adds 4 “Future Year” letters (Ye Yaowen (male), “Memory Is a Millstone”; Ye Yaowen (female), “It Will Come Back”; Delriz, “Never Forget”; Nameless Liu, “The Last Promise”), and completes 4 company employee letters (A:0432, H:1103, B:000, T:1497). Part Four adds the final 9 letters. **With this, all 39 letters of the Letter Collection have been published.**
+Part One collects: 3 letters from Reality + 3 replies from Reality + 12 letters from In the Mind (each character's first “Past Year” letter). Part Two adds 4 “Future Year” letters (Ma Tianniya, “The Observation of Rain”; Eystyte, “The Jasmine Garden”; M-00, “bit”; B-01, “Osmanthus Rain”). Part Three adds 4 “Future Year” letters (Ye Yaowen (male), “Memory Is a Millstone”; Ye Yaowen (female), “It Will Come Back”; Delriz, “Never Forget”; L-02, “The Last Promise”), and completes 4 company employee letters (A:0432, H:1103, B:000, T:1497). Part Four adds the final 9 letters. **With this, all 39 letters of the Letter Collection have been published.**
 
 ## By Timeline
 
@@ -44,7 +44,7 @@ Part One collects: 3 letters from Reality + 3 replies from Reality + 12 letters 
 
 ### Eystyte
 
-- Past Year: [To Bai Xiao](mind/04-to-bai-xiao.md) ✓
+- Past Year: [To B-01](mind/04-to-bai-xiao.md) ✓
 - Future Year: [The Jasmine Garden](mind/14-the-jasmine-garden.md) ✓
 
 ### Delriz
@@ -52,17 +52,17 @@ Part One collects: 3 letters from Reality + 3 replies from Reality + 12 letters 
 - Past Year: [Fight to the Death, Never Retreat](mind/05-fight-to-the-death-never-retreat.md) ✓
 - Future Year: [Never Forget](mind/19-never-forget.md) ✓; [The Tombstone After Death](mind/33-the-tombstone-after-death.md) ✓
 
-### Ye Lili
+### M-00
 
 - Past Year: [To the Boy](mind/06-to-the-boy.md) ✓
 - Future Year: [Heartbeat](mind/27-heartbeat.md) ✓; [bit](mind/15-bit.md) ✓
 
-### Nameless Liu
+### L-02
 
 - Past Year: [A Goodnight for Miss](mind/07-a-goodnight-for-miss.md) ✓
 - Future Year: [The Last Promise](mind/20-the-last-promise.md) ✓
 
-### Bai Xiaolingfeng
+### B-01
 
 - Past Year: [The One I'll Never See Again](mind/08-the-one-ill-never-see-again.md) ✓
 - Future Year: [Osmanthus Rain](mind/16-osmanthus-rain.md) ✓; [Camphor Tree](mind/28-camphor-tree.md) ✓

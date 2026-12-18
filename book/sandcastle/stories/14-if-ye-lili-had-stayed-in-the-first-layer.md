@@ -1,4 +1,4 @@
-# If Ye Lili Had Stayed in the First Layer
+# If M-00 Had Stayed in the First Layer
 
 She got as far as that door, then turned back.
 
@@ -8,7 +8,7 @@ She said: “I thought about it. I've never watched a pumpkin through from flowe
 
 She saw one crop through, then waited for the next. By the third autumn, the boy had grown one bit taller, and she was still there.
 
-If she wasn't going back, she had to register as a resident first. She went with the boy to the registration window. Name: Ye Lili. Age: she thought for a moment and wrote “twenty-six.” The clerk looked up: “How do you look twenty-six?” She said: “I'm counting by your days here. Twenty-six this year.” In the occupation column she wrote “witch,” and the clerk said there was no such occupation. She changed her answer: “Pumpkin grower.” Only then did the clerk put pen to paper. Place of origin: “Behind the door.” The clerk set down the pen: “There's no such city.” She pointed west: “The first door, low and narrow, with a little corner of a felt hat caught on the frame.” The clerk thought for a long time and wrote: City A, Behind-the-Door Lane.
+If she wasn't going back, she had to register as a resident first. She went with the boy to the registration window. Name: M-00. Age: she thought for a moment and wrote “twenty-six.” The clerk looked up: “How do you look twenty-six?” She said: “I'm counting by your days here. Twenty-six this year.” In the occupation column she wrote “witch,” and the clerk said there was no such occupation. She changed her answer: “Pumpkin grower.” Only then did the clerk put pen to paper. Place of origin: “Behind the door.” The clerk set down the pen: “There's no such city.” She pointed west: “The first door, low and narrow, with a little corner of a felt hat caught on the frame.” The clerk thought for a long time and wrote: City A, Behind-the-Door Lane.
 
 “City A has no Behind-the-Door Lane.”
 

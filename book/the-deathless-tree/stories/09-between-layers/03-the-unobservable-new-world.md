@@ -2,7 +2,7 @@
 
 The observation station on the Fifth Layer had only a desk, a chair, and a ledger.
 
-When Old Wu handed me the key, she said, “Xiao Song, the Fifth Layer is unobservable. The people upstairs call it the New World. You just keep watching.”
+When W-02 handed me the key, she said, “S-04, the Fifth Layer is unobservable. The people upstairs call it the New World. You just keep watching.”
 
 “If it's unobservable, what's there to watch?”
 
@@ -18,7 +18,7 @@ I opened the ledger. The ink on the first page had yellowed: some year, some mon
 
 “It doesn't give me anything else.”
 
-Old Wu tilted her chin toward the window. Outside was a stretch of white ground, not a blade of grass on it. Upstairs had supplied a telescope, a camera, and a ten-meter tape measure. I tried them all: through the lens it was pitch black; the developed film was black too; the tape measure, pulled out and reeled back in, was two inches shorter. I measured three times; every time it came back short.
+W-02 tilted her chin toward the window. Outside was a stretch of white ground, not a blade of grass on it. Upstairs had supplied a telescope, a camera, and a ten-meter tape measure. I tried them all: through the lens it was pitch black; the developed film was black too; the tape measure, pulled out and reeled back in, was two inches shorter. I measured three times; every time it came back short.
 
 “Did you try drawing it?”
 
@@ -32,7 +32,7 @@ Old Wu tilted her chin toward the window. Outside was a stretch of white ground,
 
 “Mine. But I never wrote it.”
 
-Only then did I notice the small lines of writing in the margins of the ledger, too. One said “It's turning colder tomorrow—put on more clothes”; another said “Your daughter isn't coming home today”; another said “Stop crying,” with an ugly little fish drawn beside it. Old Wu said all of these were written by it. She had kept watch one night: the ledger turned its own pages, and a pencil hovered in midair, writing stroke by stroke. She reached out to grab it and caught only a handful of cold wind.
+Only then did I notice the small lines of writing in the margins of the ledger, too. One said “It's turning colder tomorrow—put on more clothes”; another said “Your daughter isn't coming home today”; another said “Stop crying,” with an ugly little fish drawn beside it. W-02 said all of these were written by it. She had kept watch one night: the ledger turned its own pages, and a pencil hovered in midair, writing stroke by stroke. She reached out to grab it and caught only a handful of cold wind.
 
 “Where is it?”
 
@@ -40,9 +40,9 @@ Only then did I notice the small lines of writing in the margins of the ledger, 
 
 “What does it look like?”
 
-“Never seen it.” Old Wu took off her reading glasses. “Thirty years I haven't seen it, but it's seen me.”
+“Never seen it.” W-02 took off her reading glasses. “Thirty years I haven't seen it, but it's seen me.”
 
-Every few days, someone would come up to ask: what is the Fifth Layer really like? Old Wu would say, “If I could describe it, it wouldn't be new anymore.”
+Every few days, someone would come up to ask: what is the Fifth Layer really like? W-02 would say, “If I could describe it, it wouldn't be new anymore.”
 
 At the end of the month, someone came from upstairs to collect the observation reports. I copied out three pages of “none.” The visitor flipped through them. “That's it?”
 
@@ -50,7 +50,7 @@ At the end of the month, someone came from upstairs to collect the observation r
 
 “Observe again.”
 
-When Old Wu left, she looked back and pointed at the ledger. “Remember: writing ‘none’ is fine. Just don't leave it blank.”
+When W-02 left, she looked back and pointed at the ledger. “Remember: writing ‘none’ is fine. Just don't leave it blank.”
 
 Early the next morning, I wrote in the ledger: Clear. Observation: none. Then I went to make tea. When I came back, a pencil mark had appeared under the line, crooked and wobbly:
 

@@ -1,4 +1,4 @@
-# If Bai Xiaolingfeng Went to the South Slope
+# If B-01 Went to the South Slope
 
 (Another line · Past Year · Letter Two)
 
@@ -18,7 +18,7 @@ That crooked-necked camphor was indeed taller than you, and more crooked, too. I
 
 Sure enough, the face of the sign was still turned to the wall. I turned it over and wrote two characters with a stick of charcoal: Here.
 
-You came over to look and blinked: I thought you'd write “Not Coming.” I said: I meant to. But I'm already standing on the slope; if I hung up “Not Coming” now, even the wind would laugh. You laughed so hard you crouched down: And what about the four characters “Bai Xiaolingfeng”? I said: Left them out. The wind doesn't know that many characters.
+You came over to look and blinked: I thought you'd write “Not Coming.” I said: I meant to. But I'm already standing on the slope; if I hung up “Not Coming” now, even the wind would laugh. You laughed so hard you crouched down: And what about the four characters “B-01”? I said: Left them out. The wind doesn't know that many characters.
 
 When the sign was hung, you stepped back two paces and looked: It's crooked. I said: Crooked has its own way of living. You laughed: I've heard that one before.
 
@@ -36,4 +36,4 @@ Postscript: If I hadn't gone up the slope that day, this letter would probably h
 
 Now it's saved me the trouble. I don't have to wait—you're very obedient.
 
-— Bai Xiaolingfeng
+— B-01

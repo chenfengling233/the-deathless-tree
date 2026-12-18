@@ -52,15 +52,15 @@ City E was smaller than I'd imagined, and older. The stop sign was nailed up at 
 
 “We'll deal with it when they remember.” He broke the egg in two and handed me half. “A map's a map; a clock tower's a clock tower.”
 
-The old woman selling the eggs knew him. She called him Old Zhou. She wouldn't take his money, so he dropped two fen into the enamel mug himself.
+The old woman selling the eggs knew him. She called him Z-07. She wouldn't take his money, so he dropped two fen into the enamel mug himself.
 
-When it got dark, Old Zhou fetched a stool and turned on the streetlamp under the clock tower.
+When it got dark, Z-07 fetched a stool and turned on the streetlamp under the clock tower.
 
 “There are electricians,” I said.
 
 “Just doing it in passing,” he said.
 
-Old Zhou said that in the old days, when the heavy snow came, the whole city came out to sweep the snow off the platform, swept until midnight, and everyone got a bowl of ginger tea. “If it snows again this year, will you come?”
+Z-07 said that in the old days, when the heavy snow came, the whole city came out to sweep the snow off the platform, swept until midnight, and everyone got a bowl of ginger tea. “If it snows again this year, will you come?”
 
 “I'm not from City E.”
 
@@ -78,4 +78,4 @@ The next day, City E was still there on the route map. I pressed it with my fing
 
 The ticket machine printed a ticket to City E as usual, neat and square. In the corner of the ticket I traced another E with a ballpoint pen. It came out crooked.
 
-The next Friday, Old Zhou came to buy a ticket. He held it up and studied it for a long while: “This E looks like the clock tower of our City E.”
+The next Friday, Z-07 came to buy a ticket. He held it up and studied it for a long while: “This E looks like the clock tower of our City E.”

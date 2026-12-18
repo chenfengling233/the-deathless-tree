@@ -11,7 +11,7 @@ Article 44: No sleeping in the library. Anyone who faints should drink sugar wat
 
 The last article was added by the school doctor. People kept fainting in the library—more than forty in a term. The doctor said it was low blood sugar. But the library didn’t allow food. How could you have low blood sugar?
 
-I had a work-study job at the museum. My deskmate Meng Chi loved the library best of all; when other people couldn’t sleep, he’d read two pages and be out cold. That day he fainted again, and I carried him on my back to the infirmary. The first thing he said when he woke was:
+I had a work-study job at the museum. My deskmate M-01 loved the library best of all; when other people couldn’t sleep, he’d read two pages and be out cold. That day he fainted again, and I carried him on my back to the infirmary. The first thing he said when he woke was:
 
 “The School Rules Committee is up for new elections.”
 
@@ -27,7 +27,7 @@ He said there was a long table in the room with the draft school rules spread ou
 
 The next day, the notice board really did have new school rules: Article 45, Fighting is permitted, but not in the corridor.
 
-That night I dragged Meng Chi back up to the third floor of the museum and pressed my ear to the wall. Old Liu, the night watchman, was just tucking a sheet of paper against the base of the wall. When he saw us coming, he held up one finger, knocked three times on the wall, and left.
+That night I dragged M-01 back up to the third floor of the museum and pressed my ear to the wall. L-02, the night watchman, was just tucking a sheet of paper against the base of the wall. When he saw us coming, he held up one finger, knocked three times on the wall, and left.
 
 Sure enough, there were voices inside.
 
@@ -41,7 +41,7 @@ Sure enough, there were voices inside.
 
 “That’s a good one.”
 
-Meng Chi lowered his voice and called into the wall—the rules only forbade knocking, not shouting: “What exactly do you people do?”
+M-01 lowered his voice and called into the wall—the rules only forbade knocking, not shouting: “What exactly do you people do?”
 
 Inside, everything went still for a moment.
 
@@ -65,11 +65,11 @@ The person inside sighed. “Where’s the door?”
 
 The next day, another article appeared on the notice board: Article 46, Don’t ask why.
 
-Meng Chi said, “They do take advice.”
+M-01 said, “They do take advice.”
 
 A few days later came Article 47: Do not linger on the third floor at night. So we stopped going.
 
-Later on, Meng Chi fainted often again. I got used to fetching him sugar water. Once, when he woke, he told me in a conspiratorial whisper, “They said inside that the School Rules Committee is a cushy job. No classes, food and lodging included.”
+Later on, M-01 fainted often again. I got used to fetching him sugar water. Once, when he woke, he told me in a conspiratorial whisper, “They said inside that the School Rules Committee is a cushy job. No classes, food and lodging included.”
 
 “Then sign up.”
 

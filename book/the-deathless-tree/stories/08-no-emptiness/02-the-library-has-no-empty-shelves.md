@@ -2,7 +2,7 @@
 
 The Collection Library has no empty shelves.
 
-On my first day helping at the lending desk, Old Shuan gave me my instructions: “If anyone asks for an empty spot, tell them there isn't one.”
+On my first day helping at the lending desk, L-01 gave me my instructions: “If anyone asks for an empty spot, tell them there isn't one.”
 
 “Why?”
 
@@ -38,7 +38,7 @@ Her face fell a little. “Not even room for one book?”
 
 She looked down at her book, then suddenly laughed, a little bitterly. “Twenty years of writing, and I couldn't even earn a single ‘if only’.”
 
-Old Shuan had come over at some point. He picked up the book and turned to the first page. “Who wrote it?”
+L-01 had come over at some point. He picked up the book and turned to the first page. “Who wrote it?”
 
 “I did.”
 
@@ -54,7 +54,7 @@ Behind the counter, the wall slowly bulged out into a door panel. The plaque bor
 
 “If only someone would read Osmanthus Cake to the end.”
 
-“Go in,” Old Shuan said.
+“Go in,” L-01 said.
 
 “What's inside?”
 
@@ -72,7 +72,7 @@ After she left, the door did not close. A new line of small writing had been add
 
 I looked again at the four walls. The shelves were still full, not a single space empty.
 
-I turned back to Old Shuan. He was draping his rag back over his shoulder. “The library has no empty shelves.”
+I turned back to L-01. He was draping his rag back over his shoulder. “The library has no empty shelves.”
 
 “Then what is this door?”
 
