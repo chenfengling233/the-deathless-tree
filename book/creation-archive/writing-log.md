@@ -115,3 +115,14 @@
 ## 2026-12-18 · Two Prologues
 
 - Season One opens with “Prologue · Three Instruments” (with Internal Correspondence Record No. 00); Season Two opens with “Prologue · Old News” (with No. 00). Revised totals: 73,631 and 68,862 English words respectively.
+
+## 2026-12-18 · *Sandcastle* — Second Tide (17–24)
+
+- Eight new “If” stories added: If A-02 Put On the Shoes; If J-02 Had Not Counted to Ten Million; If L-02 Had Opened That Door; If X-01’s Red Rope Had Been Long Enough; If C: All-Channel Had Not Declared War; If Wangsende Had No Roof; If Wang Liang Had Drawn an Exit; If Zeze Had Not Taken Over the Shop.
+- *Sandcastle* now has 24 “If” stories (16 in the first tide, 8 in the Second Tide) plus 3 “Written at the End” pieces and the hidden acknowledgments. English total: 15,439 words.
+- Written by sand-tide-17-18, sand-tide-19-20, sand-tide-21-22, sand-tide-23-24; translated by en-sand-tide-17-20 and en-sand-tide-21-24.
+
+## 2026-12-18 · *The Alley Mailbox* — resumed (Letters Two–Five)
+
+- Four new letters added after The First Letter: The Second Letter; The Third Letter; The Fourth Letter; The Fifth Letter. English total: 3,933 words.
+- Written by mailbox-renewal; translated by en-mailbox-renewal. The series is ongoing.

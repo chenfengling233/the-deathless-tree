@@ -10,14 +10,14 @@
 4. [The Truth Arc · Season Two: Defining Old News (K City Notebooks)](book/the-truth-arc-season-two/README.md) — the sequel in the same world: four parts, thirty-two chapters; a Turgenevian note-taker’s record of Delriz, Ye Lili and Wang Liang in the K City No-Man’s Land; every chapter has numbered sections and an Internal Correspondence Record.
 
 → [The Truth Arc Collection](book/the-truth-arc-collection/README.md)
-5. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+5. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
 6. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
 **New novel:** [*The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube*](book/the-truth-arc/README.md) — T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; protagonists Wang Liangwen and Li.
 
 **New sequel:** [*The Truth Arc · Season Two: Defining Old News*](book/the-truth-arc-season-two/README.md) — a Turgenevian notebook sequel: deathless-tree communications, three selves, a canyon without end, the Witch, and the hope that Wang Liangwen can be saved.
 
-**New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
+**New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change. The series has resumed: [The Second Letter](book/the-deathless-tree/letters/alley-mailbox/02-the-second-letter.md) through [The Fifth Letter](book/the-deathless-tree/letters/alley-mailbox/05-the-fifth-letter.md).
 
 ## The books
 
@@ -29,7 +29,7 @@ The “real” world: the data and the world the scientist wanted those outside 
 
 ### Sandcastle
 
-The other possible IF worlds: the possibilities that once existed during the simulation and were gone in a moment. 16 “If” pieces, and 3 “Written at the End” pages.
+The other possible IF worlds: the possibilities that once existed during the simulation and were gone in a moment. 24 “If” pieces (16 in the first tide, 8 in the Second Tide), and 3 “Written at the End” pages.
 
 → [Contents](book/sandcastle/README.md) · [Foreword](book/sandcastle/foreword.md)
 

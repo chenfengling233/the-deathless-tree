@@ -78,5 +78,11 @@ Beyond the 39 letters of the four parts, a new branch opened on 2026-12-18. Two 
 
 - [A Notice to Those Who Post](alley-mailbox/00-a-notice-to-those-who-post.md)
 - [The First Letter](alley-mailbox/01-the-first-letter.md)
+- [The Second Letter](alley-mailbox/02-the-second-letter.md)
+- [The Third Letter](alley-mailbox/03-the-third-letter.md)
+- [The Fourth Letter](alley-mailbox/04-the-fourth-letter.md)
+- [The Fifth Letter](alley-mailbox/05-the-fifth-letter.md)
+
+On 2026-12-18 the series resumed with Letters Two through Five. It remains open-ended.
 
 This branch is not arranged by Past Year / Future Year, and is not counted in the four parts.

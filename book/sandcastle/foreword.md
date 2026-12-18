@@ -9,3 +9,13 @@ So every piece in this book is an “if.” They are not sequels to The Deathles
 
 Turn the page.
 The last three pages are about us.
+
+---
+
+**Afterword of the Second Tide (2026-12-18)**
+
+After the tide went out, a few wet marks still lay on the sand. Someone followed them back, and they turned into eight more forking paths.
+
+So eight more have been added: A-02 puts on the shoes, J-02 stops counting, L-02 opens the door, X-01’s red rope grows a little longer…
+
+As before: they did not grow into *The Deathless Tree*; they existed for an instant. If you read them, they have come back.

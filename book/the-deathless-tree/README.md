@@ -204,10 +204,14 @@
 
 ## New · The Alley Mailbox
 
-> A new setting for the letter collection, outside the 101 numbered pieces. Open-ended.
+> A new setting for the letter collection, outside the 101 numbered pieces. Open-ended; resumed 2026-12-18.
 > [A Notice to Those Who Post](letters/alley-mailbox/00-a-notice-to-those-who-post.md)
 
 1. [The First Letter](letters/alley-mailbox/01-the-first-letter.md)
+2. [The Second Letter](letters/alley-mailbox/02-the-second-letter.md)
+3. [The Third Letter](letters/alley-mailbox/03-the-third-letter.md)
+4. [The Fourth Letter](letters/alley-mailbox/04-the-fourth-letter.md)
+5. [The Fifth Letter](letters/alley-mailbox/05-the-fifth-letter.md)
 
 ---
 

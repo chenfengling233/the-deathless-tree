@@ -10,7 +10,7 @@ Two science fiction novels and a standalone novel sharing one world. This is the
 - **Creation Archive**: worldbuilding, characters, writing standards, and the writing log. → [View](creation-archive/README.md)
 - **Acknowledgments**: [The Acknowledgment List](acknowledgements.md)
 
-**Current status:** All four parts of *The Deathless Tree* (101 pieces) and *Sandcastle* (16 “If” pieces plus 3 “Written at the End” pieces) have been published; the appendix to *The Deathless Tree*—The Magic World—is also complete ([Chronicle](the-deathless-tree/appendix-magic-world/05-chronicle-of-the-magic-world.md) · [The Structure of Magic Science](the-deathless-tree/appendix-magic-world/06-the-structure-of-magic-science.md)).
+**Current status:** All four parts of *The Deathless Tree* (101 pieces) and *Sandcastle* (24 “If” pieces — 16 in the first tide, 8 in the Second Tide — plus 3 “Written at the End” pieces) have been published; the appendix to *The Deathless Tree*—The Magic World—is also complete ([Chronicle](the-deathless-tree/appendix-magic-world/05-chronicle-of-the-magic-world.md) · [The Structure of Magic Science](the-deathless-tree/appendix-magic-world/06-the-structure-of-magic-science.md)).
 
 **Special:** [Service's Little Shop](the-deathless-tree/special/service-s-little-shop/01-the-first-customer.md), [Strange-Tale Time with Zeze](the-deathless-tree/special/strange-tale-time-with-zeze/01-the-door-on-the-second-floor.md), [Where the Wind Goes](the-deathless-tree/special/where-the-wind-goes/01-the-sea-view-room.md) — an ongoing serial, started 2026-12-18, 12 pieces so far ([contents](the-deathless-tree/special/README.md)).
 
@@ -18,7 +18,7 @@ Two science fiction novels and a standalone novel sharing one world. This is the
 
 **The Truth Arc · Season Two:** [Defining Old News](the-truth-arc-season-two/README.md) — four parts, thirty-two chapters; a Turgenevian note-taker, a canyon without end, three selves, and the hope that Wang Liangwen can be saved.
 
-**New · The Alley Mailbox:** [A Notice to Those Who Post](the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) · [The First Letter](the-deathless-tree/letters/alley-mailbox/01-the-first-letter.md) — two gods have set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
+**New · The Alley Mailbox:** [A Notice to Those Who Post](the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) · [The First Letter](the-deathless-tree/letters/alley-mailbox/01-the-first-letter.md) · [The Second Letter](the-deathless-tree/letters/alley-mailbox/02-the-second-letter.md) · [The Third Letter](the-deathless-tree/letters/alley-mailbox/03-the-third-letter.md) · [The Fourth Letter](the-deathless-tree/letters/alley-mailbox/04-the-fourth-letter.md) · [The Fifth Letter](the-deathless-tree/letters/alley-mailbox/05-the-fifth-letter.md) — two gods have set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
 
 **Code-name edition.** In *The Deathless Tree* and *Sandcastle* all character names are code names (letter + two digits) except the five founders, Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* and its sequel *Season Two* use the characters’ own names. See the [code-name table](creation-archive/code-name-table.md).
 

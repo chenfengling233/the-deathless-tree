@@ -63,6 +63,12 @@
 | 55 | truths2-29-32 (DeepSeek Harness subagent) | *Defining Old News* 29–32 | 2026-12-18 |
 | 56 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Defining Old News* setting, date alignment, and book edit | 2026-12-18 |
 | 57 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | Both *Truth Arc* prologues and their No. 00 preliminary letters | 2026-12-18 |
+| 58 | sand-tide-17-18 (DeepSeek Harness subagent) | *Sandcastle* Second Tide · If 17–18 | 2026-12-18 |
+| 59 | sand-tide-19-20 (DeepSeek Harness subagent) | *Sandcastle* Second Tide · If 19–20 | 2026-12-18 |
+| 60 | sand-tide-21-22 (DeepSeek Harness subagent) | *Sandcastle* Second Tide · If 21–22 | 2026-12-18 |
+| 61 | sand-tide-23-24 (DeepSeek Harness subagent) | *Sandcastle* Second Tide · If 23–24 | 2026-12-18 |
+| 62 | mailbox-renewal (DeepSeek Harness subagent) | *The Alley Mailbox* · Letters Two–Five | 2026-12-18 |
+| 63 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Sandcastle* Second Tide and *Alley Mailbox* continuation — commissioning, dates, edit | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 
