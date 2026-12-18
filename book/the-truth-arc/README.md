@@ -1,13 +1,15 @@
-# The Truth Arc
+# The Hourglass, Alchemy and the Test Tube
+
+*The Truth Arc* · Season One · 《沙漏，炼金和试管》
 
 > A standalone novel in the world of *The Deathless Tree*
 > The Old Town of T Company · the old calendar, around 1900
 
-**The Truth Arc is not a collection of short-short stories.** It is a standalone long novel in four parts and thirty-two chapters. Every chapter is divided into three to five numbered sections and ends with an **Internal Correspondence Record**—thirty-two letters that make up a continuous subplot: Nellie, a clerk in the letter room, and Thomas, the doorman of the old T Company building.
+**The Hourglass, Alchemy and the Test Tube is not a collection of short-short stories.** It is a standalone long novel in four parts and thirty-two chapters. Every chapter is divided into three to five numbered sections and ends with an **Internal Correspondence Record**—thirty-two letters that make up a continuous subplot: Nellie, a clerk in the letter room, and Thomas, the doorman of the old T Company building.
 
 It borrows the world of *The Deathless Tree*—the Time Axis Company, T City, DB Academy, the Deathless Tree Group, Babel Tower, the Witch—but tells a different kind of story: T Company with the feel of British old society around 1900, and two people who put human memory into glass tubes. Its voice is that of a scientific romance: brass, mercury, glass tubes, induction coils, balance wheels, fog. It does not use the aphoristic short-short tone of *The Deathless Tree*.
 
-**Sequel:** [*The Truth Arc · Season Two: K City Notebooks*](../the-truth-arc-season-two/README.md).
+**Sequel:** [*The Truth Arc · Season Two: Defining Old News*](../the-truth-arc-season-two/README.md).
 
 **Protagonists: Wang Liangwen and Li.** This novel uses the characters’ own names, not the code names of *The Deathless Tree* and *Sandcastle*.
 

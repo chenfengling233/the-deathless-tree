@@ -39,29 +39,29 @@
 | 31 | special-summer (DeepSeek Harness subagent) | Special · Where the Wind Goes 01–04 | 2026-12-18 |
 | 32 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | New · The Alley Mailbox: the Notice and The First Letter | 2026-12-18 |
 | 33 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *asila tre-is* setting and three passing mentions | 2026-12-18 |
-| 34 | truth-i (DeepSeek Harness subagent) | *The Truth Arc* 12-chapter first draft · Part One 01–03 | 2026-12-18 |
-| 35 | truth-ii (DeepSeek Harness subagent) | *The Truth Arc* 12-chapter first draft · Part Two 04–06 | 2026-12-18 |
-| 36 | truth-iii (DeepSeek Harness subagent) | *The Truth Arc* 12-chapter first draft · Part Three 07–09 | 2026-12-18 |
-| 37 | truth-iv (DeepSeek Harness subagent) | *The Truth Arc* 12-chapter first draft · Part Four 10–12 | 2026-12-18 |
-| 38 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Truth Arc* setting and 12-chapter first-draft edit | 2026-12-18 |
-| 39 | truth32-i (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 01–04 | 2026-12-18 |
-| 40 | truth32-ii (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 05–08 | 2026-12-18 |
-| 41 | truth32-iii (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 09–12 | 2026-12-18 |
-| 42 | truth32-iv (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 13–16 | 2026-12-18 |
-| 43 | truth32-v (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 17–20 | 2026-12-18 |
-| 44 | truth32-vi (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 21–24 | 2026-12-18 |
-| 45 | truth32-vii (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 25–28 | 2026-12-18 |
-| 46 | truth32-viii (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 29–32 | 2026-12-18 |
-| 47 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Truth Arc* 32-chapter restructure, internal-letter B-plot, and edit | 2026-12-18 |
-| 48 | truths2-01-04 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 01–04 | 2026-12-18 |
-| 49 | truths2-05-08 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 05–08 | 2026-12-18 |
-| 50 | truths2-09-12 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 09–12 | 2026-12-18 |
-| 51 | truths2-13-16 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 13–16 | 2026-12-18 |
-| 52 | truths2-17-20 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 17–20 | 2026-12-18 |
-| 53 | truths2-21-24 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 21–24 | 2026-12-18 |
-| 54 | truths2-25-28 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 25–28 | 2026-12-18 |
-| 55 | truths2-29-32 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 29–32 | 2026-12-18 |
-| 56 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Truth Arc · Season Two* setting, date alignment, and book edit | 2026-12-18 |
+| 34 | truth-i (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 12-chapter first draft · Part One 01–03 | 2026-12-18 |
+| 35 | truth-ii (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 12-chapter first draft · Part Two 04–06 | 2026-12-18 |
+| 36 | truth-iii (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 12-chapter first draft · Part Three 07–09 | 2026-12-18 |
+| 37 | truth-iv (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 12-chapter first draft · Part Four 10–12 | 2026-12-18 |
+| 38 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Hourglass, Alchemy and the Test Tube* setting and 12-chapter first-draft edit | 2026-12-18 |
+| 39 | truth32-i (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 01–04 | 2026-12-18 |
+| 40 | truth32-ii (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 05–08 | 2026-12-18 |
+| 41 | truth32-iii (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 09–12 | 2026-12-18 |
+| 42 | truth32-iv (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 13–16 | 2026-12-18 |
+| 43 | truth32-v (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 17–20 | 2026-12-18 |
+| 44 | truth32-vi (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 21–24 | 2026-12-18 |
+| 45 | truth32-vii (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 25–28 | 2026-12-18 |
+| 46 | truth32-viii (DeepSeek Harness subagent) | *The Hourglass, Alchemy and the Test Tube* 32-chapter edition 29–32 | 2026-12-18 |
+| 47 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Hourglass, Alchemy and the Test Tube* 32-chapter restructure, internal-letter B-plot, and edit | 2026-12-18 |
+| 48 | truths2-01-04 (DeepSeek Harness subagent) | *Defining Old News* 01–04 | 2026-12-18 |
+| 49 | truths2-05-08 (DeepSeek Harness subagent) | *Defining Old News* 05–08 | 2026-12-18 |
+| 50 | truths2-09-12 (DeepSeek Harness subagent) | *Defining Old News* 09–12 | 2026-12-18 |
+| 51 | truths2-13-16 (DeepSeek Harness subagent) | *Defining Old News* 13–16 | 2026-12-18 |
+| 52 | truths2-17-20 (DeepSeek Harness subagent) | *Defining Old News* 17–20 | 2026-12-18 |
+| 53 | truths2-21-24 (DeepSeek Harness subagent) | *Defining Old News* 21–24 | 2026-12-18 |
+| 54 | truths2-25-28 (DeepSeek Harness subagent) | *Defining Old News* 25–28 | 2026-12-18 |
+| 55 | truths2-29-32 (DeepSeek Harness subagent) | *Defining Old News* 29–32 | 2026-12-18 |
+| 56 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Defining Old News* setting, date alignment, and book edit | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

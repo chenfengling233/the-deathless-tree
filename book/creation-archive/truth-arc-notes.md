@@ -1,4 +1,6 @@
-# The Truth Arc — Setting Notes
+# The Hourglass, Alchemy and the Test Tube — Setting Notes
+
+*The Truth Arc · Season One*
 
 （2026-12-18 · standalone novel; shares the world of *The Deathless Tree* only）
 

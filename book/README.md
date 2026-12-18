@@ -4,8 +4,9 @@ Two science fiction novels and a standalone novel sharing one world. This is the
 
 - **The Deathless Tree**: the “real” world—the data and the world the scientist wanted those outside to see, all of it simulated inside the mind. Most chapters are set in the First Layer (surface consciousness) and the Fourth Layer (Babel Tower). → [Enter](the-deathless-tree/README.md)
 - **Sandcastle**: other possible IF worlds—the possibilities that once existed during the simulation, fleeting as they came. → [Enter](sandcastle/README.md)
-- **The Truth Arc**: a standalone novel in the same world. T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; the story of Wang Liangwen and Li. → [Enter](the-truth-arc/README.md)
-- **The Truth Arc · Season Two: K City Notebooks**: the sequel. A Turgenevian notebook record of Delriz, Ye Lili, Wang Liang, and the K City No-Man’s Land. → [Enter](the-truth-arc-season-two/README.md)
+- **The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube**: a standalone novel in the same world. T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; the story of Wang Liangwen and Li. → [Enter](the-truth-arc/README.md)
+- **The Truth Arc · Season Two: Defining Old News (K City Notebooks)**: the sequel. A Turgenevian notebook record of Delriz, Ye Lili, Wang Liang, and the K City No-Man’s Land. → [Enter](the-truth-arc-season-two/README.md)
+- **The Truth Arc Collection**: both seasons under one name. → [Enter](the-truth-arc-collection/README.md)
 - **Creation Archive**: worldbuilding, characters, writing standards, and the writing log. → [View](creation-archive/README.md)
 - **Acknowledgments**: [The Acknowledgment List](acknowledgements.md)
 
@@ -13,9 +14,9 @@ Two science fiction novels and a standalone novel sharing one world. This is the
 
 **Special:** [Service's Little Shop](the-deathless-tree/special/service-s-little-shop/01-the-first-customer.md), [Strange-Tale Time with Zeze](the-deathless-tree/special/strange-tale-time-with-zeze/01-the-door-on-the-second-floor.md), [Where the Wind Goes](the-deathless-tree/special/where-the-wind-goes/01-the-sea-view-room.md) — an ongoing serial, started 2026-12-18, 12 pieces so far ([contents](the-deathless-tree/special/README.md)).
 
-**The Truth Arc:** [a standalone long novel](the-truth-arc/README.md) — four parts, thirty-two chapters; each chapter has numbered sections and ends with an Internal Correspondence Record; Wang Liangwen and Li in the old town of T Company.
+**The Truth Arc Collection:** [two standalone novels](the-truth-arc-collection/README.md) — Season One **The Hourglass, Alchemy and the Test Tube** (four parts, thirty-two chapters; Wang Liangwen and Li in the old town of T Company) and Season Two **Defining Old News (K City Notebooks)** (four parts, thirty-two chapters). Both have numbered sections per chapter and an Internal Correspondence Record.
 
-**The Truth Arc · Season Two:** [K City Notebooks](the-truth-arc-season-two/README.md) — four parts, thirty-two chapters; a Turgenevian note-taker, a canyon without end, three selves, and the hope that Wang Liangwen can be saved.
+**The Truth Arc · Season Two:** [Defining Old News](the-truth-arc-season-two/README.md) — four parts, thirty-two chapters; a Turgenevian note-taker, a canyon without end, three selves, and the hope that Wang Liangwen can be saved.
 
 **New · The Alley Mailbox:** [A Notice to Those Who Post](the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) · [The First Letter](the-deathless-tree/letters/alley-mailbox/01-the-first-letter.md) — two gods have set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
 

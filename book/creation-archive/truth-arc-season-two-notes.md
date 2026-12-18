@@ -1,4 +1,6 @@
-# The Truth Arc · Season Two: K City Notebooks — Setting Notes
+# Defining Old News (K City Notebooks) — Setting Notes
+
+*The Truth Arc · Season Two*
 
 （2026-12-18 · standalone sequel; shares the world of *The Deathless Tree*）
 

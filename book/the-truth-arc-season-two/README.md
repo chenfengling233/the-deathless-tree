@@ -1,15 +1,17 @@
-# The Truth Arc · Season Two: K City Notebooks
+# Defining Old News
+
+*The Truth Arc* · Season Two · K City Notebooks · 《定义旧闻》
 
 > A standalone sequel in the world of *The Deathless Tree*
 > The Past Year 15, Month of Entering Winter–Twelfth Month · K City No-Man’s Land / coniemlaglevbi Gobi
 
 **Editor’s note.** These are not a novel but thirty-two notebooks. An unnamed note-taker, lodging at an inn in K City’s station quarter, carried his notebook into the Gobi and wrote down what he heard, saw, and copied by lamplight. The entries are arranged in four parts as they were found; every chapter is divided into numbered sections and ends with an “Internal Correspondence Record.”
 
-This season keeps the form of *The Truth Arc*: three to five numbered sections per chapter and an Internal Correspondence Record at the end (No. 01–32). The 32 letters are the continuing subplot of Nellie and Thomas, now in K City and at the Deathless Tree communications office. The prose is in the Turgenevian manner of *A Sportsman’s Sketches*—a first-person note-taker, landscape first, people and voices next—with touches of German literary method: an editor’s frame, the three selves, growth and long nights, recurring pendulums, chalk lines, tubes and frost.
+This season keeps the form of *The Hourglass, Alchemy and the Test Tube*: three to five numbered sections per chapter and an Internal Correspondence Record at the end (No. 01–32). The 32 letters are the continuing subplot of Nellie and Thomas, now in K City and at the Deathless Tree communications office. The prose is in the Turgenevian manner of *A Sportsman’s Sketches*—a first-person note-taker, landscape first, people and voices next—with touches of German literary method: an editor’s frame, the three selves, growth and long nights, recurring pendulums, chalk lines, tubes and frost.
 
 **Protagonists: Delriz (the youngest self, the middle self, the elder self); Ye Lili (the Witch); Wang Liang.**
 
-> Spoiler note: this season uncovers the foundation of the Deathless Tree, Delriz’s three selves, and the hope that Wang Liangwen can be saved. Read *The Truth Arc* first.
+> Spoiler note: this season uncovers the foundation of the Deathless Tree, Delriz’s three selves, and the hope that Wang Liangwen can be saved. Read *The Hourglass, Alchemy and the Test Tube* first.
 
 ## Contents
 

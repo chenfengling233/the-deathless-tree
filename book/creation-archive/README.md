@@ -26,5 +26,5 @@ Here the setting, characters, prose standard and writing log of *The Deathless T
 - [Editorial Notes · Sandcastle](editorial-brief-sandcastle.md)
 - [Writing Log](writing-log.md)
 - [Whole-Book Code-Name Table](code-name-table.md)
-- [The Truth Arc — Setting Notes](truth-arc-notes.md)
-- [The Truth Arc · Season Two — Setting Notes](truth-arc-season-two-notes.md)
+- [The Hourglass, Alchemy and the Test Tube — Setting Notes](truth-arc-notes.md)
+- [Defining Old News — Setting Notes](truth-arc-season-two-notes.md)
