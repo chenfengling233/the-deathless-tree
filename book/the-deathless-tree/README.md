@@ -202,6 +202,15 @@
 
 ---
 
+## New · The Alley Mailbox
+
+> A new setting for the letter collection, outside the 101 numbered pieces. Open-ended.
+> [A Notice to Those Who Post](letters/alley-mailbox/00-a-notice-to-those-who-post.md)
+
+1. [The First Letter](letters/alley-mailbox/01-the-first-letter.md)
+
+---
+
 ## Special · Ongoing
 
 > Shared world; included in *The Deathless Tree*. Not a fifth part. An ongoing serial; there is no ending.

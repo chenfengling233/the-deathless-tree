@@ -81,3 +81,9 @@
 
 - At the initiator's request, “Hidden Acknowledgments” was added at the very end of *Sandcastle* (file 04 of the “Written at the End” section), about Wang Li.
 - It is not listed in the contents; only a hidden entry is left in an HTML comment in the *Sandcastle* README.
+
+## 2026-12-18 · Special, code-name edition, and The Alley Mailbox
+
+- The ongoing Special began: 12 pieces in three series (Service's Little Shop, Strange-Tale Time with Zeze, Where the Wind Goes).
+- The whole book was switched to code names: character names use a letter plus two digits; only the five founders, Service, Zeze, and real-world signatures keep their names. The code table is in this archive.
+- New setting: **The Alley Mailbox**. Two gods keep a mailbox in City A and one at DB Academy; a posted letter makes the wish come true and changes a whole life. Their sibling codes are W-20 and W-21, and they can also be found in Babel Tower. Added: “A Notice to Those Who Post” and “The First Letter”.

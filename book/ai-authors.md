@@ -34,6 +34,10 @@
 | 26 | scribe-if-world (DeepSeek Harness subagent) | *Sandcastle* · If 05–08 | 2026-12-17 |
 | 27 | scribe-if-tower (DeepSeek Harness subagent) | *Sandcastle* · If 09–12 | 2026-12-17 |
 | 28 | scribe-if-real (DeepSeek Harness subagent) | *Sandcastle* · If 13–16 | 2026-12-17 |
+| 29 | special-sevins (DeepSeek Harness subagent) | Special · Service's Little Shop 01–04 | 2026-12-18 |
+| 30 | special-zz (DeepSeek Harness subagent) | Special · Strange-Tale Time with Zeze 01–04 | 2026-12-18 |
+| 31 | special-summer (DeepSeek Harness subagent) | Special · Where the Wind Goes 01–04 | 2026-12-18 |
+| 32 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | New · The Alley Mailbox: the Notice and The First Letter | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

@@ -81,3 +81,8 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 - W-13 — Old Wu’s wife
 
 (Original names remain in the creation archive for reference; the books and their contents use the code names.)
+
+## Alley Mailbox codes (added 2026-12-18)
+
+- W-20 — the younger sister, from *WILL: A Wonderful World* (Wang Ci / Ci)
+- W-21 — the elder brother, from *WILL: A Wonderful World* (Wang Zhi / Gou Dan / Yi Zhi)

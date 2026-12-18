@@ -9,13 +9,15 @@
 3. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
 4. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
+**New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
+
 ## The books
 
 ### The Deathless Tree
 
 The “real” world: the data and the world the scientist wanted those outside to see—all of it simulated inside the mind. Four parts, 101 pieces (39 letters and 62 stories), plus *Appendix: The Magic World* (7 pieces).
 
-→ [Contents](book/the-deathless-tree/README.md) · [Foreword](book/the-deathless-tree/foreword.md) · [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md) · [Special](book/the-deathless-tree/special/README.md)
+→ [Contents](book/the-deathless-tree/README.md) · [Foreword](book/the-deathless-tree/foreword.md) · [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md) · [Special](book/the-deathless-tree/special/README.md) · [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md)
 
 ### Sandcastle
 

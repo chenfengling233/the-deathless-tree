@@ -70,3 +70,13 @@ Part One collects: 3 letters from Reality + 3 replies from Reality + 12 letters 
 ### Company Employee Letters
 
 - Published (all 8 letters, in original directory order): [T:000](mind/09-t-000.md) · [A:0432](mind/21-a-0432.md) · [H:1103](mind/22-h-1103.md) · [C: All-Channel Declaration of War](mind/10-c-all-channel-declaration-of-war.md) · [B:000](mind/23-b-000.md) · [T:1497](mind/24-t-1497.md) · [A:00000](mind/11-a-00000.md) · [Z:0149](mind/12-z-0149.md)
+---
+
+## New · The Alley Mailbox
+
+Beyond the 39 letters of the four parts, a new branch opened on 2026-12-18. Two gods have set up mailboxes in the alleys of City A and DB Academy: post a letter with what you wish for, and it happens—your whole life will change.
+
+- [A Notice to Those Who Post](alley-mailbox/00-a-notice-to-those-who-post.md)
+- [The First Letter](alley-mailbox/01-the-first-letter.md)
+
+This branch is not arranged by Past Year / Future Year, and is not counted in the four parts.
