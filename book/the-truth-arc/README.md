@@ -7,6 +7,8 @@
 
 It borrows the world of *The Deathless Tree*—the Time Axis Company, T City, DB Academy, the Deathless Tree Group, Babel Tower, the Witch—but tells a different kind of story: T Company with the feel of British old society around 1900, and two people who put human memory into glass tubes. Its voice is that of a scientific romance: brass, mercury, glass tubes, induction coils, balance wheels, fog. It does not use the aphoristic short-short tone of *The Deathless Tree*.
 
+**Sequel:** [*The Truth Arc · Season Two: K City Notebooks*](../the-truth-arc-season-two/README.md).
+
 **Protagonists: Wang Liangwen and Li.** This novel uses the characters’ own names, not the code names of *The Deathless Tree* and *Sandcastle*.
 
 > Spoiler note: this novel uncovers part of the foundation of the Time Axis Company, memory, and the Deathless Tree Group. Read the main books and the appendix first if you wish.

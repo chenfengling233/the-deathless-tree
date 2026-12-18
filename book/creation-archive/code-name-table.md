@@ -8,7 +8,7 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 
 - The five founders: **Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen** (male and female, the same name).
 - Special: **Service, Zeze**.
-- The standalone **The Truth Arc** uses its own names throughout (Wang Liangwen, Li, Ye Lili, Delriz, Eystyte) and does not participate in the code-name system.
+- The standalone **The Truth Arc** and **The Truth Arc · Season Two** use their own names throughout (Wang Liangwen, Li, Ye Lili, Delriz, Wang Liang, Eystyte, etc.) and do not participate in the code-name system.
 - The Alley Mailbox pair: **Wang Ci, Wang Zhi**—homophones of the game’s Wang Ci and Wang Zhi.
 - Real-world names are kept: Chen Fengling, Big Fat Fish, Wang Li, and the names in the Acknowledgements.
 - Unnamed roles and titles are kept: the scientist, the friend, the boy, Miss, the apostle; “the Witch”, “the First Witch”, etc. In the Special the Witch appears as M-00.

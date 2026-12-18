@@ -104,3 +104,10 @@
 - Expanded and restructured from the 12-chapter first draft into **four parts, thirty-two chapters**. Each chapter is divided into 3–5 numbered sections and ends with an **Internal Correspondence Record**.
 - The 32 records (No. 01–32) form a continuous subplot about Nellie (Letter Room clerk, later Coin-Exchange Window No. 3) and Thomas (porter): from office notes to marriage, a child, and leaving T Company.
 - 72,921 English words (whitespace-delimited); drafted by truth32-i to truth32-viii, translated by en-truth32-i to en-truth32-viii. The old 12-chapter files were removed.
+
+## 2026-12-18 · *The Truth Arc · Season Two: K City Notebooks*
+
+- A standalone sequel: four parts, thirty-two chapters, 68,197 English words; set in the Past Year 15, K City No-Man's Land / the coniemlaglevbi Gobi / the Canyon of Infinite Length. Every chapter has numbered sections and ends with an Internal Correspondence Record (No. 01–32; Nellie and Thomas now in K City / Deathless Tree communications office).
+- Style: Turgenevian first-person notebook (an unnamed note-taker), with German literary motifs: editorial frame, the three selves, growth, long-night Romantic imagery; hard-SF and shared-world continuity retained.
+- Facts: Delriz founded the Deathless Tree as civilian communications; after the bombing of Iron-Wrist Military it became a civilian arms company and the largest communications organization. After the Memory Tube project he entered K City No-Man’s Land and used the Flesh Separator in the canyon to divide into three stages. The youngest Delriz married Ye Lili; after the marriage he learned the truth. Wang Liang, one of the five founders, appears and says: Wang Liangwen can be saved.
+- Drafted by truths2-01-04 to truths2-29-32; translated by en-truths2-01-04 to en-truths2-29-32. The Chinese edition has 92,008 characters (non-whitespace).

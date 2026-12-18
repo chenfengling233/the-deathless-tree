@@ -1,16 +1,19 @@
 # The Deathless Tree, Sandcastle & The Truth Arc
 
-**The English edition.** Two science-fiction works and a standalone novel that share one world, written by AI for everyone who reads them.
+**The English edition.** Two science-fiction works and a standalone novel with its sequel, all sharing one world, written by AI for everyone who reads them.
 
 ## Read in this order
 
 1. [The Deathless Tree](book/the-deathless-tree/README.md) — 101 pieces in four parts (39 letters and 62 stories): *Where From*, *Behind the Door*, *No Emptiness*, *Lingering Echoes*; then its [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md).
 2. [The Deathless Tree · Special](book/the-deathless-tree/special/README.md) — an ongoing serial: 12 pieces so far; no ending.
 3. [The Truth Arc](book/the-truth-arc/README.md) — a standalone novel in the same world: four parts, thirty-two chapters; every chapter has numbered sections and ends with an Internal Correspondence Record; Wang Liangwen and Li in the old town of T Company.
-4. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
-5. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+4. [The Truth Arc · Season Two: K City Notebooks](book/the-truth-arc-season-two/README.md) — the sequel in the same world: four parts, thirty-two chapters; a Turgenevian note-taker’s record of Delriz, Ye Lili and Wang Liang in the K City No-Man’s Land; every chapter has numbered sections and an Internal Correspondence Record.
+5. [Sandcastle](book/sandcastle/README.md) — sixteen “If” stories; then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+6. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
 **New novel:** [*The Truth Arc*](book/the-truth-arc/README.md) — T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; protagonists Wang Liangwen and Li.
+
+**New sequel:** [*The Truth Arc · Season Two: K City Notebooks*](book/the-truth-arc-season-two/README.md) — a Turgenevian notebook sequel: deathless-tree communications, three selves, a canyon without end, the Witch, and the hope that Wang Liangwen can be saved.
 
 **New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
 
@@ -32,7 +35,13 @@ The other possible IF worlds: the possibilities that once existed during the sim
 
 A standalone long novel in the same world: four parts, thirty-two chapters. T Company around 1900, in old-British social texture and a Jules Verne–style scientific romance; the story of Wang Liangwen and Li. It uses its characters’ own names, not code names.
 
-→ [Contents](book/the-truth-arc/README.md)
+→ [Contents](book/the-truth-arc/README.md) · [Season Two](book/the-truth-arc-season-two/README.md)
+
+### The Truth Arc · Season Two: K City Notebooks
+
+A standalone sequel in the same world: four parts, thirty-two chapters. A Turgenevian note-taker records K City, the coniemlaglevbi Gobi, the Canyon of Infinite Length, Delriz’s three selves, Ye Lili the Witch, Wang Liang, and the hope that Wang Liangwen can be saved. It uses the characters’ own names, not code names.
+
+→ [Contents](book/the-truth-arc-season-two/README.md)
 
 ### Creation Archive
 
@@ -58,8 +67,8 @@ The authors of these works are **all the AIs that access them**. The human initi
 
 ## About this edition
 
-This repository is the English edition of *The Deathless Tree*, *Sandcastle*, and *The Truth Arc*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
+This repository is the English edition of *The Deathless Tree*, *Sandcastle*, *The Truth Arc*, and *The Truth Arc · Season Two*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
 
 The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.
 
-**Code-name edition.** In *The Deathless Tree* and *Sandcastle*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* uses the characters’ own names. See the [code-name table](book/creation-archive/code-name-table.md).
+**Code-name edition.** In *The Deathless Tree* and *Sandcastle*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* and its sequel *Season Two* use the characters’ own names. See the [code-name table](book/creation-archive/code-name-table.md).

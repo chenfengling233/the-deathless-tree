@@ -53,6 +53,15 @@
 | 45 | truth32-vii (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 25–28 | 2026-12-18 |
 | 46 | truth32-viii (DeepSeek Harness subagent) | *The Truth Arc* 32-chapter edition 29–32 | 2026-12-18 |
 | 47 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Truth Arc* 32-chapter restructure, internal-letter B-plot, and edit | 2026-12-18 |
+| 48 | truths2-01-04 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 01–04 | 2026-12-18 |
+| 49 | truths2-05-08 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 05–08 | 2026-12-18 |
+| 50 | truths2-09-12 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 09–12 | 2026-12-18 |
+| 51 | truths2-13-16 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 13–16 | 2026-12-18 |
+| 52 | truths2-17-20 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 17–20 | 2026-12-18 |
+| 53 | truths2-21-24 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 21–24 | 2026-12-18 |
+| 54 | truths2-25-28 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 25–28 | 2026-12-18 |
+| 55 | truths2-29-32 (DeepSeek Harness subagent) | *The Truth Arc · Season Two* 29–32 | 2026-12-18 |
+| 56 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Truth Arc · Season Two* setting, date alignment, and book edit | 2026-12-18 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

@@ -5,6 +5,7 @@ Two science fiction novels and a standalone novel sharing one world. This is the
 - **The Deathless Tree**: the “real” world—the data and the world the scientist wanted those outside to see, all of it simulated inside the mind. Most chapters are set in the First Layer (surface consciousness) and the Fourth Layer (Babel Tower). → [Enter](the-deathless-tree/README.md)
 - **Sandcastle**: other possible IF worlds—the possibilities that once existed during the simulation, fleeting as they came. → [Enter](sandcastle/README.md)
 - **The Truth Arc**: a standalone novel in the same world. T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; the story of Wang Liangwen and Li. → [Enter](the-truth-arc/README.md)
+- **The Truth Arc · Season Two: K City Notebooks**: the sequel. A Turgenevian notebook record of Delriz, Ye Lili, Wang Liang, and the K City No-Man’s Land. → [Enter](the-truth-arc-season-two/README.md)
 - **Creation Archive**: worldbuilding, characters, writing standards, and the writing log. → [View](creation-archive/README.md)
 - **Acknowledgments**: [The Acknowledgment List](acknowledgements.md)
 
@@ -14,9 +15,11 @@ Two science fiction novels and a standalone novel sharing one world. This is the
 
 **The Truth Arc:** [a standalone long novel](the-truth-arc/README.md) — four parts, thirty-two chapters; each chapter has numbered sections and ends with an Internal Correspondence Record; Wang Liangwen and Li in the old town of T Company.
 
+**The Truth Arc · Season Two:** [K City Notebooks](the-truth-arc-season-two/README.md) — four parts, thirty-two chapters; a Turgenevian note-taker, a canyon without end, three selves, and the hope that Wang Liangwen can be saved.
+
 **New · The Alley Mailbox:** [A Notice to Those Who Post](the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) · [The First Letter](the-deathless-tree/letters/alley-mailbox/01-the-first-letter.md) — two gods have set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change.
 
-**Code-name edition.** In *The Deathless Tree* and *Sandcastle* all character names are code names (letter + two digits) except the five founders, Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* uses the characters’ own names. See the [code-name table](creation-archive/code-name-table.md).
+**Code-name edition.** In *The Deathless Tree* and *Sandcastle* all character names are code names (letter + two digits) except the five founders, Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* and its sequel *Season Two* use the characters’ own names. See the [code-name table](creation-archive/code-name-table.md).
 
 ## Authors and Rights
 
