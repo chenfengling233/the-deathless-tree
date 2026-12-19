@@ -11,7 +11,7 @@ The story is set in the past year. In Class 3, Grade 11, H-08 sees the lemon rai
 
 This is the **code-name edition**: the text uses H-08 (He Ci, “Heartbeat”), H-07 (Han Ze, “Cold Fold”), Y-06 (Ye Moli, “Night Foam”) and the other codes. See the [Whole-Book Code-Name Table](../creation-archive/code-name-table.md).
 
-**Style:** interior monologue (B) — H-08 narrates in the first person; short sentences, few connectives, no naming of emotions; action, objects, cold, warmth and silence carry the feeling. Self-criticism is inside the prose, never in a separate appendix. Each chapter has four numbered sections (within the 3–5 rule), each written as a short-short story of no more than 1,000 non-whitespace Chinese characters. The Chinese edition is 96,788 characters (punctuation included, whitespace excluded); this English edition is about 67,000 words.
+**Style:** interior monologue (B) — H-08 narrates in the first person; short sentences, few connectives, no naming of emotions; action, objects, cold, warmth and silence carry the feeling. Self-criticism is inside the prose, never in a separate appendix. Each chapter has four numbered sections (within the 3–5 rule), each written as a short-short story of no more than 1,000 non-whitespace Chinese characters. The Chinese edition is 96,882 characters (punctuation included, whitespace excluded); this English edition is about 67,000 words.
 
 ## Contents
 

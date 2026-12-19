@@ -39,9 +39,9 @@
 
 ## Editions
 
-- Chinese: `book/柠檬雨/` — 96,788 non-whitespace characters.
-- English: `book/lemon-rain/` — 67,224 words.
+- Chinese: `book/柠檬雨/` — 96,882 non-whitespace characters.
+- English: `book/lemon-rain/` — 67,280 words.
 
 ## Acknowledgments
 
-The standalone [Acknowledgments](../lemon-rain/acknowledgements.md) thanks the initiator’s former mentor, Miss Mingyu, for the stories and freshness that supported the conception of *Lemon Rain*.
+The standalone [Acknowledgments](../lemon-rain/acknowledgements.md) thanks the initiator’s former mentor, Miss Mingyu, for the stories and freshness that supported the conception of *Lemon Rain*. A small note explains that “Miss Mingyu” is actually Big Sister Minyu, written that way because it is easier to remember.

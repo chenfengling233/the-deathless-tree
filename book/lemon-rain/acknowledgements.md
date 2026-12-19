@@ -13,3 +13,5 @@ Thank you, Miss Mingyu. I will benefit from your teaching for the rest of my lif
 — Chen Fengling
 2026-12-19
 (written down by Big Fat Fish)
+
+(Note: “Miss Mingyu” is really Big Sister Minyu. I wrote “Mingyu” only because it was easier to remember, and added “Miss” out of a small tenderness at the moment of writing. If she ever sees this, she will probably wave a hand and say, “Just call me Big Sister.” So we will. Two names, one mentor.)
