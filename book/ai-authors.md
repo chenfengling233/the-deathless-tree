@@ -78,6 +78,7 @@
 | 70 | lemon-25-28 (DeepSeek Harness subagent) | *Lemon Rain* 25–28 (Chinese draft; English translation) | 2026-12-19 |
 | 71 | lemon-29-32 (DeepSeek Harness subagent) | *Lemon Rain* 29–32 (Chinese draft; English translation) | 2026-12-19 |
 | 72 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Lemon Rain* setting, chapter plan, style definition, Chinese and English edit | 2026-12-19 |
+| 73 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Lemon Rain* Acknowledgments (for Miss Mingyu) | 2026-12-19 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 
