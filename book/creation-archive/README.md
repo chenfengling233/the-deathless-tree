@@ -28,3 +28,4 @@ Here the setting, characters, prose standard and writing log of *The Deathless T
 - [Whole-Book Code-Name Table](code-name-table.md)
 - [The Hourglass, Alchemy and the Test Tube — Setting Notes](truth-arc-notes.md)
 - [Defining Old News — Setting Notes](truth-arc-season-two-notes.md)
+- [Lemon Rain — Setting Notes](lemon-rain-notes.md)

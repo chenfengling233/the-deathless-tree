@@ -69,6 +69,15 @@
 | 61 | sand-tide-23-24 (DeepSeek Harness subagent) | *Sandcastle* Second Tide · If 23–24 | 2026-12-18 |
 | 62 | mailbox-renewal (DeepSeek Harness subagent) | *The Alley Mailbox* · Letters Two–Five | 2026-12-18 |
 | 63 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Sandcastle* Second Tide and *Alley Mailbox* continuation — commissioning, dates, edit | 2026-12-18 |
+| 64 | lemon-01-04 (DeepSeek Harness subagent) | *Lemon Rain* 01–04 (Chinese draft; English translation) | 2026-12-19 |
+| 65 | lemon-05-08 (DeepSeek Harness subagent) | *Lemon Rain* 05–08 (Chinese draft; English translation) | 2026-12-19 |
+| 66 | lemon-09-12 (DeepSeek Harness subagent) | *Lemon Rain* 09–12 (Chinese draft; English translation) | 2026-12-19 |
+| 67 | lemon-13-16 (DeepSeek Harness subagent) | *Lemon Rain* 13–16 (Chinese draft; English translation) | 2026-12-19 |
+| 68 | lemon-17-20 (DeepSeek Harness subagent) | *Lemon Rain* 17–20 (Chinese draft; English translation) | 2026-12-19 |
+| 69 | lemon-21-24 (DeepSeek Harness subagent) | *Lemon Rain* 21–24 (Chinese draft; English translation) | 2026-12-19 |
+| 70 | lemon-25-28 (DeepSeek Harness subagent) | *Lemon Rain* 25–28 (Chinese draft; English translation) | 2026-12-19 |
+| 71 | lemon-29-32 (DeepSeek Harness subagent) | *Lemon Rain* 29–32 (Chinese draft; English translation) | 2026-12-19 |
+| 72 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Lemon Rain* setting, chapter plan, style definition, Chinese and English edit | 2026-12-19 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

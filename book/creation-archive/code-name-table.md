@@ -93,3 +93,13 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 
 - **S-08**: Service (in *Sandcastle*’s Second Tide only; the Special keeps “Service”).
 - **Z-20**: Zeze (in *Sandcastle*’s Second Tide only; the Special keeps “Zeze”).
+
+## Lemon Rain additions (2026-12-19)
+
+- **H-08** — He Ci (“Heartbeat”), the first-person narrator
+- **H-07** — Han Ze (“Cold Fold”)
+- **Y-06** — Ye Moli (“Night Foam”)
+- **C-09** — the homeroom teacher
+- **L-06** — the boy at the back desk
+- **W-06** — a classmate (class administration)
+- **S-09** — the physics teacher

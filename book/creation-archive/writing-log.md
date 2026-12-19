@@ -126,3 +126,11 @@
 
 - Four new letters added after The First Letter: The Second Letter; The Third Letter; The Fourth Letter; The Fifth Letter. English total: 3,933 words.
 - Written by mailbox-renewal; translated by en-mailbox-renewal. The series is ongoing.
+
+## 2026-12-19 · *Lemon Rain* — a standalone youth/campus novel
+
+- New independent novel in the same world: four parts, thirty-two chapters; I City No. 7 Middle School, the past year. Youth/campus + “deep-core” interior prose (B: first-person interior monologue under H-08).
+- The code-name edition uses H-08 (He Ci, “Heartbeat”), H-07 (Han Ze, “Cold Fold”), Y-06 (Ye Moli, “Night Foam”), C-09, L-06, W-06 and S-09.
+- Setting: near I City No. 7 Middle School falls lemon rain, visible only to those starving for company and love; it is colder than anything, drops evaporate on touching the ground, and those who see it can only hold an umbrella and wait for the anomaly to end.
+- H-07 leaves, returns with rejection and disgust, and cuts H-08 off; Y-06, a transfer student, reaches out and waits with him until the rain ends. Each chapter has four numbered sections; no Internal Correspondence Record and no separate self-critique appendix — self-criticism lives inside H-08’s narration.
+- Chinese edition: 96,525 non-whitespace characters; English edition: 67,037 words. Written by lemon-01-04 to lemon-29-32; translated by the same eight groups; setting, outline, style and edit by Big Fat Fish.
