@@ -144,6 +144,11 @@
 
 - New independent novel in the same world: 7 categories, 32 chapters; I City No. 2 Middle School, the past year. Narrator: No. 27; No. 04, No. 01, No. 12; all characters use student numbers or roles only.
 - Seven categories: The Modern (1–5), The Emotional (6–10), The Seen (11–14), The Longed-For (15–18), The Feared (19–23), The Former (24–27), The Jealous (28–32). All 48 rule keywords are used.
-- Each chapter opens with a quoted rule block, then four numbered body sections; 600–950 non-whitespace Chinese characters per section. Chinese 88,823 non-whitespace characters in section bodies (95,430 including rules and headings); English 63,346 words in section bodies.
+- Each chapter opens with a quoted rule block, then four numbered body sections; 600–950 non-whitespace Chinese characters per section. Chinese 88,823 non-whitespace characters in section bodies (95,611 including rules and headings); English 63,346 words in section bodies.
 - Written by dining-modern, dining-feel, dining-see, dining-hope, dining-fear, dining-past, dining-envy; translated by the same seven groups; setting, category plan and edit by Big Fat Fish.
 - Crossover permission: these characters may appear in any of the three *The Deathless Tree* special serials; the novel itself quotes no old characters.
+
+## 2026-12-20 · *The Years I Ate at School* — Acknowledgments
+
+- At the initiator’s request, added a standalone [Acknowledgments](../eating-at-school/acknowledgements.md) for Big Sister Mingyu: thanks for the inspiration and the story prompts, and for teaching that still benefits the initiator today.
+- Drafted by Big Fat Fish. 178 Chinese non-whitespace characters (181 with heading); 108 English words (109 with heading). New Chinese full total: 95,611 (section bodies still 88,823); English section bodies still 63,346 words.
