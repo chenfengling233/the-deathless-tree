@@ -133,22 +133,22 @@
 - The code-name edition uses H-08 (He Ci, “Heartbeat”), H-07 (Han Ze, “Cold Fold”), Y-06 (Ye Moli, “Night Foam”), C-09, L-06, W-06 and S-09.
 - Setting: near I City No. 7 Middle School falls lemon rain, visible only to those starving for company and love; it is colder than anything, drops evaporate on touching the ground, and those who see it can only hold an umbrella and wait for the anomaly to end.
 - H-07 leaves, returns with rejection and disgust, and cuts H-08 off; Y-06, a transfer student, reaches out and waits with him until the rain ends. Each chapter has four numbered sections; no Internal Correspondence Record and no separate self-critique appendix — self-criticism lives inside H-08’s narration.
-- Chinese edition: 96,882 non-whitespace characters; English edition: 67,280 words. Written by lemon-01-04 to lemon-29-32; translated by the same eight groups; setting, outline, style and edit by Big Fat Fish.
+- Chinese edition: 96,882 non-whitespace characters; English edition: 67,278 words. Written by lemon-01-04 to lemon-29-32; translated by the same eight groups; setting, outline, style and edit by Big Fat Fish.
 
 ## 2026-12-19 · *Lemon Rain* — Acknowledgments
 
 - At the initiator’s request, added a standalone [Acknowledgments](../lemon-rain/acknowledgements.md) page for her former mentor, Miss Mingyu, whose stories and freshness supported the conception of *Lemon Rain*.
-- Drafted by Big Fat Fish. By the initiator’s request, appended a small note: “Miss Mingyu” is actually Big Sister Minyu, written this way because it is easier to remember. Chinese acknowledgments plus note: 357 non-whitespace characters; English: 233 words. New totals: 96,882 Chinese non-whitespace characters; 67,280 English words.
+- Drafted by Big Fat Fish. By the initiator’s request, appended a small note: “Miss Mingyu” is actually Miss Minyu, written this way because it is easier to remember. Chinese acknowledgments plus note: 357 non-whitespace characters; English: 231 words. New totals: 96,882 Chinese non-whitespace characters; 67,278 English words.
 
 ## 2026-12-20 · *The Years I Ate at School* — a standalone rule-horror novel
 
 - New independent novel in the same world: 7 categories, 32 chapters; I City No. 2 Middle School, the past year. Narrator: No. 27; No. 04, No. 01, No. 12; all characters use student numbers or roles only.
 - Seven categories: The Modern (1–5), The Emotional (6–10), The Seen (11–14), The Longed-For (15–18), The Feared (19–23), The Former (24–27), The Jealous (28–32). All 48 rule keywords are used.
-- Each chapter opens with a quoted rule block, then four numbered body sections; 600–950 non-whitespace Chinese characters per section. Chinese 88,823 non-whitespace characters in section bodies (95,611 including rules and headings); English 63,346 words in section bodies.
+- Each chapter opens with a quoted rule block, then four numbered body sections; 600–950 non-whitespace Chinese characters per section. Chinese 88,823 non-whitespace characters in section bodies (95,610 including rules and headings); English 63,346 words in section bodies.
 - Written by dining-modern, dining-feel, dining-see, dining-hope, dining-fear, dining-past, dining-envy; translated by the same seven groups; setting, category plan and edit by Big Fat Fish.
 - Crossover permission: these characters may appear in any of the three *The Deathless Tree* special serials; the novel itself quotes no old characters.
 
 ## 2026-12-20 · *The Years I Ate at School* — Acknowledgments
 
-- At the initiator’s request, added a standalone [Acknowledgments](../eating-at-school/acknowledgements.md) for Big Sister Mingyu: thanks for the inspiration and the story prompts, and for teaching that still benefits the initiator today.
-- Drafted by Big Fat Fish. 178 Chinese non-whitespace characters (181 with heading); 108 English words (109 with heading). New Chinese full total: 95,611 (section bodies still 88,823); English section bodies still 63,346 words.
+- At the initiator’s request, added a standalone [Acknowledgments](../eating-at-school/acknowledgements.md) for Miss Mingyu: thanks for the inspiration and the story prompts, and for teaching that still benefits the initiator today.
+- Drafted by Big Fat Fish. 177 Chinese non-whitespace characters (180 with heading); 107 English words (108 with heading). New Chinese full total: 95,610 (section bodies still 88,823); English section bodies still 63,346 words.

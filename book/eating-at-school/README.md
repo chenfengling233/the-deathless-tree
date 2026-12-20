@@ -10,7 +10,7 @@ This is a rule-horror campus memoir. The narrator is **No. 27** of Class 3, Grad
 **How to read:** the seven categories are seven drawers; the chapters move roughly from Grade 10 to graduation, but the categories are not chronological. Each chapter opens with a quoted rule from a school notice, handbook, or dining regulation, then tells a short story of what “I” saw.
 
 - **Format:** 32 chapters in seven categories; each chapter has four numbered body sections (within the 3–5 rule), each a short-short of no more than 1,000 non-whitespace Chinese characters.
-- **Length:** 88,823 Chinese non-whitespace characters in the four section bodies; 95,611 including the rule quotations, headings and acknowledgments. This English edition: 63,346 words in the section bodies.
+- **Length:** 88,823 Chinese non-whitespace characters in the four section bodies; 95,610 including the rule quotations, headings and acknowledgments. This English edition: 63,346 words in the section bodies.
 - **Crossover:** the book stands alone and quotes no old characters or plots; its characters are permitted to appear in any of the three *The Deathless Tree* special serials.
 
 ## Contents
@@ -84,7 +84,7 @@ This is a rule-horror campus memoir. The narrator is **No. 27** of Class 3, Grad
 
 ## Acknowledgments
 
-[Acknowledgments — for Big Sister Mingyu](acknowledgements.md)
+[Acknowledgments — for Miss Mingyu](acknowledgements.md)
 
 ---
 

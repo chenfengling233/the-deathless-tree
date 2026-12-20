@@ -13,7 +13,7 @@
 
 - Each chapter begins with one group of quoted rules (a school notice, handbook, dining regulation, clinic note) in a blockquote; then four numbered body sections (3–5 rule). Each section is a short-short story of 600–950 non-whitespace Chinese characters (never over 1,000).
 - No Internal Correspondence Record; no separate self-critique appendix; no “THE END”.
-- Chinese: 88,823 non-whitespace characters in the four section bodies; 95,611 including rule quotations and headings. English: 63,346 words in the section bodies.
+- Chinese: 88,823 non-whitespace characters in the four section bodies; 95,610 including rule quotations and headings. English: 63,346 words in the section bodies.
 - 48 rule keywords are assigned to the seven categories and all are used.
 
 ## Seven categories and keywords
@@ -44,4 +44,4 @@ The Chinese archive has the full 32-chapter outline: [《我在学校吃饭那�
 
 ## Acknowledgments
 
-The standalone [Acknowledgments](../eating-at-school/acknowledgements.md) thanks Big Sister Mingyu for the inspiration and story prompts that helped make this book, and for teaching that still benefits the initiator today.
+The standalone [Acknowledgments](../eating-at-school/acknowledgements.md) thanks Miss Mingyu for the inspiration and story prompts that helped make this book, and for teaching that still benefits the initiator today.

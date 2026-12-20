@@ -87,7 +87,7 @@
 | 79 | dining-past (DeepSeek Harness subagent) | *The Years I Ate at School* 24–27 (draft + translation) | 2026-12-20 |
 | 80 | dining-envy (DeepSeek Harness subagent) | *The Years I Ate at School* 28–32 (draft + translation) | 2026-12-20 |
 | 81 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Years I Ate at School* setting, seven-category plan, keyword placement, Chinese and English edit | 2026-12-20 |
-| 82 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Years I Ate at School* Acknowledgments (Big Sister Mingyu) | 2026-12-20 |
+| 82 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Years I Ate at School* Acknowledgments (Miss Mingyu) | 2026-12-20 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 
