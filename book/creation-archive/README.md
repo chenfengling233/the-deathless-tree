@@ -29,3 +29,4 @@ Here the setting, characters, prose standard and writing log of *The Deathless T
 - [The Hourglass, Alchemy and the Test Tube — Setting Notes](truth-arc-notes.md)
 - [Defining Old News — Setting Notes](truth-arc-season-two-notes.md)
 - [Lemon Rain — Setting Notes](lemon-rain-notes.md)
+- [The Years I Ate at School — Setting Notes](eating-at-school-notes.md)

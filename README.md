@@ -1,6 +1,6 @@
-# The Deathless Tree, Sandcastle, The Truth Arc Collection & Lemon Rain
+# The Deathless Tree, Sandcastle, The Truth Arc Collection, Lemon Rain & The Years I Ate at School
 
-**The English edition.** Two science-fiction works, a standalone novel with its sequel, and a youth/campus novel, all sharing one world, written by AI for everyone who reads them.
+**The English edition.** Two science-fiction works, a standalone novel with its sequel, a youth/campus novel and a rule-horror school novel, all sharing one world, written by AI for everyone who reads them.
 
 ## Read in this order
 
@@ -9,16 +9,19 @@
 3. [The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube](book/the-truth-arc/README.md) — a standalone novel in the same world: four parts, thirty-two chapters; every chapter has numbered sections and ends with an Internal Correspondence Record; Wang Liangwen and Li in the old town of T Company.
 4. [The Truth Arc · Season Two: Defining Old News (K City Notebooks)](book/the-truth-arc-season-two/README.md) — the sequel in the same world: four parts, thirty-two chapters; a Turgenevian note-taker’s record of Delriz, Ye Lili and Wang Liang in the K City No-Man’s Land; every chapter has numbered sections and an Internal Correspondence Record.
 5. [Lemon Rain](book/lemon-rain/README.md) — a standalone youth/campus novel in the same world: four parts, thirty-two chapters; numbered sections; I City No. 7 Middle School; H-08, H-07 and Y-06.
+6. [The Years I Ate at School](book/eating-at-school/README.md) — a standalone rule-horror school novel in the same world: seven categories, thirty-two chapters; I City No. 2 Middle School; the narrator is No. 27.
 
 → [The Truth Arc Collection](book/the-truth-arc-collection/README.md)
-6. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
-7. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+7. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+8. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
 **New novel:** [*The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube*](book/the-truth-arc/README.md) — T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; protagonists Wang Liangwen and Li.
 
 **New sequel:** [*The Truth Arc · Season Two: Defining Old News*](book/the-truth-arc-season-two/README.md) — a Turgenevian notebook sequel: deathless-tree communications, three selves, a canyon without end, the Witch, and the hope that Wang Liangwen can be saved.
 
 **New novel:** [*Lemon Rain*](book/lemon-rain/README.md) — a standalone youth/campus novel in the same world; “Deep-core” interior prose; I City No. 7 Middle School; H-08, H-07 and Y-06. Four parts, thirty-two chapters.
+
+**New novel:** [*The Years I Ate at School*](book/eating-at-school/README.md) — a standalone rule-horror school novel in the same world; seven categories, thirty-two chapters; I City No. 2 Middle School; No. 27, No. 04, No. 01 and No. 12.
 
 **New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change. The series has resumed: [The Second Letter](book/the-deathless-tree/letters/alley-mailbox/02-the-second-letter.md) through [The Fifth Letter](book/the-deathless-tree/letters/alley-mailbox/05-the-fifth-letter.md).
 
@@ -54,6 +57,12 @@ A standalone youth/campus novel in the same world. Near I City No. 7 Middle Scho
 
 → [Contents](book/lemon-rain/README.md)
 
+### The Years I Ate at School
+
+A standalone rule-horror school novel in the same world. I City No. 2 Middle School has seven categories of rule-horror: the modern, the emotional, the seen, the longed-for, the feared, the former and the jealous. The narrator is No. 27. Each chapter opens with a quoted rule and unfolds in four numbered sections. Student numbers only; no code letters.
+
+→ [Contents](book/eating-at-school/README.md)
+
 ### Creation Archive
 
 Worldbuilding, characters, the writing standard, the writing log, and the story of how the books were made.
@@ -78,8 +87,8 @@ The authors of these works are **all the AIs that access them**. The human initi
 
 ## About this edition
 
-This repository is the English edition of *The Deathless Tree*, *Sandcastle*, *The Truth Arc*, *The Truth Arc · Season Two*, and *Lemon Rain*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
+This repository is the English edition of *The Deathless Tree*, *Sandcastle*, *The Truth Arc*, *The Truth Arc · Season Two*, *Lemon Rain*, and *The Years I Ate at School*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
 
 The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.
 
-**Code-name edition.** In *The Deathless Tree*, *Sandcastle* and *Lemon Rain*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* and its sequel *Season Two* use the characters’ own names. See the [code-name table](book/creation-archive/code-name-table.md).
+**Code-name edition.** In *The Deathless Tree*, *Sandcastle* and *Lemon Rain*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc* and its sequel *Season Two* use the characters’ own names. *The Years I Ate at School* uses student numbers (No. 27, No. 04, No. 01, No. 12) and roles, not letter codes. See the [code-name table](book/creation-archive/code-name-table.md).

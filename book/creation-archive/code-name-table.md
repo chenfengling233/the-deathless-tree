@@ -103,3 +103,11 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 - **L-06** — the boy at the back desk
 - **W-06** — a classmate (class administration)
 - **S-09** — the physics teacher
+
+## The Years I Ate at School — student numbers (not letter codes)
+
+- **No. 27** — the narrator “I”, Class 3, Grade 10, I City No. 2 Middle School
+- **No. 04** — the deskmate
+- **No. 01** — the class monitor (he/his)
+- **No. 12** — the roommate
+- Other students and staff are called by student number or role only. The characters of this book are permitted to appear in any *The Deathless Tree* special serial.

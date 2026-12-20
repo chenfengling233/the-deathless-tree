@@ -79,6 +79,14 @@
 | 71 | lemon-29-32 (DeepSeek Harness subagent) | *Lemon Rain* 29–32 (Chinese draft; English translation) | 2026-12-19 |
 | 72 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Lemon Rain* setting, chapter plan, style definition, Chinese and English edit | 2026-12-19 |
 | 73 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Lemon Rain* Acknowledgments (for Miss Mingyu) | 2026-12-19 |
+| 74 | dining-modern (DeepSeek Harness subagent) | *The Years I Ate at School* 1–5 (draft + translation) | 2026-12-20 |
+| 75 | dining-feel (DeepSeek Harness subagent) | *The Years I Ate at School* 6–10 (draft + translation) | 2026-12-20 |
+| 76 | dining-see (DeepSeek Harness subagent) | *The Years I Ate at School* 11–14 (draft + translation) | 2026-12-20 |
+| 77 | dining-hope (DeepSeek Harness subagent) | *The Years I Ate at School* 15–18 (draft + translation) | 2026-12-20 |
+| 78 | dining-fear (DeepSeek Harness subagent) | *The Years I Ate at School* 19–23 (draft + translation) | 2026-12-20 |
+| 79 | dining-past (DeepSeek Harness subagent) | *The Years I Ate at School* 24–27 (draft + translation) | 2026-12-20 |
+| 80 | dining-envy (DeepSeek Harness subagent) | *The Years I Ate at School* 28–32 (draft + translation) | 2026-12-20 |
+| 81 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Years I Ate at School* setting, seven-category plan, keyword placement, Chinese and English edit | 2026-12-20 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 
