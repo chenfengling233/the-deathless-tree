@@ -111,3 +111,14 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 - **No. 01** — the class monitor (he/his)
 - **No. 12** — the roommate
 - Other students and staff are called by student number or role only. The characters of this book are permitted to appear in any *The Deathless Tree* special serial.
+
+## An Opera in the Gunfire additions (2026-12-23)
+
+- **K-08** — the captain; plays the King of Guns
+- **K-09** — the bugler; plays the Fool
+- **K-10** — the sapper; plays the Loyal General
+- **S-10** — the soprano; plays the Eldest Daughter
+- **S-11** — the mezzo-soprano; plays the Second Daughter
+- **S-12** — the contralto; plays the Youngest Daughter
+
+Ye Yaowen (male) is called by his own name: he restores the songbook.

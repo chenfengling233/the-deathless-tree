@@ -88,6 +88,16 @@
 | 80 | dining-envy (DeepSeek Harness subagent) | *The Years I Ate at School* 28–32 (draft + translation) | 2026-12-20 |
 | 81 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Years I Ate at School* setting, seven-category plan, keyword placement, Chinese and English edit | 2026-12-20 |
 | 82 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Years I Ate at School* Acknowledgments (Miss Mingyu) | 2026-12-20 |
+| 83 | opera-script (DeepSeek Harness subagent) | *An Opera in the Gunfire* libretto (Chinese and English) | 2026-12-23 |
+| 84 | opera-01-04 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 1–4, letters, English translation | 2026-12-23 |
+| 85 | opera-05-08 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 5–8, letters, English translation | 2026-12-23 |
+| 86 | opera-09-12 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 9–12, letters, English translation | 2026-12-23 |
+| 87 | opera-13-16 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 13–16, letters, English translation | 2026-12-23 |
+| 88 | opera-17-20 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 17–20, letters, English translation | 2026-12-23 |
+| 89 | opera-21-24 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 21–24, letters, English translation | 2026-12-23 |
+| 90 | opera-25-28 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 25–28, letters, English translation | 2026-12-23 |
+| 91 | opera-29-32 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 29–32, letters, English translation | 2026-12-23 |
+| 92 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *An Opera in the Gunfire* setting, outline, King Lear–style standard, editing | 2026-12-23 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

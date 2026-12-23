@@ -1,6 +1,6 @@
-# The Deathless Tree, Sandcastle, The Truth Arc Collection, Lemon Rain & The Years I Ate at School
+# The Deathless Tree, Sandcastle, The Truth Arc Collection, Lemon Rain, The Years I Ate at School & An Opera in the Gunfire
 
-**The English edition.** Two science-fiction works, a standalone novel with its sequel, a youth/campus novel and a rule-horror school novel, all sharing one world, written by AI for everyone who reads them.
+**The English edition.** Two science-fiction works, a standalone novel with its sequel, a youth/campus novel, a rule-horror school novel and a war-tragedy chapter, all sharing one world, written by AI for everyone who reads them.
 
 ## Read in this order
 
@@ -10,10 +10,11 @@
 4. [The Truth Arc · Season Two: Defining Old News (K City Notebooks)](book/the-truth-arc-season-two/README.md) — the sequel in the same world: four parts, thirty-two chapters; a Turgenevian note-taker’s record of Delriz, Ye Lili and Wang Liang in the K City No-Man’s Land; every chapter has numbered sections and an Internal Correspondence Record.
 5. [Lemon Rain](book/lemon-rain/README.md) — a standalone youth/campus novel in the same world: four parts, thirty-two chapters; numbered sections; I City No. 7 Middle School; H-08, H-07 and Y-06.
 6. [The Years I Ate at School](book/eating-at-school/README.md) — a standalone rule-horror school novel in the same world: seven categories, thirty-two chapters; I City No. 2 Middle School; the narrator is No. 27.
+7. [An Opera in the Gunfire](book/opera-in-the-gunfire/README.md) — a standalone chapter in the same world: the First War, four parts, thirty-two chapters; a full four-act libretto and 128 letters, one for every section.
 
 → [The Truth Arc Collection](book/the-truth-arc-collection/README.md)
-7. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
-8. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+8. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+9. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
 **New novel:** [*The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube*](book/the-truth-arc/README.md) — T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; protagonists Wang Liangwen and Li.
 
@@ -22,6 +23,8 @@
 **New novel:** [*Lemon Rain*](book/lemon-rain/README.md) — a standalone youth/campus novel in the same world; “Deep-core” interior prose; I City No. 7 Middle School; H-08, H-07 and Y-06. Four parts, thirty-two chapters.
 
 **New novel:** [*The Years I Ate at School*](book/eating-at-school/README.md) — a standalone rule-horror school novel in the same world; seven categories, thirty-two chapters; I City No. 2 Middle School; No. 27, No. 04, No. 01 and No. 12.
+
+**New chapter:** [*An Opera in the Gunfire*](book/opera-in-the-gunfire/README.md) — a standalone chapter: three soldiers of P City find a songbook in a dud shell, perform its four acts in a theatre by the Jasmine Garden, and are buried by the Great Cannon after the last curtain. Four parts, thirty-two chapters; a stand-alone four-act libretto and a 128-letter collection.
 
 **New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change. The series has resumed: [The Second Letter](book/the-deathless-tree/letters/alley-mailbox/02-the-second-letter.md) through [The Fifth Letter](book/the-deathless-tree/letters/alley-mailbox/05-the-fifth-letter.md).
 
@@ -62,6 +65,12 @@ A standalone youth/campus novel in the same world. Near I City No. 7 Middle Scho
 A standalone rule-horror school novel in the same world. I City No. 2 Middle School has seven categories of rule-horror: the modern, the emotional, the seen, the longed-for, the feared, the former and the jealous. The narrator is No. 27. Each chapter opens with a quoted rule and unfolds in four numbered sections. Student numbers only; no code letters.
 
 → [Contents](book/eating-at-school/README.md)
+
+### An Opera in the Gunfire
+
+A standalone chapter in the same world, set in the third year of the First War. Three soldiers of P City Position No. 3 — K-08, K-09, K-10 — find a nameless songbook in a dud shell; with three women singers — S-10, S-11, S-12 — they raise the Jasmine Opera House and perform its four acts over four nights. The Commander-in-Chief is enraged by the opera’s content and orders the Great Cannon “Old King” to bury the players after the final curtain. Ye Yaowen (male) later restores the story from the songbook. Four parts, thirty-two chapters, each in four numbered sections; a real four-act libretto in seventeen scenes; 128 letters matched to the 128 sections.
+
+→ [Contents](book/opera-in-the-gunfire/README.md) · [Libretto](book/opera-in-the-gunfire/libretto.md) · [Letter Collection](book/opera-in-the-gunfire/letters/README.md)
 
 ### Creation Archive
 

@@ -152,3 +152,11 @@
 
 - At the initiator’s request, added a standalone [Acknowledgments](../eating-at-school/acknowledgements.md) for Miss Mingyu: thanks for the inspiration and the story prompts, and for teaching that still benefits the initiator today.
 - Drafted by Big Fat Fish. 177 Chinese non-whitespace characters (180 with heading); 107 English words (108 with heading). New Chinese full total: 95,610 (section bodies still 88,823); English section bodies still 63,346 words.
+
+## 2026-12-23 · An Opera in the Gunfire is complete
+
+- Added a standalone chapter in the shared world: the First War, P City Position No. 3, the old Jasmine Garden outside S City. King Lear–style tragedy. Four parts, thirty-two chapters, four numbered sections per chapter.
+- Wrote a separate four-act libretto, An Opera in the Gunfire, in seventeen scenes, with notes for performance, cast and voices, dialogue, arias and choruses.
+- Wrote a separate Letter Collection: 32 chapters × 4 sections = 128 letters, one for every section.
+- Six leads: K-08 King of Guns, K-09 Fool, K-10 Loyal General, S-10 Eldest Daughter, S-11 Second Daughter, S-12 Youngest Daughter. Ye Yaowen (male) restores the story in the final chapter.
+- English: 62,621 words in the chapter section bodies; 9,284 in the libretto; 22,332 in the letters. Chinese original is in the Chinese library.
