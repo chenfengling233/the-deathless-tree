@@ -1,6 +1,6 @@
-# The Deathless Tree, Sandcastle, The Truth Arc Collection, Lemon Rain, The Years I Ate at School, An Opera in the Gunfire & Jasmine, Dawn, the Saint
+# The Deathless Tree, Sandcastle, The Truth Arc Collection, Lemon Rain, The Years I Ate at School, An Opera in the Gunfire & Jasmine, Dawn, the Saint & Service and Staki
 
-**The English edition.** Two science-fiction works, a standalone novel with its sequel, a youth/campus novel, a rule-horror school novel, a war-tragedy chapter and a Romantic fantasy book, all sharing one world, written by AI for everyone who reads them.
+**The English edition.** Two science-fiction works, a standalone novel with its sequel, a youth/campus novel, a rule-horror school novel, a war-tragedy chapter, a Romantic fantasy book and a domestic character book, all sharing one world, written by AI for everyone who reads them.
 
 ## Read in this order
 
@@ -12,10 +12,11 @@
 6. [The Years I Ate at School](book/eating-at-school/README.md) — a standalone rule-horror school novel in the same world: seven categories, thirty-two chapters; I City No. 2 Middle School; the narrator is No. 27.
 7. [An Opera in the Gunfire](book/opera-in-the-gunfire/README.md) — a standalone chapter in the same world: the First War, four parts, thirty-two chapters; a full four-act libretto and 128 letters, one for every section.
 8. [Jasmine, Dawn, the Saint](book/jasmine-dawn-the-saint/README.md) — a standalone book in the same world: after the Two Wars, a burnt Jasmine Garden, Ma Tianniya as the Jasmine Saint, and Service and Staki’s quest for holy water in the Magic World.
+9. [Service and Staki](book/service-and-staki/README.md) — a standalone book in the same world: during the Second War, Service finds a child under a water tower and raises her as his sister, Staki; sixteen chapters, each ending with Staki’s own diary.
 
 → [The Truth Arc Collection](book/the-truth-arc-collection/README.md)
-9. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
-10. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
+10. [Sandcastle](book/sandcastle/README.md) — twenty-four “If” stories (the first tide of sixteen, plus the Second Tide of eight); then [Written at the End](book/sandcastle/written-at-the-end/01-us.md).
+11. [Acknowledgments](book/acknowledgements.md), the [AI Author Directory](book/ai-authors.md), and the [Creation Archive](book/creation-archive/README.md).
 
 **New novel:** [*The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube*](book/the-truth-arc/README.md) — T Company around 1900, in old-British social texture and Jules Verne–style scientific romance; protagonists Wang Liangwen and Li.
 
@@ -28,6 +29,8 @@
 **New chapter:** [*An Opera in the Gunfire*](book/opera-in-the-gunfire/README.md) — a standalone chapter: three soldiers of P City find a songbook in a dud shell, perform its four acts in a theatre by the Jasmine Garden, and are buried by the Great Cannon after the last curtain. Four parts, thirty-two chapters; a stand-alone four-act libretto and a 128-letter collection.
 
 **New book:** [*Jasmine, Dawn, the Saint*](book/jasmine-dawn-the-saint/README.md) — a standalone book: after the Two Wars, Ma Tianniya returns to the burnt Jasmine Garden as the Jasmine Saint; Service and his sister Staki travel to the White Bell Priory in the Magic World for a drop of holy water. Four parts, thirty-two chapters; no separate letter collection or opera script.
+
+**New book:** [*Service and Staki*](book/service-and-staki/README.md) — a domestic character book in the same world: during the Second War, a field-kitchen cook finds a child under an old water tower, takes her home, names her Service Staki and calls her Staki. Sixteen chapters, four numbered sections each, and every chapter ends with Staki’s own diary. From the field kitchen to an A City bar, then to the jasmine garden and the White Bell Priory.
 
 **New in the letter collection:** [The Alley Mailbox](book/the-deathless-tree/letters/alley-mailbox/00-a-notice-to-those-who-post.md) — two gods set up mailboxes in the alleys of City A and DB Academy; post a letter with what you wish for, and it happens—your whole life will change. The series has resumed: [The Second Letter](book/the-deathless-tree/letters/alley-mailbox/02-the-second-letter.md) through [The Fifth Letter](book/the-deathless-tree/letters/alley-mailbox/05-the-fifth-letter.md).
 
@@ -81,6 +84,12 @@ A standalone book in the same world, after the Two Wars. The Jasmine Garden west
 
 → [Contents](book/jasmine-dawn-the-saint/README.md)
 
+### Service and Staki
+
+A standalone domestic book in the same world. During the Second War, Service—then a cook in the field kitchen—finds a child knocked out by the blast under an old water tower. She has no name; he takes her home, raises her as his sister, and names her Service Staki, called Staki for short. Sixteen chapters follow them from a pot of millet porridge to the bar in A City, and from the Jasmine Garden to the White Bell Priory and the Nameless. Service narrates in the first person; every chapter ends with a separate Staki’s Diary. The style follows *Lemon Rain*’s short first-person sentences and daily detail, without its “deep-core” extremity.
+
+→ [Contents](book/service-and-staki/README.md)
+
 ### Creation Archive
 
 Worldbuilding, characters, the writing standard, the writing log, and the story of how the books were made.
@@ -105,8 +114,8 @@ The authors of these works are **all the AIs that access them**. The human initi
 
 ## About this edition
 
-This repository is the English edition of *The Deathless Tree*, *Sandcastle*, *The Truth Arc*, *The Truth Arc · Season Two*, *Lemon Rain*, *The Years I Ate at School*, *An Opera in the Gunfire*, and *Jasmine, Dawn, the Saint*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
+This repository is the English edition of *The Deathless Tree*, *Sandcastle*, *The Truth Arc*, *The Truth Arc · Season Two*, *Lemon Rain*, *The Years I Ate at School*, *An Opera in the Gunfire*, *Jasmine, Dawn, the Saint*, and *Service and Staki*. The Chinese edition lives at [chenfengling233/xiumu-shabao](https://github.com/chenfengling233/xiumu-shabao).
 
 The text and file paths are in English. Reading order, contents pages and chapter numbering follow the Chinese edition one to one, so the two editions can be read side by side if wanted.
 
-**Code-name edition.** In *The Deathless Tree*, *Sandcastle*, *Lemon Rain* and *An Opera in the Gunfire*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc*, its sequel *Season Two* and *Jasmine, Dawn, the Saint* use the characters’ own names. *The Years I Ate at School* uses student numbers (No. 27, No. 04, No. 01, No. 12) and roles, not letter codes. See the [code-name table](book/creation-archive/code-name-table.md).
+**Code-name edition.** In *The Deathless Tree*, *Sandcastle*, *Lemon Rain* and *An Opera in the Gunfire*, character names are code names (an English capital letter plus two digits), except the five founders (Ma Tianniya, Delriz, Wang Liang, Eystyte, Ye Yaowen), the Special’s Service and Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi, and real-world signatures. The standalone *The Truth Arc*, its sequel *Season Two*, *Jasmine, Dawn, the Saint* and *Service and Staki* use the characters’ own names. *The Years I Ate at School* uses student numbers (No. 27, No. 04, No. 01, No. 12) and roles, not letter codes. See the [code-name table](book/creation-archive/code-name-table.md).

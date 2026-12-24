@@ -25,7 +25,7 @@ Service considered. “Sweet.”
 
 “It says so in your picture book.”
 
-Staki sniffed and turned her face to the road. She was ten or so, born after the Second War, and had never seen a real jasmine flower. Her picture book was filled with flowers from cover to cover: some copied from an old illustrated botany, some seen in dreams, all their petals round and plump, like many little skirts.
+Staki sniffed and turned her face to the road. She was ten or so, picked up by Service during the Second War, and had never seen a real jasmine flower since she could remember. Her picture book was filled with flowers from cover to cover: some copied from an old illustrated botany, some seen in dreams, all their petals round and plump, like many little skirts.
 
 The bus to the western outskirts came panting up, its body patched with new paint. It was not crowded: an old mason with a trowel at his belt, a woman hugging new tiles, a veteran with an empty lunch tin on his knee. Beyond the windows, the houses had roofs again one by one, and color had returned to the clotheslines; past the old bridge and further west, color vanished all at once, as if someone had tipped over a basin of ink.
 

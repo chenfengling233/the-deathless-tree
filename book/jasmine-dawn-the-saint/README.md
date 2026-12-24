@@ -9,7 +9,7 @@
 
 - **Ma Tianniya** — one of the five founders, first observer of DB Academy; recorder of rain, cloud and calendar; she always says “see you tomorrow.” Vanished after the First War; returns after the Two Wars and voluntarily becomes the Jasmine Saint.
 - **Service** — the owner of the A City bar that only those close to breaking, grieving too much, or already in despair can see; a man of few words and steady hands who does not preach. This is the Service of *The Deathless Tree · Special*.
-- **Staki** — Service’s little sister, about ten; she has never seen a real jasmine flower; loves sweets, drawing flowers and asking questions; calls Ma Tianniya “Saint Sister.”
+- **Staki** — Service’s little sister, about ten; picked up by him during the Second War; she has never seen a real jasmine flower since she could remember; loves sweets, drawing flowers and asking questions; calls Ma Tianniya “Saint Sister.”
 - **M-00** — the witch in the old magic hat; she opens a door for one night only.
 - **Q-02** — the old gardener named Qin, who comes at six every morning to water; “if a flower wants to bloom, it blooms; if it does not want to, it does not.”
 - **the Bell-Keeper** — keeper of the White Bell Priory; guardian of the White Bell and the Well of First Light.
@@ -26,7 +26,7 @@ This book has **no separate Letter Collection**, and no opera script or libretto
 ## Size
 
 - 32 chapters, four parts; 128 numbered sections.
-- 62,734 words in the four section bodies (excluding chapter titles, epigraphs and section headings); each section 380–560 words.
+- 62,741 words in the four section bodies (excluding chapter titles, epigraphs and section headings); each section 380–560 words.
 - No separate Letter Collection or opera script: all text belongs to these 32 chapters.
 
 ## Contents

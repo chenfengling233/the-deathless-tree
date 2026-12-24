@@ -107,6 +107,15 @@
 | 99 | jasmine-25-28 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 25–28 (Chinese and English) | 2026-12-24 |
 | 100 | jasmine-29-32 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 29–32 (Chinese and English) | 2026-12-24 |
 | 101 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Jasmine, Dawn, the Saint* setting, outline, Romantic-fantasy style, editing | 2026-12-24 |
+| 102 | staki-01-02 (DeepSeek Harness subagent) | *Service and Staki* Chapters 1–2 (Chinese and English) | 2026-12-24 |
+| 103 | staki-03-04 (DeepSeek Harness subagent) | *Service and Staki* Chapters 3–4 (Chinese and English) | 2026-12-24 |
+| 104 | staki-05-06 (DeepSeek Harness subagent) | *Service and Staki* Chapters 5–6 (Chinese and English) | 2026-12-24 |
+| 105 | staki-07-08 (DeepSeek Harness subagent) | *Service and Staki* Chapters 7–8 (Chinese and English) | 2026-12-24 |
+| 106 | staki-09-10 (DeepSeek Harness subagent) | *Service and Staki* Chapters 9–10 (Chinese and English) | 2026-12-24 |
+| 107 | staki-11-12 (DeepSeek Harness subagent) | *Service and Staki* Chapters 11–12 (Chinese and English) | 2026-12-24 |
+| 108 | staki-13-14 (DeepSeek Harness subagent) | *Service and Staki* Chapters 13–14 (Chinese and English) | 2026-12-24 |
+| 109 | staki-15-16 (DeepSeek Harness subagent) | *Service and Staki* Chapters 15–16 (Chinese and English) | 2026-12-24 |
+| 110 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Service and Staki* setting, outline, style, editing | 2026-12-24 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

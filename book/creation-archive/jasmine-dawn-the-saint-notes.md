@@ -10,7 +10,7 @@ After the Two Wars, the Jasmine Garden west of A City has been burnt until not o
 
 - **Ma Tianniya** — one of the five founders, first observer of DB Academy; recorder of rain, clouds and calendars; she always says “see you tomorrow.” Vanished after the First War; returns after the Two Wars and voluntarily becomes the Jasmine Saint.
 - **Service** — the owner of the A City bar that only those close to breaking, grieving too much or already in despair can see; a man of few words and steady hands who does not preach. This is the Service of *The Deathless Tree · Special*.
-- **Staki** — Service’s little sister, about ten; she has never seen a real jasmine flower. Loves sweets, drawing flowers and asking questions; calls Ma Tianniya “Saint Sister.”
+- **Staki** — Service’s little sister, about ten; picked up by him during the Second War; she has never seen a real jasmine flower since she could remember. Loves sweets, drawing flowers and asking questions; calls Ma Tianniya “Saint Sister.”
 - **M-00** — the witch in the old magic hat; she lends a door for one night only.
 - **Q-02** — the old gardener named Qin, at the garden gate at six every morning. “If a flower wants to bloom, it blooms; if it does not want to, it does not.”
 - **the Bell-Keeper** — keeper of the White Bell Priory and guardian of the White Bell and the Well of First Light.
@@ -19,7 +19,7 @@ After the Two Wars, the Jasmine Garden west of A City has been burnt until not o
 
 - **Four parts, thirty-two chapters; four numbered sections per chapter.** Part One: The Garden in Ashes (1–8). Part Two: The Road of the White Bell (9–16). Part Three: The Holy Water (17–24). Part Four: The Dawn (25–32).
 - **This book has no separate Letter Collection, no opera script or libretto.** Everything is inside these 32 chapters. An optional epigraph may come from *The Dawn Prayer of the White Bell Priory* or *The Chronicle of the Jasmine Saint*.
-- **English counts:** 62,734 words in the four section bodies of the chapters; every section 380–560 words.
+- **English counts:** 62,741 words in the four section bodies of the chapters; every section 380–560 words.
 
 ## Key terms
 
@@ -87,4 +87,4 @@ Romanticism meets Western fantasy: intense feeling, wonder, a legend-telling voi
 ## Process
 
 - Eight subagents (jasmine-01-04 … jasmine-29-32) wrote the 32 Chinese chapters. The same eight translated them into English. Lead set the outline and style and edited continuity.
-- Chinese counts: 93,473 non-whitespace characters in section bodies; 32 chapters; no separate letters or opera script. English counts: 62,734 words in section bodies.
+- Chinese counts: 93,486 non-whitespace characters in section bodies; 32 chapters; no separate letters or opera script. English counts: 62,741 words in section bodies.

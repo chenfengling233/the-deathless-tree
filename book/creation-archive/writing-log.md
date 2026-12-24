@@ -164,7 +164,16 @@
 ## 2026-12-24 · Jasmine, Dawn, the Saint is complete
 
 - Added a standalone book in the shared world: after the Two Wars, the burnt West Jasmine Garden, Ma Tianniya as the Jasmine Saint, Service and Staki, the Magic World and the White Bell Priory.
-- Four parts, thirty-two chapters, four numbered sections per chapter, 62,734 words in section bodies.
+- Four parts, thirty-two chapters, four numbered sections per chapter, 62,741 words in section bodies.
 - No separate Letter Collection and no opera script. The whole text is the 32 chapters.
 - Romanticism plus Western fantasy: the White Bell, the Well of First Light, the Dawn Prayer Register, the Register Tombstone, the Nameless.
 - Eight subagents (jasmine-01-04 … jasmine-29-32) wrote the Chinese chapters and translated them into English.
+
+## 2026-12-24 · Service and Staki is complete
+
+- Added a standalone domestic character book in the shared world: 16 chapters in four parts, Service and Staki. During the Second War, Service finds a child under a water tower, raises her as his sister and names her Service Staki.
+- First-person Service narration; every chapter ends with one independent Staki’s Diary. No separate Letter Collection or opera script.
+- Style follows Lemon Rain’s short first-person sentences and daily detail, without the “deep-core” extremity.
+- Chapters 9–16 continue the same time as Jasmine, Dawn, the Saint: Rain-Listener, the White Bell Priory, the Nameless, the Register Tombstone, “See you tomorrow.”
+- English: 30,923 words in section bodies; 3,134 in diaries. Chinese: 48,147 non-whitespace characters in section bodies; 4,584 in diaries.
+- Eight subagents (staki-01-02 … staki-15-16) wrote and translated two chapters each.

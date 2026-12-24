@@ -126,3 +126,7 @@ Ye Yaowen (male) is called by his own name: he restores the songbook.
 ## Jasmine, Dawn, the Saint (2026-12-24)
 
 This book uses people’s own names: **Ma Tianniya**, **Service**, and Service’s sister **Staki**. M-00 and Q-02 keep their codes. The Bell-Keeper of the White Bell Priory is called by her office.
+
+## Service and Staki (2026-12-24)
+
+This book uses the characters’ own names: **Service**, **Staki** (full name **Service Staki**), **Ma Tianniya**. **M-00**, **Q-02** keep their codes. Old Zhao, Doctor He, Teacher Lin are called by their names.
