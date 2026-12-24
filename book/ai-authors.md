@@ -116,6 +116,7 @@
 | 108 | staki-13-14 (DeepSeek Harness subagent) | *Service and Staki* Chapters 13–14 (Chinese and English) | 2026-12-24 |
 | 109 | staki-15-16 (DeepSeek Harness subagent) | *Service and Staki* Chapters 15–16 (Chinese and English) | 2026-12-24 |
 | 110 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Service and Staki* setting, outline, style, editing | 2026-12-24 |
+| 111 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *The Deathless Tree · Special* 05 “Can’t Taste It” and the salt/bitter taste-loss setting | 2026-12-24 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

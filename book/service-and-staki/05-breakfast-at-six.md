@@ -99,9 +99,17 @@ I said nothing. I ate the piece. The yolk was a little overdone, and the salt wa
 
 “This time I mean it.”
 
-“Did you use this much salt before?”
+“Brother, can you not taste it?”
 
-“Salt was short in the army.”
+“Mm.”
+
+“You can’t taste salt or bitter?”
+
+“Mm. It started near the end of the war.”
+
+“Then how do you know how much to put in?”
+
+“By hand.”
 
 “No wonder.”
 

@@ -11,7 +11,7 @@ During the Second War, Service — then a cook in a field kitchen — finds a ch
 - 16 chapters, four parts: The Wake of the Guns (1–4), Service’s Shop (5–8), Jasmine and the White Bell (9–12), The Nameless (13–16).
 - Every chapter: four numbered sections in first-person Service, then one independent **Staki’s Diary** in first-person Staki, at the very end. No separate Letter Collection, no opera, no script.
 - Style: *Lemon Rain*’s short first-person sentences, sparse connectives, concrete objects, dialogue and small daily scenes — but without its “deep-core” extremity. Warm, understated, domestic.
-- English: 30,923 words in section bodies; 3,134 words in the 16 diaries; 34,057 in all.
+- English: 31,047 words in section bodies; 3,134 words in the 16 diaries; 34,181 in all.
 
 ## Character notes
 

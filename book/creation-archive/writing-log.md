@@ -84,7 +84,7 @@
 
 ## 2026-12-18 · Special, code-name edition, and The Alley Mailbox
 
-- The ongoing Special began: 12 pieces in three series (Service's Little Shop, Strange-Tale Time with Zeze, Where the Wind Goes).
+- The ongoing Special began: 13 pieces in three series (Service's Little Shop, Strange-Tale Time with Zeze, Where the Wind Goes).
 - The whole book was switched to code names: character names use a letter plus two digits; only the five founders, Service, Zeze, the Alley Mailbox’s Wang Ci and Wang Zhi (homophones), and real-world signatures keep their names. The code table is in this archive.
 - New setting: **The Alley Mailbox**. Two gods keep a mailbox in City A and one at DB Academy; a posted letter makes the wish come true and changes a whole life. Their names are Wang Ci and Wang Zhi—homophones of the game’s Wang Ci and Wang Zhi—and they can also be found in Babel Tower. Added: “A Notice to Those Who Post” and “The First Letter”.
 
@@ -175,5 +175,10 @@
 - First-person Service narration; every chapter ends with one independent Staki’s Diary. No separate Letter Collection or opera script.
 - Style follows Lemon Rain’s short first-person sentences and daily detail, without the “deep-core” extremity.
 - Chapters 9–16 continue the same time as Jasmine, Dawn, the Saint: Rain-Listener, the White Bell Priory, the Nameless, the Register Tombstone, “See you tomorrow.”
-- English: 30,923 words in section bodies; 3,134 in diaries. Chinese: 48,147 non-whitespace characters in section bodies; 4,584 in diaries.
+- English: 31,047 words in section bodies; 3,134 in diaries. Chinese: 48,348 non-whitespace characters in section bodies; 4,584 in diaries.
 - Eight subagents (staki-01-02 … staki-15-16) wrote and translated two chapters each.
+
+## 2026-12-24 · Special continues with “Can’t Taste It”
+
+- Added *Service’s Little Shop* 05, “Can’t Taste It.” New setting: before the war ended, Service lost his sense of salt and bitter; the izakaya’s seasoning kept going wrong, and he handed it to Zeze; a bar that needed no cooking suited him.
+- Synced “The Witch’s Door,” “The Door on the Second Floor,” and the four *Service and Staki* chapters 04–07 with the taste-loss detail. The Special contents and the contents lists now count 13 pieces and include “Can’t Taste It.”

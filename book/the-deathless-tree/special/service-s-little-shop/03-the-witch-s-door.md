@@ -2,6 +2,8 @@
 
 Service handed the izakaya by DB Academy over to Zeze.
 
+“The salt in the kitchen is yours to taste from now on,” Service said. “I can’t taste salt anymore. Or bitter. It was already like that before the war ended.”
+
 “You’re really going?” Zeze took the keys and weighed them in one hand.
 
 “Really going,” Service said. “The door on the second floor opens onto Babel Tower. Last night three customers went up looking for the bathroom. They didn’t come back until dawn.”

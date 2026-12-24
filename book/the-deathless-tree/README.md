@@ -226,6 +226,7 @@
 2. [The Usual Seat](special/service-s-little-shop/02-the-usual-seat.md)
 3. [The Witch’s Door](special/service-s-little-shop/03-the-witch-s-door.md)
 4. [The One Who Came with Him](special/service-s-little-shop/04-the-one-who-came-with-him.md)
+5. [Can’t Taste It](special/service-s-little-shop/05-cant-taste-it.md)
 
 ### Strange-Tale Time with Zeze — DB Academy
 

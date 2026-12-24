@@ -4,6 +4,8 @@
 
 The war went on for a few more years. Then, in the late autumn of that year, it stopped.
 
+In the last year of the war, my tongue went bad first. I couldn’t taste salt. Later I couldn’t taste bitter either. Sweet I still knew. Sour I still knew. A doctor looked at me. My tongue was there. The taste had gone somewhere. I told no one. I went on serving food. Salt by hand, not by mouth. A pinch more, a pinch less—I couldn’t tell.
+
 Word of the ceasefire came after midnight. The radio at battalion HQ crackled for a while, and a man with a dry voice read out a sheet of paper. When he had finished, the room was quiet for a moment. Then someone threw his padded cap up to the roof beam. Someone crouched by the wall with both hands over his face. Old Zhao lifted the pot lid; steam shot high.
 
 “No half rations today,” he said. “Eat your fill.”

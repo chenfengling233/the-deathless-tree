@@ -11,11 +11,11 @@
 - **The narration is Service’s first person “I.”** Each diary is Staki’s first person “I.”
 - The style follows *Lemon Rain*—first person, short sentences, few connectives, emotions shown by action, objects, warmth and silence—but **without the “deep-core” extremity**: no long, suffocating self-dissection. This book is meant to be warm: meals, jokes, small conversations, daily life.
 - There is no separate Letter Collection, no opera, no script. There are only the 16 chapters and their 16 diaries.
-- **English counts:** 30,923 words in the four section bodies, plus 3,134 words in the 16 diaries; 34,057 words in all.
+- **English counts:** 31,047 words in the four section bodies, plus 3,134 words in the 16 diaries; 34,181 words in all.
 
 ## Cast
 
-- **Service** — cook in the field kitchen during the war; later keeps a small tavern behind DB Academy, then moves to A City with Staki and opens the bar only those close to breaking, grieving too much, or already in despair can see. Few words, steady hands, no sermons.
+- **Service** — cook in the field kitchen during the war; before the war ends he loses his sense of salt and bitter, and his seasoning keeps going wrong. He leaves the small tavern to Zeze and moves to A City, where he opens a bar that needs no cooking. Few words, steady hands, no sermons.
 - **Staki** — the child he found under the water tower. About four or five then; about ten when the Second War ends. She loves sweets, flowers and questions; owns a red scarf, a tin sweet-box and a picture book full of flowers.
 - **Ma Tianniya** — the Jasmine Saint of the West Jasmine Garden; the old blue umbrella, Rain-Listener, three wishes and the White Bell.
 - **M-00** — Old-Hat Granny, the witch; she makes the door of Service’s bar and draws the moonlit door to the White Bell Priory.

@@ -22,6 +22,12 @@ Zeze came early. His apron was already tied, and he stood by the stove, not sure
 
 “Keep it. It’ll still sell tonight.”
 
+“Taste it for salt,” I said.
+
+“You won’t taste it yourself?”
+
+“Can’t. Salt and bitter. I lost them before the war was over.”
+
 “The keys?”
 
 “On the counter.”

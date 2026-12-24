@@ -83,7 +83,7 @@ At the back of the room there was a composition board. One sheet caught my eye a
 
 The title was “My Brother.” The writing was crooked, line after line, pressed hard; the pencil had nearly torn the paper.
 
-“My brother doesn’t talk much. The eggs he fries are sometimes burnt, sometimes too salty. He never tries to talk anyone out of anything, and he never talks about people behind their backs. He waits for me to come home.”
+“My brother doesn’t talk much. The eggs he fries are sometimes burnt, sometimes too salty. He can’t taste salt. He can’t taste bitter either. Sugar, though—sugar he knows. He never tries to talk anyone out of anything, and he never talks about people behind their backs. He waits for me to come home.”
 
 Below that: “He can’t tie a braid tight. He has calluses on his hands, from cutting vegetables. He keeps candy in his pocket—sometimes there is some, sometimes there isn’t.”
 

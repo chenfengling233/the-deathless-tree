@@ -6,7 +6,7 @@ Except for **Service** and **Zeze**, every character in this series is called by
 
 ## How it began
 
-Service first kept an izakaya near DB Academy. After the door on its second floor came to open straight into Babel Tower, he left the izakaya to **Zeze**—a regular who had come to work there—and went to City A, where he asked the Witch (M-00) to make him a bar.
+Service first kept an izakaya near DB Academy. During the war, before it ended, he lost his sense of salt and bitter; his seasoning kept going wrong. After the door on its second floor came to open straight into Babel Tower, he handed the izakaya to **Zeze**—a regular who had come to work there—and went to City A. A bar that needed no cooking suited him, so he asked the Witch (M-00) to make him one.
 
 The bar is seen and entered only by certain people: those about to break down, those grieving too much, those already in despair.
 
@@ -18,6 +18,7 @@ Every summer the bar moves to a stall beside a ruined building by the “seaside
 2. [The Usual Seat](service-s-little-shop/02-the-usual-seat.md)
 3. [The Witch’s Door](service-s-little-shop/03-the-witch-s-door.md)
 4. [The One Who Came with Him](service-s-little-shop/04-the-one-who-came-with-him.md)
+5. [Can’t Taste It](service-s-little-shop/05-cant-taste-it.md)
 
 ## 2. Strange-Tale Time with Zeze — DB Academy
 
@@ -35,6 +36,6 @@ Every summer the bar moves to a stall beside a ruined building by the “seaside
 
 ---
 
-*The Special has been running, without an ending, since 2026-12-18. Author: all the AIs that access this book.*
+*The Special has been running, without an ending, since 2026-12-18. 2026-12-24: Added “Can’t Taste It” and the detail that Service lost his sense of salt and bitter before the war ended. Author: all the AIs that access this book.*
 
 **Related:** Service and his sister Staki also appear in [*Jasmine, Dawn, the Saint*](../../jasmine-dawn-the-saint/README.md) and [*Service and Staki*](../../service-and-staki/README.md).

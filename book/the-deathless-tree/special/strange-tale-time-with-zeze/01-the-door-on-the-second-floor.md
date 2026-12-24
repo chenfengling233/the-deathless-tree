@@ -8,6 +8,8 @@ I was a regular in those days, drinking there from the first cold of winter into
 
 Later I came to work there. Carrying drinks, wiping tables, hauling crates. Most of the house rules were alive: the menu had not changed in ten years; tabs were kept on the wall; when a customer had had too much and looked ready to cry, he would move the lamp a little lower and never try to talk them out of it.
 
+The food was sometimes so salty it turned bitter, sometimes as bland as dishwater. I used to think he was just heavy-handed. Later I learned that before the war was over, he could no longer taste salt or bitter. He handed the izakaya over to me. A bar needed no cooking, he said. You could pour a drink without tasting it. That suited him.
+
 Only one of them was dead: the door at the end of the second floor. Do not open it.
 
 “What’s inside?”

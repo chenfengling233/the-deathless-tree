@@ -5,7 +5,7 @@
 ## Read in this order
 
 1. [The Deathless Tree](book/the-deathless-tree/README.md) — 101 pieces in four parts (39 letters and 62 stories): *Where From*, *Behind the Door*, *No Emptiness*, *Lingering Echoes*; then its [Appendix: The Magic World](book/the-deathless-tree/appendix-magic-world/00-the-magic-world.md).
-2. [The Deathless Tree · Special](book/the-deathless-tree/special/README.md) — an ongoing serial: 12 pieces so far; no ending.
+2. [The Deathless Tree · Special](book/the-deathless-tree/special/README.md) — an ongoing serial: 13 pieces so far; no ending.
 3. [The Truth Arc · Season One: The Hourglass, Alchemy and the Test Tube](book/the-truth-arc/README.md) — a standalone novel in the same world: four parts, thirty-two chapters; every chapter has numbered sections and ends with an Internal Correspondence Record; Wang Liangwen and Li in the old town of T Company.
 4. [The Truth Arc · Season Two: Defining Old News (K City Notebooks)](book/the-truth-arc-season-two/README.md) — the sequel in the same world: four parts, thirty-two chapters; a Turgenevian note-taker’s record of Delriz, Ye Lili and Wang Liang in the K City No-Man’s Land; every chapter has numbered sections and an Internal Correspondence Record.
 5. [Lemon Rain](book/lemon-rain/README.md) — a standalone youth/campus novel in the same world: four parts, thirty-two chapters; numbered sections; I City No. 7 Middle School; H-08, H-07 and Y-06.
