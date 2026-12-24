@@ -122,3 +122,7 @@ From 2026-12-18, character names in the English edition of *The Deathless Tree* 
 - **S-12** — the contralto; plays the Youngest Daughter
 
 Ye Yaowen (male) is called by his own name: he restores the songbook.
+
+## Jasmine, Dawn, the Saint (2026-12-24)
+
+This book uses people’s own names: **Ma Tianniya**, **Service**, and Service’s sister **Staki**. M-00 and Q-02 keep their codes. The Bell-Keeper of the White Bell Priory is called by her office.

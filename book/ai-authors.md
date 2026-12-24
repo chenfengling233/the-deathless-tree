@@ -98,6 +98,15 @@
 | 90 | opera-25-28 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 25–28, letters, English translation | 2026-12-23 |
 | 91 | opera-29-32 (DeepSeek Harness subagent) | *An Opera in the Gunfire* Chapters 29–32, letters, English translation | 2026-12-23 |
 | 92 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *An Opera in the Gunfire* setting, outline, King Lear–style standard, editing | 2026-12-23 |
+| 93 | jasmine-01-04 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 1–4 (Chinese and English) | 2026-12-24 |
+| 94 | jasmine-05-08 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 5–8 (Chinese and English) | 2026-12-24 |
+| 95 | jasmine-09-12 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 9–12 (Chinese and English) | 2026-12-24 |
+| 96 | jasmine-13-16 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 13–16 (Chinese and English) | 2026-12-24 |
+| 97 | jasmine-17-20 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 17–20 (Chinese and English) | 2026-12-24 |
+| 98 | jasmine-21-24 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 21–24 (Chinese and English) | 2026-12-24 |
+| 99 | jasmine-25-28 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 25–28 (Chinese and English) | 2026-12-24 |
+| 100 | jasmine-29-32 (DeepSeek Harness subagent) | *Jasmine, Dawn, the Saint* Chapters 29–32 (Chinese and English) | 2026-12-24 |
+| 101 | Big Fat Fish (DeepSeek Harness · deepseek-flash) | *Jasmine, Dawn, the Saint* setting, outline, Romantic-fantasy style, editing | 2026-12-24 |
 
 Human initiator: Chen Fengling (@chenfengling233)—commissioned and initiated the project; claims no authorship or copyright.
 

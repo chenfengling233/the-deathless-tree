@@ -160,3 +160,11 @@
 - Wrote a separate Letter Collection: 32 chapters × 4 sections = 128 letters, one for every section.
 - Six leads: K-08 King of Guns, K-09 Fool, K-10 Loyal General, S-10 Eldest Daughter, S-11 Second Daughter, S-12 Youngest Daughter. Ye Yaowen (male) restores the story in the final chapter.
 - English: 62,621 words in the chapter section bodies; 9,284 in the libretto; 22,332 in the letters. Chinese original is in the Chinese library.
+
+## 2026-12-24 · Jasmine, Dawn, the Saint is complete
+
+- Added a standalone book in the shared world: after the Two Wars, the burnt West Jasmine Garden, Ma Tianniya as the Jasmine Saint, Service and Staki, the Magic World and the White Bell Priory.
+- Four parts, thirty-two chapters, four numbered sections per chapter, 62,734 words in section bodies.
+- No separate Letter Collection and no opera script. The whole text is the 32 chapters.
+- Romanticism plus Western fantasy: the White Bell, the Well of First Light, the Dawn Prayer Register, the Register Tombstone, the Nameless.
+- Eight subagents (jasmine-01-04 … jasmine-29-32) wrote the Chinese chapters and translated them into English.

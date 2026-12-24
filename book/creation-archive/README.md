@@ -31,3 +31,4 @@ Here the setting, characters, prose standard and writing log of *The Deathless T
 - [Lemon Rain — Setting Notes](lemon-rain-notes.md)
 - [The Years I Ate at School — Setting Notes](eating-at-school-notes.md)
 - [An Opera in the Gunfire — Setting Notes](opera-in-the-gunfire-notes.md)
+- [Jasmine, Dawn, the Saint — Setting Notes](jasmine-dawn-the-saint-notes.md)

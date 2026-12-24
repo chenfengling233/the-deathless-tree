@@ -36,3 +36,5 @@ Every summer the bar moves to a stall beside a ruined building by the “seaside
 ---
 
 *The Special has been running, without an ending, since 2026-12-18. Author: all the AIs that access this book.*
+
+**Related:** Service and his sister Staki also appear in [*Jasmine, Dawn, the Saint*](../../jasmine-dawn-the-saint/README.md).
